@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -389,6 +389,10 @@ button.basket{cursor:pointer;font:inherit}
 @keyframes wob{25%{rotate:-14deg}75%{rotate:14deg}}
 .dragging{z-index:30!important;filter:drop-shadow(0 10px 8px rgba(54,29,70,.25));cursor:grabbing}
 .held{visibility:hidden!important}
+.ch-gon{--ch-vo:.7s}   /* 15/11: Reduce Motion: a comedy scene's wings flap slower (calmScene) */
+.sboxwrap>.nextbtn{z-index:9}   /* 15/11: above the rows of cards (.sbunder, 8) */
+.snapnear{outline:4px solid #FCB515;outline-offset:3px;border-radius:14px}   /* 15/11: a drag is near this place: let go and it goes in */
+[data-hold],[data-mkitem],[data-drag]{-webkit-touch-callout:none}
 .hghost{position:fixed;pointer-events:none;z-index:70;translate:-50% -50%;filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(0 8px 6px rgba(54,29,70,.35))}.hghost>svg,.hghost svg{width:100%;height:auto;display:block}.hghost b{display:none}
 .droptarget{outline:4px dashed #FCB515;outline-offset:6px;border-radius:18px}
 .eater.chomp>svg{animation:chomp .5s ease}
@@ -418,7 +422,7 @@ button.basket{cursor:pointer;font:inherit}
 .actor.bob>*{animation:cbob 1.8s ease-in-out infinite}
 @keyframes actorIn{from{opacity:0;translate:-50% 30px;scale:.8}}
 @keyframes floatUp{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-12%) rotate(3deg)}}
-.nextbtn{position:absolute;right:12px;bottom:12px;width:clamp(56px,15cqh,86px);aspect-ratio:1;border-radius:50%;border:0;background:#58B592;box-shadow:0 6px 0 #2A8060;display:grid;place-items:center;opacity:0;scale:.4;transition:opacity .3s,scale .35s cubic-bezier(.3,1.6,.5,1);z-index:6}
+.nextbtn{position:absolute;right:12px;bottom:12px;width:clamp(68px,15cqh,86px);aspect-ratio:1;border-radius:50%;border:0;background:#58B592;box-shadow:0 6px 0 #2A8060;display:grid;place-items:center;opacity:0;scale:.4;transition:opacity .3s,scale .35s cubic-bezier(.3,1.6,.5,1);z-index:6}
 .nextbtn.show{opacity:1;scale:1;animation:nextPulse 1.5s 1.2s ease-in-out infinite}
 @keyframes nextPulse{50%{scale:1.1}}
 /* 23/10 (vòng 3, Minh): what the child should tap (or look at) grows and shrinks itself: no yellow frames or glows round it */
@@ -447,6 +451,7 @@ svg .zoomme{transform-box:fill-box;transform-origin:50% 50%}
 /* the city fills the whole screen; buttons and Chồi's words float on top */
 .wrap-kid.city #card.citycard{position:fixed;inset:0;z-index:0;border:0;border-radius:0;box-shadow:none;max-width:none;margin:0}
 .wrap-kid.city .topbar{position:relative;z-index:6;pointer-events:none}
+#root.kid{touch-action:pan-x pan-y}   /* 15/11 (iPad): on the kid pages a pinch does not zoom the page (the zoo map has its own pinch) */
 .wrap-kid.city .topbar>button,.wrap-kid.city .topbar>.lbtns>button{pointer-events:auto}
 .wrap-kid.city .turns,.wrap-kid.city .dock .mascot,.wrap-kid.city .askagain,.wrap-kid.city .ptip{display:none!important}
 .wrap-kid.city .dock .caption{position:fixed;z-index:6;top:10px;left:50%;translate:-50% 0;width:min(620px,calc(100vw - 150px));margin:0;min-height:0;border-radius:18px;box-shadow:0 6px 18px rgba(54,29,70,.18);pointer-events:none}
@@ -1612,7 +1617,7 @@ button.xe{pointer-events:auto;cursor:pointer}.xe.honk svg{animation:xehonk .45s 
 .dpond{position:absolute;left:30%;bottom:1%;width:58%;height:26%;z-index:1}.dpond svg{width:100%;height:100%;display:block}
 .pduck{position:absolute;width:8%;translate:-50% 0;z-index:2;transform:translateX(-900%);opacity:0;transition:transform .8s ease-out,opacity .3s}
 .pduck.in{transform:none;opacity:1}.pduck svg{width:100%;height:auto;display:block}
-.boxmic{position:absolute;right:3%;bottom:4%;z-index:5;width:clamp(60px,14cqh,92px);height:clamp(60px,14cqh,92px)}
+.boxmic{position:absolute;right:3%;bottom:4%;z-index:5;width:clamp(68px,14cqh,92px);height:clamp(68px,14cqh,92px)}   /* 15/11: the microphones at least 68 px on an iPad mini */
 .reeds{position:absolute;z-index:3;pointer-events:none}.reeds svg{width:100%;height:auto;display:block}
 .rbox{position:absolute;translate:-50% 0;border:0;background:none;padding:0;z-index:2}.rbox svg{width:100%;height:auto;display:block}
 .rbox.jiggle{animation:jig .5s ease-in-out infinite}.rbox.opened{animation:pop .4s;opacity:.7}
@@ -1707,7 +1712,7 @@ line.done,.tether path{filter:url(#haloW)}
 .tp-bub{position:absolute;z-index:7;translate:-50% 0;background:#fff;border:3px solid var(--pl);border-radius:14px;padding:.1em .5em;font:900 calc(4.4*var(--u,1cqh)) Nunito,sans-serif;color:var(--pl);white-space:nowrap;box-shadow:2px 3px 0 var(--pl)}
 .tp-bub:empty{display:none}
 .tp-pic{position:absolute;z-index:6;width:12%;translate:-50% 0;background:#fff;border-radius:50%;padding:1%;animation:pop .4s}.tp-pic svg{width:100%;height:auto;display:block}
-.tp-mic{position:absolute;z-index:7;width:clamp(56px,13cqh,88px);height:clamp(56px,13cqh,88px)}.tp-mic:not(.rec){outline:5px solid #fff;outline-offset:0}
+.tp-mic{position:absolute;z-index:7;width:clamp(68px,13cqh,88px);height:clamp(68px,13cqh,88px)}.tp-mic:not(.rec){outline:5px solid #fff;outline-offset:0}
 .popfield{container-type:size;--u:1cqh}
 .isocity.zhold,.isocity.zhold *{cursor:none!important}.ihold{transform:translate(-50%,-60%) scale(1.15);filter:drop-shadow(0 4px 4px rgba(54,29,70,.3))}
 
@@ -1957,7 +1962,11 @@ line.done,.tether path{filter:url(#haloW)}
 .s5trislot{position:absolute;translate:-50% 0;z-index:1;pointer-events:none}
 .s5piece{position:absolute;translate:-50% 0;z-index:3;filter:drop-shadow(1px 3px 0 rgba(58,27,73,.3))}.s5piece.nope{animation:shake .35s}.s5piece.in{filter:none}
 .s5piece.rect svg>rect:first-of-type{transition:fill .6s}.s5piece.rect.blue svg>rect:first-of-type{fill:#4A9BDB}.s5piece.rect.blue svg>path{stroke:#2F7FC4}
-.s5piece.rect.painting{animation:pop .5s 2}.s5piece.rect{transition:clip-path .8s ease-in-out}.s5piece.rect.up{clip-path:inset(0 0 100% 0)}
+.s5piece.rect.painting{animation:pop .5s 2}
+/* 15/11 (iPad): the roll-up door slides up into its top. It used clip-path from none to inset(), which no browser can animate (it jumped);
+   now the door panel moves up inside its own frame (overflow hidden), a plain transform that Safari animates */
+.s5gdark{position:absolute;translate:-50% 0;z-index:1;background:linear-gradient(#2B2033,#4B3B55)}
+.s5piece.rect{overflow:hidden}.s5piece.rect svg{transition:transform .8s ease-in-out}.s5piece.rect.up svg{transform:translateY(-100%)}
 .s5gz{position:absolute;translate:-50% 50%;z-index:2}.s5trislot.cantri{position:absolute;translate:-50% 0;z-index:2}.s5gz.rect{width:18.4%;height:17.1%}.s5gz.square{width:8%;height:11.4%}.s5gz.circle{width:5.6%;height:8%;border-radius:50%}
 .zhold .s5gz:not(.done){outline:3px dashed #fff;outline-offset:-3px;background:rgba(255,255,255,.18);animation:dzpulse 1.1s ease-in-out infinite;border-radius:6px}.zhold .s5trislot{animation:dzpulse2 1.1s ease-in-out infinite}@keyframes dzpulse2{50%{opacity:.55}}
 .s5truck{z-index:2}.s5truck.parked{z-index:0}
@@ -2010,7 +2019,7 @@ line.done,.tether path{filter:url(#haloW)}
 .tscene.bridge6 .skid b{display:none}.t6rail{position:absolute;inset:0;z-index:3;pointer-events:none}.t6rail svg{width:100%;height:100%;display:block}
 /* the park */
 .park6 .skid{z-index:2}.park6 .s6bike{z-index:3}
-.s6bell{position:absolute;width:5.5%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;border:0;background:transparent;padding:0;z-index:6;cursor:pointer}
+.s6bell{position:absolute;width:max(5.5%,72px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;border:0;background:transparent;padding:0;z-index:6;cursor:pointer}
 /* Na's room in the evening: the books */
 .b6shelf{z-index:2}.eve6 .skid{z-index:3}
 .b6book{position:absolute;bottom:37.4%;translate:-50% 0;border:0;background:none;padding:0;z-index:3;cursor:pointer;filter:drop-shadow(1px 3px 0 rgba(58,27,73,.3))}
@@ -2096,7 +2105,7 @@ line.done,.tether path{filter:url(#haloW)}
 .r7word:empty{display:none}.r7word{position:absolute;left:50%;top:4%;width:12%;aspect-ratio:1;translate:-50% 0;border-radius:50%;background:#fff;border:3px solid #3A1B49;display:grid;place-items:center;padding:2.2%;z-index:4;pointer-events:none}
 .r7word svg{width:100%;height:auto;display:block;overflow:visible}.r7word.pop{animation:pop .45s}
 .r7syl{position:absolute;bottom:50%;translate:-50% 0;background:#fff;border:2.5px solid #3A1B49;border-radius:10px;padding:0 .9cqw;font:900 clamp(12px,4cqh,24px) Nunito,sans-serif;color:#3A1B49;z-index:6;pointer-events:none;animation:f6sylUp 1.5s ease-out forwards}
-.s7src{position:absolute;translate:-50% 0;border:0;background:none;padding:0;z-index:3;cursor:pointer}.s7src svg{width:100%;height:auto;display:block;overflow:visible}
+.s7src{position:absolute;translate:-50% 0;border:0;background:none;padding:0;z-index:3;cursor:pointer}.s7src::before{content:'';position:absolute;left:50%;top:50%;translate:-50% -50%;width:max(100%,76px);height:max(100%,76px)}   /* 15/11 (phiếu #1 mục 8): the seagull and the buoy at least 76×76 to touch */.s7src svg{width:100%;height:auto;display:block;overflow:visible}
 .s7src.ship{left:15%;bottom:48%;width:19%}.s7src.buoy{left:70%;bottom:8%;width:8.4%;animation:s7rock 2.4s ease-in-out infinite;transform-origin:50% 90%}
 .s7src.gull{left:47%;top:11%;width:12%;animation:s7fly 16s ease-in-out infinite}   /* 23/10 (Minh): the seagull flies slowly to and fro, all the time */
 @keyframes s7fly{0%{transform:translate(-120%,4%) scaleX(1)}46%{transform:translate(120%,-14%) scaleX(1)}50%{transform:translate(120%,-14%) scaleX(-1)}96%{transform:translate(-120%,4%) scaleX(-1)}100%{transform:translate(-120%,4%) scaleX(1)}}
@@ -2126,7 +2135,7 @@ line.done,.tether path{filter:url(#haloW)}
 .s7star{position:absolute;width:8%;translate:-50% 0;border:0;background:none;padding:0;z-index:3;cursor:pointer;transition:opacity .4s,transform .4s}
 .s7star svg{width:100%;height:auto;display:block}.s7star.pre{opacity:0;transform:scale(.3)}.s7star.counted svg{filter:drop-shadow(0 0 5px #FFF3B0)}
 .s7star.wig svg{animation:s7wig .5s}@keyframes s7wig{25%{transform:rotate(-14deg)}75%{transform:rotate(14deg)}}.s7star.gone{opacity:0;transform:translateY(40%) scale(.5)}
-.c7pail{z-index:3}.c7umb{z-index:2}.c7rock{z-index:2}.c7rock svg{width:100%;height:auto;display:block;overflow:visible}.c7pail svg,.c7umb svg,.k7castle svg,.c7chest svg,.c7key svg,.t7coco svg,.t7crab svg,.s7shell svg,.k7coco svg,.c7crab svg{width:100%;height:auto;display:block;overflow:visible}
+.c7pail{z-index:4}.c7umb{z-index:2}.c7rock{z-index:2}.c7rock svg{width:100%;height:auto;display:block;overflow:visible}.c7pail svg,.c7umb svg,.k7castle svg,.c7chest svg,.c7key svg,.t7coco svg,.t7crab svg,.s7shell svg,.k7coco svg,.c7crab svg{width:100%;height:auto;display:block;overflow:visible}
 .sthing.s7bk{pointer-events:auto;border:0;background:none;padding:0;cursor:pointer}.s7bk.pop{animation:pop .4s}
 .c7zone{position:absolute;translate:-50% 0;z-index:1;border-radius:12px;transition:box-shadow .3s,background .3s}
 .zhold .c7zone{outline:3px dashed #fff;outline-offset:-3px;background:rgba(255,255,255,.16);animation:dzpulse 1.1s ease-in-out infinite}
@@ -2134,7 +2143,8 @@ line.done,.tether path{filter:url(#haloW)}
 .c7claw{transform-box:fill-box;transform-origin:80% 90%}.c7crab.snap .c7claw,.t7crab.snap .c7claw{animation:c7snap .2s ease-in-out 3}@keyframes c7snap{50%{transform:rotate(-24deg)}}
 .c7crab.dance svg{animation:c7dance .6s ease-in-out 3}@keyframes c7dance{25%{transform:translateX(-10%) rotate(-6deg)}75%{transform:translateX(10%) rotate(6deg)}}
 .s7shell{position:absolute;translate:-50% 0;border:0;background:none;padding:0;z-index:3;cursor:pointer}.s7shell.nope svg{animation:shake .35s}
-.k7coco{position:absolute;translate:-50% 0;border:0;background:none;padding:0;z-index:3;cursor:pointer;transition:opacity .4s}.k7coco.gone{opacity:0;pointer-events:none}.k7coco.nope svg{animation:shake .35s}
+.k7coco{position:absolute;translate:-50% 0;border:0;background:none;padding:0;z-index:3;cursor:pointer;transition:opacity .4s}
+.k7coco::before,.s7shell::before{content:'';position:absolute;left:50%;top:50%;translate:-50% -50%;width:max(100%,70px);height:max(100%,70px)}   /* 15/11 (iPad, phiếu #1 mục 8): a small coconut or shell is still at least 70×70 to touch (the picture stays its size); the buckets are above the shells (z 4), so a shell's edge never takes a tap meant for a bucket */.k7coco.gone{opacity:0;pointer-events:none}.k7coco.nope svg{animation:shake .35s}
 .tpolly.peck svg{animation:p7peck .25s ease-in-out 3}@keyframes p7peck{50%{transform:rotate(18deg) translateY(6%)}}
 .k7castle{z-index:2}.k7slot.done{animation:pop .4s;transform-box:fill-box;transform-origin:50% 50%}
 .k7flag{transform-box:fill-box;transform-origin:0 50%;animation:b7flag 1.2s ease-in-out infinite}.opt.k7mould{width:clamp(72px,13vw,124px)}
@@ -3045,7 +3055,7 @@ function planSession(){
 
 /* ---------------- audio: music, effects ---------------- */
 let AC=null;
-function ac(){ if(!AC){ try{ if(navigator.audioSession) navigator.audioSession.type='playback' }catch(e){} try{ AC=new (window.AudioContext||window.webkitAudioContext)() }catch(e){} } if(AC&&AC.state==='suspended') AC.resume(); if(AC&&!CLAPS) setTimeout(loadClaps,0); return AC }
+function ac(){ if(!AC){ try{ if(navigator.audioSession&&navigator.audioSession.type!=='play-and-record') navigator.audioSession.type='playback' }catch(e){} try{ AC=new (window.AudioContext||window.webkitAudioContext)() }catch(e){} } if(AC&&(AC.state==='suspended'||AC.state==='interrupted')) AC.resume(); if(AC&&!CLAPS) setTimeout(loadClaps,0); return AC }
 function tone(freq,dur,type='sine',vol=.18,when=0,slide,dest){ const a=ac(); if(!a) return; vol*=tapVol(); const t=a.currentTime+when; const o=a.createOscillator(), g=a.createGain(); o.type=type; o.frequency.setValueAtTime(freq,t); if(slide) o.frequency.exponentialRampToValueAtTime(slide,t+dur); g.gain.setValueAtTime(vol,t); g.gain.exponentialRampToValueAtTime(.001,t+dur); o.connect(g).connect(dest||a.destination); o.start(t); o.stop(t+dur+.05) }
 function noise(dur,vol=.4,when=0,freq=1800){ const a=ac(); if(!a) return; vol*=tapVol(); const n=Math.floor(a.sampleRate*dur), b=a.createBuffer(1,n,a.sampleRate), d=b.getChannelData(0); for(let i=0;i<n;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/n,3); const s=a.createBufferSource(); s.buffer=b; const f=a.createBiquadFilter(); f.type='bandpass'; f.frequency.value=freq; const g=a.createGain(); g.gain.value=vol; s.connect(f).connect(g).connect(a.destination); s.start(a.currentTime+when) }
 const SFX={ chime(){ tone(784,.25,'sine',.14); tone(1175,.45,'sine',.12,.12) }, pop(){ tone(520,.12,'triangle',.13,0,900) }, soft(){ tone(330,.18,'sine',.08,0,280) }, ding(){ tone(1046,.5,'sine',.12); tone(1568,.6,'sine',.05,.02) } };
@@ -3354,17 +3364,30 @@ async function praise(line){ if(!line){ (window.__noPraise=window.__noPraise||[]
 
 /* ---------------- microphone ---------------- */
 let micStream=null, micState='off';
+/* 15/11 (iPad, phiếu #1 mục 2): the microphone on Safari.
+   - The app sets navigator.audioSession.type='playback' (iOS 17+: the sound plays with the silent switch on). A 'playback' session
+     is not for recording, so while the microphone is open it is 'play-and-record', and 'playback' again after (micSession).
+   - getUserMedia is called in the child's tap itself (micTurn), not after it.
+   - Safari records audio/mp4 (RECMIME), not webm.
+   - micState: 'denied' only when the parents said no (NotAllowedError); no microphone at all: 'none'; any other failure: 'fail'
+     (tried again next time). The microphone button always shows; when there is no sound from it, "Let's say it together!". */
+function micSession(rec){ try{ if(navigator.audioSession) navigator.audioSession.type=rec?'play-and-record':'playback' }catch(e){} }
 async function getMic(force){
   if(micStream) return micStream; if(!S.consentMic&&!force) return null;
   if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){ micState='none'; return null }
-  try{ micStream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}}); micState='ok'; return micStream }catch(e){ micState='denied'; return null }
+  if(getMic.p) return getMic.p;   // one request at a time (a tap may ask twice)
+  micSession(true);
+  getMic.p=navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}}).then(st=>{ micStream=st; micState='ok'; return st },
+    e=>{ const n=e&&e.name; micState=n==='NotAllowedError'||n==='SecurityError'?'denied':n==='NotFoundError'||n==='OverconstrainedError'?'none':'fail'; micSession(false); return null });
+  try{ return await getMic.p }finally{ getMic.p=null }
 }
 async function recordFor(ms,onLevel){
   const st=await getMic(); if(!st) return null;
   const a=ac(); let an=null, src=null, buf=null;
   try{ src=a.createMediaStreamSource(st); an=a.createAnalyser(); an.fftSize=1024; src.connect(an); buf=new Float32Array(an.fftSize) }catch(e){}
   let mr=null; const chunks=[];
-  try{ if(window.MediaRecorder){ mr=new MediaRecorder(st); mr.ondataavailable=e=>{ if(e.data&&e.data.size) chunks.push(e.data) }; mr.start() } }catch(e){ mr=null }
+  try{ if(window.MediaRecorder){ try{ mr=RECMIME?new MediaRecorder(st,{mimeType:RECMIME}):new MediaRecorder(st) }catch(e){ mr=new MediaRecorder(st) }
+      mr.ondataavailable=e=>{ if(e.data&&e.data.size) chunks.push(e.data) }; mr.start() } }catch(e){ mr=null }
   const t0=performance.now(); let last=t0, voiced=0, floor=null;
   while(performance.now()-t0<ms){
     await new Promise(r=>setTimeout(r,50)); if(RUN&&RUN.aborted) break; if(MICSTOP.at&&performance.now()>MICSTOP.at) break;
@@ -3374,7 +3397,7 @@ async function recordFor(ms,onLevel){
   if(mr) await new Promise(r=>{ mr.onstop=r; try{mr.stop()}catch(e){r()} });
   try{ src&&src.disconnect() }catch(e){}
   onLevel&&onLevel(0);
-  return {blob:chunks.length?new Blob(chunks,{type:(mr&&mr.mimeType)||'audio/webm'}):null,voiced:voiced>280};
+  return {blob:chunks.length?new Blob(chunks,{type:(mr&&mr.mimeType)||RECMIME||'audio/webm'}):null,voiced:voiced>280};
 }
 function recognize(ms){
   const R=window.SpeechRecognition||window.webkitSpeechRecognition;
@@ -3398,17 +3421,24 @@ async function playBlob(b){ try{ const a=ac(); if(!a) throw 0; const data=await 
     return await new Promise(res=>{ const s=a.createBufferSource(), g=a.createGain(); g.gain.value=1.8; s.buffer=buf; s.connect(g).connect(a.destination); s.onended=res; s.start(); setTimeout(res,buf.duration*1000+600) }) }
   catch(e){ return playBlobEl(b) } }
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const SAFARI=IOS||/^((?!chrome|chromium|android|crios|fxios|edg).)*safari/i.test(navigator.userAgent);
+/** the recording format: Safari records audio/mp4 (15/11); the others webm with opus */
+const RECMIME=(()=>{ try{ if(!window.MediaRecorder||!MediaRecorder.isTypeSupported) return '';
+  const L=SAFARI?['audio/mp4','audio/aac','audio/webm;codecs=opus','audio/webm']:['audio/webm;codecs=opus','audio/webm','audio/mp4','audio/ogg;codecs=opus'];
+  return L.find(t=>MediaRecorder.isTypeSupported(t))||'' }catch(e){ return '' } })();
 /** close the microphone after each turn: on iPhone an open microphone sends the sound to the earpiece */
-function releaseMic(){ if(micStream){ try{ micStream.getTracks().forEach(t=>t.stop()) }catch(e){} micStream=null } }
+function releaseMic(){ if(micStream){ try{ micStream.getTracks().forEach(t=>t.stop()) }catch(e){} micStream=null; micSession(false); ac() } }
 /** the child taps the microphone, speaks for a moment; returns {r,heard} or {skipped}/{nomic} */
 const MICSTOP={at:0};   // a game can end the recording early (the counting is finished)
 async function micTurn(mic,ms,{onStart,onLevel}={}){
   MICSTOP.at=0; mic.classList.remove('idle'); mic.classList.add('ready'); mic.dataset.ok='1';
-  const tapped=await tapOnce([mic],{until:rawWait(AUTO?6000:30000)}).then(i=>i>=0,e=>{ if(e===ABORT) throw e; return false });
+  let gum=null; const early=e=>{ if(!AUTO&&!gum&&e.isTrusted) gum=getMic(true) };   // 15/11: Safari: the microphone is asked for in the tap itself
+  mic.addEventListener('touchend',early,{capture:true,passive:true}); mic.addEventListener('click',early,true);
+  const tapped=await tapOnce([mic],{until:rawWait(AUTO?6000:30000)}).then(i=>i>=0,e=>{ if(e===ABORT) throw e; return false }).finally(()=>{ mic.removeEventListener('touchend',early,true); mic.removeEventListener('click',early,true) });
   mic.classList.remove('ready');
   if(!tapped){ mic.classList.add('idle'); return {skipped:true} }
   SFX.pop();
-  if(!AUTO){ const st=await getMic(true); if(!st){ mic.classList.add('idle'); return {nomic:true} } if(!S.consentMic){ S.consentMic=true; save() } }
+  if(!AUTO){ const st=await (gum||getMic(true)); if(!st){ mic.classList.add('idle'); return {nomic:true} } if(!S.consentMic){ S.consentMic=true; save() } }
   mic.classList.add('rec'); Music.level(0); if(onStart) onStart();
   const [r,heard]=await Promise.all([recordFor(ms,l=>{ mic.style.setProperty('--lvl',l); if(onLevel) onLevel(l) }),IOS?Promise.resolve(null):recognize(ms)]);
   releaseMic(); Music.level(1); mic.classList.remove('rec'); mic.classList.add('idle'); chk();
@@ -3612,6 +3642,12 @@ const Hand={ el:null, cur:null,
   hide(){ if(this.el){ this.el.style.opacity=0 } this.cur=null }
 };
 function center(e){ const r=e.getBoundingClientRect(); return {x:r.left+r.width/2,y:r.top+r.height/2} }
+/* 15/11 (iPad, phiếu #1 mục 6): after the SECOND wrong answer the hand goes to the right answer and STAYS there, pointing (it does
+   not tap), until the child taps an answer; nothing moves it away meanwhile (the helping hand's clock waits, Chồi's question again
+   too). A new page or leaving the level takes it away. */
+let HAND_PIN=null;
+async function pinHand(e){ if(!e||!e.isConnected) return; HAND_PIN=e; await Hand.moveTo(center(e),600) }
+function unpinHand(){ if(!HAND_PIN) return; HAND_PIN=null; Hand.hide() }
 /* =========================================================
    THE HELPING HAND (29/10, Minh played it on the iPad; replaces the hint hand of 19/10 and the demos).
    No demo first: Chồi says what to do, and the child can touch at once. The hand only comes to a child who does nothing.
@@ -3644,7 +3680,7 @@ function hintHand(targetFn,{kind='tap',think=false,area=null,ask=null,to=null,zo
   let n=0, t=null, stop=false, gen=0, busy=false, together=false;
   const live=()=>!stop&&RUN===run&&!run.aborted;
   const arm=()=>{ clearTimeout(t); if(live()) t=setTimeout(()=>show(),plan[Math.min(n,plan.length-1)]*SPEED) };
-  const cancel=()=>{ gen++; together=false; if(busy){ busy=false; Hand.hide() } };
+  const cancel=()=>{ gen++; together=false; if(busy){ busy=false; if(!HAND_PIN) Hand.hide() } };
   const target=()=>{ let tg=targetFn(); if(!zones&&HELD&&HELD.item&&(tg===HELD.item||HELD.hint)){ const z=HELD.hint?HELD.hint():HELD.zones&&HELD.zones()[0]; if(z) tg=z } return tg&&tg.isConnected?tg:(zones&&held()?HELD.item:null) };
   const held=()=>HELD&&HELD.item&&HELD.item.isConnected;
   const move=async(tg,slow,ok)=>{
@@ -3656,7 +3692,8 @@ function hintHand(targetFn,{kind='tap',think=false,area=null,ask=null,to=null,zo
     else if(kind==='place'&&!held()){ await Hand.tap(); if(!ok()) return; await sleep(250*slow);   // tap the thing, then where it goes
       if(zones){ await pointArea(zones(),ok,slow); if(ok()) Hand.hide(); return } const z=to&&to(tg); if(z&&z.isConnected&&ok()){ await Hand.moveTo(center(z),750*slow); if(ok()) await Hand.tap() } }
     else { await Hand.tap(); await sleep(200*slow); if(ok()) await Hand.tap() } };
-  const show=async()=>{ if(!live()||busy) return; const tg=think?null:target(), A=think?(area?area():[target()]).filter(Boolean):null;
+  const show=async()=>{ if(!live()||busy) return; if(HAND_PIN&&HAND_PIN.isConnected){ arm(); return }   // 15/11: the hand points at the right answer: it stays
+    const tg=think?null:target(), A=think?(area?area():[target()]).filter(Boolean):null;
     if(!tg&&!(A&&A.length)){ arm(); return }
     const step=n++, my=++gen, ok=()=>my===gen&&live(), slow=step>=1?1.6:1; busy=true;
     try{
@@ -3664,16 +3701,16 @@ function hintHand(targetFn,{kind='tap',think=false,area=null,ask=null,to=null,zo
       else if(fresh&&step>=3){ together=true; while(ok()){ const g=target(); if(!g) break; await move(g,slow,ok); if(ok()) await sleep(500) } }   // with the child, until it is done
       else { await move(tg,slow,ok); if(step===2&&ok()) await helpAsk(ask,ok) }
       if(ok()&&!think) await sleep(400) }catch(e){}
-    if(my===gen){ busy=false; together=false; Hand.hide(); arm() } };
+    if(my===gen){ busy=false; together=false; if(!HAND_PIN) Hand.hide(); arm() } };
   const onDown=()=>{ if(!live()) return; if(together&&kind==='hold') return; cancel(); arm() };   // a hold: the hand keeps pressing with the child
   addEventListener('pointerdown',onDown,true); arm();
-  const f=()=>{ if(stop) return; const learned=RUN===run&&!run.aborted; stop=true; clearTimeout(t); removeEventListener('pointerdown',onDown,true); if(busy) Hand.hide(); gen++; busy=false; if(learned&&!think) touchLearned(kind) };
+  const f=()=>{ if(stop) return; const learned=RUN===run&&!run.aborted; stop=true; clearTimeout(t); removeEventListener('pointerdown',onDown,true); if(busy&&!HAND_PIN) Hand.hide(); gen++; busy=false; if(learned&&!think) touchLearned(kind) };
   f.wrong=()=>{ if(!live()) return; cancel(); clearTimeout(t); show() };   // the wrong move: the hand now
   return f }
 
 
 /* ---------------- stage helpers ---------------- */
-function card(){ const c=$('#card'); if(c.children.length){ GHOST=[...c.childNodes]; GHOST_T=performance.now(); if(!XFADE){ XFADE=true; queueMicrotask(()=>{ XFADE=false; crossFade(c) }) } } c.innerHTML=''; if(RUN) RUN.gate=false; c.classList.remove('citycard'); const w=$('.wrap-kid'); if(w) w.classList.remove('wide','city'); return c }
+function card(){ unpinHand(); const c=$('#card'); if(c.children.length){ GHOST=[...c.childNodes]; GHOST_T=performance.now(); if(!XFADE){ XFADE=true; queueMicrotask(()=>{ XFADE=false; crossFade(c) }) } } c.innerHTML=''; if(RUN) RUN.gate=false; c.classList.remove('citycard'); const w=$('.wrap-kid'); if(w) w.classList.remove('wide','city'); return c }
 /** 23/10 (vòng 5, chat chính): when the whole team goes on to a new place (every level), the old picture slides out to the left and the
  *  new one comes in from the right, the whole frame, in about 0.8 s. card() keeps what was on the card just before (GHOST) so the new
  *  page can slide it away.
@@ -3756,12 +3793,12 @@ async function kidRound(sk,R){
   R.opts.forEach((o,i)=>{ if(i===R.correct) o.dataset.ok='1' });
   const t0=performance.now(); let first=true;
   for(;;){
-    const i=await tapOnce(R.opts);
+    const i=await tapOnce(R.opts); unpinHand();
     if(i===R.correct){ R.opts[i].classList.add('right'); SFX.chime(); burst(center(R.opts[i])); if(first) rec(sk,true,performance.now()-t0); if(R.onRight) await R.onRight(); await kept(first,{later:true,line:R.praise||praiseFor(R.concept),line2:R.praise2}); if(R.answer) await say(...R.answer,{gap:300}); await reteachPending(); return }
     R.opts[i].classList.remove('nope'); void R.opts[i].offsetWidth; R.opts[i].classList.add('nope'); boing();
     const Lb=R.labels&&R.labels[i]; if(Lb) await say(`Oops, ${Lb[0]}.`,`Ơ, ${Lb[1]}.`,{gap:300});
     if(first){ rec(sk,false,performance.now()-t0); first=false; await say('Try again!','Thử lại nào!'); await again() }
-    else { R.opts[R.correct].classList.add('hint'); await Hand.moveTo(center(R.opts[R.correct]),600); await sleep(700); Hand.hide(); await again() }
+    else { R.opts[R.correct].classList.add('hint'); await pinHand(R.opts[R.correct]); await again() }   // 15/11: the hand stays on the answer
   }
 }
 /** Choice activity: one demo round by Chồi (hand taps the answer), then child rounds. */
@@ -4008,10 +4045,10 @@ GAMES.countTap=async(sk,rounds)=>{
     chk(); N=numerals(R); await say(`How many ${R.pl} are there?`,`Có bao nhiêu ${R.vi}?`); await reveal(N.opts);
     N.opts.forEach((o,i)=>{ if(i===N.correct) o.dataset.ok='1' });
     const t0=performance.now(); let first=true;
-    for(;;){ const i=await tapOnce(N.opts);
+    for(;;){ const i=await tapOnce(N.opts); unpinHand();
       if(i===N.correct){ N.opts[i].classList.add('right'); SFX.chime(); if(first) rec(sk,true,performance.now()-t0,'count:'+R.n); await praise(first?[`You counted ${W[R.n]} ${R.pl}!`,`Con đếm được ${VI_N[R.n]} ${R.vi}!`]:[`You counted again, and found ${W[R.n]} ${R.pl}!`,`Con đếm lại và tìm ra ${VI_N[R.n]} ${R.vi}!`]); break }
       SFX.soft(); N.opts[i].classList.add('nope'); await say(`Oops, that’s ${W[N.ch[i]]}.`,`Ơ, đó là số ${VI_N[N.ch[i]]}.`,{gap:300}); if(first){ rec(sk,false,performance.now()-t0,'count:'+R.n); first=false; await say('Let’s count them again together.','Mình cùng đếm lại nhé.') } else { N.opts[N.correct].classList.add('hint') }
-      for(const [j,b] of R.things.entries()){ await Hand.moveTo(center(b),450); await say(cap(W[j+1])+'.',VI_N[j+1],{gap:80,rate:.85}) } Hand.hide(); await say(`How many ${R.pl} are there?`,`Có bao nhiêu ${R.vi}?`) }
+      for(const [j,b] of R.things.entries()){ await Hand.moveTo(center(b),450); await say(cap(W[j+1])+'.',VI_N[j+1],{gap:80,rate:.85}) } if(first===false&&N.opts[N.correct].classList.contains('hint')) await pinHand(N.opts[N.correct]); else Hand.hide(); await say(`How many ${R.pl} are there?`,`Có bao nhiêu ${R.vi}?`) }
     await sleep(500);
   }
   turn(null);
@@ -4256,14 +4293,14 @@ async function stepPick(sk,opts,correct,{ask,labels,onRight,onWrong,retry=['Let�
   const hush=()=>{ stopFeelMusic() };
   const race=async(talk,p)=>{ let tapped=false; p.then(()=>{ tapped=true; hush() },()=>{}); try{ await talk() }catch(e){ if(e===ABORT) throw e } return tapped };
   let p=tapOnce(opts); if(ask) await race(ask,p); if(ask&&RUN) RUN.qfn=ask; const t0=performance.now(); let first=true;
-  for(;;){ const i=await p;
+  for(;;){ const i=await p; unpinHand();
     if(i===correct){ SFX.chime(); burst(center(opts[i])); if(first&&record) rec(sk,true,performance.now()-t0); if(onRight) await onRight(i); if(pr) await praise(first?pr[0]:pr[1]); return first }
     opts[i].classList.remove('nope'); void opts[i].offsetWidth; opts[i].classList.add('nope'); boing();
     p=tapOnce(opts); let early=false;
     if(onWrong) early=await race(()=>onWrong(i),p);
     const Lb=labels&&labels[i]; if(Lb&&!early) early=await race(()=>say(`Hmm, ${Lb[0]}.`,`Ơ, ${Lb[1]}.`,{gap:300}),p);
     if(first){ if(record) rec(sk,false,performance.now()-t0); first=false; if(!early&&retry) early=await race(()=>say(...retry),p) }
-    else if(!early){ opts[correct].classList.add('hint'); await Hand.moveTo(center(opts[correct]),600); await sleep(600); Hand.hide() }
+    else if(!early){ opts[correct].classList.add('hint'); await pinHand(opts[correct]) }   // 15/11: the hand stays on the answer until the next tap
     if(ask&&!early) await race(ask,p) }
 }
 /** count taps on one or more buttons until the child stops for a moment */
@@ -5613,6 +5650,7 @@ async function runSession(li){
   ac(); Music.start();
   RUN={aborted:false,start:Date.now(),lesson:li,replay:!!(S.done&&S.done[li])}; abortFns.clear();
   renderPlay();
+  try{ if(TALL.matches) onTurn() }catch(e){}   // 15/11: a level started with the iPad upright waits behind the "turn it" cover (as when turned while playing)
   // wait (a little) until Chồi's recorded voice is loaded, so every line plays the same way
   await voiceGate(li);   // a level in the new voice: its files first (bản 3, 21/10)
   if(VOICE.mode==null){ const set=vSet(isVi()?'vi':'en'); const ip=!FAST&&!AUTO&&voiceInit(set); if(ip&&VOICE.ready[set]===false){ mood('sleep'); setCaption('…',''); await Promise.race([ip,rawWait(15000)]); mood('idle') } }
@@ -5678,7 +5716,7 @@ function openPause(){ if(!RUN||RUN.aborted||$('.pausebox')) return; SFX.pop(); s
   document.body.append(m);
   $('#pzGo',m).onclick=()=>{ m.remove(); setPaused(false); SFX.pop() };
   $('#pzHome',m).onclick=()=>{ m.remove(); RUN.silent=!!RUN.dev; setPaused(false); stopSession() } }
-function stopSession(){ if(!RUN||RUN.aborted) return; RUN.aborted=true; [...abortFns].forEach(f=>{ try{f()}catch(e){} }); abortFns.clear(); try{speechSynthesis.cancel()}catch(e){} voiceStop() }
+function stopSession(){ if(!RUN||RUN.aborted) return; RUN.aborted=true; unpinHand(); [...abortFns].forEach(f=>{ try{f()}catch(e){} }); abortFns.clear(); try{speechSynthesis.cancel()}catch(e){} voiceStop() }
 
 /* ---------------- play time: after 20 minutes Chồi asks the child to call Mum or Dad ---------------- */
 setInterval(()=>{ if(RUN&&!RUN.dev&&document.visibilityState==='visible'){ S.playMs=S.playMs||{}; S.playMs[today()]=(S.playMs[today()]||0)+5000; save() } },5000);
@@ -5888,7 +5926,7 @@ function renderParent(tab){
     const vspTry=async()=>{ const n=$('#vspNote'); ac(); const set=vSet(L); try{ if(n) n.textContent='Đang tải giọng…'; await voiceInit(set); if(!VOICE.ready[set]) throw 0; if(n) n.textContent='Tốc độ '+VSPEEDS[vSpeed()].toLowerCase(); voiceStop(); await say('Hello! Let’s play together!','Xin chào! Mình cùng chơi nhé!') }catch(e){ if(n) n.textContent='Chưa tải được giọng. Kiểm tra mạng rồi thử lại.' } };
     if($('#setVsp')) $('#setVsp').querySelectorAll('button').forEach(b=>b.onclick=()=>{ S.vspeed=b.dataset.v; save(); voiceWant(); $('#setVsp').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b)); vspTry() });
     if($('#vspTry')) $('#vspTry').onclick=vspTry }
-  const micMsg=ok=>ok?'Đang bật':(micState==='none'?'Trình duyệt này không có micro':'Micro bị chặn. Cho phép micro trong cài đặt trình duyệt, hoặc mở bản web của app');
+  const micMsg=ok=>ok?'Đang bật':(micState==='none'?'Trình duyệt này không có micro':micState==='fail'?'Chưa mở được micro. Thử lại nhé.':'Micro bị chặn. Cho phép micro trong cài đặt trình duyệt, hoặc mở bản web của app');
   $('#micAgain').onclick=async()=>{ S.consentMic=true; const ok=await getMic(true); if(!ok) S.consentMic=false; save(); $('#micStatus2').textContent=micMsg(ok) };
   // record 3 seconds and play it back, so a parent can check that the child's voice will be kept
   $('#micTest').onclick=async()=>{ const b=$('#micTest'), st=$('#micStatus2'); const ok=await getMic(true); if(!ok){ st.textContent=micMsg(false); return }
@@ -6017,8 +6055,8 @@ function boing(){ tone(300,.18,'sine',.09,0,180); tone(220,.2,'sine',.05,.1,160)
 /** the other games' things (bus seats, feeding, building, a day in order, baskets): hold and place too (20/10).
  *  First tap: the thing sticks to the pointer. Tap the place: the game gets the thing's tap (or onDrop). Tap elsewhere: it flies back. */
 function makeDrag(item,zones,{onDrop}={}){
-  if(!item||item._drag) return; item._drag=true; item.style.touchAction='manipulation';
-  const zoneAt=(x,y)=>zones().find(z=>{ const r=z.getBoundingClientRect(); return x>=r.left-24&&x<=r.right+24&&y>=r.top-24&&y<=r.bottom+24 });
+  if(!item||item._drag) return; item._drag=true; item.style.touchAction='none';   // 15/11: none, so a real drag on an iPad is not taken for a page pan
+  const zoneAt=(x,y)=>snapZone(zones(),x,y);   // 15/11: a place counts from about 1.5 times its size (snapZone)
   item.addEventListener('click',e=>{ if(AUTO||item._dropping||item.dataset.used||item.disabled) return;   // the test player taps straight through
     e.stopImmediatePropagation(); e.preventDefault(); if(HELD&&HELD.item===item){ dropHeld(); return } if(HELD) dropHeld();
     const g=heldGhost(item,e); item.classList.add('held'); HELD={item,g,zones,mk:true};
@@ -6724,7 +6762,22 @@ async function pollyEcho(word,vi){
    Màn 1 after the faces bubbles · Màn 2 the bat in the flashlight game, Polly after it · Màn 3 after the toy catch · Màn 4 after the cart
    · Màn 5 the roof on the ground at the start (Polly hides under it), then the crane lifts it · Màn 6 after the breakfast claps. Not Màn 0, 7.
    ========================================================= */
-const canhHaiHere=li=>!!(RUN&&!RUN.aborted&&RUN.lesson===li&&!RUN.mix&&!RUN.games&&!inMix()&&!FAST&&window.CanhHai&&CanhHai['man'+li]&&!CanhHai.giamChuyenDong());
+const canhHaiHere=li=>!!(RUN&&!RUN.aborted&&RUN.lesson===li&&!RUN.mix&&!RUN.games&&!inMix()&&!FAST&&window.CanhHai&&CanhHai['man'+li]);   // 15/11: also with Reduce Motion (then calmer, calmScene)
+/* 15/11 (iPad, phiếu #1 mục 5, new rule): when the device asks for less motion (iPad: Settings > Accessibility > Motion > Reduce Motion),
+   a comedy scene is NOT skipped any more: it plays CALMER. The scenes (art/canh-hai) are not changed; while one plays, its moves are
+   made smaller here: small wobbles and shakes (turns up to 25°) a third as big, squash and stretch and little hops less than half,
+   anything that repeats plays once, wings flap slower. The story moves stay (where things go, a fall, eyes opening), so the joke is the same. */
+function calmScene(box){ const P=Element.prototype, oa=P.animate; box.classList.add('ch-gon');
+  const ang=v=>{ const d=parseFloat(v)||0; return Math.abs(d)<=25?+(d*.35).toFixed(2):d };
+  const sc=v=>{ const d=parseFloat(v); return !isFinite(d)||d<.5||d>1.6?v:+(1+(d-1)*.4).toFixed(3) };
+  const tf=t=>String(t).replace(/rotate\(\s*(-?[\d.]+)(deg)?\s*\)/g,(m,a)=>`rotate(${ang(a)}deg)`)
+    .replace(/scale([XY]?)\(\s*([-\d.]+)\s*(?:,\s*([-\d.]+)\s*)?\)/g,(m,ax,a,b)=>`scale${ax}(${sc(a)}${b!=null?','+sc(b):''})`)
+    .replace(/translateY\(\s*(-?[\d.]+)(%|px)\s*\)/g,(m,a,u)=>`translateY(${+(parseFloat(a)*.5).toFixed(2)}${u})`);
+  P.animate=function(kf,opt){ try{ if(box.contains(this)&&Array.isArray(kf)){
+      kf=kf.map(k=>{ const q={...k}; if(q.transform) q.transform=tf(q.transform); if(q.rotate!=null) q.rotate=ang(q.rotate)+'deg'; if(q.scale!=null&&typeof q.scale!=='object'&&!/\s/.test(String(q.scale).trim())) q.scale=String(sc(q.scale)); return q });
+      if(opt&&typeof opt==='object'&&(opt.iterations>1||opt.iterations===Infinity)) opt={...opt,iterations:1} } }catch(e){}
+    return oa.call(this,kf,opt) };
+  return ()=>{ P.animate=oa; box.classList.remove('ch-gon') } }
 let SCENE_VOICE=Promise.resolve();
 /** the scene's words, one after another (they never cut each other, and the app's next line waits for them) */
 /** a scene line not recorded yet is left out (no subtitle, no wait): the scene goes on without that sound. A friend's line needs a friend's voice */
@@ -6756,10 +6809,10 @@ const rafFor=(ms,fn)=>new Promise(res=>{ let t=0, last=null; const st=now=>{ if(
 async function canhHai(li,box,o={}){ if(!box||!canhHaiHere(li)) return null;
   const ctl=new AbortController(), ab=()=>ctl.abort(); abortFns.add(ab);
   const c=$('#card'), pol=c?[...c.querySelectorAll('.tpolly,.actor.polly,.b7polly,.polly-pop')].filter(e=>e.style.visibility!=='hidden'):[]; pol.forEach(e=>{ e.style.visibility='hidden' }); setCaption('','');   // only one Polly on the screen; the last instruction's subtitle goes away (the child only watches)
-  let r=null; const t0=performance.now();
-  try{ r=await CanhHai['man'+li](box,{...o,speed:SPEED,signal:ctl.signal,am:canhHaiAm}) }catch(e){ console.error('canhHai',li,e) }
-  finally{ abortFns.delete(ab); pol.forEach(e=>{ e.style.visibility='' }) }
-  await SCENE_VOICE; (window.__canhHai=window.__canhHai||[]).push({li,ms:Math.round(performance.now()-t0),ok:!!(r&&r.xong)});
+  let r=null; const t0=performance.now(); const calm=CanhHai.giamChuyenDong(), uncalm=calm?calmScene(box):null;   // 15/11: Reduce Motion: calmer, not skipped
+  try{ r=await CanhHai['man'+li](box,{...o,speed:SPEED,signal:ctl.signal,am:canhHaiAm,giamChuyenDong:false}) }catch(e){ console.error('canhHai',li,e) }
+  finally{ abortFns.delete(ab); pol.forEach(e=>{ e.style.visibility='' }); if(uncalm) uncalm() }
+  await SCENE_VOICE; (window.__canhHai=window.__canhHai||[]).push({li,ms:Math.round(performance.now()-t0),ok:!!(r&&r.xong),calm});
   if(RUN&&RUN.aborted) throw ABORT; return r }
 /** 23/10 (vòng 4, Minh): Polly's corner and her speech bubble must not cover a friend's face; if they would, she pops up in the top corner */
 function pollyOffFaces(c,p){ const b=$('.pbub',p); if(!b) return; const hit=()=>{ const rs=[p.querySelector('svg'),b].filter(Boolean).map(e=>e.getBoundingClientRect());
@@ -7511,10 +7564,44 @@ addEventListener('pointermove',e=>{ if(HELD&&HELD.g&&e.clientX!=null&&!HELD.demo
 function heldToThing(H){ const t=H.item, g=H.g; if(g){ const gr=g.getBoundingClientRect(), r=t.getBoundingClientRect(), o=offOf(t); setOff(t,o.x+gr.left+gr.width/2-(r.left+r.width/2),o.y+gr.top+gr.height/2-(r.top+r.height/2)); g.remove(); H.g=null } t.classList.remove('held') }
 async function heldBack(H){ const t=H.item, g=H.g; H.g=null; if(g&&t.isConnected){ const r=t.getBoundingClientRect(); await g.animate([{left:g.style.left,top:g.style.top},{left:(r.left+r.width/2)+'px',top:(r.top+r.height/2)+'px'}],{duration:Math.max(1,320*SPEED),easing:'ease-in-out',fill:'forwards'}).finished.catch(()=>{}) } if(g) g.remove(); t.classList.remove('held') }
 function dropHeld(){ const H=HELD; HELD=null; if(!H) return; if(H.box) H.box.classList.remove('zhold'); heldBack(H) }
+/* 15/11 (iPad, phiếu #1 mục 1; sổ việc 08/11 "kéo gần tới chỗ là tự dính, không bấm thêm"): a REAL DRAG works too, for every
+   hold-and-place thing (holdPlace, makeDrag, holdAndGive): press a thing, move the finger, let go near its place and it goes in by
+   itself. A plain tap still lifts it (then tap the place). Near = the place's box grown on each side by a quarter of its size, and by
+   at least 48 px (about 1 cm on an iPad): at least 1.5 times the place, for a 4-year-old's finger. A tap counts from as far.
+   Several places in reach: the one whose centre is closest. While dragging, the thing is pulled a little towards a place in reach,
+   and the place lights up. Let go far from any place: it flies back, as after a tap elsewhere. */
+function snapBox(z){ const r=z.getBoundingClientRect(), mx=Math.max(r.width*.25,48), my=Math.max(r.height*.25,48);
+  return {l:r.left-mx,r:r.right+mx,t:r.top-my,b:r.bottom+my,cx:r.left+r.width/2,cy:r.top+r.height/2,hw:r.width/2+mx,hh:r.height/2+my} }
+function snapZone(zs,x,y){ let best=null, bd=1e9; if(x==null||y==null) return null;
+  for(const z of zs||[]){ if(!z||!z.isConnected) continue; const s=snapBox(z); if(x<s.l||x>s.r||y<s.t||y>s.b) continue;
+    const d=Math.hypot((x-s.cx)/s.hw,(y-s.cy)/s.hh); if(d<bd){ bd=d; best=z } }
+  return best }
+let DRAG=null, DRAG_EAT=null;
+const dragZones=()=>{ try{ return HELD&&HELD.zones?HELD.zones():[] }catch(e){ return [] } };
+const dragClick=(t,x,y)=>t.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true,clientX:x,clientY:y}));
+addEventListener('pointerdown',e=>{ DRAG=null; if(AUTO||!e.isPrimary||(e.button||0)>0) return;
+  const t=e.target.closest&&e.target.closest('[data-hold],[data-mkitem],[data-drag]'); if(!t||t.dataset.used||t.disabled) return;
+  DRAG={t,id:e.pointerId,x:e.clientX,y:e.clientY,moved:false,z:null} },true);
+addEventListener('pointermove',e=>{ const D=DRAG; if(!D||e.pointerId!==D.id) return;
+  if(!D.moved){ if(Math.hypot(e.clientX-D.x,e.clientY-D.y)<12) return; D.moved=true;
+    if(!(HELD&&HELD.item===D.t)) dragClick(D.t,D.x,D.y);
+    if(!(HELD&&HELD.item===D.t)){ DRAG=null; return }
+    if(HELD.g){ HELD.g.style.left=e.clientX+'px'; HELD.g.style.top=e.clientY+'px' } }
+  const z=snapZone(dragZones(),e.clientX,e.clientY);
+  if(z!==D.z){ if(D.z) D.z.classList.remove('snapnear'); if(z){ z.classList.add('snapnear'); tone(880,.05,'sine',.035) } D.z=z }
+  if(z&&HELD&&HELD.g){ const s=snapBox(z); HELD.g.style.left=(e.clientX+(s.cx-e.clientX)*.35)+'px'; HELD.g.style.top=(e.clientY+(s.cy-e.clientY)*.35)+'px' } },true);
+const dragEnd=e=>{ const D=DRAG; if(!D||e.pointerId!==D.id) return; DRAG=null; if(D.z) D.z.classList.remove('snapnear'); if(!D.moved) return;
+  DRAG_EAT={t:performance.now()+450,x:e.clientX,y:e.clientY}; if(!(HELD&&HELD.item===D.t)) return;
+  const z=e.type==='pointercancel'?null:snapZone(dragZones(),e.clientX,e.clientY);
+  if(z){ const s=snapBox(z); dragClick(z,s.cx,s.cy); return }
+  dragClick(HELD.box||D.t.closest('.sbox')||$('#card')||document.body,e.clientX,e.clientY) };
+addEventListener('pointerup',dragEnd,true); addEventListener('pointercancel',dragEnd,true);
+addEventListener('click',e=>{ const E=DRAG_EAT; if(E&&e.isTrusted&&performance.now()<E.t&&Math.hypot(e.clientX-E.x,e.clientY-E.y)<40){ DRAG_EAT=null; e.stopPropagation(); e.preventDefault() } },true);   // the browser's own click where a drag ended is not one more tap (a new tap elsewhere is kept)
+document.addEventListener('touchmove',e=>{ if(DRAG&&e.cancelable) e.preventDefault() },{passive:false});   // Safari: the page does not pan or zoom while a thing is dragged
 /** a set of things to put in places. put(thing, place) does the rest and returns true (it went in) or false (it flies back).
  *  Returns {demo(thing, place)}: Chồi's hand picks the thing up and carries it there. */
-function holdPlace(box,items,zones,{put,near=18,want,liftRot,onLift}={}){
-  const zoneAt=(x,y)=>zones().find(z=>{ const r=z.getBoundingClientRect(); return x>=r.left-near&&x<=r.right+near&&y>=r.top-near&&y<=r.bottom+near });
+function holdPlace(box,items,zones,{put,want,liftRot,onLift}={}){
+  const zoneAt=(x,y)=>snapZone(zones(),x,y);   // 15/11: a place counts from about 1.5 times its size (snapZone)
   const lift=(t,e)=>{ if(HELD) dropHeld(); t.classList.remove('sel'); const g=heldGhost(t,e); const r=liftRot&&liftRot(t); if(r!=null) g.style.rotate=r+'deg';   // e.g. a long plank stands up as soon as it is picked up
     t.classList.add('held'); HELD={item:t,g,box,zones,hint:want?()=>want(t):null}; box.classList.add('zhold'); tone(700,.06,'sine',.05); if(onLift&&e) onLift(t) };
   const place=async(t,z)=>{ const H=HELD; HELD=null; box.classList.remove('zhold'); const r0=t.style.rotate; if(H&&H.g&&H.g.style.rotate) t.style.rotate=H.g.style.rotate; if(H) heldToThing(H); const ok=await put(t,z);
@@ -7523,7 +7610,7 @@ function holdPlace(box,items,zones,{put,near=18,want,liftRot,onLift}={}){
     if(it){ e.stopPropagation(); if(HELD&&HELD.item===it){ dropHeld(); return } lift(it,e); return }
     if(!HELD||!items.includes(HELD.item)) return; e.stopPropagation();
     const z=e.target.closest('[data-zone]')||zoneAt(e.clientX,e.clientY); if(z&&zones().includes(z)) place(HELD.item,z); else dropHeld() },true);
-  items.forEach(t=>{ t.dataset.hold='1'; t.style.touchAction='manipulation' }); zones().forEach(z=>z.dataset.zone='1');
+  items.forEach(t=>{ t.dataset.hold='1'; t.style.touchAction='none' }); zones().forEach(z=>z.dataset.zone='1');
   abortFns.add(()=>{ if(HELD&&items.includes(HELD.item)){ const H=HELD; HELD=null; if(H.g) H.g.remove() } });
   return {demo:async(t,z,ms=750)=>{ await Hand.moveTo(center(t),520); await Hand.tap(); lift(t,null); HELD.demo=true; const g=HELD.g, a={x:parseFloat(g.style.left),y:parseFloat(g.style.top)}, b=center(z), t0=performance.now(), D=Math.max(1,ms*SPEED);
       Hand.set(a); await new Promise(res=>{ const step=()=>{ const k=Math.min(1,(performance.now()-t0)/D), q=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2, x=a.x+(b.x-a.x)*q, y=a.y+(b.y-a.y)*q; g.style.left=x+'px'; g.style.top=y+'px'; Hand.set({x,y}); if(k<1&&g.isConnected) requestAnimationFrame(step); else res() }; requestAnimationFrame(step) });
@@ -7824,7 +7911,18 @@ const NEXT_ON=(n,en,vi)=>[['Next time: '+en,'Lần sau: '+vi]];
    ========================================================= */
 const kidAt=(name,f,x,b,w=15,cls='')=>el(`<div class="skid stk ${cls}" data-who="${name}" style="left:${x}%;bottom:${b}%;width:${w}%">${kidSVG(name,f)}<b>${name}</b></div>`);
 const nextBtn=()=>el(`<button class="nextbtn" aria-label="Tiếp"><svg viewBox="0 0 24 24"><path d="M9 5 L16.5 12 L9 19" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`);
-async function nextPage(box){ if(inMix()){ await sleep(1100); return } const nx=nextBtn(); box.parentElement.append(nx); requestAnimationFrame(()=>nx.classList.add('show')); nx.dataset.ok='1'; await tapOnce([nx]); SFX.pop(); voiceStop() }
+/* 15/11 (iPad, phiếu #1 mục 9): the yellow arrow is never under anything. On Na's house page (Màn 6, the day in order) the column of
+   day cards beside the picture (.sbunder, above the picture) covered it. Now the arrow is above every row of cards, and when a row
+   would meet it, it stands beside that row (left of a column, above a row under the picture). */
+function nextClear(nx,wrap){ if(!wrap) return; const sc=nx.style.scale, tr=nx.style.transition; nx.style.transition='none'; nx.style.scale='1';
+  try{ const r=nx.getBoundingClientRect(), W=wrap.getBoundingClientRect();
+    for(const o of wrap.children){ if(o===nx||o.classList.contains('sbox')||!o.getClientRects().length||getComputedStyle(o).visibility==='hidden') continue;
+      const q=o.getBoundingClientRect(); if(q.right<=r.left||q.left>=r.right||q.bottom<=r.top||q.top>=r.bottom) continue;
+      if(o.classList.contains('side')) nx.style.right=Math.max(12,W.right-q.left+10)+'px'; else nx.style.bottom=Math.max(12,W.bottom-q.top+10)+'px'; break } }
+  finally{ nx.style.scale=sc; void nx.offsetWidth; nx.style.transition=tr } }
+async function nextPage(box){ if(inMix()){ await sleep(1100); return } const nx=nextBtn(), wrap=box.parentElement; wrap.append(nx); nextClear(nx,wrap); requestAnimationFrame(()=>nx.classList.add('show')); nx.dataset.ok='1';
+  const again=()=>{ nx.style.right=''; nx.style.bottom=''; nextClear(nx,wrap) }; addEventListener('resize',again);   // 15/11: the screen turned or Safari's bars moved: find its place again
+  try{ await tapOnce([nx]) }finally{ removeEventListener('resize',again) } SFX.pop(); voiceStop() }
 
 /* ---- Lesson 2: tap the sun to help it go down; the garden gets dark, stars come out ---- */
 async function sunsetTap(){
@@ -7883,7 +7981,7 @@ const SPLAT_SVG=()=>`<svg viewBox="0 0 100 40" aria-hidden="true"><path d="M6 34
 /** hold a snack and give it to a friend (the zoo's way): tap a snack (Chồi says its name) and it sticks to the pointer; tap the friend
  *  and it flies into the friend's hand and stays there; tap anywhere else and it goes back to the tray. Resolves with the snack given */
 function holdAndGive(box,btns,target,{name='Lam',names=[]}={}){ return new Promise(res=>{
-  let over=false;
+  let over=false; btns.forEach(b=>{ b.dataset.drag='1'; b.style.touchAction='none' });   // 15/11: a real drag works too (snapZone)
   const hh=hintHand(()=>HELD&&btns.includes(HELD.item)?target:btns[1],{kind:'place',to:()=>target}); abortFns.add(hh);
   const finish=()=>{ over=true; hh(); delete target.dataset.live; box.classList.remove('zhold') };
   abortFns.add(()=>{ if(over) return; finish(); if(HELD&&btns.includes(HELD.item)){ const H=HELD; HELD=null; if(H.g) H.g.remove(); H.item.classList.remove('held') } });
@@ -7894,7 +7992,7 @@ function holdAndGive(box,btns,target,{name='Lam',names=[]}={}){ return new Promi
       if(names[i]) sayQ(...names[i]); return }
     if(!HELD||!btns.includes(HELD.item)) return; e.stopPropagation();
     const H=HELD; HELD=null; box.classList.remove('zhold');
-    if(e.target.closest('.skid')!==target){ delete target.dataset.live; heldBack(H); sayQ(`Give it to ${name}! Tap ${name}.`,`Con đưa cho ${name} nhé! Chạm vào ${name}.`); return }
+    if(e.target.closest('.skid')!==target&&!snapZone([target],e.clientX,e.clientY)){ delete target.dataset.live; heldBack(H); sayQ(`Give it to ${name}! Tap ${name}.`,`Con đưa cho ${name} nhé! Chạm vào ${name}.`); return }
     finish(); const g=H.g, k=btns.indexOf(H.item); H.item.classList.remove('held'); H.item.classList.add('given');
     const h=handOf(target,{left:0,top:0},parseFloat(g.style.left))||center(target);
     await g.animate([{left:g.style.left,top:g.style.top},{left:h.x+'px',top:h.y+'px'}],{duration:Math.max(1,420*SPEED),easing:'ease-in',fill:'forwards'}).finished.catch(()=>{});
@@ -8612,7 +8710,7 @@ async function sayLikePolly(field,word,vi,{sk=null,spot={x:62,b:34},art=null}={}
   for(let i=0;i<2;i++){ bub.textContent=Array(i+1).fill(W2).join(' '); await say(W2,cap(vi)+'!',{polly:true,q:false,gap:i?150:520}) }
   await say(`Now you say it like Polly: ${W2}`,`Giờ con nói giống Polly nhé: ${cap(vi)}!`,{q:true});
   let T={};
-  if(micState!=='denied'&&micState!=='none'){ const mic=el(`<button class="mic tp-mic" style="left:${spot.x+16}%;bottom:${spot.b+2}%" aria-label="Micro">${ICON.mic}</button>`); field.append(mic);
+  { const mic=el(`<button class="mic tp-mic" style="left:${spot.x+16}%;bottom:${spot.b+2}%" aria-label="Micro">${ICON.mic}</button>`); field.append(mic);   // 15/11: always shows (no sound from it: together)
     turn('kid'); T=await micTurn(mic,2600); turn(null); mic.remove() }
   const voice=T.r&&T.r.blob&&T.r.voiced?T.r.blob:null;
   if(voice){ const heard=(T.heard||[]).some(h=>norm(h).includes(norm(word)));
@@ -8751,7 +8849,6 @@ async function countOutLoud({sk,box,n=10,ask,askMic,onBeat,together,done,doneTog
   let k=0; const show=i=>{ big.textContent=i; big.classList.remove('bump'); void big.offsetWidth; big.classList.add('bump') };
   const beat=()=>{ if(k>=n) return; k++; show(k); onBeat(k); if(k>=n) MICSTOP.at=performance.now()+1200 };
   const sayTogether=async()=>{ await say(...together); for(let i=1;i<=n;i++){ if(i>k) beat(); else show(i); await say(cap(W[i])+'.',cap(VI_N[i])+'.',{gap:500,rate:.85,q:false}) } confetti(); await say(...doneTogether); return null };
-  if(micState==='denied'||micState==='none'){ await say(...ask,{q:true}); return sayTogether() }   // the microphone was refused before: count with Chồi
   const mic=el(`<button class="mic boxmic" aria-label="Micro">${ICON.mic}</button>`); box.append(mic);
   await say(...ask,{q:true}); await say(...askMic,{q:true}); RUN.qfn=async()=>{ await say(...ask,{replay:true}); await say(...askMic,{replay:true}) };
   turn('kid');
@@ -9082,14 +9179,14 @@ async function ladybugDots(sk,rounds=2){ const mixed=inMix(); let prev=null;
     const ask=()=>gone?say('How many spots did the ladybug have? Find the card with the same number of dots!','Bạn bọ rùa có mấy chấm? Con tìm thẻ có số chấm giống vậy nhé!'):say('How many spots does the ladybug have? Find the card with the same number of dots!','Bạn bọ rùa có mấy chấm? Con tìm thẻ có số chấm giống vậy nhé!');
     Q.opts.forEach((o,i)=>{ if(i===Q.n-1) o.dataset.ok='1' }); if(RUN) RUN.concept='flash:'+Q.n;
     await ask(); RUN.qfn=ask; const t0=performance.now(); let first=true, back=0;
-    for(;;){ const stopH=gone?()=>{}:hintHand(()=>null,{think:true,area:()=>Q.opts}); let i; try{ i=await waitPick(Q.opts,gone?4500:0) } finally { stopH() }
+    for(;;){ const stopH=gone?()=>{}:hintHand(()=>null,{think:true,area:()=>Q.opts}); let i; try{ i=await waitPick(Q.opts,gone?4500:0) } finally { stopH() } if(i>=0) unpinHand();
       if(i===Q.n-1){ Q.opts[i].classList.add('right'); SFX.chime(); burst(center(Q.opts[i])); if(first) rec(sk,true,performance.now()-t0);
         if(gone) await Q.land();   // it comes back to show its spots
         await kept(first,{later:true,line:[`You saw ${W[Q.n]} ${Q.n>1?'spots':'spot'}, quick as a wink!`,`Con nhìn ra ${VI_N[Q.n]} chấm thật nhanh!`],line2:[`You looked again, and saw ${W[Q.n]} ${Q.n>1?'spots':'spot'}!`,`Con nhìn lại và thấy ${VI_N[Q.n]} chấm!`]});
         await say(`${cap(W[Q.n])} ${Q.n>1?'spots':'spot'}, ${W[Q.n]} ${Q.n>1?'dots':'dot'}!`,`${cap(VI_N[Q.n])} chấm trên lưng, ${VI_N[Q.n]} chấm trên thẻ!`,{gap:300}); await reteachPending(); break }
       if(i>=0){ const o=Q.opts[i]; o.classList.remove('nope'); void o.offsetWidth; o.classList.add('nope'); boing();
         await say(`Oops, that card has ${W[i+1]} ${i?'dots':'dot'}.`,`Ơ, thẻ đó có ${VI_N[i+1]} chấm.`,{gap:300});
-        if(first){ rec(sk,false,performance.now()-t0); first=false } else if(!gone){ Q.opts[Q.n-1].classList.add('hint'); await Hand.moveTo(center(Q.opts[Q.n-1]),600); await sleep(600); Hand.hide() } }
+        if(first){ rec(sk,false,performance.now()-t0); first=false } else if(!gone){ Q.opts[Q.n-1].classList.add('hint'); await pinHand(Q.opts[Q.n-1]) } }
       if(gone){ back++; await say('Here it comes again. Look!','Bọ rùa bay lại kìa. Nhìn nhé!',{gap:200,q:false}); await Q.land(); if(back<2){ await sleep(3200); await Q.away() } else gone=false }
       await ask() }
     await sleep(500) }
@@ -9169,7 +9266,7 @@ async function sayLikeFriend(box,{who,model,vi,kws,kwsVi,spot={x:50,b:62},skill=
   const lightUp=()=>{ const sp=[...words.children]; sp.forEach(s=>s.classList.remove('on')); const per=(spoken.length*85/RATE)/sp.length; sp.forEach((s,i)=>setTimeout(()=>s.classList.add('on'),(200+i*per)*SPEED)) };
   await say(...(ask||[`Can you say it like ${who}?`,`Con nói giống ${who} được không?`]),{q:false}); lightUp(); await say(model,vi,{q:false,rate:.85});
   let T={};
-  if(micState!=='denied'&&micState!=='none'){ const mic=el(`<button class="mic tp-mic" style="left:${spot.x}%;bottom:${Math.max(4,spot.b-17)}%;translate:-50% 0" aria-label="Micro">${ICON.mic}</button>`); box.append(mic);
+  { const mic=el(`<button class="mic tp-mic" style="left:${spot.x}%;bottom:${Math.max(4,spot.b-17)}%;translate:-50% 0" aria-label="Micro">${ICON.mic}</button>`); box.append(mic);   // 15/11: always shows (no sound from it: together)
     await say('Tap the microphone, and say it!','Con chạm vào micro rồi nói nhé!',{q:true}); turn('kid'); T=await micTurn(mic,3800); turn(null); mic.remove() }
   const r=T.r||null, heard=T.heard||null;
   if(!(r&&r.voiced)){ await say('Let’s say it together!','Mình cùng nói nhé!',{gap:200}); lightUp(); await say(model,vi,{q:false,rate:.85}); words.remove(); return }
@@ -9827,6 +9924,7 @@ const PAINTPOT_SVG=c=>`<svg viewBox="0 0 50 56" aria-hidden="true"><path d="M8 1
 async function paintGarage(){
   const box=sbox('garage5 garagecan paint5',BG.garageCan()); const {pieces}=garageScene(box,{done:true}); const door=pieces.find(t=>t.dataset.k==='rect');   // 21/10 (b): the same close-up
   const ben=kidAt('Ben','happy',91,4,10), na=kidAt('Na','happy',8,4,10); box.append(ben,na);
+  { const R=G5C_SLOTS.rect; box.insertBefore(el(`<div class="s5gdark" style="left:${R.x}%;bottom:${R.y-R.h/2}%;width:${R.w}%;height:${R.h}%"></div>`),door) }   // 15/11: the inside of the garage, dark, seen when the door rolls up (not the empty place of the picture)
   const truck=el(`<div class="sthing s5tap s5truck" style="left:79%;bottom:17.1%;width:12%">${TOYTRUCK_SVG()}</div>`); box.append(truck);   // 22/10: on the ground at the foot of the wall (y 116), the same line as the bottom of the door
   const BLUE=['#4A9BDB','#2F7FC4','#6CB6EA'];
   const pots=BLUE.map((c,i)=>{ const p=el(`<div class="sthing s5tap s5pot stk" style="left:${18+i*5.5}%;bottom:${i===1?4:2}%;width:5.5%">${PAINTPOT_SVG(c)}</div>`); box.append(p); return p });
@@ -11075,8 +11173,8 @@ async function crab7(o={}){ const sk=SK['L2.M.POS.01'], mix=!!o.mix; const P=awa
 /* shells: pink ones in the pink bucket, yellow ones in the yellow bucket (looking back: sorting by colour) */
 async function shells7(o={}){ const sk=SK['L2.M.SORT.01'], mix=!!o.mix; const P=await beachPage7(o), box=P.box;
   const na=kidAt('Na','happy',8,3,13.5); box.append(na); await walkIn7(na,mix);   // 22/10 tối: the friends start at the left of the beach
-  const bks=['pink','yellow'].map((c,i)=>{ const b=el(`<button class="sthing c7pail s7bk" style="left:${58+i*14}%;bottom:3%;width:11.5%">${PAIL7(c)}</button>`); b.dataset.c=c; box.append(b); return b });
-  const cs=shuffle(['pink','pink','yellow','yellow']), X=[19,30,41,50], Bm=[12,4,14,5];
+  const bks=['pink','yellow'].map((c,i)=>{ const b=el(`<button class="sthing c7pail s7bk" style="left:${61+i*14}%;bottom:3%;width:11.5%">${PAIL7(c)}</button>`); b.dataset.c=c; box.append(b); return b });   // 15/11: further right, off the last shell (it lay half under the pink bucket)
+  const cs=shuffle(['pink','pink','yellow','yellow']), X=[19,30,41,49], Bm=[12,4,14,5];   // 15/11: the last shell 1% to the left (its touch area clear of the bucket)
   const sh=cs.map((c,i)=>{ const t=el(`<button class="s7shell stk" style="left:${X[i]}%;bottom:${Bm[i]}%;width:7.6%">${SHELL7(c)}</button>`); t.dataset.c=c; box.append(t); return t });
   let wrong=0, left=sh.length; const t0=performance.now(), g=gate(), nIn={pink:0,yellow:0}; const VI={pink:'hồng',yellow:'vàng'};
   const want=t=>bks.find(b=>b.dataset.c===t.dataset.c);
@@ -11799,6 +11897,16 @@ function onTurn(){ const tall=TALL.matches, c=turnCover(); c.classList.toggle('o
     else if(!RUN&&TOUCHY&&!onTurn.said&&AC&&AC.state==='running'){ onTurn.said=true; say('Turn your phone sideways!','Con xoay ngang điện thoại nhé!',{gap:0,q:false}).catch(()=>{}) } }
   else if(turnPaused){ turnPaused=false; if(!$('.pausebox')) setPaused(false) } }
 if(TALL.addEventListener) TALL.addEventListener('change',onTurn); else if(TALL.addListener) TALL.addListener(onTurn);
+/* 15/11 (iPad, phiếu #1 mục 3): a kid page is never zoomed. Safari lets a pinch zoom the page (it ignores user-scalable), and a zoomed
+   page shows only a part of a full-screen view: in the zoo the food tray and Home fell outside. On the kid pages a pinch is not the
+   page's (the zoo map has its own pinch; #root.kid has touch-action pan-x pan-y); if the page is zoomed all the same, it is set back to 1
+   by writing the viewport tag again (Safari then goes back to its scale). The parents' pages can still be zoomed. The safe areas:
+   viewport-fit=cover in the viewport tag, so the env(safe-area-inset-*) margins the kid pages already have are real numbers. */
+const kidSide=()=>!(root&&root.classList.contains('sheet'));
+['gesturestart','gesturechange'].forEach(t=>document.addEventListener(t,e=>{ if(kidSide()&&!(e.target.closest&&e.target.closest('.sheet'))) e.preventDefault() },{passive:false}));
+function unzoom(){ const vv=window.visualViewport, m=document.querySelector('meta[name=viewport]'); if(!vv||!m||vv.scale<1.02||!kidSide()) return;
+  m.content=/maximum-scale=1\.0,/.test(m.content)?m.content.replace('maximum-scale=1.0,','maximum-scale=1,'):m.content.replace('maximum-scale=1,','maximum-scale=1.0,') }
+if(window.visualViewport){ let tz=0; visualViewport.addEventListener('resize',()=>{ clearTimeout(tz); tz=setTimeout(unzoom,350) }) }
 addEventListener('resize',()=>{ if(TALL.matches!==!!($('#turnme')&&$('#turnme').classList.contains('on'))) onTurn() });
 
 /* ---------------- boot ---------------- */

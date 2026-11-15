@@ -65,3 +65,23 @@ python3 tools/test/be_cham_lien_tuc.py --levels 0,1
 
 **Chạy khi** sửa phần tiếng (`say`), phần chạm, hoặc trang phố.
 
+
+## Vùng chạm trên iPad: `vung_cham_ipad.py` (15/11)
+
+Luật (phiếu #1 mục 8, mục 132 tài liệu thiết kế): mọi thứ bé phải chạm có **vùng chạm ít nhất 64×64 px CSS** trên iPad, và **không lớp nào đè lên** (kể cả lớp trong suốt).
+
+```bash
+python3 tools/test/vung_cham_ipad.py                        # Màn 6, 7 · iPad 10,9" và iPad mini ngang (~25 phút)
+python3 tools/test/vung_cham_ipad.py --levels 5 --sizes ipad10,ipadmini,ipadpro
+```
+
+**Cách chạy:**
+- WebKit (nhân của Safari) giả iPad: chạm cảm ứng, màn 2x, user agent iPad, khung Safari ngang (iPad 10,9" 1180×740, iPad mini 1133×660, iPad Pro 13" 1366×950).
+- Màn tự chơi (chế độ dev, tự trả lời, tốc độ thật, chỉ phụ đề). Màn 7 chạy đủ ba bộ trạm để gặp mọi trò.
+- Mỗi thứ đang chờ bé chạm (đồ có `data-live`, đồ để cầm, chỗ đặt, mũi tên vàng, micro) được đo khi đã hiện 0,55 giây và đã thôi lớn dần (mũi tên vàng phóng từ nhỏ ra):
+  - **vùng chạm**: từ tâm đi ra bốn phía tới chỗ `elementFromPoint` không còn là nó (tính cả vùng chạm vô hình `::before`);
+  - **bị đè**: 9 điểm trong hình của nó, điểm nào thứ trên cùng không phải nó (lớp `pointer-events:none` không tính).
+
+**Kết quả:** in danh sách chỗ chạm nhỏ hoặc bị đè; thoát mã 1 khi có.
+
+**Không đo được ở đây:** ngón tay thật (to hơn con trỏ), iPad thật, vùng an toàn thật. Đồ đang bay (hải âu) được đo ở chỗ nó đang ở lúc đo.
