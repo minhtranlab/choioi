@@ -2,11 +2,11 @@
    ⭐ nếm bằng lưỡi (tongue) · ➕ chia đều · 🔁 elbow/finger · trước/sau · đếm 10 · mặt số 1–5 (số trên đĩa) */
 (()=>{ const BX=[44,52,60,68,76], berry=(i,b0)=>['d'+(i+1),'do/dau',BX[i%5],i<5?(b0||18):(b0?b0-13:5),5.6,{z:4}], TEAM=[['Lam',9,3,{w:17}],['Na',25,3,{w:17}],['Ben',92,3,{w:17,dir:'trai'}],['Polly',60,52,{w:8}]], MAT=['tham','do/tham',60,1,46];
 U2.L[5]={key:'bai-co',en:'The Picnic Meadow',vi:'Bãi cỏ picnic',bg0:'bai-co',
- clue:['do/xoai-can','Clue six: it took a bite of our mango. It loves fruit!','Manh mối số sáu: nó cắn một miếng xoài của mình. Nó thích ăn quả!'],
- bye:[['C','Sniff, sniff. Something smells sweet, up on the hill!','Hít, hít. Trên đồi có mùi gì thơm quá!']],
+ clue:['do/xoai-can','Clue six: it loves fruit!','Manh mối số sáu: nó thích ăn quả!'],
+ bye:[['C','Something smells sweet, up on the hill!','Trên đồi có mùi gì thơm quá!']],
  pages:[
  {t:'doc',n:'Bãi cỏ nắng, giờ ăn trưa',bg:'bai-co',go:1,cast:TEAM,props:[MAT,['gio','do/gio',60,10,13]],
-  say:[['C','A sunny meadow. Time for a picnic!','Một bãi cỏ đầy nắng. Tới giờ ăn trưa rồi!'],['Na','I have strawberries for everyone.','Mình có dâu cho cả đội đây.']]},
+  say:[['C','A sunny meadow: time for a picnic!','Một bãi cỏ đầy nắng: tới giờ ăn trưa rồi!'],['Na','I have strawberries for everyone.','Mình có dâu cho cả đội đây.']]},
  {t:'lam',n:'Ôn: đếm 10 quả dâu',cast:[['Na',14,3,{w:17}],['Polly',94,50,{w:8}]],props:[['tham','do/tham',60,1,54],...[...Array(10).keys()].map(i=>berry(i))],
   do:{k:'count',ids:[...Array(10).keys()].map(i=>'d'+(i+1)),sk:'L2.M.NUM.06',c:'count:10',cmd:['How many strawberries? Tap each one, and count!','Có mấy quả dâu? Con chạm vào từng quả và đếm nhé!'],pr:['You touched each one, and counted ten strawberries!','Con chạm từng quả và đếm được mười quả dâu!']}},
  {t:'doc',n:'Mười quả dâu, chia cho hai bạn',cast:[['Lam',12,3,{w:17}],['Na',93,3,{w:17,dir:'trai'}],['Polly',50,56,{w:8}]],props2:[['tham','do/tham',53,1,54]],
@@ -27,7 +27,7 @@ U2.L[5]={key:'bai-co',en:'The Picnic Meadow',vi:'Bãi cỏ picnic',bg0:'bai-co',
   say:[['Lam','I taste with my tongue.','Mình nếm bằng lưỡi.']],
   do:{k:'mic',who:'Lam',model:['I taste with my tongue.','Mình nếm bằng lưỡi.'],kws:['taste','tongue'],x:56,b:60,sk:'L2.W.BODY.03'}},
  {t:'doc',n:'Quả xoài bị cắn',cast:[['Lam',9,3,{w:17}],['Na',25,3,{w:17,f:'surprised'}],['Ben',92,3,{w:17,dir:'trai'}],['Polly',74,52,{w:8}]],props:[MAT,['gio','do/gio',55,9,15,{z:3}],['xc','do/xoai-can',67,8,9,{z:4}]],
-  say:[['Na','Oh! Look at our mango.','Ơ! Nhìn quả xoài của mình này.'],['C','Someone took a big bite!','Có ai đó đã cắn một miếng to!']]},
+  say:[['Na','Oh, look at our mango!','Ơ, nhìn quả xoài của mình này!'],['C','Someone took a big bite!','Có ai đó đã cắn một miếng to!']]},
  {t:'lam',n:'Ôn: phía trước, phía sau cái giỏ',cast:[['Polly',90,60,{w:8}]],props:[['tham','do/tham',50,1,58],['xc','do/xoai-can',60,24,13,{z:1}],['gio','do/gio',50,8,24,{z:3}],['tao','do/tao',36,4,9,{z:5}]],
   do:{k:'pick',opts:['xc','tao'],sk:'L2.M.POS.03',lab:[['The mango is behind the basket.','Quả xoài ở phía sau cái giỏ.'],['The apple is in front of the basket.','Quả táo ở phía trước cái giỏ.']],rounds:[
    {ok:'xc',c:'behind',ask:['One fruit is behind the basket. Tap it!','Có một quả ở phía sau cái giỏ. Con chạm vào nhé!'],pr:['You found the fruit behind the basket: the mango!','Con tìm ra quả ở phía sau cái giỏ: quả xoài!']},
@@ -45,5 +45,5 @@ U2.L[5]={key:'bai-co',en:'The Picnic Meadow',vi:'Bãi cỏ picnic',bg0:'bai-co',
   anim:[['say','Lam','My sandwich! One big bite…','Bánh mì của mình! Cắn một miếng thật to…'],['fly','polly',43,24,500,2],['sfx','crunch'],['art','bm','do/banh-mi-can'],['fly','polly',56,44,500,2],['wait',300],['face','lam','surprised'],['wait',600],['dir','lam','phai'],
    ['par',[['say','P','Yum! Yum!','Măm! Măm!'],['cls','polly','u2hop',900]]],['par',[['sfx','giggle'],['pose','na','nhay',900],['pose','ben','nhay',900],['face','lam','happy']]]]},
  {t:'doc',n:'Mùi gì thơm thế?',cast:TEAM,props:[MAT,['gio','do/gio',60,10,13],['hu','do/huong',90,50,6,{cls:'u2steam'}]],
-  say:[['Ben','Sniff, sniff. What smells so sweet?','Hít, hít. Mùi gì mà thơm thế nhỉ?'],['C','Flowers, up on the hill!','Hoa đấy, ở trên đồi!']]},
+  say:[['Ben','Sniff, sniff, what smells so sweet?','Hít, hít, mùi gì mà thơm thế nhỉ?'],['C','Flowers, up on the hill!','Hoa đấy, ở trên đồi!']]},
 ]}; })();

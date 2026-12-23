@@ -19,7 +19,8 @@ Object.assign(SFX,{
   drum(){ tone(120,.3,'sine',.5,0,60); noise(.05,.25,0,500) }, bell(){ tone(1568,.5,'sine',.07); tone(2093,.6,'sine',.04,.02) }, snore(){ tone(110,.6,'sawtooth',.04,0,80); noise(.5,.05,.1,500) },
   waterfall(){ for(let i=0;i<5;i++) noise(.5,.2,i*.4,900) }, tick(){ tone(900,.04,'square',.03) }, crunch(){ noise(.07,.3,0,3000); noise(.07,.25,.11,2600) },
   sniff(){ noise(.1,.1,0,3200); noise(.1,.1,.2,3200) }, magic(){ [784,988,1175,1568].forEach((f,i)=>tone(f,.3,'sine',.06,i*.08)) }, slide(){ tone(900,.5,'sine',.05,0,300) },
-  roar(){ tone(60,1,'sawtooth',.2,0,40); noise(.9,.3,0,400) }, giggle(){ [900,1100,900,1100].forEach((f,i)=>tone(f,.07,'triangle',.05,i*.09)) }, tap(){ tone(700,.05,'sine',.05) } });
+  roar(){ tone(60,1,'sawtooth',.2,0,40); noise(.9,.3,0,400) }, giggle(){ [900,1100,900,1100].forEach((f,i)=>tone(f,.07,'triangle',.05,i*.09)) }, tap(){ tone(700,.05,'sine',.05) },
+  tweet(){ tone(2300,.05,'sine',.022,0,2700); tone(2500,.06,'sine',.022,.11,2900) }, drip(){ tone(1250,.05,'sine',.03,0,700) }, firework(){ noise(.25,.2,0,900); [988,1319,1568,2093].forEach((f,i)=>tone(f,.25,'sine',.04,.2+i*.05)) } });
 const u2sfx=k=>{ u2log({ev:'sfx',k}); try{ (SFX[k]||SFX.pop)() }catch(e){} };
 
 /* ---------------- the voice: the device's own (Web Speech), English and Vietnamese ----------------
@@ -208,9 +209,9 @@ async function u2pick(sc,opts,ok,ask,{lab=null,sk=null,c='',pr=null,again=null,r
   opts.forEach((o,i)=>{ delete o.dataset.ok; o.classList.remove('hint','nope','right'); if(i===ok) o.dataset.ok='1' });
   let wrong=0, phase='ask', gen=0; const asking=()=>{ const my=++gen; phase='ask'; return say(ask[0],ask[1],{q:true}).then(()=>{ if(my===gen) phase='wait' }) };
   RUN.qfn=()=>say(ask[0],ask[1],{replay:true}); let tapP=u2tapOnce(opts), askP=asking().catch(e=>{ if(e===ABORT) throw e });
-  const auto=async()=>{ if(!AUTO) return; try{ await askP }catch(e){} for(let k=0;k<4;k++){ await u2wait(u2kidMs()); if(!RUN||RUN.aborted||!opts[ok].dataset.live) return; if(k<2&&u2wrongNow()){ const w=opts.findIndex((o,i)=>i!==ok); if(w>=0){ opts[w].click(); await u2wait(u2kidMs()*2+400*SPEED); continue } } opts[ok].click(); return } }; auto();
+  let over=false; const auto=async()=>{ if(!AUTO) return; try{ await askP }catch(e){} for(let k=0;k<60&&!over;k++){ await u2wait(u2kidMs()); if(!RUN||RUN.aborted||over) return; if(k<2&&u2wrongNow()){ const w=opts.findIndex((o,i)=>i!==ok); if(w>=0){ opts[w].click(); await u2wait(u2kidMs()*2+400*SPEED); continue } } opts[ok].click(); await u2wait(600*SPEED+60) } }; auto();
   for(;;){ const i=await tapP; unpinHand();
-    if(i===ok){ const early=phase==='ask'; if(early) u2stop(); SFX.chime(); burst(center(opts[i])); opts[i].classList.add('right'); if(wrong===0) u2rec(sk,c,true); try{ await askP }catch(e){ if(e===ABORT) throw e } if(pr) await u2praise(pr,wrong===0); return wrong===0 }
+    if(i===ok){ over=true; const early=phase==='ask'; if(early) u2stop(); SFX.chime(); burst(center(opts[i])); opts[i].classList.add('right'); if(wrong===0) u2rec(sk,c,true); try{ await askP }catch(e){ if(e===ABORT) throw e } if(pr) await u2praise(pr,wrong===0); return wrong===0 }
     opts[i].classList.remove('nope'); void opts[i].offsetWidth; opts[i].classList.add('nope'); tapP=u2tapOnce(opts);
     if(phase==='ask'){ u2stop(); try{ await askP }catch(e){ if(e===ABORT) throw e } tone(520,.12,'triangle',.08,0,700); await say('Listen!','Con nghe nhé!',{gap:120}); askP=asking().catch(e=>{ if(e===ABORT) throw e }); continue }
     if(phase==='fb') continue;   // a tap while Chồi is answering the last one: not counted
@@ -230,10 +231,11 @@ async function u2tapAll(els,onTap,{inOrder=false,kind='tap',think=false}={}){ co
 const u2lab=(m,id)=>m?(Array.isArray(m)?m:m[id]):null;
 /* lines the frame itself says (for voice/pending-unit2.json) */
 U2.COMMON=[['C','Listen!','Con nghe nhé!'],['C','Try again!','Con thử lại nhé!'],['C','Turn the page!','Con lật trang nhé!'],['C','Tap the microphone, and say it!','Con chạm vào micro rồi nói nhé!'],['C','Let’s say it together!','Mình cùng nói nhé!'],['C','Listen! That’s you!','Nghe này, giọng của con đấy!'],
-  ['C','This is your name! Tap your name.','Đây là tên của con! Con chạm vào tên mình nhé.'],['C','Who found this clue? Tap your name!','Ai tìm ra manh mối này? Con chạm vào tên mình nhé!'],['C','That is a friend’s name.','Đó là tên của một bạn khác.'],['C','You found your name!','Con tìm ra tên mình rồi!'],['C','You looked again, and found your name!','Con nhìn lại và tìm ra tên mình rồi!'],
+  ['C','This is your name! Tap your name.','Đây là tên của con! Con chạm vào tên mình nhé.'],['C','Now tap your name!','Giờ con chạm vào tên mình nhé!'],['C','That is a friend’s name.','Đó là tên của một bạn khác.'],['C','You found your name!','Con tìm ra tên mình rồi!'],['C','You looked again, and found your name!','Con nhìn lại và tìm ra tên mình rồi!'],
   ['P','Hello! Hello!','Xin chào! Xin chào!'],['Lam','Hi! I’m Lam!','Chào bạn! Mình là Lam!'],['Na','Hi! I’m Na!','Chào bạn! Mình là Na!'],['Ben','Hi! I’m Ben!','Chào bạn! Mình là Ben!'],['C','Keep your finger on it. Hold, hold, hold!','Con giữ ngón tay thật lâu nhé. Giữ, giữ, giữ!'],
   ...[1,2,3,4,5,6,7,8,9,10].map(n=>['C',cap(W[n])+'.',cap(VI_N[n])+'.'])];
 
+U2.NAMEASK=['Now tap your name!','Giờ con chạm vào tên mình nhé!'];
 /* ---------------- the tasks of a Làm page ---------------- */
 const U2DO={
   /* tap one thing (or each of a few): {ids, each:{id:[en,vi]}, then:{id:[ops]}} */
@@ -318,7 +320,7 @@ const U2DO={
   async name(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), first=!u2S().names, pool=(D.others||['Lam','Polly','Ben','Na']).filter(n=>n.toLowerCase()!==me.toLowerCase()), names=first?[me]:shuffle([me,...shuffle(pool).slice(0,2)]);
     const row=el('<div class="u2row"></div>'); const opts=names.map(n=>{ const b=el(`<button class="u2opt wide u2name">${esc(n)}</button>`); row.append(b); return b }); sc.pg.append(row);
     const ok=names.indexOf(me); if(first) opts[ok].classList.add('zoomme');
-    const ask=first?['This is your name! Tap your name.','Đây là tên của con! Con chạm vào tên mình nhé.']:['Who found this clue? Tap your name!','Ai tìm ra manh mối này? Con chạm vào tên mình nhé!'];
+    const ask=first?['This is your name! Tap your name.','Đây là tên của con! Con chạm vào tên mình nhé.']:U2.NAMEASK;
     await u2pick(sc,opts,ok,ask,{sk:'L2.E.PH.04',c:'name',lab:names.map(()=>['That is a friend’s name.','Đó là tên của một bạn khác.']),pr:['You found your name!','Con tìm ra tên mình rồi!']});
     u2S().names=(u2S().names||0)+1; save(); row.remove() },
 };
@@ -368,6 +370,24 @@ function u2lines(L){ const out=[], add=(who,en,vi)=>{ if(en) out.push({who:who||
       Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.anim) ops(d.anim) } }
   if(L.clue) add('C',L.clue[1],L.clue[2]); if(L.bye) L.bye.forEach(l=>add(l[0],l[1],l[2]));
   return out }
+/** the lines of a chapter in the order they are said, with every thing the child does in between: [{t,n,ev:[{k:'say',role,who,en,vi}|{k:'act',what}]}]
+    (roles: story · cmd · praise · echo (Polly repeats a word) · react (said only after a wrong answer)). Used by tools/u2/kiem_cau.py and tools/u2/xuat.py */
+function u2walk(L){ if(L.build) L.build(L); const pages=[];
+  L.pages.forEach((P0,i)=>{ const P=u2resolve(L,i), ev=[]; const echo=(who,en)=>who==='P'&&u2clean(en).split(/\s+/).length<=4;
+    const add=(role,who,en,vi)=>{ if(en) ev.push({k:'say',role:role==='story'&&echo(who,en)?'echo':role,who:who||'C',en:u2clean(en),vi:u2clean(vi||'')}) }, act=what=>ev.push({k:'act',what});
+    const ops=(a,role='story')=>{ for(const o of a||[]){ if(o[0]==='say') add(role,o[1],o[2],o[3]); if(o[0]==='par'||o[0]==='seq') ops(o[1],role) } }, pair=(role,p,who)=>{ if(p) add(role,who,p[0],p[1]) };
+    ops(P.pre); (P.say||[]).forEach(l=>add('story',l[0],l[1],l[2])); ops(P.anim);
+    for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ ops(d.pre); pair('cmd',d.cmd);
+      if(d.k==='tap'){ for(const id of d.ids){ act('chạm'); if(d.then&&d.then[id]) ops(d.then[id]); const e=d.each&&d.each[id]; if(e) add('story',e[2],e[0],e[1]) } }
+      else if(d.k==='pick'){ for(const R of d.rounds||[d]){ ops(R.pre); pair('cmd',R.ask||d.ask); (R.lab||d.lab||[]).forEach(x=>pair('react',x)); act('chọn'); pair('praise',R.pr); ops(R.then) } }
+      else if(d.k==='mic'){ pair('cmd',U2.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U2.COMMON[5].slice(1)) }
+      else if(d.k==='name'){ pair('cmd',U2.NAMEASK); act('chọn tên'); pair('praise',['You found your name!','Con tìm ra tên mình rồi!']) }
+      else { if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair('react',x)); pair('react',d.first); pair('react',d.second);
+        act({count:'chạm và đếm',drag:'kéo thả',share:'chia',trace:'di ngón tay',hold:'nhấn giữ',seq:'chạm hai bước',body:'làm ngoài màn hình'}[d.k]||d.k); Object.values(d.onPut||{}).forEach(o=>ops(o)); (d.thenStep||[]).forEach(o=>ops(o)); if(d.anim) ops(d.anim) }
+      if(Array.isArray(d.then)&&d.k!=='pick') ops(d.then); ops(d.done); if(d.k!=='pick') pair('praise',d.pr); (d.end||[]).forEach(l=>add('story',l[0],l[1],l[2])) }
+    ops(P.after); act('lật trang'); pages.push({t:P.t,n:P.n||'',funny:!!P.funny,ev,kinds:(P.do?(Array.isArray(P.do)?P.do:[P.do]):[]).map(d=>d.k),sk:[...new Set((P.do?(Array.isArray(P.do)?P.do:[P.do]):[]).flatMap(d=>[d.sk,...(d.rounds||[]).map(R=>R.sk)]).filter(Boolean))]}) });
+  const ev=[]; if(L.clue) ev.push({k:'say',role:'story',who:'C',en:u2clean(L.clue[1]),vi:u2clean(L.clue[2])}); (L.bye||[]).forEach(l=>ev.push({k:'say',role:'story',who:l[0],en:u2clean(l[1]),vi:u2clean(l[2])})); ev.push({k:'act',what:'lật trang'});
+  pages.push({t:'the',n:'Thẻ manh mối vào sổ',ev,kinds:[],sk:[]}); return pages }
 async function u2level(li,from=0,to=null){ const L=U2.L[li]; ac(); try{ Music.start() }catch(e){}
   RUN={aborted:false,start:Date.now(),lesson:100+li,u2:{li,pg:0,rec:false},replay:!!(u2S().done[li])}; abortFns.clear(); document.body.classList.add('u2'); renderPlay();
   try{ if(TALL.matches) onTurn() }catch(e){}
@@ -403,7 +423,7 @@ function u2home(){ document.body.classList.remove('dimbg','tcpage'); document.bo
   $('#u2name').onchange=e=>{ const v=e.target.value.trim(); if(v){ S.child={...(S.child||{}),name:v}; save() } };
   root.querySelectorAll('.u2ch').forEach(b=>b.onclick=()=>{ const i=+b.dataset.i; if(b.classList.contains('lock')){ b.classList.add('nope'); setTimeout(()=>b.classList.remove('nope'),400); SFX.soft(); return } SFX.pop(); const f=Math.min(+sel.value||0,U2.L[i].pages.length-1); u2level(i,f) }) }
 function u2boot(){ if(!S.child){ S.child={name:U2.q.get('ten')||'Bin'}; S.consentMic=false } if(U2.q.get('ten')) S.child.name=U2.q.get('ten'); if(U2.q.get('lang')) S.lang=U2.q.get('lang')==='vi'?'vi':'en'; S.limitMin=0; if(U2.q.get('sai')) window.__autoWrong=+U2.q.get('sai'); if(U2.q.get('moi')==='1'){ S.u2=null; S.seenTouch={} } saveLocal();
-  window.__u2={L:U2.L,lines:u2lines,level:u2level,home:u2home,resolve:u2resolve}; onTurn();
+  window.__u2={L:U2.L,lines:u2lines,walk:u2walk,level:u2level,home:u2home,resolve:u2resolve}; onTurn();
   const m=U2.q.get('man'); if(m!=null&&U2.L[+m]){ const tr=(U2.q.get('trang')||'').split('-').map(x=>+x-1), go=()=>u2level(+m,isFinite(tr[0])&&tr[0]>=0?tr[0]:0,tr.length>1&&isFinite(tr[1])?tr[1]:(U2.q.get('trang')&&tr.length===1&&U2.q.get('mot')==='1'?tr[0]:null));
     if(AUTO||U2.q.get('ngay')==='1') go(); else { u2home(); const n=$('#u2note'); if(n) n.textContent='Chạm bất kỳ đâu để mở Màn '+m+'.'; addEventListener('pointerup',function f(){ removeEventListener('pointerup',f,true); go() },true) } }
   else u2home() }
