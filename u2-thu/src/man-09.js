@@ -1,0 +1,55 @@
+/* MÀN 9 · Gặp Pip (Meeting Pip)
+   ⭐ việc nào dùng giác quan nào · ➕ lệnh hai bước · 🔁 nhìn · bên cạnh/ở giữa · dài/ngắn · "They are all ___" */
+(()=>{ const TEAM=[['Lam',8,4,{w:16}],['Na',23,4,{w:16}],['Ben',92,4,{w:16,dir:'trai'}],['Polly',50,80,{w:8}]];
+ const TREE=['cay','do/cay-to',18,38,24,{z:1}], D1=['d1','do/da-to',56,36,14,{z:2}], D2=['d2','do/da-to',84,36,14,{z:2}], NEST=['o','do/o-la',70,35,13,{z:1}], SHELL=['vo','do/vo-trung',70,40,6,{z:2}];
+U2.L[9]={key:'gap-pip',en:'Meeting Pip',vi:'Gặp Pip',bg0:'dinh-doi-chieu',
+ clue:['do/tim','Clue ten: Pip is our new friend!','Manh mối số mười: Pip là bạn mới của tụi mình!'],
+ bye:[['P','Party! Party!','Mở hội! Mở hội!']],
+ pages:[
+ {t:'doc',n:'Cái cây to trên đỉnh đồi',bg:'dinh-doi-chieu',go:1,cast:TEAM,props:[TREE,D1,D2,NEST,SHELL],
+  say:[['C','The big tree, at the top of the hill.','Cái cây to trên đỉnh đồi.'],['Na','Shh, on tiptoe!','Suỵt, đi nhón chân thôi!']]},
+ {t:'lam',n:'Ôn: ở giữa, bên cạnh (cái ổ, và ai đang nấp)',cast:[['Polly',50,80,{w:8}]],props:[TREE,D1,D2,NEST,SHELL,['nup','do/pip-nup',26,37,11,{z:0}],['zn','@',28,34,15,{cls:'ring'}],['zb','@',70,34,15,{cls:'ring'}]],
+  do:{k:'pick',opts:['zn','zb'],sk:'L2.M.POS.03',lab:[['That is next to the tree.','Đó là bên cạnh cái cây.'],['That is between the two rocks.','Đó là giữa hai tảng đá.']],rounds:[
+   {ok:'zb',c:'between',ask:['A bed of leaves is between the two rocks. Tap between the rocks!','Có một cái ổ lá ở giữa hai tảng đá. Con chạm vào giữa hai tảng đá nhé!'],pr:['You found the bed between the two rocks!','Con tìm ra cái ổ ở giữa hai tảng đá rồi!'],then:[['cls','o','u2hop',500]]},
+   {ok:'zn',c:'nextto',ask:['Someone peeks out next to the tree. Tap next to the tree!','Có ai đó ló ra ở bên cạnh cái cây. Con chạm vào bên cạnh cái cây nhé!'],pr:['You found who is next to the tree!','Con tìm ra bạn ở bên cạnh cái cây rồi!'],then:[['sfx','pip'],['cls','nup','u2hop',500]]}]}},
+ {t:'doc',n:'Một chú khủng long con',cast:TEAM,props:[TREE,D1,D2,NEST,SHELL,['pip','do/pip-so',37,35,15,{z:3}]],pre:[['sfx','pip']],
+  say:[['C','A baby dinosaur!','Một chú khủng long con!'],['Ben','It looks scared.','Trông nó có vẻ sợ.']]},
+ {t:'lam',n:'Mới phụ: lệnh hai bước (tặng quả cho bạn mới)',cast:[['Polly',50,80,{w:8}]],props:[TREE,D1,D2,NEST,SHELL,['nup','do/pip-nup',26,37,11,{z:0}],['la','do/la-dia',44,22,17,{z:3}],['xoai','do/xoai',22,6,10,{z:4}],['dau','do/dau',70,6,8,{z:4}]],
+  do:[{k:'seq',steps:['xoai','la'],all:['xoai','dau','la'],sk:'L2.E.LS.04',c:'twostep',cmd:['It loves fruit. Tap the mango, then tap the leaf!','Nó thích ăn quả. Con chạm vào quả xoài, rồi chạm vào chiếc lá nhé!'],first:['First, the mango.','Trước tiên là quả xoài.'],second:['Then, the leaf.','Sau đó là chiếc lá.'],
+    thenStep:[[['cls','xoai','u2hop',400]],[['mv','xoai',41,24,500,{arc:8}]]],pr:['You did both things, in order!','Con làm đủ hai việc, đúng thứ tự!']},
+   {k:'seq',steps:['dau','la'],all:['dau','la'],sk:'L2.E.LS.04',c:'twostep',cmd:['Now tap the strawberry, then tap the leaf!','Giờ con chạm vào quả dâu, rồi chạm vào chiếc lá nhé!'],first:['First, the strawberry.','Trước tiên là quả dâu.'],second:['Then, the leaf.','Sau đó là chiếc lá.'],
+    thenStep:[[['cls','dau','u2hop',400]],[['mv','dau',48,24.5,500,{arc:8}]]],pr:['You did both things again, in order!','Con lại làm đủ hai việc, đúng thứ tự!']}]},
+ {t:'lam',n:'Đến lượt bé: vỗ tay hai cái rồi vẫy chào',cast:TEAM,props:[TREE,D1,D2,NEST,SHELL,['nup','do/pip-nup',26,37,11,{z:0}]],
+  do:{k:'body',ms:5000,cmd:['Now you! Clap two times, then wave hello.','Đến con! Con vỗ tay hai cái, rồi vẫy tay chào nhé.'],
+   anim:[['par',[['pose','lam','vo-tay-cham',400],['pose','na','vo-tay-cham',400],['pose','ben','vo-tay-cham',400],['sfx','tap']]],['wait',700],['par',[['pose','lam','vo-tay-cham',400],['pose','na','vo-tay-cham',400],['pose','ben','vo-tay-cham',400],['sfx','tap']]],['wait',900],['par',[['pose','lam','vay-chao',1800],['pose','na','vay-chao',1800],['pose','ben','vay-chao',1800]]]],
+   end:[['C','Clap, clap, and a wave: just like that!','Vỗ, vỗ, rồi vẫy tay: đúng như thế!']]}},
+ {t:'xem',n:'Bạn mới bước ra, ăn xoài, kêu “pip”',cast:TEAM,props:[TREE,D1,D2,NEST,SHELL,['la','do/la-dia',44,22,17,{z:3}],['xoai','do/xoai',41,24,10,{z:4}],['dau','do/dau',48,24.5,8,{z:4}],['pip','do/pip-o',33,35,15,{z:3}]],
+  anim:[['cls','pip','u2hop',500],['mv','pip',54,26,1300],['sfx','sniff'],['wait',500],['par',[['say','C','It sniffs the mango, and takes a big bite!','Nó ngửi quả xoài, rồi cắn một miếng thật to!'],['seq',[['wait',900],['sfx','crunch'],['hide','xoai'],['art','pip','do/pip-vui']]]]],
+   ['sfx','pip'],['cls','pip','u2hop',600],['wait',300],['sfx','pip'],['say','Na','It says “pip”: let’s call it Pip!','Nó kêu “pip”: mình gọi bạn ấy là Pip nhé!'],['par',[['pose','na','nhay',900],['pose','lam','nhay',900],['pose','ben','nhay',900]]]]},
+ {t:'lam',n:'Mới: Pip ngửi, nghe, nhìn bằng gì?',cast:[['Na',12,4,{w:16}],['Polly',86,56,{w:8,dir:'trai'}]],props:[TREE,['pip','do/pip-vui',52,6,30,{z:3}],['xoai','do/xoai',76,8,10,{z:4}]],
+  do:{k:'pick',cards:[['do/the-mat'],['do/the-mui'],['do/the-tai']],rowAt:'top',sk:'L2.W.BODY.04',lab:[['That is an eye.','Đó là con mắt.'],['That is a nose.','Đó là cái mũi.'],['That is an ear.','Đó là cái tai.']],rounds:[
+   {ok:1,c:'act:smell',pre:[['sfx','sniff'],['cls','pip','u2hop',500]],ask:['Pip smells the mango. What does Pip smell with?','Pip ngửi quả xoài. Pip ngửi bằng gì nhỉ?'],pr:['You found the nose: Pip smells with its nose!','Con tìm ra cái mũi: Pip ngửi bằng mũi!']},
+   {ok:2,c:'act:hear',pre:[['sfx','chime'],['cls','polly','u2hop',600]],ask:['Polly sings a song. What does Pip hear with?','Polly hát một bài. Pip nghe bằng gì nhỉ?'],pr:['You found the ear: Pip hears with its ears!','Con tìm ra cái tai: Pip nghe bằng tai!']},
+   {ok:0,c:'act:see',pre:[['pose','na','vay-chao',900]],ask:['Pip looks at Na. What does Pip see with?','Pip nhìn Na. Pip nhìn bằng gì nhỉ?'],pr:['You found the eye: Pip sees with its eyes!','Con tìm ra con mắt: Pip nhìn bằng mắt!']}]}},
+ {t:'lam',n:'Khoe: nếm bằng gì, sờ bằng gì?',cast:[['Na',30,4,{w:18,pose:'chi-tay'}],['Polly',88,56,{w:8,dir:'trai'}]],props:[TREE,['pip','do/pip-vui',58,6,30,{z:3}],['dau','do/dau',84,8,8,{z:4}]],
+  do:{k:'pick',cards:[['do/the-luoi'],['do/the-tay'],['do/the-mat']],rowAt:'top',sk:'L2.W.BODY.04',lab:[['That is a tongue.','Đó là cái lưỡi.'],['That is a hand.','Đó là bàn tay.'],['That is an eye.','Đó là con mắt.']],rounds:[
+   {ok:0,c:'act:taste',pre:[['sfx','crunch'],['hide','dau']],ask:['Pip eats a strawberry. What does Pip taste with?','Pip ăn một quả dâu. Pip nếm bằng gì nhỉ?'],pr:['You found the tongue: Pip tastes with its tongue!','Con tìm ra cái lưỡi: Pip nếm bằng lưỡi!']},
+   {ok:1,c:'act:touch',pre:[['cls','pip','u2wig',900]],ask:['Na strokes Pip’s back. What does Na touch with?','Na vuốt lưng Pip. Na sờ bằng gì nhỉ?'],pr:['You found the hand: Na touches with her hands!','Con tìm ra bàn tay: Na sờ bằng tay!']}]}},
+ {t:'lam',n:'Ôn: dài và ngắn (đuôi và tay của Pip)',cast:[['Polly',88,66,{w:8,dir:'trai'}]],props:[['pip','do/pip',50,4,44,{z:2}],['zt','@',35.5,18,13,{cls:'ring'}],['za','@',57.5,13.5,13,{cls:'ring'}]],
+  do:{k:'pick',opts:['zt','za'],sk:'L2.M.SORT.04',lab:[['The tail is long.','Cái đuôi thì dài.'],['The arm is short.','Cánh tay thì ngắn.']],rounds:[
+   {ok:'zt',c:'long',ask:['Pip’s tail, and Pip’s arm: one is long. Tap the long one!','Đuôi của Pip và tay của Pip: có một cái dài. Con chạm vào cái dài nhé!'],pr:['You found the long one: the tail!','Con tìm ra cái dài: cái đuôi!']},
+   {ok:'za',c:'short',ask:['Now tap the short one!','Giờ con chạm vào cái ngắn nhé!'],pr:['You found the short one: the arm!','Con tìm ra cái ngắn: cánh tay!']}]}},
+ {t:'lam',n:'Ôn: “They are all orange.” (kho báu của Pip)',cast:[['Na',10,4,{w:16}],['Polly',50,82,{w:8}]],props:[TREE,['o','do/o-la',46,8,34,{z:2}],['t1','do/ca-rot',36,19,7,{z:4}],['t2','do/la-cam',47,22,9,{z:4}],['t3','do/hoa-cam',57,20,8,{z:4}],['pip','do/pip-vui',84,6,24,{z:3}]],
+  do:[{k:'pick',cards:[['do/mau-xanh'],['do/mau-cam'],['do/mau-hong']],rowAt:'top',ok:1,sk:'L2.M.SORT.03',c:'rule:colour',ask:['Pip keeps a carrot, a leaf and a flower. What colour are they all?','Pip cất một củ cà rốt, một chiếc lá và một bông hoa. Tất cả có màu gì?'],lab:[['That is blue.','Đó là màu xanh.'],null,['That is pink.','Đó là màu hồng.']],pr:['You found it: orange, just like Pip!','Con tìm ra rồi: màu cam, giống hệt Pip!'],end:[['Na','They are all orange.','Tất cả đều màu cam.']]},
+   {k:'mic',who:'Na',model:['They are all orange.','Tất cả đều màu cam.'],kws:['all','orange'],x:30,b:64,sk:'L2.M.SORT.03'}]},
+ {t:'doc',n:'Mọi manh mối đều khớp',cast:[['Ben',14,4,{w:18}],['Lam',88,4,{w:16,dir:'trai'}],['Polly',50,82,{w:8}]],props:[TREE,['so','do/trang-so-pip',44,10,40,{z:3}],['pip','do/pip-chao',74,6,24,{z:3}]],
+  say:[['Ben','Three toes, little hands, a round nose, a tail!','Ba ngón chân, bàn tay nhỏ, cái mũi tròn, cái đuôi!'],['C','It was you, Pip!','Chính là bạn đấy, Pip!']]},
+ {t:'lam',n:'Manh mối 10 vào sổ, bé tìm tên mình',cast:[['Ben',18,4,{w:19,pose:'cam-do'}],['Na',38,4,{w:16}],['Lam',92,4,{w:16,dir:'trai'}],['Polly',50,82,{w:8}]],props:[TREE,['so','do/so-manh-moi',18,16,10,{z:4}],['pip','do/pip-vui',72,6,24,{z:3}],['tim','do/tim',72,50,7,{z:4,cls:'u2hop'}]],
+  say:[['C','Ben draws a big heart in the Clue Book.','Ben vẽ một trái tim to vào Sổ Manh Mối.']],do:{k:'name'}},
+ {t:'xem',n:'Cảnh hài: Pip bắt chước Ben',funny:1,cast:[['Ben',36,4,{w:20}],['Lam',8,4,{w:16}],['Na',92,4,{w:16,dir:'trai'}],['Polly',50,82,{w:8}]],props:[TREE,['pip','do/pip',64,5,24,{z:3}]],
+  anim:[['say','C','Pip does everything Ben does!','Ben làm gì, Pip làm theo nấy!'],['pose','ben','vay-chao',900],['wait',500],['art','pip','do/pip-chao'],['sfx','pip'],['wait',700],
+   ['pose','ben','nhay',700],['wait',400],['par',[['cls','pip','u2hop',600],['sfx','thump']]],['wait',600],['pose','ben','ngoi',1600],['wait',300],['par',[['rot','pip',-26,300],['mv','pip',62,2,300],['sfx','thump']]],['art','pip','do/pip-o'],['wait',400],
+   ['par',[['say','P','Pip! Pip!','Pip! Pip!'],['sfx','giggle'],['pose','lam','nhay',900],['pose','na','nhay',900]]],['par',[['rot','pip',0,300],['mv','pip',64,5,300]]],['art','pip','do/pip-vui']]},
+ {t:'doc',n:'Mặt trời lặn, rủ Pip về Sân chơi',cast:TEAM,props:[TREE,D1,D2,NEST,['pip','do/pip-vui',42,5,20,{z:3}]],
+  say:[['C','The sun goes down.','Mặt trời sắp lặn rồi.'],['Lam','Come with us, Pip: a party at the Playground!','Đi với tụi mình nhé, Pip: về Sân chơi mở hội!']]},
+]}; })();

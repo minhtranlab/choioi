@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ap = argparse.ArgumentParser(); ap.add_argument('--man', default='0-10'); ap.add_argument('--lang', default='en'); ap.add_argument('--sai', type=float, default=0)
 ap.add_argument('--browser', default='chromium'); ap.add_argument('--ten', default='Na'); ap.add_argument('--anh', default=''); ap.add_argument('--toc', type=float, default=0.3)
-ap.add_argument('--rm', action='store_true'); ap.add_argument('--size', default='1180x740'); ap.add_argument('--trang', default=''); ap.add_argument('--out', default='')
+ap.add_argument('--rm', action='store_true'); ap.add_argument('--size', default='1180x740'); ap.add_argument('--trang', default=''); ap.add_argument('--out', default=''); ap.add_argument('--them', default='', help='thêm vào địa chỉ, vd. tram=all (Màn 10: mở mọi trạm ôn)')
 A = ap.parse_args()
 a, b = (A.man.split('-') + [None])[:2]; LV = list(range(int(a), int(b or a) + 1)); W, H = map(int, A.size.split('x'))
 s = socket.socket(); s.bind(('127.0.0.1', 0)); port = s.getsockname()[1]; s.close()
@@ -22,7 +22,7 @@ try:
         for li in LV:
             pg = ctx.new_page(); errs = []; pg.on('pageerror', lambda e: errs.append(str(e))); pg.on('console', lambda m: errs.append('console: ' + m.text) if m.type == 'error' else None)
             hash_ = 'time' if A.anh else 'auto'
-            url = f'http://127.0.0.1:{port}/u2-thu/index.html?man={li}&lang={A.lang}&ten={A.ten}&moi=1' + (f'&sai={A.sai}' if A.sai else '') + (f'&trang={A.trang}' if A.trang else '') + ('&be=500&lat=500' if A.anh else '') + '#' + hash_
+            url = f'http://127.0.0.1:{port}/u2-thu/index.html?man={li}&lang={A.lang}&ten={A.ten}&moi=1' + (f'&sai={A.sai}' if A.sai else '') + (f'&trang={A.trang}' if A.trang else '') + ('&be=500&lat=500' if A.anh else '') + (('&' + A.them) if A.them else '') + '#' + hash_
             t0 = time.time(); pg.goto(url)
             if A.anh: pg.evaluate(f"()=>{{ SPEED={A.toc}; window.__vrate={1/A.toc} }}")
             seen = 0; stuck = time.time(); done = False; last = -1

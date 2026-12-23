@@ -361,18 +361,18 @@ async function u2page(L,i,old){ const P=u2resolve(L,i), sc=u2scene(P); RUN.u2.pg
 /** is the whole chapter recorded? (then it plays the recordings; else the device voice reads all of it: never a mix) */
 function u2allRecorded(L){ try{ const set=vSet(isVi()?'vi':'en'); if(!VOICE.idx[set]) return false; const lines=u2lines(L); return lines.length>0&&lines.every(l=>!!vEntry(set,u2clean(isVi()?l.vi:l.en),false,l.who&&l.who!=='C'&&l.who!=='P'?l.who:false)) }catch(e){ return false } }
 /** every line of a chapter: [{who,en,vi}] (also used to write voice/pending-unit2.json and the pages in docs/) */
-function u2lines(L){ const out=[], add=(who,en,vi)=>{ if(en) out.push({who:who||'C',en:u2clean(en),vi:u2clean(vi||'')}) }, ops=a=>{ for(const o of a||[]){ if(o[0]==='say') add(o[1],o[2],o[3]); if(o[0]==='par'||o[0]==='seq') ops(o[1]) } };
+function u2lines(L){ if(L.build) L.build(L,true); const out=[], add=(who,en,vi)=>{ if(en) out.push({who:who||'C',en:u2clean(en),vi:u2clean(vi||'')}) }, ops=a=>{ for(const o of a||[]){ if(o[0]==='say') add(o[1],o[2],o[3]); if(o[0]==='par'||o[0]==='seq') ops(o[1]) } };
   const pair=(p,who)=>{ if(p) add(who,p[0],p[1]) };
   for(const P of L.pages){ (P.say||[]).forEach(l=>add(l[0],l[1],l[2])); ops(P.pre); ops(P.anim); ops(P.after);
     for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ pair(d.cmd); ops(d.pre); ops(Array.isArray(d.then)?d.then:null); ops(d.done); pair(d.pr); if(d.pr&&d.pr[0].startsWith('You ')) pair(again(d.pr)); (d.end||[]).forEach(l=>add(l[0],l[1],l[2])); pair(d.ask); pair(d.first); pair(d.second);
       for(const R of d.rounds||[]){ pair(R.ask); pair(R.pr); if(R.pr&&R.pr[0].startsWith('You ')) pair(again(R.pr)); ops(R.pre); ops(R.then); (R.lab||[]).forEach(x=>pair(x)) }
       (d.lab||[]).forEach(x=>pair(x)); if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair(x));
       Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.anim) ops(d.anim) } }
-  if(L.clue) add('C',L.clue[1],L.clue[2]); if(L.bye) L.bye.forEach(l=>add(l[0],l[1],l[2]));
+  if(L.clue) add('C',L.clue[1],L.clue[2]); if(L.bye) L.bye.forEach(l=>add(l[0],l[1],l[2])); if(L.build) L.build(L);
   return out }
 /** the lines of a chapter in the order they are said, with every thing the child does in between: [{t,n,ev:[{k:'say',role,who,en,vi}|{k:'act',what}]}]
     (roles: story · cmd · praise · echo (Polly repeats a word) · react (said only after a wrong answer)). Used by tools/u2/kiem_cau.py and tools/u2/xuat.py */
-function u2walk(L){ if(L.build) L.build(L); const pages=[];
+function u2walk(L,all){ if(L.build) L.build(L,all); const pages=[];
   L.pages.forEach((P0,i)=>{ const P=u2resolve(L,i), ev=[]; const echo=(who,en)=>who==='P'&&u2clean(en).split(/\s+/).length<=4;
     const add=(role,who,en,vi)=>{ if(en) ev.push({k:'say',role:role==='story'&&echo(who,en)?'echo':role,who:who||'C',en:u2clean(en),vi:u2clean(vi||'')}) }, act=what=>ev.push({k:'act',what});
     const ops=(a,role='story')=>{ for(const o of a||[]){ if(o[0]==='say') add(role,o[1],o[2],o[3]); if(o[0]==='par'||o[0]==='seq') ops(o[1],role) } }, pair=(role,p,who)=>{ if(p) add(role,who,p[0],p[1]) };
@@ -386,7 +386,7 @@ function u2walk(L){ if(L.build) L.build(L); const pages=[];
         act({count:'chạm và đếm',drag:'kéo thả',share:'chia',trace:'di ngón tay',hold:'nhấn giữ',seq:'chạm hai bước',body:'làm ngoài màn hình'}[d.k]||d.k); Object.values(d.onPut||{}).forEach(o=>ops(o)); (d.thenStep||[]).forEach(o=>ops(o)); if(d.anim) ops(d.anim) }
       if(Array.isArray(d.then)&&d.k!=='pick') ops(d.then); ops(d.done); if(d.k!=='pick') pair('praise',d.pr); (d.end||[]).forEach(l=>add('story',l[0],l[1],l[2])) }
     ops(P.after); act('lật trang'); pages.push({t:P.t,n:P.n||'',funny:!!P.funny,ev,kinds:(P.do?(Array.isArray(P.do)?P.do:[P.do]):[]).map(d=>d.k),sk:[...new Set((P.do?(Array.isArray(P.do)?P.do:[P.do]):[]).flatMap(d=>[d.sk,...(d.rounds||[]).map(R=>R.sk)]).filter(Boolean))]}) });
-  const ev=[]; if(L.clue) ev.push({k:'say',role:'story',who:'C',en:u2clean(L.clue[1]),vi:u2clean(L.clue[2])}); (L.bye||[]).forEach(l=>ev.push({k:'say',role:'story',who:l[0],en:u2clean(l[1]),vi:u2clean(l[2])})); ev.push({k:'act',what:'lật trang'});
+  const ev=[]; if(L.build&&all) L.build(L); if(L.clue) ev.push({k:'say',role:'story',who:'C',en:u2clean(L.clue[1]),vi:u2clean(L.clue[2])}); (L.bye||[]).forEach(l=>ev.push({k:'say',role:l[0]==='P'&&u2clean(l[1]).split(/\s+/).length<=4?'echo':'story',who:l[0],en:u2clean(l[1]),vi:u2clean(l[2])})); ev.push({k:'act',what:'lật trang'});
   pages.push({t:'the',n:'Thẻ manh mối vào sổ',ev,kinds:[],sk:[]}); return pages }
 async function u2level(li,from=0,to=null){ const L=U2.L[li]; ac(); try{ Music.start() }catch(e){}
   RUN={aborted:false,start:Date.now(),lesson:100+li,u2:{li,pg:0,rec:false},replay:!!(u2S().done[li])}; abortFns.clear(); document.body.classList.add('u2'); renderPlay();
