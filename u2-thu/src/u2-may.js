@@ -204,7 +204,7 @@ const u2wrongNow=()=>AUTO&&window.__autoWrong&&Math.random()<window.__autoWrong;
 /** a question with choices (the rule of phiếu #6): the choices can be tapped at once. Right before the question ends: the question
  *  stops, praise. Wrong before the question ends: not a wrong answer: "Listen!", and the question again. Wrong twice: the hand goes
  *  to the answer and stays. Returns true when right at the first counted try. */
-async function u2pick(sc,opts,ok,ask,{lab=null,sk=null,c='',pr=null,retry=['Try again!','Con thử lại nhé!']}={}){
+async function u2pick(sc,opts,ok,ask,{lab=null,sk=null,c='',pr=null,again=null,retry=['Try again!','Con thử lại nhé!']}={}){
   opts.forEach((o,i)=>{ delete o.dataset.ok; o.classList.remove('hint','nope','right'); if(i===ok) o.dataset.ok='1' });
   let wrong=0, phase='ask', gen=0; const asking=()=>{ const my=++gen; phase='ask'; return say(ask[0],ask[1],{q:true}).then(()=>{ if(my===gen) phase='wait' }) };
   RUN.qfn=()=>say(ask[0],ask[1],{replay:true}); let tapP=u2tapOnce(opts), askP=asking().catch(e=>{ if(e===ABORT) throw e });
@@ -215,7 +215,7 @@ async function u2pick(sc,opts,ok,ask,{lab=null,sk=null,c='',pr=null,retry=['Try 
     if(phase==='ask'){ u2stop(); try{ await askP }catch(e){ if(e===ABORT) throw e } tone(520,.12,'triangle',.08,0,700); await say('Listen!','Con nghe nhé!',{gap:120}); askP=asking().catch(e=>{ if(e===ABORT) throw e }); continue }
     if(phase==='fb') continue;   // a tap while Chồi is answering the last one: not counted
     boing(); wrong++; if(wrong===1) u2rec(sk,c,false); phase='fb';
-    const L=lab&&lab[i]; if(L) await say(L[0],L[1],{gap:200});
+    const L=lab&&lab[i]; if(L) await say(L[0],L[1],{gap:200}); if(again) await again();
     if(wrong===1){ if(retry) await say(retry[0],retry[1],{gap:150}) } else { opts[ok].classList.add('hint'); await pinHand(opts[ok]) }
     phase='wait' } }
 /** tap every one of these (any order, or in order). onTap(el, n) may be async; it is awaited before the last one ends the task */
@@ -246,9 +246,9 @@ const U2DO={
   /* pick: one right answer. {opts:[ids] | cards:[[art,label]…], ok, ask, lab, rounds:[{ok,ask,lab,pr,then}]} */
   async pick(sc,D){ let opts; if(D.cards){ const row=el(`<div class="u2row ${D.rowAt||''}"></div>`); opts=D.cards.map(([art,lb],i)=>{ const b=el(`<button class="u2opt ${D.optCls||''}" data-id="k${i}">${u2art(art)}</button>`); row.append(b); sc.ids['k'+i]=b; return b }); sc.pg.append(row) } else opts=D.opts.map(i=>sc.ids[i]);
     const rounds=D.rounds||[D];
-    if(D.ring) opts.forEach(o=>o.classList.add('ring'));
+    opts.forEach(o=>{ delete o.dataset.used; o.classList.remove('counted','used','zoomme') }); if(D.ring) opts.forEach(o=>o.classList.add('ring'));
     for(const R of rounds){ if(R.pre) await u2anim(sc,R.pre);
-      const ok=typeof R.ok==='number'?R.ok:(D.opts||[]).indexOf(R.ok); const first=await u2pick(sc,opts,ok,R.ask,{lab:R.lab||D.lab,sk:R.sk||D.sk,c:R.c||D.c,pr:R.pr});
+      const ok=typeof R.ok==='number'?R.ok:(D.opts||[]).indexOf(R.ok); const first=await u2pick(sc,opts,ok,R.ask,{lab:R.lab||D.lab,sk:R.sk||D.sk,c:R.c||D.c,pr:R.pr,again:R.replay&&R.pre?()=>u2anim(sc,R.pre):null});
       if(R.then) await u2anim(sc,R.then); if(rounds.length>1){ await sleep(350); opts.forEach(o=>o.classList.remove('right','hint')) } }
     if(D.cards&&!D.keep) sc.pg.querySelector('.u2row').remove() },
   /* drag: each thing to its place. {items:[[id,zoneId]…], bad:[en,vi] | {id:[en,vi]}, snapTo:{zoneId:[x,b]}} */
@@ -256,11 +256,11 @@ const U2DO={
     let wrong=0, left=items.length; const g=gate(), cnt={};
     const put=async(t,z)=>{ if(z!==want(t)){ wrong++; if(wrong===1) u2rec(D.sk,D.c,false); t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); boing(); const L=u2lab(D.bad,t.dataset.id); if(L) say(L[0],L[1],{gap:0,q:false,react:true}).catch(()=>{}); return false }
       t.dataset.used='1'; const zi=z.dataset.id, k=cnt[zi]=(cnt[zi]||0)+1, sp=D.spread==null?4:D.spread, zp=u2pos(z), zw=parseFloat(z.style.width)||10, tw=parseFloat(t.style.width)||6;
-      const at=D.at&&D.at[t.dataset.id]; setOff(t,0,0); await u2mv(t,at?at[0]:zp.x+(D.stack?0:((k-1)%3-1)*sp),at?at[1]:zp.b+(D.lift==null?zw*.18:D.lift)+(D.stack?(k-1)*D.stack:Math.floor((k-1)/3)*sp*.9),u2ms(1)<2?1:320,{arc:4}); t.style.zIndex=3; SFX.pop(); if(D.onPut&&D.onPut[t.dataset.id]) await u2anim(sc,D.onPut[t.dataset.id]); left--; if(!left) g.done(); return true };
+      const at=D.at&&D.at[t.dataset.id]; setOff(t,0,0); await u2mv(t,at?at[0]:zp.x+(D.stack?0:((k-1)%3-1)*sp),at?at[1]:zp.b+(D.lift==null?zw*.18:D.lift)+(D.stack?(k-1)*D.stack:Math.floor((k-1)/3)*sp*.9),320,{arc:4}); t.style.zIndex=3; SFX.pop(); if(D.onPut&&D.onPut[t.dataset.id]) await u2anim(sc,D.onPut[t.dataset.id]); left--; if(!left) g.done(); return true };
     holdPlace(sc.box,items,()=>zones,{put,want}); items.forEach(t=>{ t.dataset.live='1' });
     const hh=u2hint(()=>items.find(x=>!x.dataset.used),{kind:'place',zones:D.think?()=>zones:null,to:t=>want(t)});
     if(AUTO) (async()=>{ for(const t of items){ await u2wait(u2kidMs()); if(!RUN||RUN.aborted) return; if(u2wrongNow()){ const wz=zones.find(z=>z!==want(t)); if(wz){ t.click(); await u2wait(160); wz.click(); await u2wait(700*SPEED+200) } } t.click(); await u2wait(160); want(t).click(); await u2wait(520*SPEED+120) } })();
-    try{ await g.p }finally{ hh(); items.forEach(t=>delete t.dataset.live) } if(wrong===0) u2rec(D.sk,D.c,true); RUN.u2.first=wrong===0 },
+    try{ await g.p }finally{ hh(); items.forEach(t=>{ delete t.dataset.live; delete t.dataset.hold; delete t.dataset.used }); zones.forEach(z=>delete z.dataset.zone) } if(wrong===0) u2rec(D.sk,D.c,true); RUN.u2.first=wrong===0 },
   /* share fairly between two plates: {items:[ids], plates:[idA,idB], names:[[en,vi],[en,vi]]} */
   async share(sc,D){ const items=D.items.map(i=>sc.ids[i]), plates=D.plates.map(i=>sc.ids[i]), where=new Map(), half=items.length/2; let tries=0; const g=gate();
     const tags=plates.map((p,i)=>{ const t=el(`<div class="u2num" style="position:absolute;right:auto;top:auto;left:${u2pos(p).x}%;bottom:${u2pos(p).b+(D.numUp||24)}%;translate:-50% 0;min-width:9cqh;height:9cqh;font-size:6cqh">0</div>`); sc.box.append(t); return t });
@@ -271,7 +271,7 @@ const U2DO={
     const hh=u2hint(()=>items.find(x=>!where.has(x)),{kind:'place',zones:()=>plates});
     if(AUTO) (async()=>{ const bad=u2wrongNow(); for(const [k,t] of items.entries()){ await u2wait(u2kidMs()); if(!RUN||RUN.aborted) return; t.click(); await u2wait(160); plates[bad&&k===items.length-1?(k+1)%2:k%2].click(); await u2wait(420*SPEED+120) }
       if(bad){ await u2wait(u2kidMs()+2500*SPEED); const more=count(0)>count(1)?0:1, t=items.find(x=>where.get(x)===more); if(t){ t.click(); await u2wait(160); plates[1-more].click() } } })();
-    try{ await g.p }finally{ hh(); items.forEach(t=>{ delete t.dataset.live; t.dataset.used='1' }) } u2rec(D.sk,D.c||'share',tries===0); RUN.u2.first=tries===0 },
+    try{ await g.p }finally{ hh(); items.forEach(t=>{ delete t.dataset.live; delete t.dataset.hold }); plates.forEach(z=>delete z.dataset.zone) } u2rec(D.sk,D.c||'share',tries===0); RUN.u2.first=tries===0 },
   /* trace: move a finger along a line, a curve, a zigzag, a circle. {path:[[x,y]…] in % of the box (y from the top), mover:id, col} */
   async trace(sc,D){ const pts=u2path(D.path,D.smooth!==false), N=pts.length-1, box=sc.box, mover=D.mover&&sc.ids[D.mover], S2=p=>`${(p[0]*2).toFixed(1)},${(p[1]*1.4).toFixed(1)}`;
     const svg=el(`<svg class="u2trace" viewBox="0 0 200 140"><polyline class="gd0" points="${pts.map(S2).join(' ')}"/><polyline class="gd" points="${pts.map(S2).join(' ')}"/><polyline class="ln0" points=""/><polyline class="ln" style="--tc:${D.col||'#E8607E'}" points=""/></svg>`); box.append(svg);
