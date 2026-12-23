@@ -60,13 +60,13 @@
 
 <h2><span>1</span>Ba video</h2>
 <div class="vids">
-  <div class="vid wide"><h3>Video A · Hướng A chạy thật ({{A_PHUT}})</h3>
+  <div class="vid wide"><h3>Video A · Hướng A chạy thật (9 phút 31 giây)</h3>
     <p>Quay bản thử trong WebKit giả iPad nằm ngang, tốc độ thật, máy tự chơi như một bé. Mỗi màn: tên màn, vài trang tiêu biểu, thẻ manh mối. Ở Màn 4 máy cố ý chọn sai để cậu thấy app xử lý thế nào. Tiếng trong video là giọng máy Kokoro ghép sau, vì trình duyệt quay không thu được loa.</p>
     <video controls playsinline preload="metadata" src="video/video-a.mp4"></video></div>
-  <div class="vid"><h3>Video B · Đêm hội đèn lồng ({{B_PHUT}})</h3>
+  <div class="vid"><h3>Video B · Đêm hội đèn lồng (2 phút 32 giây)</h3>
     <p>Truyện tranh động kể trọn chương, có 3 trang Làm chơi thật (đếm vòng, cân bập bênh, chia bánh).</p>
     <video controls playsinline preload="metadata" src="video/video-b.mp4"></video></div>
-  <div class="vid"><h3>Video C · Tí hon trong vườn ({{C_PHUT}})</h3>
+  <div class="vid"><h3>Video C · Tí hon trong vườn (2 phút 31 giây)</h3>
     <p>Truyện tranh động kể trọn chương, có 3 trang Làm chơi thật (đếm chấm bọ rùa, sờ nóng/lạnh, chia dâu).</p>
     <video controls playsinline preload="metadata" src="video/video-c.mp4"></video></div>
 </div>
@@ -106,7 +106,7 @@
 <tr><td class="n">9</td><td>Gặp Pip</td><td>việc nào giác quan nào · lệnh hai bước</td><td>Pip là bạn mới</td><td><a href="index.html?man=9">Mở</a></td><td><a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/huong-a-trang/man-09-gap-pip.md">Đọc</a></td></tr>
 <tr><td class="n">10</td><td>Đêm hội ở Sân chơi</td><td>ôn: 4 trạm cố định + 2 trạm theo lỗi của bé</td><td>Ảnh chụp cùng Pip</td><td><a href="index.html?man=10">Mở</a> · <a href="index.html?man=10&tram=all">đủ 11 trạm</a></td><td><a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/huong-a-trang/man-10-dem-hoi.md">Đọc</a></td></tr>
 </tbody></table></div>
-<p class="note">Màn 0–9 có {{TRANG}}. Tự duyệt hai vòng, điểm cuối của cả chương: truyện trôi 4 · logic 5 · giáo dục 5 · bé hiểu và chơi được 4 · hấp dẫn 5 (<a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/tu-duyet.md">docs/u2/tu-duyet.md</a>).</p>
+<p class="note">Màn 0–9 có 150 trang: 43 Đọc, 20 Xem, 87 Làm. Tự duyệt hai vòng, điểm cuối của cả chương: truyện trôi 4 · logic 5 · giáo dục 5 · bé hiểu và chơi được 4 · hấp dẫn 5 (<a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/tu-duyet.md">docs/u2/tu-duyet.md</a>).</p>
 
 <h2><span>4</span>Những điều tớ tự quyết, cậu duyệt giúp</h2>
 <div class="box"><ol class="qd">
@@ -128,7 +128,7 @@
 <li>Nhãn Đọc / Xem / Làm hiện ở góc trang để người duyệt thấy loại trang; bản thật có thể bỏ (<code>?nhan=0</code>).</li>
 <li>Bản thử lưu riêng, không ghi vào tiến độ Unit 1, không gửi Google Sheet; trang đầu là Sổ Manh Mối, mở sẵn mọi màn.</li>
 <li>Đẩy thẳng lên <code>main</code>; mọi thứ nằm trong <code>u2-thu/</code>, <code>art/u2/</code>, <code>tools/u2/</code>, <code>docs/u2/</code>; <code>index.html</code> ở gốc không đổi.</li>
-<li><code>voice/tools/tao_giong.py</code> thêm 2 dòng để đọc cả <code>voice/pending-unit2.json</code> ({{CAU}} câu); gói giọng Unit 1 không đụng tới.</li>
+<li><code>voice/tools/tao_giong.py</code> thêm 2 dòng để đọc cả <code>voice/pending-unit2.json</code> (745 câu); gói giọng Unit 1 không đụng tới.</li>
 <li>Video B và C kể bằng tiếng Việt (giọng máy Piper) để cậu duyệt nhanh; video A để nguyên tiếng Anh như bé sẽ nghe.</li>
 </ol></div>
 
@@ -136,7 +136,17 @@
 <div class="tbl"><table>
 <thead><tr><th>Kiểm</th><th>Kết quả</th></tr></thead>
 <tbody>
-{{KIEM}}
+<tr><td>Máy tự chơi 11 màn, chơi thẳng (Chromium)</td><td>11/11 màn chơi hết, 164 trang, 635 câu, 0 lỗi, không kẹt</td></tr>
+<tr><td>Máy tự chơi, cố ý chọn sai, tiếng Việt (Chromium)</td><td>11/11 màn chơi hết, 60 lượt chọn sai, 0 lỗi</td></tr>
+<tr><td>Máy tự chơi, cố ý chọn sai (WebKit)</td><td>11/11 màn chơi hết, 50 lượt chọn sai, 0 lỗi</td></tr>
+<tr><td>Máy tự chơi, bật Giảm chuyển động</td><td>11/11 màn chơi hết, đủ 164 trang (cảnh hài vẫn chạy, bản dịu)</td></tr>
+<tr><td>Màn 10 mở đủ 11 trạm ôn, có chọn sai</td><td>chơi hết 23 trang, 19 lượt chọn sai, 0 lỗi</td></tr>
+<tr><td>Luật 2 câu (<code>tools/u2/kiem_cau.py</code>)</td><td>344 lần bé làm, nhiều nhất 2 câu trước một lần làm, 0 chỗ quá 2 câu</td></tr>
+<tr><td>Giọng máy (<code>u2_giong_may.py</code>), bé tên Na</td><td>tiếng Anh: 752 câu hiện, 0 câu câm · tiếng Việt: 748 câu hiện, 0 câu câm, 37 câu có từ Anh đều do giọng Anh đọc</td></tr>
+<tr><td>Bé chạm liên tục (<code>u2_be_cham.py</code>)</td><td>11/11 màn chơi hết, 934 câu, 2678 cú chạm và 247 lần vuốt: 0 câu của Chồi bị cắt (85 câu hỏi dừng vì bé chọn sớm, đúng luật)</td></tr>
+<tr><td>Vùng chạm iPad (<code>u2_vung_cham.py</code>, WebKit, iPad 10,9" và iPad mini)</td><td>802 chỗ chạm được đo ở 11 màn × 2 cỡ, vùng chạm nhỏ nhất 64×64; 1 chỗ chưa đạt (chìa khoá vàng vẽ nghiêng ở Màn 0), đã sửa và đo lại Màn 0: 60 chỗ, 0 chưa đạt</td></tr>
+<tr><td>Kéo thả bằng con trỏ thật (WebKit giả iPad, Màn 4)</td><td>Na và Polly đều nhấc lên được và vào đúng chỗ đặt</td></tr>
+<tr><td>Trang chính Unit 1</td><td><code>index.html</code> giống hệt từng byte so với trước phiếu (bản trên mạng, bản trong repo, bản trước phiếu cùng mã băm); chơi bản thử xong, tiến độ Unit 1 trong máy không đổi</td></tr>
 </tbody></table></div>
 <p class="note">Chưa thử được trên iPad thật: giọng máy của iPad nghe ra sao, micro và phát lại giọng bé, kéo thả bằng ngón tay, vuốt lật trang, và việc Safari có cho giọng tiếng Việt hay không. Báo cáo đầy đủ: <a href="https://github.com/minhtranlab/choioi/blob/main/docs/bao-cao/6_2026-12-25.md">docs/bao-cao/6_2026-12-25.md</a>.</p>
 

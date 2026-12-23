@@ -62,6 +62,18 @@ Tiêu chí nào dưới 4 thì sửa hoặc viết lại rồi chấm lại. Đi
 
 Không còn tiêu chí nào dưới 4.
 
+## Vòng 3 · sau khi chạy các bộ kiểm trên WebKit giả iPad
+
+Điểm không đổi, nhưng mấy chỗ này chỉ lộ ra khi đo bằng ngón tay giả trên iPad 10,9" và iPad mini:
+
+- **Màn 1:** ở trang nước sâu tới gối, ngón chân của Lam nằm dưới nước và ngoài mép trang mà vẫn là một lựa chọn. Trang này giờ chỉ hỏi vai và đầu gối.
+- **Màn 4:** chín tấm ván trên cây cầu cách nhau 59 px trên iPad mini. Trang đếm ván chuyển sang cảnh nhìn gần cây cầu, ván cách nhau 10,2% bề ngang.
+- **Màn 5, 6, 10:** dâu, hoa hồng, bánh giãn ra 10,2% bề ngang; hai chỗ đặt lùi ra hai mép.
+- **Màn 0:** chìa khoá vàng vẽ nghiêng làm vùng chạm lệch khỏi hình; để thẳng lại.
+- **Mọi màn:** vùng chạm trên người các bạn (vai, gối, mũi, tai, mắt) vẫn chạm được khi bạn đó không phải là thứ để kéo; Polly nhận chạm.
+
+Sau các sửa này, bé chạm liên tục ở nhịp của trẻ (khoảng 1 cú mỗi giây, có vuốt) không cắt câu nào của Chồi ở cả 11 màn.
+
 ## Vì sao "bé hiểu và chơi được" chỉ dừng ở 4
 
 Mấy điều này máy không chấm thay bé được:
