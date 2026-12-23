@@ -27,6 +27,7 @@ def line_clip(segs):   # one line: Vietnamese parts by the Vietnamese voice, Eng
             q = vi_clip(t, 1.08)[0] if lang == 'vi' else en_clip('C', t)[0]; x, sr = sf.read(q, dtype='float32'); xs += [x, np.zeros(int(.1 * SR), np.float32)]
         sf.write(p, np.concatenate(xs[:-1]), SR)
     return p, sf.info(p).duration
+SKIP = .48   # the magenta square that marks second 0 shows for 0.4 s: the film starts just after it
 def ff(*a): subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', *a], check=True)
 def mark_time(video):
     raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-t', '8', '-i', video, '-vf', 'fps=50,crop=20:20:4:4,scale=1:1', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
@@ -69,7 +70,7 @@ try:
                 clips.append(((e['t'] - t0) / 1000, CLIP[key]))
             wav = os.path.join(A.tmp, k + '.wav'); am.mix(dur, clips, snd, t0, wav)
             out = os.path.join(OUTDIR, fn) if not A.trang else os.path.join(A.tmp, 'thu-' + fn); tmp = out[:-4] + '.tmp.mp4'
-            ff('-ss', f'{off:.3f}', '-t', f'{dur:.3f}', '-i', vid, '-i', wav, '-map', '0:v', '-map', '1:a', '-vf', 'fps=25,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(A.crf), '-maxrate', '700k', '-bufsize', '1400k', '-g', '125',
+            ff('-ss', f'{off + SKIP:.3f}', '-t', f'{dur - SKIP:.3f}', '-i', vid, '-ss', f'{SKIP}', '-i', wav, '-map', '0:v', '-map', '1:a', '-vf', 'fps=25,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(A.crf), '-maxrate', '700k', '-bufsize', '1400k', '-g', '125',
                '-c:a', 'aac', '-b:a', '56k', '-ac', '1', '-ar', '24000', '-movflags', '+faststart', '-shortest', tmp); os.replace(tmp, out)
             print(f'{out}: {dur/60:.2f} phút, {os.path.getsize(out)/1e6:.1f} MB, {len(log)} câu, {len(snd)} tiếng động, lệch mốc {off:.2f} s', flush=True)
         br.close()

@@ -46,3 +46,15 @@
 ## Hình cần vẽ
 
 10 nền (sân chơi, hố cát, suối, rừng, hàng rào, cầu dây, bãi cỏ, đồi hoa, thác, chòi ngắm và cảnh nhìn từ chòi, gốc cây), Pip 7 tư thế, khoảng 90 đồ vật nhỏ. Tất cả ở `art/u2/`, vẽ bằng `tools/u2/ve*.py`.
+
+## Bản đã dựng khác dàn ý ở đâu
+
+Dàn ý trên viết trước khi dựng. Truyện đúng với app nằm ở `docs/u2/huong-a-trang/` (xuất từ dữ liệu màn). Những chỗ đã đổi khi dựng:
+
+- **Màn 4:** thêm một trang Polly làm mẫu "in front of / behind" trước trang bé kéo thả.
+- **Màn 6:** "thêm một" là 7 bông hồng thêm một thành 8. Vết mũi trên bông hồng có phấn hoa vàng. Cảnh hài: bướm đậu mũi Na (Na là bạn vừa ngửi hoa), Na hắt xì.
+- **Màn 7:** âm đầu dùng cặp sun/sock và hat/hand; không phát âm rời.
+- **Màn 8:** Na là bạn "nhìn bằng mắt". Ôn mặt số 1–5 bằng cách nhìn rồi chọn số (4 chú chim, 2 tảng đá). Màn này mới thấy hai con mắt to; tới Màn 9 mới thấy cả Pip.
+- **Màn 9:** ôn dài/ngắn (đuôi và tay của Pip) thay cho nặng/nhẹ; câu "They are all orange." (kho báu của Pip). Cảnh hài: Pip bắt chước Na.
+- **Màn 10:** Pip nhảy cùng cả đội theo tiếng trống; kết bằng Pip ngủ trong hố cát.
+- **Cảnh hài:** chia lại cho đều, Lam 3 (Màn 1, 5, 7), Na 3 (Màn 2, 6, 9), Ben 3 (Màn 3, 4, 8); Polly góp mặt ở Màn 2, 5, 8.

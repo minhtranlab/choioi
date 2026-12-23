@@ -25,6 +25,7 @@ def head(li):
 TITLE = """([a,b,c])=>{ const d=document.createElement('div'); d.id='vtitle'; d.style.cssText='position:fixed;inset:0;z-index:99999;background:#FFB81C;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:Nunito,system-ui,sans-serif;color:#3A1B49;text-align:center;padding:0 60px';
   d.innerHTML=`<div style="position:absolute;left:0;top:0;width:28px;height:28px;background:#FF00FF" id="vmark"></div><div style="font-size:64px;font-weight:900">${a}</div><div style="font-size:34px;font-weight:800;opacity:.85">${b}</div><div style="font-size:24px;font-weight:700;background:#FFF6E0;border:3px solid #3A1B49;border-radius:18px;padding:10px 22px;max-width:980px">${c}</div>`;
   document.body.append(d); setTimeout(()=>{ const m=document.getElementById('vmark'); if(m) m.remove() },400); return performance.now() }"""
+SKIP = .48   # the magenta square that marks second 0 shows for 0.4 s: the film starts just after it
 def ff(*a): subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', *a], check=True)
 def mark_time(video):   # the first frame that shows the magenta square: second 0 of this part
     raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-t', '8', '-i', video, '-vf', 'fps=50,crop=20:20:4:4,scale=1:1', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
@@ -62,7 +63,7 @@ try:
                 clips.append(((e['t'] - t0) / 1000, en_clip(*k)[0]))
             wav = os.path.join(A.tmp, f'a{li:02d}.wav'); am.mix(dur, clips, snd, t0, wav)
             part = os.path.join(A.tmp, f'a{li:02d}.mp4'); tmp = part[:-4] + '.tmp.mp4'
-            ff('-ss', f'{off:.3f}', '-t', f'{dur:.3f}', '-i', vid, '-i', wav, '-map', '0:v', '-map', '1:a', '-vf', f'fps=25,scale={A.w}:{OH}:flags=lanczos,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(A.crf), '-maxrate', A.maxrate, '-bufsize', '700k', '-g', '125',
+            ff('-ss', f'{off + SKIP:.3f}', '-t', f'{dur - SKIP:.3f}', '-i', vid, '-ss', f'{SKIP}', '-i', wav, '-map', '0:v', '-map', '1:a', '-vf', f'fps=25,scale={A.w}:{OH}:flags=lanczos,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(A.crf), '-maxrate', A.maxrate, '-bufsize', '700k', '-g', '125',
                '-c:a', 'aac', '-b:a', '40k', '-ac', '1', '-ar', '24000', '-shortest', tmp); os.replace(tmp, part); parts.append(part)
             print(f"Màn {li}: trang {pages} + thẻ, {dur:.1f} giây, {len(log)} câu, {len(snd)} tiếng động, lệch mốc {off:.2f} s", flush=True)
         br.close()
