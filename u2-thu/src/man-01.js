@@ -1,6 +1,6 @@
 /* MÀN 1 · Bờ suối (The Stream)
    ⭐ đếm 6–7 · ➕ nét tròn, cong, zigzag · 🟡 thêm một (5 → 6, ở đây 6 → 7) · 🔁 vai/gối/ngón chân · đếm miệng đến 10 · nhìn nhanh 1–3 */
-(()=>{ const ST=[23,32,41,50,59,68,77], stone=(i,o)=>['s'+(i+1),'do/da-buoc',ST[i],13,11,o||{}], KIDS=[['Lam',17,3,{w:16}],['Na',8,12,{w:15,z:1}],['Ben',2,1,{w:15}]], FAR=[['Lam',88,3,{w:16}],['Na',97,12,{w:15,z:1}],['Ben',80,1,{w:15}]];
+(()=>{ const ST=[18.8,29.2,39.6,50,60.4,70.8,81.2], stone=(i,o)=>['s'+(i+1),'do/da-buoc',ST[i],13,10,o||{}], KIDS=[['Lam',17,3,{w:16}],['Na',8,12,{w:15,z:1}],['Ben',2,1,{w:15}]], FAR=[['Lam',88,3,{w:16}],['Na',97,12,{w:15,z:1}],['Ben',80,1,{w:15}]];
  const circ=(cx,cy,rx,ry)=>[...Array(13).keys()].map(k=>{ const a=-Math.PI/2+k*Math.PI/6; return [+(cx+rx*Math.cos(a)).toFixed(1),+(cy+ry*Math.sin(a)).toFixed(1)] });
 U2.L[1]={key:'bo-suoi',en:'The Stream',vi:'Bờ suối',bg0:'bo-suoi',
  clue:['do/dau-chan-uot','Clue two: it can jump across the stream!','Manh mối số hai: nó nhảy được qua suối!'],
@@ -9,8 +9,8 @@ U2.L[1]={key:'bo-suoi',en:'The Stream',vi:'Bờ suối',bg0:'bo-suoi',
  {t:'doc',n:'Dấu chân dừng ở mép nước',bg:'bo-suoi',go:1,cast:[...KIDS,['Polly',40,62,{w:8}]],props:[['f1','do/dau-chan-bun',24,24,6,{rot:60}],['f2','do/dau-chan-bun',16,31,5,{rot:60}]],
   say:[['C','The footprints go down to a stream.','Dấu chân đi xuống một con suối.'],['C','They stop at the water!','Tới mép nước thì hết!']]},
  {t:'lam',n:'Ôn: nước sâu tới gối, Polly đậu trên vai',cast:[['Lam',50,-6,{w:46,name:0}],['Polly',88,60,{w:8}]],
-  props:[['nuoc','do/nuoc-suoi',50,-2,130,{z:4}],['zs','@lam',128,158,34],['zk','@lam',88,215,32],['zt','@lam',116,246,30]],
-  do:{k:'pick',opts:['zs','zk','zt'],ring:1,sk:'L2.W.BODY.02',lab:[['That is his shoulder.','Đó là vai.'],['That is his knee.','Đó là đầu gối.'],['Those are his toes.','Đó là ngón chân.']],rounds:[
+  props:[['nuoc','do/nuoc-suoi',50,-2,130,{z:4}],['zs','@lam',128,158,34],['zk','@lam',88,215,32]],
+  do:{k:'pick',opts:['zs','zk'],ring:1,sk:'L2.W.BODY.02',lab:[['That is his shoulder.','Đó là vai.'],['That is his knee.','Đó là đầu gối.']],rounds:[
    {ok:'zk',c:'knee',ask:['The water comes up to Lam’s knee. Tap Lam’s knee!','Nước cao tới đầu gối của Lam. Con chạm vào đầu gối của Lam nhé!'],pr:['You found Lam’s knee!','Con tìm ra đầu gối của Lam rồi!']},
    {ok:'zs',c:'shoulder',pre:[['fly','polly',56.5,27,700]],ask:['Polly sits on Lam’s shoulder. Tap Lam’s shoulder!','Polly đậu trên vai Lam. Con chạm vào vai của Lam nhé!'],pr:['You found Lam’s shoulder!','Con tìm ra vai của Lam rồi!']}],
    end:[['Lam','Brr! Too deep to walk across.','Brr! Sâu quá, không lội qua được.']]}},

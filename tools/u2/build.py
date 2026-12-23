@@ -29,6 +29,7 @@ s = s[:m.start()] + "\n/* u2-thu: khởi động nằm ở phần Unit 2 bên d�
 sub("if(!FAST&&HASH!=='dev'&&HASH!=='time') setTimeout(voiceWant,200);", "/* u2-thu: giọng máy; gói giọng Unit 1 không tải trước */")
 art = {}
 for p in sorted(glob.glob(os.path.join(ROOT, 'art', 'u2', '**', '*.svg'), recursive=True)):
+    if os.sep + 'phac' + os.sep in p: continue   # sketches for the two comparison videos (tools/u2/video): not part of the trial
     k = os.path.relpath(p, os.path.join(ROOT, 'art', 'u2'))[:-4].replace(os.sep, '/')
     v = open(p, encoding='utf-8').read().strip().replace(' xmlns="http://www.w3.org/2000/svg"', '')
     if '`' in v or '${' in v or '</script' in v.lower(): sys.exit(f'build: ký tự lạ trong {p}')

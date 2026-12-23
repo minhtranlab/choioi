@@ -1,6 +1,6 @@
 /* MÀN 4 · Cầu dây (The Rope Bridge)
    ⭐ elbow, finger · ➕ trước/sau (in front of, behind) · 🔁 cạnh/góc · sần/trơn · đếm 9 · in/on/under */
-(()=>{ const PX=[14,23,32,41,50,59,68,77,86], plank=i=>['v'+(i+1),'do/van-cau',PX[i],26.6,8.8], LEFT=[['Lam',9,33,{w:14}],['Na',1,34,{w:14,z:1}],['Ben',-7,33,{w:14}]], RIGHT=[['Lam',99,33,{w:14}],['Na',92,34,{w:14,z:1}],['Ben',106,33,{w:14}]];
+(()=>{ const PX=[13.2,22.4,31.6,40.8,50,59.2,68.4,77.6,86.8], plank=i=>['v'+(i+1),'do/van-cau',PX[i],26.6,8.8], LEFT=[['Lam',9,33,{w:14}],['Na',1,34,{w:14,z:1}],['Ben',-7,33,{w:14}]], RIGHT=[['Lam',99,33,{w:14}],['Na',92,34,{w:14,z:1}],['Ben',106,33,{w:14}]];
 U2.L[4]={key:'cau-day',en:'The Rope Bridge',vi:'Cầu dây',bg0:'cau-day',
  clue:['do/dau-tay','Clue five: little hands, with three fingers!','Manh mối số năm: bàn tay nhỏ xíu, có ba ngón!'],
  bye:[['C','Picnic time, in the meadow!','Ra bãi cỏ ăn trưa thôi!']],
@@ -11,10 +11,11 @@ U2.L[4]={key:'cau-day',en:'The Rope Bridge',vi:'Cầu dây',bg0:'cau-day',
   do:{k:'pick',cards:[['do/nap-tron'],['do/mieng-cn'],['do/mieng-tg']],ok:1,sk:'L2.M.SHAPE.03',c:'corners',ask:['We need a plank for the gap. Which piece has four corners?','Mình cần một tấm ván cho chỗ hở. Miếng nào có bốn góc?'],
    lab:[['A circle has no corners.','Hình tròn không có góc.'],null,['A triangle has three corners.','Hình tam giác có ba góc.']],pr:['You found the piece with four corners!','Con tìm ra miếng có bốn góc rồi!'],
    then:[['sfx','thump']]},end:[['v5',null,null,{}]]},
- {t:'lam',n:'Ôn: đếm 9 tấm ván',props:PX.map((x,i)=>plank(i)),
+ {t:'lam',n:'Ôn: đếm 9 tấm ván (nhìn gần cây cầu)',bg:'cau-day-gan',cast:[['Polly',50,62,{w:8}]],props:PX.map((x,i)=>['v'+(i+1),'do/van-cau',50+(i-4)*10.2,26.4,9.8]),
   do:{k:'count',ids:PX.map((x,i)=>'v'+(i+1)),sk:'L2.M.NUM.06',c:'count:9',cmd:['Is every plank there now? Tap each plank, and count!','Giờ đủ ván chưa nhỉ? Con chạm vào từng tấm ván và đếm nhé!'],pr:['You touched each one, and counted nine planks!','Con chạm từng tấm và đếm được chín tấm ván!']}},
- {t:'doc',n:'Đi từng người một',
-  say:[['C','The bridge is thin. One at a time, in a line!','Cầu hẹp lắm. Đi từng người một, thành một hàng nhé!']]},
+ {t:'doc',n:'Polly làm mẫu: phía trước, phía sau',bg:'cau-day',cast:[['Lam',50,28,{w:15}],['Na',9,33,{w:14}],['Ben',-3,33,{w:14}],['Polly',50,62,{w:8,dir:'phai'}]],props:PX.map((x,i)=>plank(i)),
+  anim:[['par',[['say','C','Polly flies *in front of* Lam.','Polly bay ra *phía trước* Lam.'],['seq',[['fly','polly',68,38,900],['tag','t1',68,60,'in front of',0,'phía trước']]]]],
+   ['par',[['say','C','Now Polly hides *behind* Lam.','Giờ Polly nấp ở *phía sau* Lam.'],['seq',[['untag','t1'],['fly','polly',33,38,900],['tag','t2',32,60,'behind',0,'phía sau']]]]]]},
  {t:'lam',n:'Mới phụ: phía trước, phía sau',cast:[['Lam',50,28,{w:15}],['Na',9,33,{w:14}],['Polly',10,56,{w:8,dir:'phai'}]],props:[...PX.map((x,i)=>plank(i)),['zb','zone',32,29,13,{ar:.52}],['zf','zone',68,29,13,{ar:.52}]],
   do:[{k:'drag',items:[['na','zb']],zones:['zf'],at:{na:[32,28]},think:1,sk:'L2.M.POS.03',c:'behind',cmd:['Lam walks first. Put Na *behind* Lam!','Lam đi trước. Con đặt Na ở *phía sau* Lam nhé!'],bad:['That is in front of Lam. Behind is at his back.','Đó là phía trước Lam. Phía sau là sau lưng bạn ấy.'],end:[['P','Behind! Behind!','Phía sau! Phía sau!']]},
    {k:'drag',items:[['polly','zf']],zones:['zb'],at:{polly:[68,30]},think:1,sk:'L2.M.POS.03',c:'infront',cmd:['Polly shows the way. Put Polly *in front of* Lam!','Polly dẫn đường. Con đặt Polly ở *phía trước* Lam nhé!'],bad:['That is behind Lam. In front is where he looks.','Đó là phía sau Lam. Phía trước là chỗ bạn ấy đang nhìn.'],end:[['P','In front! In front!','Phía trước! Phía trước!']]},

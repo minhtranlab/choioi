@@ -1,0 +1,3952 @@
+[
+{
+"part": "u2-chung",
+"en": "Listen!",
+"vi": "Con nghe nhé!"
+},
+{
+"part": "u2-chung",
+"en": "Try again!",
+"vi": "Con thử lại nhé!"
+},
+{
+"part": "u2-chung",
+"en": "Turn the page!",
+"vi": "Con lật trang nhé!"
+},
+{
+"part": "u2-chung",
+"en": "Tap the microphone, and say it!",
+"vi": "Con chạm vào micro rồi nói nhé!"
+},
+{
+"part": "u2-chung",
+"en": "Let’s say it together!",
+"vi": "Mình cùng nói nhé!"
+},
+{
+"part": "u2-chung",
+"en": "Listen! That’s you!",
+"vi": "Nghe này, giọng của con đấy!"
+},
+{
+"part": "u2-chung",
+"en": "This is your name! Tap your name.",
+"vi": "Đây là tên của con! Con chạm vào tên mình nhé."
+},
+{
+"part": "u2-chung",
+"en": "Now tap your name!",
+"vi": "Giờ con chạm vào tên mình nhé!"
+},
+{
+"part": "u2-chung",
+"en": "That is a friend’s name.",
+"vi": "Đó là tên của một bạn khác."
+},
+{
+"part": "u2-chung",
+"en": "You found your name!",
+"vi": "Con tìm ra tên mình rồi!"
+},
+{
+"part": "u2-chung",
+"en": "You looked again, and found your name!",
+"vi": "Con nhìn lại và tìm ra tên mình rồi!"
+},
+{
+"part": "u2-chung",
+"en": "Hello! Hello!",
+"vi": "Xin chào! Xin chào!",
+"polly": true
+},
+{
+"part": "u2-chung",
+"en": "Hi! I’m Lam!",
+"vi": "Chào bạn! Mình là Lam!",
+"who": "Lam"
+},
+{
+"part": "u2-chung",
+"en": "Hi! I’m Na!",
+"vi": "Chào bạn! Mình là Na!",
+"who": "Na"
+},
+{
+"part": "u2-chung",
+"en": "Hi! I’m Ben!",
+"vi": "Chào bạn! Mình là Ben!",
+"who": "Ben"
+},
+{
+"part": "u2-chung",
+"en": "Keep your finger on it. Hold, hold, hold!",
+"vi": "Con giữ ngón tay thật lâu nhé. Giữ, giữ, giữ!"
+},
+{
+"part": "u2-chung",
+"en": "One.",
+"vi": "Một."
+},
+{
+"part": "u2-chung",
+"en": "Two.",
+"vi": "Hai."
+},
+{
+"part": "u2-chung",
+"en": "Three.",
+"vi": "Ba."
+},
+{
+"part": "u2-chung",
+"en": "Four.",
+"vi": "Bốn."
+},
+{
+"part": "u2-chung",
+"en": "Five.",
+"vi": "Năm."
+},
+{
+"part": "u2-chung",
+"en": "Six.",
+"vi": "Sáu."
+},
+{
+"part": "u2-chung",
+"en": "Seven.",
+"vi": "Bảy."
+},
+{
+"part": "u2-chung",
+"en": "Eight.",
+"vi": "Tám."
+},
+{
+"part": "u2-chung",
+"en": "Nine.",
+"vi": "Chín."
+},
+{
+"part": "u2-chung",
+"en": "Ten.",
+"vi": "Mười."
+},
+{
+"part": "u2-man0",
+"en": "Here is the playground gate.",
+"vi": "Đây là cổng sân chơi."
+},
+{
+"part": "u2-man0",
+"en": "Tap the yellow key!",
+"vi": "Con chạm vào chìa khoá vàng nhé!"
+},
+{
+"part": "u2-man0",
+"en": "The gate is open. Good morning, playground!",
+"vi": "Cổng mở rồi. Chào buổi sáng, sân chơi ơi!"
+},
+{
+"part": "u2-man0",
+"en": "Every morning, the team warms up.",
+"vi": "Sáng nào cả đội cũng khởi động."
+},
+{
+"part": "u2-man0",
+"en": "Head, shoulders, knees and toes!",
+"vi": "Đầu, vai, đầu gối và ngón chân!"
+},
+{
+"part": "u2-man0",
+"en": "Head, shoulders, knees and toes, knees and toes!",
+"vi": "Đầu, vai, đầu gối, ngón chân, đầu gối, ngón chân!"
+},
+{
+"part": "u2-man0",
+"en": "Where is Lam’s head? Tap it!",
+"vi": "Đầu của Lam đâu? Con chạm vào nhé!"
+},
+{
+"part": "u2-man0",
+"en": "You found Lam’s head!",
+"vi": "Con tìm ra đầu của Lam rồi!"
+},
+{
+"part": "u2-man0",
+"en": "You looked again, and found Lam’s head!",
+"vi": "Con nhìn lại và tìm ra đầu của Lam rồi!"
+},
+{
+"part": "u2-man0",
+"en": "Now tap Lam’s arm!",
+"vi": "Giờ con chạm vào cánh tay của Lam nhé!"
+},
+{
+"part": "u2-man0",
+"en": "You found Lam’s arm!",
+"vi": "Con tìm ra cánh tay của Lam rồi!"
+},
+{
+"part": "u2-man0",
+"en": "You looked again, and found Lam’s arm!",
+"vi": "Con nhìn lại và tìm ra cánh tay của Lam rồi!"
+},
+{
+"part": "u2-man0",
+"en": "And tap Lam’s leg!",
+"vi": "Còn chân của Lam? Con chạm vào nhé!"
+},
+{
+"part": "u2-man0",
+"en": "You found Lam’s leg!",
+"vi": "Con tìm ra chân của Lam rồi!"
+},
+{
+"part": "u2-man0",
+"en": "You looked again, and found Lam’s leg!",
+"vi": "Con nhìn lại và tìm ra chân của Lam rồi!"
+},
+{
+"part": "u2-man0",
+"en": "That is his head.",
+"vi": "Đó là cái đầu."
+},
+{
+"part": "u2-man0",
+"en": "That is his arm.",
+"vi": "Đó là cánh tay."
+},
+{
+"part": "u2-man0",
+"en": "That is his leg.",
+"vi": "Đó là cái chân."
+},
+{
+"part": "u2-man0",
+"en": "This is Lam’s shoulder. Tap Lam’s shoulder!",
+"vi": "Đây là vai của Lam. Con chạm vào vai của Lam nhé!"
+},
+{
+"part": "u2-man0",
+"en": "Shoulder! Shoulder!",
+"vi": "Vai! Vai!",
+"polly": true
+},
+{
+"part": "u2-man0",
+"en": "This is Lam’s knee. Tap Lam’s knee!",
+"vi": "Đây là đầu gối của Lam. Con chạm vào đầu gối của Lam nhé!"
+},
+{
+"part": "u2-man0",
+"en": "Knee! Knee!",
+"vi": "Đầu gối! Đầu gối!",
+"polly": true
+},
+{
+"part": "u2-man0",
+"en": "Lam’s toes are in his shoe. Tap Lam’s toes!",
+"vi": "Ngón chân của Lam ở trong giày. Con chạm vào ngón chân của Lam nhé!"
+},
+{
+"part": "u2-man0",
+"en": "You found Lam’s shoulder, knee and toes!",
+"vi": "Con tìm ra vai, đầu gối và ngón chân của Lam rồi!"
+},
+{
+"part": "u2-man0",
+"en": "You looked again, and found Lam’s shoulder, knee and toes!",
+"vi": "Con nhìn lại và tìm ra vai, đầu gối và ngón chân của Lam rồi!"
+},
+{
+"part": "u2-man0",
+"en": "Toe! Toe!",
+"vi": "Ngón chân! Ngón chân!",
+"polly": true
+},
+{
+"part": "u2-man0",
+"en": "Now you! Touch your shoulders, your knees and your toes!",
+"vi": "Đến con! Con chạm vào vai, đầu gối và ngón chân của mình nhé!"
+},
+{
+"part": "u2-man0",
+"en": "You warmed up with the team!",
+"vi": "Con khởi động cùng cả đội rồi!"
+},
+{
+"part": "u2-man0",
+"en": "Shoes off, and into the sandpit!",
+"vi": "Cởi giày rồi vào hố cát chơi nào!"
+},
+{
+"part": "u2-man0",
+"en": "Oh, what is this in the sand?",
+"vi": "Ơ, trên cát có gì thế này?"
+},
+{
+"part": "u2-man0",
+"en": "Big footprints!",
+"vi": "Những dấu chân thật to!"
+},
+{
+"part": "u2-man0",
+"en": "Big! Big!",
+"vi": "To! To!",
+"polly": true
+},
+{
+"part": "u2-man0",
+"en": "How many footprints? Tap each one, and count!",
+"vi": "Có mấy dấu chân? Con chạm vào từng cái và đếm nhé!"
+},
+{
+"part": "u2-man0",
+"en": "You touched each one, and counted five footprints!",
+"vi": "Con chạm từng cái và đếm được năm dấu chân!"
+},
+{
+"part": "u2-man0",
+"en": "You looked again, and touched each one, and counted five footprints!",
+"vi": "Con nhìn lại và chạm từng cái và đếm được năm dấu chân!"
+},
+{
+"part": "u2-man0",
+"en": "This is Lam’s foot. Count Lam’s toes!",
+"vi": "Đây là bàn chân của Lam. Con đếm ngón chân của Lam nhé!"
+},
+{
+"part": "u2-man0",
+"en": "Lam has five toes.",
+"vi": "Lam có năm ngón chân."
+},
+{
+"part": "u2-man0",
+"en": "Now count the toes of the big footprint!",
+"vi": "Giờ con đếm ngón chân của dấu chân to nhé!"
+},
+{
+"part": "u2-man0",
+"en": "Three big toes! It is not Lam’s foot.",
+"vi": "Ba ngón chân to! Không phải bàn chân của Lam."
+},
+{
+"part": "u2-man0",
+"en": "Oh no! A big foot stepped on Ben’s sand castle.",
+"vi": "Ôi không! Một bàn chân to giẫm lên lâu đài cát của Ben."
+},
+{
+"part": "u2-man0",
+"en": "Lam and Na help Ben build it again. Now Ben feels happy!",
+"vi": "Lam và Na giúp Ben xây lại. Giờ Ben vui rồi!"
+},
+{
+"part": "u2-man0",
+"en": "You found the sad face: Ben feels sad!",
+"vi": "Con tìm ra mặt buồn: Ben đang buồn!"
+},
+{
+"part": "u2-man0",
+"en": "You looked again, and found the sad face: Ben feels sad!",
+"vi": "Con nhìn lại và tìm ra mặt buồn: Ben đang buồn!"
+},
+{
+"part": "u2-man0",
+"en": "How does Ben feel? Tap the face!",
+"vi": "Ben cảm thấy thế nào? Con chạm vào khuôn mặt nhé!"
+},
+{
+"part": "u2-chung",
+"en": "That face looks happy.",
+"vi": "Khuôn mặt đó đang vui."
+},
+{
+"part": "u2-man0",
+"en": "That face looks angry.",
+"vi": "Khuôn mặt đó đang giận."
+},
+{
+"part": "u2-man0",
+"en": "The footprints go to the little gate. Draw a line along the footprints!",
+"vi": "Dấu chân đi tới cái cổng nhỏ. Con kẻ một đường theo dấu chân nhé!"
+},
+{
+"part": "u2-man0",
+"en": "You drew a line straight across!",
+"vi": "Con kẻ được đường thẳng ngang rồi!"
+},
+{
+"part": "u2-man0",
+"en": "You looked again, and drew a line straight across!",
+"vi": "Con nhìn lại và kẻ được đường thẳng ngang rồi!"
+},
+{
+"part": "u2-man0",
+"en": "Mud on the gate, as high as Lam’s knee. Tap Lam’s knee!",
+"vi": "Bùn dính trên cổng, cao tới đầu gối của Lam. Con chạm vào đầu gối của Lam nhé!"
+},
+{
+"part": "u2-chung",
+"en": "You found Lam’s knee!",
+"vi": "Con tìm ra đầu gối của Lam rồi!"
+},
+{
+"part": "u2-chung",
+"en": "You looked again, and found Lam’s knee!",
+"vi": "Con nhìn lại và tìm ra đầu gối của Lam rồi!"
+},
+{
+"part": "u2-man0",
+"en": "A torn leaf, as high as Lam’s shoulder. Tap Lam’s shoulder!",
+"vi": "Một chiếc lá rách, cao tới vai của Lam. Con chạm vào vai của Lam nhé!"
+},
+{
+"part": "u2-man0",
+"en": "You found Lam’s shoulder! It is as tall as Lam.",
+"vi": "Con tìm ra vai của Lam rồi! Nó cao bằng Lam đấy."
+},
+{
+"part": "u2-man0",
+"en": "You looked again, and found Lam’s shoulder! It is as tall as Lam.",
+"vi": "Con nhìn lại và tìm ra vai của Lam rồi! Nó cao bằng Lam đấy."
+},
+{
+"part": "u2-chung",
+"en": "That is his shoulder.",
+"vi": "Đó là vai."
+},
+{
+"part": "u2-chung",
+"en": "That is his knee.",
+"vi": "Đó là đầu gối."
+},
+{
+"part": "u2-chung",
+"en": "Those are his toes.",
+"vi": "Đó là ngón chân."
+},
+{
+"part": "u2-man0",
+"en": "Ben draws the footprint in the Clue Book.",
+"vi": "Ben vẽ dấu chân vào Sổ Manh Mối."
+},
+{
+"part": "u2-man0",
+"en": "Who made the big footprints?",
+"vi": "Ai đã để lại những dấu chân to nhỉ?",
+"who": "Lam"
+},
+{
+"part": "u2-man0",
+"en": "Let’s find out, explorers!",
+"vi": "Mình cùng đi tìm nhé, các nhà thám hiểm!"
+},
+{
+"part": "u2-man0",
+"en": "Clue one: a footprint with three big toes!",
+"vi": "Manh mối số một: dấu chân có ba ngón to!"
+},
+{
+"part": "u2-man0",
+"en": "Let’s follow the footprints up Pine Hill!",
+"vi": "Mình đi theo dấu chân lên Đồi Thông nào!"
+},
+{
+"part": "u2-man1",
+"en": "The footprints go down to a stream.",
+"vi": "Dấu chân đi xuống một con suối."
+},
+{
+"part": "u2-man1",
+"en": "They stop at the water!",
+"vi": "Tới mép nước thì hết!"
+},
+{
+"part": "u2-man1",
+"en": "Brr! Too deep to walk across.",
+"vi": "Brr! Sâu quá, không lội qua được.",
+"who": "Lam"
+},
+{
+"part": "u2-man1",
+"en": "The water comes up to Lam’s knee. Tap Lam’s knee!",
+"vi": "Nước cao tới đầu gối của Lam. Con chạm vào đầu gối của Lam nhé!"
+},
+{
+"part": "u2-man1",
+"en": "Polly sits on Lam’s shoulder. Tap Lam’s shoulder!",
+"vi": "Polly đậu trên vai Lam. Con chạm vào vai của Lam nhé!"
+},
+{
+"part": "u2-chung",
+"en": "You found Lam’s shoulder!",
+"vi": "Con tìm ra vai của Lam rồi!"
+},
+{
+"part": "u2-chung",
+"en": "You looked again, and found Lam’s shoulder!",
+"vi": "Con nhìn lại và tìm ra vai của Lam rồi!"
+},
+{
+"part": "u2-man1",
+"en": "Look, stepping stones!",
+"vi": "Nhìn kìa, có đá để bước qua!",
+"who": "Na"
+},
+{
+"part": "u2-man1",
+"en": "Are there enough stones to get across?",
+"vi": "Có đủ đá để qua suối không nhỉ?"
+},
+{
+"part": "u2-man1",
+"en": "How many stones? Tap each stone, and count!",
+"vi": "Có mấy viên đá? Con chạm vào từng viên và đếm nhé!"
+},
+{
+"part": "u2-man1",
+"en": "You touched each one, and counted six stones!",
+"vi": "Con chạm từng viên và đếm được sáu viên đá!"
+},
+{
+"part": "u2-man1",
+"en": "You looked again, and touched each one, and counted six stones!",
+"vi": "Con nhìn lại và chạm từng viên và đếm được sáu viên đá!"
+},
+{
+"part": "u2-man1",
+"en": "Oh, there is a gap! Put one more stone in the gap.",
+"vi": "Ơ, còn hở một chỗ! Con đặt thêm một viên đá vào chỗ hở nhé."
+},
+{
+"part": "u2-man1",
+"en": "Six stones, and one more.",
+"vi": "Sáu viên đá, thêm một viên nữa."
+},
+{
+"part": "u2-man1",
+"en": "Now count the stones again!",
+"vi": "Giờ con đếm lại số đá nhé!"
+},
+{
+"part": "u2-man1",
+"en": "You counted seven stones! Six and one more is seven.",
+"vi": "Con đếm được bảy viên đá! Sáu thêm một là bảy."
+},
+{
+"part": "u2-man1",
+"en": "You looked again, and counted seven stones! Six and one more is seven.",
+"vi": "Con nhìn lại và đếm được bảy viên đá! Sáu thêm một là bảy."
+},
+{
+"part": "u2-man1",
+"en": "Hop, hop, hop! Across we go.",
+"vi": "Nhảy, nhảy, nhảy! Mình qua suối nào."
+},
+{
+"part": "u2-man1",
+"en": "We did it! Jump and count to ten with us.",
+"vi": "Qua được rồi! Con nhảy và đếm to đến mười cùng cả đội nhé."
+},
+{
+"part": "u2-man1",
+"en": "You jumped and counted to ten!",
+"vi": "Con vừa nhảy vừa đếm đến mười rồi!"
+},
+{
+"part": "u2-man1",
+"en": "One, two, three, four, five, six, seven, eight, nine, ten!",
+"vi": "Một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười!"
+},
+{
+"part": "u2-man1",
+"en": "Wet footprints on the stones!",
+"vi": "Trên đá có dấu chân ướt!",
+"who": "Ben"
+},
+{
+"part": "u2-man1",
+"en": "It jumped across the stream, too.",
+"vi": "Nó cũng nhảy qua suối."
+},
+{
+"part": "u2-man1",
+"en": "One footprint on each stone. Count the wet footprints!",
+"vi": "Mỗi viên đá một dấu chân. Con đếm dấu chân ướt nhé!"
+},
+{
+"part": "u2-man1",
+"en": "You counted seven footprints! Seven big jumps.",
+"vi": "Con đếm được bảy dấu chân! Bảy cú nhảy thật xa."
+},
+{
+"part": "u2-man1",
+"en": "You looked again, and counted seven footprints! Seven big jumps.",
+"vi": "Con nhìn lại và đếm được bảy dấu chân! Bảy cú nhảy thật xa."
+},
+{
+"part": "u2-man1",
+"en": "How many fish jumped? Tap the dots!",
+"vi": "Mấy con cá vừa nhảy? Con chạm vào thẻ chấm nhé!"
+},
+{
+"part": "u2-man1",
+"en": "You saw two fish, quick as a wink!",
+"vi": "Con nhìn ra hai con cá thật nhanh!"
+},
+{
+"part": "u2-man1",
+"en": "You looked again, and saw two fish, quick as a wink!",
+"vi": "Con nhìn lại và nhìn ra hai con cá thật nhanh!"
+},
+{
+"part": "u2-man1",
+"en": "Splash again! How many fish this time?",
+"vi": "Lại tõm! Lần này mấy con cá?"
+},
+{
+"part": "u2-man1",
+"en": "You saw three fish, quick as a wink!",
+"vi": "Con nhìn ra ba con cá thật nhanh!"
+},
+{
+"part": "u2-man1",
+"en": "You looked again, and saw three fish, quick as a wink!",
+"vi": "Con nhìn lại và nhìn ra ba con cá thật nhanh!"
+},
+{
+"part": "u2-man1",
+"en": "That is one dot.",
+"vi": "Đó là một chấm."
+},
+{
+"part": "u2-man1",
+"en": "That is two dots.",
+"vi": "Đó là hai chấm."
+},
+{
+"part": "u2-man1",
+"en": "That is three dots.",
+"vi": "Đó là ba chấm."
+},
+{
+"part": "u2-man1",
+"en": "Ben opens the Clue Book.",
+"vi": "Ben mở Sổ Manh Mối."
+},
+{
+"part": "u2-man1",
+"en": "I will draw the trail, so we do not get lost.",
+"vi": "Mình vẽ lại đường đi để cả đội không bị lạc.",
+"who": "Ben"
+},
+{
+"part": "u2-man1",
+"en": "Here is the round pond. Draw a circle round it!",
+"vi": "Đây là cái ao tròn. Con vẽ một vòng tròn quanh ao nhé!"
+},
+{
+"part": "u2-man1",
+"en": "The stream bends this way and that way. Draw a curvy line!",
+"vi": "Con suối uốn qua uốn lại. Con vẽ một đường cong nhé!"
+},
+{
+"part": "u2-man1",
+"en": "The path goes up the hill: zig, zag. Draw a zigzag!",
+"vi": "Lối mòn lên đồi: rẽ trái, rẽ phải. Con vẽ một đường zigzag nhé!"
+},
+{
+"part": "u2-man1",
+"en": "You drew a circle, a curvy line and a zigzag!",
+"vi": "Con vẽ được vòng tròn, đường cong và đường zigzag rồi!"
+},
+{
+"part": "u2-man1",
+"en": "You looked again, and drew a circle, a curvy line and a zigzag!",
+"vi": "Con nhìn lại và vẽ được vòng tròn, đường cong và đường zigzag rồi!"
+},
+{
+"part": "u2-man1",
+"en": "Ben draws a wet footprint in the Clue Book.",
+"vi": "Ben vẽ dấu chân ướt vào Sổ Manh Mối."
+},
+{
+"part": "u2-man1",
+"en": "Who said ribbit?",
+"vi": "Ai vừa kêu “ộp” thế nhỉ?",
+"who": "Lam",
+"tiengAnhTrongCauViet": [
+"ộp"
+]
+},
+{
+"part": "u2-man1",
+"en": "The trail goes on, into the forest.",
+"vi": "Lối mòn đi tiếp vào rừng."
+},
+{
+"part": "u2-man1",
+"en": "Come on, explorers!",
+"vi": "Đi thôi, các nhà thám hiểm!",
+"who": "Lam"
+},
+{
+"part": "u2-man1",
+"en": "Clue two: it can jump across the stream!",
+"vi": "Manh mối số hai: nó nhảy được qua suối!"
+},
+{
+"part": "u2-man1",
+"en": "Next, we look in the forest.",
+"vi": "Tiếp theo, mình vào rừng tìm nhé."
+},
+{
+"part": "u2-man2",
+"en": "The trail goes into the forest.",
+"vi": "Lối mòn đi vào rừng."
+},
+{
+"part": "u2-man2",
+"en": "A big log lies across the path.",
+"vi": "Một khúc cây to nằm chắn ngang đường."
+},
+{
+"part": "u2-man2",
+"en": "Small! That one is mine!",
+"vi": "Nhỏ! Cái đó của Polly!",
+"polly": true
+},
+{
+"part": "u2-man2",
+"en": "Two footprints in the mud. Tap the big footprint!",
+"vi": "Có hai dấu chân trên bùn. Con chạm vào dấu chân to nhé!"
+},
+{
+"part": "u2-man2",
+"en": "You found the big footprint!",
+"vi": "Con tìm ra dấu chân to rồi!"
+},
+{
+"part": "u2-man2",
+"en": "You looked again, and found the big footprint!",
+"vi": "Con nhìn lại và tìm ra dấu chân to rồi!"
+},
+{
+"part": "u2-man2",
+"en": "Now tap the small footprint!",
+"vi": "Giờ con chạm vào dấu chân nhỏ nhé!"
+},
+{
+"part": "u2-man2",
+"en": "You found the small footprint!",
+"vi": "Con tìm ra dấu chân nhỏ rồi!"
+},
+{
+"part": "u2-man2",
+"en": "You looked again, and found the small footprint!",
+"vi": "Con nhìn lại và tìm ra dấu chân nhỏ rồi!"
+},
+{
+"part": "u2-man2",
+"en": "That footprint is big.",
+"vi": "Dấu chân đó to."
+},
+{
+"part": "u2-man2",
+"en": "That footprint is small.",
+"vi": "Dấu chân đó nhỏ."
+},
+{
+"part": "u2-man2",
+"en": "Look, the log has a crack.",
+"vi": "Nhìn này, khúc cây bị nứt.",
+"who": "Na"
+},
+{
+"part": "u2-man2",
+"en": "Something heavy stepped on it!",
+"vi": "Có ai đó nặng lắm đã giẫm lên!"
+},
+{
+"part": "u2-man2",
+"en": "This plank is a seesaw. Tap the rock!",
+"vi": "Tấm ván này là cái bập bênh. Con chạm vào hòn đá nhé!"
+},
+{
+"part": "u2-man2",
+"en": "The rock goes down: it is heavy!",
+"vi": "Hòn đá chúi xuống: nó nặng!"
+},
+{
+"part": "u2-man2",
+"en": "Heavy! Heavy!",
+"vi": "Nặng! Nặng!",
+"polly": true
+},
+{
+"part": "u2-man2",
+"en": "Now tap the leaf!",
+"vi": "Giờ con chạm vào chiếc lá nhé!"
+},
+{
+"part": "u2-man2",
+"en": "The leaf stays up high: it is light!",
+"vi": "Chiếc lá vẫn ở trên cao: nó nhẹ!"
+},
+{
+"part": "u2-man2",
+"en": "Light! Light!",
+"vi": "Nhẹ! Nhẹ!",
+"polly": true
+},
+{
+"part": "u2-man2",
+"en": "Tap the heavy one!",
+"vi": "Con chạm vào cái nặng nhé!"
+},
+{
+"part": "u2-man2",
+"en": "You found the heavy one: the rock!",
+"vi": "Con tìm ra cái nặng: hòn đá!"
+},
+{
+"part": "u2-man2",
+"en": "You looked again, and found the heavy one: the rock!",
+"vi": "Con nhìn lại và tìm ra cái nặng: hòn đá!"
+},
+{
+"part": "u2-man2",
+"en": "Now tap the light one!",
+"vi": "Giờ con chạm vào cái nhẹ nhé!"
+},
+{
+"part": "u2-man2",
+"en": "You found the light one: the leaf!",
+"vi": "Con tìm ra cái nhẹ: chiếc lá!"
+},
+{
+"part": "u2-man2",
+"en": "You looked again, and found the light one: the leaf!",
+"vi": "Con nhìn lại và tìm ra cái nhẹ: chiếc lá!"
+},
+{
+"part": "u2-man2",
+"en": "The rock is heavy.",
+"vi": "Hòn đá thì nặng."
+},
+{
+"part": "u2-man2",
+"en": "The leaf is light.",
+"vi": "Chiếc lá thì nhẹ."
+},
+{
+"part": "u2-man2",
+"en": "A feather and Ben’s bag. Which one is light?",
+"vi": "Một chiếc lông chim và ba lô của Ben. Cái nào nhẹ?"
+},
+{
+"part": "u2-man2",
+"en": "You found the light one: the feather!",
+"vi": "Con tìm ra cái nhẹ: chiếc lông chim!"
+},
+{
+"part": "u2-man2",
+"en": "You looked again, and found the light one: the feather!",
+"vi": "Con nhìn lại và tìm ra cái nhẹ: chiếc lông chim!"
+},
+{
+"part": "u2-man2",
+"en": "And which one is heavy?",
+"vi": "Còn cái nào nặng?"
+},
+{
+"part": "u2-man2",
+"en": "You found the heavy one: the bag goes down!",
+"vi": "Con tìm ra cái nặng: ba lô chúi xuống!"
+},
+{
+"part": "u2-man2",
+"en": "You looked again, and found the heavy one: the bag goes down!",
+"vi": "Con nhìn lại và tìm ra cái nặng: ba lô chúi xuống!"
+},
+{
+"part": "u2-man2",
+"en": "The feather is light.",
+"vi": "Lông chim thì nhẹ."
+},
+{
+"part": "u2-man2",
+"en": "The bag is heavy.",
+"vi": "Ba lô thì nặng."
+},
+{
+"part": "u2-man2",
+"en": "Heave-ho! The heavy log rolls away.",
+"vi": "Hò dô ta! Khúc cây nặng lăn sang một bên."
+},
+{
+"part": "u2-man2",
+"en": "Behind the log: a bed of leaves!",
+"vi": "Sau khúc cây có một cái ổ bằng lá!"
+},
+{
+"part": "u2-man2",
+"en": "Who sleeps here?",
+"vi": "Ai ngủ ở đây nhỉ?",
+"who": "Ben"
+},
+{
+"part": "u2-man2",
+"en": "Touch the bed of leaves. Press and hold!",
+"vi": "Con sờ thử cái ổ lá. Con nhấn giữ nhé!"
+},
+{
+"part": "u2-man2",
+"en": "The bed feels hot!",
+"vi": "Cái ổ nóng quá!"
+},
+{
+"part": "u2-man2",
+"en": "Now press and hold the water bottle!",
+"vi": "Giờ con nhấn giữ bình nước suối nhé!"
+},
+{
+"part": "u2-man2",
+"en": "Brr, the water feels cold!",
+"vi": "Brr, nước lạnh quá!"
+},
+{
+"part": "u2-man2",
+"en": "A hot bed: someone was here just now!",
+"vi": "Ổ còn nóng: vừa có ai nằm ở đây!"
+},
+{
+"part": "u2-man2",
+"en": "Tap the cold one!",
+"vi": "Con chạm vào cái lạnh nhé!"
+},
+{
+"part": "u2-man2",
+"en": "You found the cold one: the water!",
+"vi": "Con tìm ra cái lạnh: bình nước!"
+},
+{
+"part": "u2-man2",
+"en": "You looked again, and found the cold one: the water!",
+"vi": "Con nhìn lại và tìm ra cái lạnh: bình nước!"
+},
+{
+"part": "u2-man2",
+"en": "Now tap the hot one!",
+"vi": "Giờ con chạm vào cái nóng nhé!"
+},
+{
+"part": "u2-man2",
+"en": "You found the hot one: the bed of leaves!",
+"vi": "Con tìm ra cái nóng: cái ổ lá!"
+},
+{
+"part": "u2-man2",
+"en": "You looked again, and found the hot one: the bed of leaves!",
+"vi": "Con nhìn lại và tìm ra cái nóng: cái ổ lá!"
+},
+{
+"part": "u2-man2",
+"en": "The bed feels hot.",
+"vi": "Cái ổ thì nóng."
+},
+{
+"part": "u2-man2",
+"en": "The water feels cold.",
+"vi": "Nước thì lạnh."
+},
+{
+"part": "u2-man2",
+"en": "Nuts all around the bed! Tap each nut, and count.",
+"vi": "Hạt dẻ rơi quanh cái ổ! Con chạm vào từng hạt và đếm nhé."
+},
+{
+"part": "u2-man2",
+"en": "You touched each one, and counted eight nuts!",
+"vi": "Con chạm từng hạt và đếm được tám hạt dẻ!"
+},
+{
+"part": "u2-man2",
+"en": "You looked again, and touched each one, and counted eight nuts!",
+"vi": "Con nhìn lại và chạm từng hạt và đếm được tám hạt dẻ!"
+},
+{
+"part": "u2-man2",
+"en": "Rustle, rustle! The bush is moving.",
+"vi": "Sột soạt! Bụi cây đang động đậy."
+},
+{
+"part": "u2-man2",
+"en": "You found the scared face: Na feels scared!",
+"vi": "Con tìm ra mặt sợ: Na đang sợ!"
+},
+{
+"part": "u2-man2",
+"en": "You looked again, and found the scared face: Na feels scared!",
+"vi": "Con nhìn lại và tìm ra mặt sợ: Na đang sợ!"
+},
+{
+"part": "u2-man2",
+"en": "How does Na feel? Tap the face!",
+"vi": "Na cảm thấy thế nào? Con chạm vào khuôn mặt nhé!"
+},
+{
+"part": "u2-chung",
+"en": "That face looks tired.",
+"vi": "Khuôn mặt đó đang mệt."
+},
+{
+"part": "u2-man2",
+"en": "Give Na a big hug. Press and hold Na!",
+"vi": "Mình ôm Na thật chặt nhé. Con nhấn giữ vào Na!"
+},
+{
+"part": "u2-man2",
+"en": "It was only a little rabbit! Now Na feels better.",
+"vi": "Chỉ là một chú thỏ con thôi! Giờ Na hết sợ rồi."
+},
+{
+"part": "u2-man2",
+"en": "Ben draws what we found.",
+"vi": "Ben vẽ lại những gì cả đội tìm thấy."
+},
+{
+"part": "u2-man2",
+"en": "Draw the crack in the log: a zigzag!",
+"vi": "Con vẽ vết nứt trên khúc cây: một đường zigzag nhé!"
+},
+{
+"part": "u2-man2",
+"en": "Now the round bed: draw a circle!",
+"vi": "Giờ tới cái ổ tròn: con vẽ một vòng tròn nhé!"
+},
+{
+"part": "u2-man2",
+"en": "You drew a zigzag and a circle!",
+"vi": "Con vẽ được đường zigzag và vòng tròn rồi!"
+},
+{
+"part": "u2-man2",
+"en": "You looked again, and drew a zigzag and a circle!",
+"vi": "Con nhìn lại và vẽ được đường zigzag và vòng tròn rồi!"
+},
+{
+"part": "u2-man2",
+"en": "The hot bed goes into the Clue Book.",
+"vi": "Cái ổ còn nóng được vẽ vào Sổ Manh Mối."
+},
+{
+"part": "u2-man2",
+"en": "Mmm, so warm!",
+"vi": "Ưm, ấm quá!",
+"who": "Na"
+},
+{
+"part": "u2-man2",
+"en": "More footprints, this way!",
+"vi": "Lại có dấu chân, lối này!",
+"who": "Lam"
+},
+{
+"part": "u2-man2",
+"en": "They go to an old wooden gate.",
+"vi": "Dấu chân đi tới một cái cổng gỗ cũ."
+},
+{
+"part": "u2-man2",
+"en": "Clue three: it is heavy, and its bed is still hot!",
+"vi": "Manh mối số ba: nó nặng, và cái ổ của nó vẫn còn nóng!"
+},
+{
+"part": "u2-man2",
+"en": "The footprints go on, to an old wooden gate.",
+"vi": "Dấu chân đi tiếp tới một cái cổng gỗ cũ."
+},
+{
+"part": "u2-man3",
+"en": "An old wooden gate, with a broken board!",
+"vi": "Một cái cổng gỗ cũ, có tấm ván bị gãy!"
+},
+{
+"part": "u2-man3",
+"en": "The footprints go right up to it.",
+"vi": "Dấu chân đi thẳng tới đây.",
+"who": "Na"
+},
+{
+"part": "u2-man3",
+"en": "The gate is made of shapes. Tap the circle!",
+"vi": "Cái cổng có nhiều hình. Con chạm vào hình tròn nhé!"
+},
+{
+"part": "u2-man3",
+"en": "You found the circle: the round hole!",
+"vi": "Con tìm ra hình tròn: cái lỗ tròn!"
+},
+{
+"part": "u2-man3",
+"en": "You looked again, and found the circle: the round hole!",
+"vi": "Con nhìn lại và tìm ra hình tròn: cái lỗ tròn!"
+},
+{
+"part": "u2-man3",
+"en": "Now tap the triangle!",
+"vi": "Giờ con chạm vào hình tam giác nhé!"
+},
+{
+"part": "u2-man3",
+"en": "You found the triangle: the little roof!",
+"vi": "Con tìm ra hình tam giác: cái mái nhỏ!"
+},
+{
+"part": "u2-man3",
+"en": "You looked again, and found the triangle: the little roof!",
+"vi": "Con nhìn lại và tìm ra hình tam giác: cái mái nhỏ!"
+},
+{
+"part": "u2-man3",
+"en": "And tap the square!",
+"vi": "Còn hình vuông? Con chạm vào nhé!"
+},
+{
+"part": "u2-man3",
+"en": "You found the square: the lock!",
+"vi": "Con tìm ra hình vuông: cái ổ khoá!"
+},
+{
+"part": "u2-man3",
+"en": "You looked again, and found the square: the lock!",
+"vi": "Con nhìn lại và tìm ra hình vuông: cái ổ khoá!"
+},
+{
+"part": "u2-man3",
+"en": "That is a circle.",
+"vi": "Đó là hình tròn."
+},
+{
+"part": "u2-man3",
+"en": "That is a square.",
+"vi": "Đó là hình vuông."
+},
+{
+"part": "u2-man3",
+"en": "That is a triangle.",
+"vi": "Đó là hình tam giác."
+},
+{
+"part": "u2-man3",
+"en": "The gate will not open.",
+"vi": "Cổng không mở được.",
+"who": "Lam"
+},
+{
+"part": "u2-man3",
+"en": "Let’s put in a new board!",
+"vi": "Mình thay một tấm ván mới nhé!"
+},
+{
+"part": "u2-man3",
+"en": "A board has sides. Tap each side, and count!",
+"vi": "Tấm ván có các cạnh. Con chạm vào từng cạnh và đếm nhé!"
+},
+{
+"part": "u2-man3",
+"en": "Four sides: two long sides, and two short sides.",
+"vi": "Bốn cạnh: hai cạnh dài và hai cạnh ngắn."
+},
+{
+"part": "u2-man3",
+"en": "Now tap each corner, and count!",
+"vi": "Giờ con chạm vào từng góc và đếm nhé!"
+},
+{
+"part": "u2-man3",
+"en": "Four corners!",
+"vi": "Bốn góc!"
+},
+{
+"part": "u2-man3",
+"en": "Tap a long side!",
+"vi": "Con chạm vào một cạnh dài nhé!"
+},
+{
+"part": "u2-man3",
+"en": "You found a long side!",
+"vi": "Con tìm ra cạnh dài rồi!"
+},
+{
+"part": "u2-man3",
+"en": "You looked again, and found a long side!",
+"vi": "Con nhìn lại và tìm ra cạnh dài rồi!"
+},
+{
+"part": "u2-man3",
+"en": "Which side is short? Tap a short side!",
+"vi": "Cạnh nào ngắn? Con chạm vào một cạnh ngắn nhé!"
+},
+{
+"part": "u2-man3",
+"en": "You found a short side! Four sides and four corners.",
+"vi": "Con tìm ra cạnh ngắn rồi! Bốn cạnh và bốn góc."
+},
+{
+"part": "u2-man3",
+"en": "You looked again, and found a short side! Four sides and four corners.",
+"vi": "Con nhìn lại và tìm ra cạnh ngắn rồi! Bốn cạnh và bốn góc."
+},
+{
+"part": "u2-man3",
+"en": "That side is long.",
+"vi": "Cạnh đó dài."
+},
+{
+"part": "u2-man3",
+"en": "That side is short.",
+"vi": "Cạnh đó ngắn."
+},
+{
+"part": "u2-man3",
+"en": "You found the board with two long sides!",
+"vi": "Con tìm ra tấm ván có hai cạnh dài rồi!"
+},
+{
+"part": "u2-man3",
+"en": "You looked again, and found the board with two long sides!",
+"vi": "Con nhìn lại và tìm ra tấm ván có hai cạnh dài rồi!"
+},
+{
+"part": "u2-man3",
+"en": "The hole has two long sides. Tap the board that fits!",
+"vi": "Chỗ hở có hai cạnh dài. Con chạm vào tấm ván vừa chỗ hở nhé!"
+},
+{
+"part": "u2-man3",
+"en": "That board is too short.",
+"vi": "Tấm ván đó ngắn quá."
+},
+{
+"part": "u2-man3",
+"en": "That one is a square: four sides, all the same.",
+"vi": "Tấm đó là hình vuông: bốn cạnh bằng nhau."
+},
+{
+"part": "u2-man3",
+"en": "Lam puffs, and Na lifts her board with one hand. Tap the heavy board!",
+"vi": "Lam thở phì phò, còn Na nhấc tấm ván bằng một tay. Con chạm vào tấm ván nặng nhé!"
+},
+{
+"part": "u2-man3",
+"en": "You found the heavy board: the long one!",
+"vi": "Con tìm ra tấm ván nặng: tấm dài!"
+},
+{
+"part": "u2-man3",
+"en": "You looked again, and found the heavy board: the long one!",
+"vi": "Con nhìn lại và tìm ra tấm ván nặng: tấm dài!"
+},
+{
+"part": "u2-man3",
+"en": "Now tap the light board!",
+"vi": "Giờ con chạm vào tấm ván nhẹ nhé!"
+},
+{
+"part": "u2-man3",
+"en": "You found the light board: the short one!",
+"vi": "Con tìm ra tấm ván nhẹ: tấm ngắn!"
+},
+{
+"part": "u2-man3",
+"en": "You looked again, and found the light board: the short one!",
+"vi": "Con nhìn lại và tìm ra tấm ván nhẹ: tấm ngắn!"
+},
+{
+"part": "u2-man3",
+"en": "The long board is heavy.",
+"vi": "Tấm ván dài thì nặng."
+},
+{
+"part": "u2-man3",
+"en": "The short board is light.",
+"vi": "Tấm ván ngắn thì nhẹ."
+},
+{
+"part": "u2-man3",
+"en": "Bang, bang, bang! The new board is in.",
+"vi": "Cộc, cộc, cộc! Tấm ván mới đã vào chỗ."
+},
+{
+"part": "u2-man3",
+"en": "The old gate is so scratchy!",
+"vi": "Cái cổng cũ ram ráp ghê!",
+"who": "Na"
+},
+{
+"part": "u2-man3",
+"en": "And look: something shiny on the ground.",
+"vi": "Nhìn kìa: dưới đất có gì lấp lánh."
+},
+{
+"part": "u2-man3",
+"en": "Touch the old wood. Press and hold!",
+"vi": "Con sờ thử miếng gỗ cũ. Con nhấn giữ nhé!"
+},
+{
+"part": "u2-man3",
+"en": "It feels rough and scratchy!",
+"vi": "Nó sần, ram ráp!"
+},
+{
+"part": "u2-man3",
+"en": "Now press and hold the shiny thing!",
+"vi": "Giờ con nhấn giữ cái thứ lấp lánh nhé!"
+},
+{
+"part": "u2-man3",
+"en": "It feels smooth: an eggshell!",
+"vi": "Nó trơn: một mảnh vỏ trứng!"
+},
+{
+"part": "u2-man3",
+"en": "Tap the smooth one!",
+"vi": "Con chạm vào cái trơn nhé!"
+},
+{
+"part": "u2-man3",
+"en": "You found the smooth one: the eggshell!",
+"vi": "Con tìm ra cái trơn: vỏ trứng!"
+},
+{
+"part": "u2-man3",
+"en": "You looked again, and found the smooth one: the eggshell!",
+"vi": "Con nhìn lại và tìm ra cái trơn: vỏ trứng!"
+},
+{
+"part": "u2-man3",
+"en": "Now tap the rough one!",
+"vi": "Giờ con chạm vào cái sần nhé!"
+},
+{
+"part": "u2-man3",
+"en": "You found the rough one: the old wood!",
+"vi": "Con tìm ra cái sần: miếng gỗ cũ!"
+},
+{
+"part": "u2-man3",
+"en": "You looked again, and found the rough one: the old wood!",
+"vi": "Con nhìn lại và tìm ra cái sần: miếng gỗ cũ!"
+},
+{
+"part": "u2-man3",
+"en": "The old wood feels rough.",
+"vi": "Miếng gỗ cũ thì sần."
+},
+{
+"part": "u2-man3",
+"en": "The eggshell feels smooth.",
+"vi": "Vỏ trứng thì trơn."
+},
+{
+"part": "u2-man3",
+"en": "Rough things go with the old wood, smooth things with the eggshell. Put each thing in its place!",
+"vi": "Đồ sần để cạnh miếng gỗ cũ, đồ trơn để cạnh vỏ trứng. Con đặt mỗi thứ vào đúng chỗ nhé!"
+},
+{
+"part": "u2-man3",
+"en": "You put the rough things together, and the smooth things together!",
+"vi": "Con xếp đồ sần với nhau, đồ trơn với nhau rồi!"
+},
+{
+"part": "u2-man3",
+"en": "You looked again, and put the rough things together, and the smooth things together!",
+"vi": "Con nhìn lại và xếp đồ sần với nhau, đồ trơn với nhau rồi!"
+},
+{
+"part": "u2-chung",
+"en": "The pine cone feels rough.",
+"vi": "Quả thông thì sần."
+},
+{
+"part": "u2-man3",
+"en": "The pebble feels smooth.",
+"vi": "Viên sỏi thì trơn."
+},
+{
+"part": "u2-man3",
+"en": "The old board feels rough.",
+"vi": "Tấm ván cũ thì sần."
+},
+{
+"part": "u2-man3",
+"en": "The handle feels smooth.",
+"vi": "Cái tay vịn thì trơn."
+},
+{
+"part": "u2-man3",
+"en": "The bolt sat in the sun, the stone in the shade. Tap the hot one!",
+"vi": "Cái then nằm ngoài nắng, viên đá nằm trong bóng râm. Con chạm vào cái nóng nhé!"
+},
+{
+"part": "u2-man3",
+"en": "You found the hot one: the bolt in the sun!",
+"vi": "Con tìm ra cái nóng: cái then ngoài nắng!"
+},
+{
+"part": "u2-man3",
+"en": "You looked again, and found the hot one: the bolt in the sun!",
+"vi": "Con nhìn lại và tìm ra cái nóng: cái then ngoài nắng!"
+},
+{
+"part": "u2-man3",
+"en": "Now tap the cold one!",
+"vi": "Giờ con chạm vào cái lạnh nhé!"
+},
+{
+"part": "u2-man3",
+"en": "You found the cold one: the stone in the shade!",
+"vi": "Con tìm ra cái lạnh: viên đá trong bóng râm!"
+},
+{
+"part": "u2-man3",
+"en": "You looked again, and found the cold one: the stone in the shade!",
+"vi": "Con nhìn lại và tìm ra cái lạnh: viên đá trong bóng râm!"
+},
+{
+"part": "u2-man3",
+"en": "The iron bolt feels hot.",
+"vi": "Cái then sắt thì nóng."
+},
+{
+"part": "u2-man3",
+"en": "The stone feels cold.",
+"vi": "Viên đá thì lạnh."
+},
+{
+"part": "u2-man3",
+"en": "I feel excited!",
+"vi": "Mình thấy háo hức!",
+"who": "Lam"
+},
+{
+"part": "u2-man3",
+"en": "Ben draws the eggshell in the Clue Book.",
+"vi": "Ben vẽ mảnh vỏ trứng vào Sổ Manh Mối."
+},
+{
+"part": "u2-man3",
+"en": "Oh! Where did everybody go?",
+"vi": "Ơ! Mọi người đi đâu hết rồi?",
+"who": "Ben"
+},
+{
+"part": "u2-man3",
+"en": "Wheee! Wheee!",
+"vi": "Uyyy! Uyyy!",
+"polly": true
+},
+{
+"part": "u2-man3",
+"en": "Through the gate, and up the hill!",
+"vi": "Qua cổng rồi, lên đồi thôi!"
+},
+{
+"part": "u2-man3",
+"en": "I can see a rope bridge.",
+"vi": "Mình thấy một cây cầu dây.",
+"who": "Lam"
+},
+{
+"part": "u2-man3",
+"en": "Clue four: it came out of a smooth egg!",
+"vi": "Manh mối số bốn: nó nở ra từ một quả trứng trơn!"
+},
+{
+"part": "u2-man3",
+"en": "Up the hill, a rope bridge is waiting.",
+"vi": "Trên đồi có một cây cầu dây đang chờ."
+},
+{
+"part": "u2-man4",
+"en": "A rope bridge, long and very thin!",
+"vi": "Một cây cầu dây, dài mà hẹp lắm!"
+},
+{
+"part": "u2-man4",
+"en": "Oh, one plank is missing.",
+"vi": "Ơ, thiếu mất một tấm ván.",
+"who": "Ben"
+},
+{
+"part": "u2-man4",
+"en": "You found the piece with four corners!",
+"vi": "Con tìm ra miếng có bốn góc rồi!"
+},
+{
+"part": "u2-man4",
+"en": "You looked again, and found the piece with four corners!",
+"vi": "Con nhìn lại và tìm ra miếng có bốn góc rồi!"
+},
+{
+"part": "u2-man4",
+"en": "We need a plank for the gap. Which piece has four corners?",
+"vi": "Mình cần một tấm ván cho chỗ hở. Miếng nào có bốn góc?"
+},
+{
+"part": "u2-chung",
+"en": "A circle has no corners.",
+"vi": "Hình tròn không có góc."
+},
+{
+"part": "u2-chung",
+"en": "A triangle has three corners.",
+"vi": "Hình tam giác có ba góc."
+},
+{
+"part": "u2-man4",
+"en": "Is every plank there now? Tap each plank, and count!",
+"vi": "Giờ đủ ván chưa nhỉ? Con chạm vào từng tấm ván và đếm nhé!"
+},
+{
+"part": "u2-man4",
+"en": "You touched each one, and counted nine planks!",
+"vi": "Con chạm từng tấm và đếm được chín tấm ván!"
+},
+{
+"part": "u2-man4",
+"en": "You looked again, and touched each one, and counted nine planks!",
+"vi": "Con nhìn lại và chạm từng tấm và đếm được chín tấm ván!"
+},
+{
+"part": "u2-man4",
+"en": "Polly flies in front of Lam.",
+"vi": "Polly bay ra phía trước Lam."
+},
+{
+"part": "u2-man4",
+"en": "Now Polly hides behind Lam.",
+"vi": "Giờ Polly nấp ở phía sau Lam."
+},
+{
+"part": "u2-man4",
+"en": "Lam walks first. Put Na behind Lam!",
+"vi": "Lam đi trước. Con đặt Na ở phía sau Lam nhé!"
+},
+{
+"part": "u2-man4",
+"en": "Behind! Behind!",
+"vi": "Phía sau! Phía sau!",
+"polly": true
+},
+{
+"part": "u2-man4",
+"en": "That is in front of Lam. Behind is at his back.",
+"vi": "Đó là phía trước Lam. Phía sau là sau lưng bạn ấy."
+},
+{
+"part": "u2-man4",
+"en": "Polly shows the way. Put Polly in front of Lam!",
+"vi": "Polly dẫn đường. Con đặt Polly ở phía trước Lam nhé!"
+},
+{
+"part": "u2-man4",
+"en": "In front! In front!",
+"vi": "Phía trước! Phía trước!",
+"polly": true
+},
+{
+"part": "u2-man4",
+"en": "That is behind Lam. In front is where he looks.",
+"vi": "Đó là phía sau Lam. Phía trước là chỗ bạn ấy đang nhìn."
+},
+{
+"part": "u2-man4",
+"en": "Who is behind Lam? Tap!",
+"vi": "Ai ở phía sau Lam? Con chạm vào nhé!"
+},
+{
+"part": "u2-man4",
+"en": "You found who is behind Lam: Na!",
+"vi": "Con tìm ra bạn ở phía sau Lam: Na!"
+},
+{
+"part": "u2-man4",
+"en": "You looked again, and found who is behind Lam: Na!",
+"vi": "Con nhìn lại và tìm ra bạn ở phía sau Lam: Na!"
+},
+{
+"part": "u2-man4",
+"en": "Who is in front of Lam? Tap!",
+"vi": "Ai ở phía trước Lam? Con chạm vào nhé!"
+},
+{
+"part": "u2-man4",
+"en": "You found who is in front of Lam: Polly!",
+"vi": "Con tìm ra bạn ở phía trước Lam: Polly!"
+},
+{
+"part": "u2-man4",
+"en": "You looked again, and found who is in front of Lam: Polly!",
+"vi": "Con nhìn lại và tìm ra bạn ở phía trước Lam: Polly!"
+},
+{
+"part": "u2-man4",
+"en": "Na is behind Lam.",
+"vi": "Na ở phía sau Lam."
+},
+{
+"part": "u2-man4",
+"en": "Polly is in front of Lam.",
+"vi": "Polly ở phía trước Lam."
+},
+{
+"part": "u2-man4",
+"en": "Lam holds the rope with his fingers. Tap Lam’s fingers!",
+"vi": "Lam bám dây bằng các ngón tay. Con chạm vào ngón tay của Lam nhé!"
+},
+{
+"part": "u2-man4",
+"en": "Fingers! Fingers!",
+"vi": "Ngón tay! Ngón tay!",
+"polly": true
+},
+{
+"part": "u2-man4",
+"en": "His arm bends at the elbow. Tap Lam’s elbow!",
+"vi": "Cánh tay bạn ấy gập lại ở khuỷu tay. Con chạm vào khuỷu tay của Lam nhé!"
+},
+{
+"part": "u2-man4",
+"en": "Elbow! Elbow!",
+"vi": "Khuỷu tay! Khuỷu tay!",
+"polly": true
+},
+{
+"part": "u2-man4",
+"en": "Where is Lam’s elbow? Tap it!",
+"vi": "Khuỷu tay của Lam đâu? Con chạm vào nhé!"
+},
+{
+"part": "u2-chung",
+"en": "You found Lam’s elbow!",
+"vi": "Con tìm ra khuỷu tay của Lam rồi!"
+},
+{
+"part": "u2-chung",
+"en": "You looked again, and found Lam’s elbow!",
+"vi": "Con nhìn lại và tìm ra khuỷu tay của Lam rồi!"
+},
+{
+"part": "u2-man4",
+"en": "And where are his fingers?",
+"vi": "Còn ngón tay của bạn ấy đâu?"
+},
+{
+"part": "u2-chung",
+"en": "You found Lam’s fingers!",
+"vi": "Con tìm ra ngón tay của Lam rồi!"
+},
+{
+"part": "u2-chung",
+"en": "You looked again, and found Lam’s fingers!",
+"vi": "Con nhìn lại và tìm ra ngón tay của Lam rồi!"
+},
+{
+"part": "u2-chung",
+"en": "Those are his fingers.",
+"vi": "Đó là ngón tay."
+},
+{
+"part": "u2-chung",
+"en": "That is his elbow.",
+"vi": "Đó là khuỷu tay."
+},
+{
+"part": "u2-man4",
+"en": "Now you! Wiggle your fingers, and bend your elbows!",
+"vi": "Đến con! Con ngọ nguậy ngón tay và gập khuỷu tay nhé!"
+},
+{
+"part": "u2-man4",
+"en": "You wiggled your fingers, and bent your elbows!",
+"vi": "Con ngọ nguậy ngón tay và gập khuỷu tay rồi!"
+},
+{
+"part": "u2-man4",
+"en": "Hold on tight! Across the bridge we go.",
+"vi": "Bám chắc nhé! Mình qua cầu nào."
+},
+{
+"part": "u2-man4",
+"en": "Little muddy handprints on the post!",
+"vi": "Trên cọc có những dấu tay bùn bé xíu!",
+"who": "Na"
+},
+{
+"part": "u2-man4",
+"en": "Whose hands are these?",
+"vi": "Bàn tay của ai thế nhỉ?"
+},
+{
+"part": "u2-man4",
+"en": "This is Lam’s hand. Count Lam’s fingers!",
+"vi": "Đây là bàn tay của Lam. Con đếm ngón tay của Lam nhé!"
+},
+{
+"part": "u2-man4",
+"en": "Lam has five fingers.",
+"vi": "Lam có năm ngón tay."
+},
+{
+"part": "u2-man4",
+"en": "Now count the fingers of the muddy handprint!",
+"vi": "Giờ con đếm ngón tay của dấu tay bùn nhé!"
+},
+{
+"part": "u2-man4",
+"en": "Three little fingers! It is not Lam’s hand.",
+"vi": "Ba ngón tay bé xíu! Không phải bàn tay của Lam."
+},
+{
+"part": "u2-man4",
+"en": "Feel the rope, and feel the rail. Tap the rough one!",
+"vi": "Con sờ dây thừng, rồi sờ tay vịn. Con chạm vào cái sần nhé!"
+},
+{
+"part": "u2-man4",
+"en": "You found the rough one: the rope!",
+"vi": "Con tìm ra cái sần: dây thừng!"
+},
+{
+"part": "u2-man4",
+"en": "You looked again, and found the rough one: the rope!",
+"vi": "Con nhìn lại và tìm ra cái sần: dây thừng!"
+},
+{
+"part": "u2-man4",
+"en": "Now tap the smooth one!",
+"vi": "Giờ con chạm vào cái trơn nhé!"
+},
+{
+"part": "u2-man4",
+"en": "You found the smooth one: the rail!",
+"vi": "Con tìm ra cái trơn: tay vịn!"
+},
+{
+"part": "u2-man4",
+"en": "You looked again, and found the smooth one: the rail!",
+"vi": "Con nhìn lại và tìm ra cái trơn: tay vịn!"
+},
+{
+"part": "u2-man4",
+"en": "The rope feels rough.",
+"vi": "Dây thừng thì sần."
+},
+{
+"part": "u2-man4",
+"en": "The rail feels smooth.",
+"vi": "Tay vịn thì trơn."
+},
+{
+"part": "u2-man4",
+"en": "Polly wants to hide under the bridge. Tap under the bridge!",
+"vi": "Polly muốn trốn dưới gầm cầu. Con chạm vào dưới gầm cầu nhé!"
+},
+{
+"part": "u2-man4",
+"en": "You found the place under the bridge!",
+"vi": "Con tìm ra chỗ dưới gầm cầu rồi!"
+},
+{
+"part": "u2-man4",
+"en": "You looked again, and found the place under the bridge!",
+"vi": "Con nhìn lại và tìm ra chỗ dưới gầm cầu rồi!"
+},
+{
+"part": "u2-man4",
+"en": "Now Polly wants to sit on the post. Tap on the post!",
+"vi": "Giờ Polly muốn đậu trên cái cọc. Con chạm vào trên cái cọc nhé!"
+},
+{
+"part": "u2-man4",
+"en": "You found the place on the post!",
+"vi": "Con tìm ra chỗ trên cái cọc rồi!"
+},
+{
+"part": "u2-man4",
+"en": "You looked again, and found the place on the post!",
+"vi": "Con nhìn lại và tìm ra chỗ trên cái cọc rồi!"
+},
+{
+"part": "u2-man4",
+"en": "That is on the post.",
+"vi": "Đó là trên cái cọc."
+},
+{
+"part": "u2-man4",
+"en": "That is under the bridge.",
+"vi": "Đó là dưới gầm cầu."
+},
+{
+"part": "u2-man4",
+"en": "That is in the bag.",
+"vi": "Đó là trong ba lô."
+},
+{
+"part": "u2-man4",
+"en": "Ben draws the little handprint in the Clue Book.",
+"vi": "Ben vẽ dấu tay bé xíu vào Sổ Manh Mối."
+},
+{
+"part": "u2-man4",
+"en": "All this walking makes me hungry.",
+"vi": "Đi bộ nhiều thế này làm mình đói quá.",
+"who": "Lam"
+},
+{
+"part": "u2-man4",
+"en": "I know a good place for a picnic!",
+"vi": "Mình biết một chỗ ăn trưa rất thích!",
+"who": "Na"
+},
+{
+"part": "u2-man4",
+"en": "Clue five: little hands, with three fingers!",
+"vi": "Manh mối số năm: bàn tay nhỏ xíu, có ba ngón!"
+},
+{
+"part": "u2-man4",
+"en": "Picnic time, in the meadow!",
+"vi": "Ra bãi cỏ ăn trưa thôi!"
+},
+{
+"part": "u2-man5",
+"en": "A sunny meadow: time for a picnic!",
+"vi": "Một bãi cỏ đầy nắng: tới giờ ăn trưa rồi!"
+},
+{
+"part": "u2-man5",
+"en": "I have strawberries for everyone.",
+"vi": "Mình có dâu cho cả đội đây.",
+"who": "Na"
+},
+{
+"part": "u2-man5",
+"en": "How many strawberries? Tap each one, and count!",
+"vi": "Có mấy quả dâu? Con chạm vào từng quả và đếm nhé!"
+},
+{
+"part": "u2-man5",
+"en": "You touched each one, and counted ten strawberries!",
+"vi": "Con chạm từng quả và đếm được mười quả dâu!"
+},
+{
+"part": "u2-man5",
+"en": "You looked again, and touched each one, and counted ten strawberries!",
+"vi": "Con nhìn lại và chạm từng quả và đếm được mười quả dâu!"
+},
+{
+"part": "u2-man5",
+"en": "Ten strawberries, for Lam and Na.",
+"vi": "Mười quả dâu cho Lam và Na."
+},
+{
+"part": "u2-man5",
+"en": "Let’s share them fairly: the same for each friend.",
+"vi": "Mình chia đều nhé: mỗi bạn được bằng nhau."
+},
+{
+"part": "u2-man5",
+"en": "One for Lam, one for Na. Put the strawberries on the two plates!",
+"vi": "Một quả cho Lam, một quả cho Na. Con đặt dâu vào hai cái đĩa nhé!"
+},
+{
+"part": "u2-man5",
+"en": "You shared them fairly: five for Lam, and five for Na!",
+"vi": "Con chia đều rồi: Lam năm quả, Na năm quả!"
+},
+{
+"part": "u2-man5",
+"en": "You looked again, and shared them fairly: five for Lam, and five for Na!",
+"vi": "Con nhìn lại và chia đều rồi: Lam năm quả, Na năm quả!"
+},
+{
+"part": "u2-man5",
+"en": "Yum, yum! The same for each friend.",
+"vi": "Măm, măm! Mỗi bạn được bằng nhau."
+},
+{
+"part": "u2-man5",
+"en": "Lam tastes a strawberry with his tongue. Tap Lam’s tongue!",
+"vi": "Lam nếm quả dâu bằng lưỡi. Con chạm vào lưỡi của Lam nhé!"
+},
+{
+"part": "u2-man5",
+"en": "You found Lam’s tongue!",
+"vi": "Con tìm ra lưỡi của Lam rồi!"
+},
+{
+"part": "u2-man5",
+"en": "You looked again, and found Lam’s tongue!",
+"vi": "Con nhìn lại và tìm ra lưỡi của Lam rồi!"
+},
+{
+"part": "u2-man5",
+"en": "Tongue! Tongue!",
+"vi": "Lưỡi! Lưỡi!",
+"polly": true
+},
+{
+"part": "u2-man5",
+"en": "Now you! Stick out your tongue, and say: mmm!",
+"vi": "Đến con! Con thè lưỡi ra rồi nói: măm măm!"
+},
+{
+"part": "u2-man5",
+"en": "You found your own tongue!",
+"vi": "Con tìm ra lưỡi của chính mình rồi!"
+},
+{
+"part": "u2-man5",
+"en": "I taste with my tongue.",
+"vi": "Mình nếm bằng lưỡi.",
+"who": "Lam"
+},
+{
+"part": "u2-man5",
+"en": "Oh, look at our mango!",
+"vi": "Ơ, nhìn quả xoài của mình này!",
+"who": "Na"
+},
+{
+"part": "u2-man5",
+"en": "Someone took a big bite!",
+"vi": "Có ai đó đã cắn một miếng to!"
+},
+{
+"part": "u2-man5",
+"en": "One fruit is behind the basket. Tap it!",
+"vi": "Có một quả ở phía sau cái giỏ. Con chạm vào nhé!"
+},
+{
+"part": "u2-man5",
+"en": "You found the fruit behind the basket: the mango!",
+"vi": "Con tìm ra quả ở phía sau cái giỏ: quả xoài!"
+},
+{
+"part": "u2-man5",
+"en": "You looked again, and found the fruit behind the basket: the mango!",
+"vi": "Con nhìn lại và tìm ra quả ở phía sau cái giỏ: quả xoài!"
+},
+{
+"part": "u2-man5",
+"en": "Now tap the fruit in front of the basket!",
+"vi": "Giờ con chạm vào quả ở phía trước cái giỏ nhé!"
+},
+{
+"part": "u2-man5",
+"en": "You found the fruit in front of the basket: the apple!",
+"vi": "Con tìm ra quả ở phía trước cái giỏ: quả táo!"
+},
+{
+"part": "u2-man5",
+"en": "You looked again, and found the fruit in front of the basket: the apple!",
+"vi": "Con nhìn lại và tìm ra quả ở phía trước cái giỏ: quả táo!"
+},
+{
+"part": "u2-man5",
+"en": "The mango is behind the basket.",
+"vi": "Quả xoài ở phía sau cái giỏ."
+},
+{
+"part": "u2-man5",
+"en": "The apple is in front of the basket.",
+"vi": "Quả táo ở phía trước cái giỏ."
+},
+{
+"part": "u2-man5",
+"en": "Na points at the bite. Tap Na’s finger!",
+"vi": "Na chỉ vào vết cắn. Con chạm vào ngón tay của Na nhé!"
+},
+{
+"part": "u2-man5",
+"en": "You found Na’s finger!",
+"vi": "Con tìm ra ngón tay của Na rồi!"
+},
+{
+"part": "u2-man5",
+"en": "You looked again, and found Na’s finger!",
+"vi": "Con nhìn lại và tìm ra ngón tay của Na rồi!"
+},
+{
+"part": "u2-man5",
+"en": "Now tap Na’s elbow!",
+"vi": "Giờ con chạm vào khuỷu tay của Na nhé!"
+},
+{
+"part": "u2-man5",
+"en": "You found Na’s elbow!",
+"vi": "Con tìm ra khuỷu tay của Na rồi!"
+},
+{
+"part": "u2-man5",
+"en": "You looked again, and found Na’s elbow!",
+"vi": "Con nhìn lại và tìm ra khuỷu tay của Na rồi!"
+},
+{
+"part": "u2-man5",
+"en": "That is her finger.",
+"vi": "Đó là ngón tay."
+},
+{
+"part": "u2-man5",
+"en": "That is her elbow.",
+"vi": "Đó là khuỷu tay."
+},
+{
+"part": "u2-man5",
+"en": "You found the tongue! We taste with our tongue.",
+"vi": "Con tìm ra cái lưỡi! Mình nếm bằng lưỡi."
+},
+{
+"part": "u2-man5",
+"en": "You looked again, and found the tongue! We taste with our tongue.",
+"vi": "Con nhìn lại và tìm ra cái lưỡi! Mình nếm bằng lưỡi."
+},
+{
+"part": "u2-man5",
+"en": "We taste the strawberries. What do we taste with?",
+"vi": "Mình nếm dâu. Mình nếm bằng gì nhỉ?"
+},
+{
+"part": "u2-chung",
+"en": "That is an ear.",
+"vi": "Đó là cái tai."
+},
+{
+"part": "u2-chung",
+"en": "That is a hand.",
+"vi": "Đó là bàn tay."
+},
+{
+"part": "u2-man5",
+"en": "Ben draws the bitten mango in the Clue Book.",
+"vi": "Ben vẽ quả xoài bị cắn vào Sổ Manh Mối."
+},
+{
+"part": "u2-man5",
+"en": "My sandwich! One big bite…",
+"vi": "Bánh mì của mình! Cắn một miếng thật to…",
+"who": "Lam"
+},
+{
+"part": "u2-man5",
+"en": "Yum! Yum!",
+"vi": "Măm! Măm!",
+"polly": true
+},
+{
+"part": "u2-man5",
+"en": "Sniff, sniff, what smells so sweet?",
+"vi": "Hít, hít, mùi gì mà thơm thế nhỉ?",
+"who": "Ben"
+},
+{
+"part": "u2-man5",
+"en": "Flowers, up on the hill!",
+"vi": "Hoa đấy, ở trên đồi!"
+},
+{
+"part": "u2-man5",
+"en": "Clue six: it loves fruit!",
+"vi": "Manh mối số sáu: nó thích ăn quả!"
+},
+{
+"part": "u2-man5",
+"en": "Something smells sweet, up on the hill!",
+"vi": "Trên đồi có mùi gì thơm quá!"
+},
+{
+"part": "u2-man6",
+"en": "A hill full of flowers!",
+"vi": "Một ngọn đồi đầy hoa!"
+},
+{
+"part": "u2-man6",
+"en": "Mmm, the roses smell so sweet.",
+"vi": "Ưm, hoa hồng thơm quá.",
+"who": "Na"
+},
+{
+"part": "u2-man6",
+"en": "Na smells the rose with her nose. Tap Na’s nose!",
+"vi": "Na ngửi hoa hồng bằng mũi. Con chạm vào mũi của Na nhé!"
+},
+{
+"part": "u2-man6",
+"en": "You found Na’s nose!",
+"vi": "Con tìm ra mũi của Na rồi!"
+},
+{
+"part": "u2-man6",
+"en": "You looked again, and found Na’s nose!",
+"vi": "Con nhìn lại và tìm ra mũi của Na rồi!"
+},
+{
+"part": "u2-man6",
+"en": "Nose! Nose!",
+"vi": "Mũi! Mũi!",
+"polly": true
+},
+{
+"part": "u2-man6",
+"en": "Now you! Touch your nose, and sniff!",
+"vi": "Đến con! Con sờ mũi mình rồi hít một hơi nhé!"
+},
+{
+"part": "u2-man6",
+"en": "You found your own nose!",
+"vi": "Con tìm ra mũi của chính mình rồi!"
+},
+{
+"part": "u2-man6",
+"en": "Look, roses on the path!",
+"vi": "Nhìn kìa, hoa hồng rụng trên lối đi!",
+"who": "Lam"
+},
+{
+"part": "u2-man6",
+"en": "Someone ran through the bushes.",
+"vi": "Có ai đó đã chạy qua bụi hoa."
+},
+{
+"part": "u2-man6",
+"en": "Seven roses in a row. Put one more rose in the row!",
+"vi": "Bảy bông hồng xếp thành hàng. Con đặt thêm một bông vào hàng nhé!"
+},
+{
+"part": "u2-man6",
+"en": "How many roses now? Tap each rose, and count!",
+"vi": "Giờ có mấy bông hồng? Con chạm vào từng bông và đếm nhé!"
+},
+{
+"part": "u2-man6",
+"en": "You counted eight roses: seven and one more is eight!",
+"vi": "Con đếm được tám bông hồng: bảy thêm một là tám!"
+},
+{
+"part": "u2-man6",
+"en": "You looked again, and counted eight roses: seven and one more is eight!",
+"vi": "Con nhìn lại và đếm được tám bông hồng: bảy thêm một là tám!"
+},
+{
+"part": "u2-man6",
+"en": "Nose, rose, toes!",
+"vi": "“Nose, rose, toes!”",
+"polly": true,
+"tiengAnhTrongCauViet": [
+"Nose, rose, toes!"
+]
+},
+{
+"part": "u2-man6",
+"en": "They sound the same at the end: they rhyme!",
+"vi": "Ba từ này có đuôi nghe giống nhau: chúng vần với nhau!"
+},
+{
+"part": "u2-chung",
+"en": "Nose, rose: you found the rhyme!",
+"vi": "“Nose”, “rose”: con tìm ra vần rồi!",
+"tiengAnhTrongCauViet": [
+"Nose",
+"rose"
+]
+},
+{
+"part": "u2-man6",
+"en": "Which one sounds like nose? Rose, or hat?",
+"vi": "Từ nào nghe giống “nose”? “Rose” hay “hat”?",
+"tiengAnhTrongCauViet": [
+"nose",
+"Rose",
+"hat"
+]
+},
+{
+"part": "u2-chung",
+"en": "Nose, hat: they do not sound the same.",
+"vi": "“Nose”, “hat”: hai từ này nghe không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Nose",
+"hat"
+]
+},
+{
+"part": "u2-man6",
+"en": "Nose, toes: you found the rhyme!",
+"vi": "“Nose”, “toes”: con tìm ra vần rồi!",
+"tiengAnhTrongCauViet": [
+"Nose",
+"toes"
+]
+},
+{
+"part": "u2-man6",
+"en": "Which one sounds like nose? Leaf, or toes?",
+"vi": "Từ nào nghe giống “nose”? “Leaf” hay “toes”?",
+"tiengAnhTrongCauViet": [
+"nose",
+"Leaf",
+"toes"
+]
+},
+{
+"part": "u2-man6",
+"en": "Nose, leaf: they do not sound the same.",
+"vi": "“Nose”, “leaf”: hai từ này nghe không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Nose",
+"leaf"
+]
+},
+{
+"part": "u2-man6",
+"en": "Six roses for Na and Ben. Share them fairly!",
+"vi": "Sáu bông hồng cho Na và Ben. Con chia đều nhé!"
+},
+{
+"part": "u2-man6",
+"en": "You shared them fairly: three for Na, and three for Ben!",
+"vi": "Con chia đều rồi: Na ba bông, Ben ba bông!"
+},
+{
+"part": "u2-man6",
+"en": "You looked again, and shared them fairly: three for Na, and three for Ben!",
+"vi": "Con nhìn lại và chia đều rồi: Na ba bông, Ben ba bông!"
+},
+{
+"part": "u2-man6",
+"en": "Red roses for Na, yellow roses for Ben. Put each rose in its vase!",
+"vi": "Hoa đỏ cho Na, hoa vàng cho Ben. Con cắm mỗi bông vào đúng bình nhé!"
+},
+{
+"part": "u2-man6",
+"en": "You put each rose in its vase!",
+"vi": "Con cắm mỗi bông vào đúng bình rồi!"
+},
+{
+"part": "u2-man6",
+"en": "You looked again, and put each rose in its vase!",
+"vi": "Con nhìn lại và cắm mỗi bông vào đúng bình rồi!"
+},
+{
+"part": "u2-man6",
+"en": "They are all red.",
+"vi": "Tất cả đều màu đỏ.",
+"who": "Na"
+},
+{
+"part": "u2-man6",
+"en": "That rose is red.",
+"vi": "Bông đó màu đỏ."
+},
+{
+"part": "u2-man6",
+"en": "That rose is yellow.",
+"vi": "Bông đó màu vàng."
+},
+{
+"part": "u2-man6",
+"en": "We smell the roses. What do we smell with?",
+"vi": "Mình ngửi hoa hồng. Mình ngửi bằng gì nhỉ?"
+},
+{
+"part": "u2-chung",
+"en": "You found the nose: we smell with our nose!",
+"vi": "Con tìm ra cái mũi: mình ngửi bằng mũi!"
+},
+{
+"part": "u2-chung",
+"en": "You looked again, and found the nose: we smell with our nose!",
+"vi": "Con nhìn lại và tìm ra cái mũi: mình ngửi bằng mũi!"
+},
+{
+"part": "u2-chung",
+"en": "That is a tongue.",
+"vi": "Đó là cái lưỡi."
+},
+{
+"part": "u2-man6",
+"en": "Ben eats a strawberry. What does he taste with?",
+"vi": "Ben ăn một quả dâu. Bạn ấy nếm bằng gì nhỉ?"
+},
+{
+"part": "u2-man6",
+"en": "You found the tongue: we taste with our tongue!",
+"vi": "Con tìm ra cái lưỡi: mình nếm bằng lưỡi!"
+},
+{
+"part": "u2-man6",
+"en": "You looked again, and found the tongue: we taste with our tongue!",
+"vi": "Con nhìn lại và tìm ra cái lưỡi: mình nếm bằng lưỡi!"
+},
+{
+"part": "u2-chung",
+"en": "That is a nose.",
+"vi": "Đó là cái mũi."
+},
+{
+"part": "u2-man6",
+"en": "Look at this rose!",
+"vi": "Nhìn bông hồng này xem!",
+"who": "Na"
+},
+{
+"part": "u2-man6",
+"en": "Someone pushed a little round nose into it.",
+"vi": "Có ai đó đã dí cái mũi tròn nhỏ xíu vào đây."
+},
+{
+"part": "u2-man6",
+"en": "Ben draws the rose in the Clue Book.",
+"vi": "Ben vẽ bông hồng vào Sổ Manh Mối."
+},
+{
+"part": "u2-man6",
+"en": "Ah, ah, achoo!",
+"vi": "Ắt, ắt, hắt xì!",
+"who": "Na"
+},
+{
+"part": "u2-man6",
+"en": "Shh, listen!",
+"vi": "Suỵt, nghe kìa!",
+"who": "Lam"
+},
+{
+"part": "u2-man6",
+"en": "A big sound comes from the rocks.",
+"vi": "Có tiếng ầm ầm vọng ra từ phía núi đá."
+},
+{
+"part": "u2-man6",
+"en": "Clue seven: it has a little round nose!",
+"vi": "Manh mối số bảy: nó có cái mũi tròn nhỏ xíu!"
+},
+{
+"part": "u2-man6",
+"en": "Shh, what is that big sound?",
+"vi": "Suỵt, tiếng gì mà to thế nhỉ?"
+},
+{
+"part": "u2-man7",
+"en": "A waterfall!",
+"vi": "Một cái thác nước!"
+},
+{
+"part": "u2-man7",
+"en": "It is so loud!",
+"vi": "Tiếng to quá!",
+"who": "Lam"
+},
+{
+"part": "u2-man7",
+"en": "Ben hears the waterfall with his ears. Tap Ben’s ear!",
+"vi": "Ben nghe tiếng thác bằng tai. Con chạm vào tai của Ben nhé!"
+},
+{
+"part": "u2-man7",
+"en": "You found Ben’s ear!",
+"vi": "Con tìm ra tai của Ben rồi!"
+},
+{
+"part": "u2-man7",
+"en": "You looked again, and found Ben’s ear!",
+"vi": "Con nhìn lại và tìm ra tai của Ben rồi!"
+},
+{
+"part": "u2-man7",
+"en": "Ears! Ears!",
+"vi": "Tai! Tai!",
+"polly": true
+},
+{
+"part": "u2-man7",
+"en": "Now you! Put your hands on your ears, and listen.",
+"vi": "Đến con! Con khum tay lên tai và lắng nghe nhé."
+},
+{
+"part": "u2-man7",
+"en": "You found your own ears!",
+"vi": "Con tìm ra tai của chính mình rồi!"
+},
+{
+"part": "u2-man7",
+"en": "Listen to the waterfall. Tap it!",
+"vi": "Con nghe tiếng thác nhé. Con chạm vào thác nào!"
+},
+{
+"part": "u2-man7",
+"en": "The waterfall is loud!",
+"vi": "Thác nước kêu to lắm!"
+},
+{
+"part": "u2-man7",
+"en": "Loud! Loud!",
+"vi": "To! To!",
+"polly": true
+},
+{
+"part": "u2-man7",
+"en": "Now tap the little leaf!",
+"vi": "Giờ con chạm vào chiếc lá nhỏ nhé!"
+},
+{
+"part": "u2-man7",
+"en": "Drip, drip: the leaf is quiet.",
+"vi": "Tí tách: chiếc lá kêu khẽ thôi."
+},
+{
+"part": "u2-man7",
+"en": "Quiet! Quiet!",
+"vi": "Khẽ! Khẽ!",
+"polly": true
+},
+{
+"part": "u2-man7",
+"en": "Tap the quiet one!",
+"vi": "Con chạm vào cái kêu khẽ nhé!"
+},
+{
+"part": "u2-man7",
+"en": "You found the quiet one: the leaf!",
+"vi": "Con tìm ra cái kêu khẽ: chiếc lá!"
+},
+{
+"part": "u2-man7",
+"en": "You looked again, and found the quiet one: the leaf!",
+"vi": "Con nhìn lại và tìm ra cái kêu khẽ: chiếc lá!"
+},
+{
+"part": "u2-chung",
+"en": "Now tap the loud one!",
+"vi": "Giờ con chạm vào cái kêu to nhé!"
+},
+{
+"part": "u2-man7",
+"en": "You found the loud one: the waterfall!",
+"vi": "Con tìm ra cái kêu to: thác nước!"
+},
+{
+"part": "u2-man7",
+"en": "You looked again, and found the loud one: the waterfall!",
+"vi": "Con nhìn lại và tìm ra cái kêu to: thác nước!"
+},
+{
+"part": "u2-man7",
+"en": "The waterfall is loud.",
+"vi": "Thác nước kêu to."
+},
+{
+"part": "u2-man7",
+"en": "The leaf is quiet.",
+"vi": "Chiếc lá kêu khẽ."
+},
+{
+"part": "u2-man7",
+"en": "Listen! Who makes this sound?",
+"vi": "Con nghe nhé! Ai kêu thế nhỉ?"
+},
+{
+"part": "u2-man7",
+"en": "You heard the duck!",
+"vi": "Con nghe ra tiếng cô vịt rồi!"
+},
+{
+"part": "u2-man7",
+"en": "You looked again, and heard the duck!",
+"vi": "Con nhìn lại và nghe ra tiếng cô vịt rồi!"
+},
+{
+"part": "u2-man7",
+"en": "And who makes this sound?",
+"vi": "Còn tiếng này là của ai?"
+},
+{
+"part": "u2-man7",
+"en": "You heard the frog!",
+"vi": "Con nghe ra tiếng chú ếch rồi!"
+},
+{
+"part": "u2-man7",
+"en": "You looked again, and heard the frog!",
+"vi": "Con nhìn lại và nghe ra tiếng chú ếch rồi!"
+},
+{
+"part": "u2-man7",
+"en": "This one is very quiet. Who is it?",
+"vi": "Tiếng này khẽ lắm. Ai đấy nhỉ?"
+},
+{
+"part": "u2-man7",
+"en": "You heard the little bird!",
+"vi": "Con nghe ra tiếng chú chim nhỏ rồi!"
+},
+{
+"part": "u2-man7",
+"en": "You looked again, and heard the little bird!",
+"vi": "Con nhìn lại và nghe ra tiếng chú chim nhỏ rồi!"
+},
+{
+"part": "u2-man7",
+"en": "That is the frog.",
+"vi": "Đó là chú ếch."
+},
+{
+"part": "u2-man7",
+"en": "That is the duck.",
+"vi": "Đó là cô vịt."
+},
+{
+"part": "u2-man7",
+"en": "That is the bird.",
+"vi": "Đó là chú chim."
+},
+{
+"part": "u2-man7",
+"en": "A cave, behind the waterfall!",
+"vi": "Sau thác có một cái hang!",
+"who": "Na"
+},
+{
+"part": "u2-man7",
+"en": "It is quiet in here.",
+"vi": "Trong này yên ắng quá."
+},
+{
+"part": "u2-man7",
+"en": "The cave says it back: an echo!",
+"vi": "Cái hang nói lại y như thế: tiếng vọng đấy!"
+},
+{
+"part": "u2-man7",
+"en": "Sun, sock!",
+"vi": "“Sun, sock!”",
+"polly": true,
+"tiengAnhTrongCauViet": [
+"Sun, sock!"
+]
+},
+{
+"part": "u2-man7",
+"en": "Sun and sock start the same!",
+"vi": "“Sun” và “sock” bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Sun",
+"sock"
+]
+},
+{
+"part": "u2-chung",
+"en": "Sun, sock: they start the same!",
+"vi": "“Sun”, “sock”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Sun",
+"sock"
+]
+},
+{
+"part": "u2-chung",
+"en": "Which one starts like sun? Sock, or hat?",
+"vi": "Từ nào bắt đầu giống “sun”? “Sock” hay “hat”?",
+"tiengAnhTrongCauViet": [
+"sun",
+"Sock",
+"hat"
+]
+},
+{
+"part": "u2-chung",
+"en": "Sun, hat: they do not start the same.",
+"vi": "“Sun”, “hat”: hai từ này bắt đầu khác nhau.",
+"tiengAnhTrongCauViet": [
+"Sun",
+"hat"
+]
+},
+{
+"part": "u2-man7",
+"en": "Hat, hand: they start the same!",
+"vi": "“Hat”, “hand”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Hat",
+"hand"
+]
+},
+{
+"part": "u2-man7",
+"en": "Which one starts like hat? Leaf, or hand?",
+"vi": "Từ nào bắt đầu giống “hat”? “Leaf” hay “hand”?",
+"tiengAnhTrongCauViet": [
+"hat",
+"Leaf",
+"hand"
+]
+},
+{
+"part": "u2-man7",
+"en": "Hat, leaf: they do not start the same.",
+"vi": "“Hat”, “leaf”: hai từ này bắt đầu khác nhau.",
+"tiengAnhTrongCauViet": [
+"Hat",
+"leaf"
+]
+},
+{
+"part": "u2-man7",
+"en": "Toes, nose: you found the rhyme!",
+"vi": "“Toes”, “nose”: con tìm ra vần rồi!",
+"tiengAnhTrongCauViet": [
+"Toes",
+"nose"
+]
+},
+{
+"part": "u2-man7",
+"en": "Which one sounds like toes? Ear, or nose?",
+"vi": "Từ nào nghe giống “toes”? “Ear” hay “nose”?",
+"tiengAnhTrongCauViet": [
+"toes",
+"Ear",
+"nose"
+]
+},
+{
+"part": "u2-man7",
+"en": "Toes, ear: they do not sound the same.",
+"vi": "“Toes”, “ear”: hai từ này nghe không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Toes",
+"ear"
+]
+},
+{
+"part": "u2-man7",
+"en": "Sniff, it smells like mango in here! What do we smell with?",
+"vi": "Hít, trong này có mùi xoài! Mình ngửi bằng gì nhỉ?"
+},
+{
+"part": "u2-man7",
+"en": "Drip, drip! What do we hear with?",
+"vi": "Tí tách! Mình nghe bằng gì nhỉ?"
+},
+{
+"part": "u2-chung",
+"en": "You found the ear: we hear with our ears!",
+"vi": "Con tìm ra cái tai: mình nghe bằng tai!"
+},
+{
+"part": "u2-chung",
+"en": "You looked again, and found the ear: we hear with our ears!",
+"vi": "Con nhìn lại và tìm ra cái tai: mình nghe bằng tai!"
+},
+{
+"part": "u2-man7",
+"en": "A sound comes from the dark: pip, pip!",
+"vi": "Có tiếng vọng ra từ chỗ tối: pip, pip!"
+},
+{
+"part": "u2-man7",
+"en": "You found the surprised face: Na feels surprised!",
+"vi": "Con tìm ra mặt ngạc nhiên: Na đang ngạc nhiên!"
+},
+{
+"part": "u2-man7",
+"en": "You looked again, and found the surprised face: Na feels surprised!",
+"vi": "Con nhìn lại và tìm ra mặt ngạc nhiên: Na đang ngạc nhiên!"
+},
+{
+"part": "u2-man7",
+"en": "Na did not know that sound. How does Na feel?",
+"vi": "Na không biết đó là tiếng gì. Na cảm thấy thế nào?"
+},
+{
+"part": "u2-man7",
+"en": "You found the excited face: Lam feels excited!",
+"vi": "Con tìm ra mặt háo hức: Lam đang háo hức!"
+},
+{
+"part": "u2-man7",
+"en": "You looked again, and found the excited face: Lam feels excited!",
+"vi": "Con nhìn lại và tìm ra mặt háo hức: Lam đang háo hức!"
+},
+{
+"part": "u2-man7",
+"en": "Lam wants to find out who it is. How does Lam feel?",
+"vi": "Lam muốn biết đó là ai. Lam cảm thấy thế nào?"
+},
+{
+"part": "u2-man7",
+"en": "That face looks sad.",
+"vi": "Khuôn mặt đó đang buồn."
+},
+{
+"part": "u2-man7",
+"en": "That face looks scared.",
+"vi": "Khuôn mặt đó đang sợ."
+},
+{
+"part": "u2-man7",
+"en": "Look, a wavy line in the sand!",
+"vi": "Nhìn kìa, một đường lượn sóng trên cát!",
+"who": "Ben"
+},
+{
+"part": "u2-man7",
+"en": "It drags a tail.",
+"vi": "Nó kéo lê một cái đuôi."
+},
+{
+"part": "u2-man7",
+"en": "Ben draws the wavy line in the Clue Book.",
+"vi": "Ben vẽ đường lượn sóng vào Sổ Manh Mối."
+},
+{
+"part": "u2-man7",
+"en": "Is that a monster?",
+"vi": "Có phải quái vật không?",
+"who": "Na"
+},
+{
+"part": "u2-man7",
+"en": "Sorry, that was my tummy!",
+"vi": "Xin lỗi, bụng mình réo đấy!",
+"who": "Lam"
+},
+{
+"part": "u2-man7",
+"en": "I see light, and steps going up!",
+"vi": "Mình thấy ánh sáng, và có bậc thang đi lên!",
+"who": "Na"
+},
+{
+"part": "u2-man7",
+"en": "Clue eight: it says “pip”, and it has a tail!",
+"vi": "Manh mối số tám: nó kêu “pip” và nó có đuôi!",
+"tiengAnhTrongCauViet": [
+"pip"
+]
+},
+{
+"part": "u2-man7",
+"en": "Up the steps, to the lookout!",
+"vi": "Leo bậc thang lên chòi ngắm nào!"
+},
+{
+"part": "u2-man8",
+"en": "The lookout, at the top of the steps!",
+"vi": "Chòi ngắm, ngay trên đầu bậc thang!"
+},
+{
+"part": "u2-man8",
+"en": "We can see the whole hill.",
+"vi": "Mình nhìn được cả ngọn đồi.",
+"who": "Ben"
+},
+{
+"part": "u2-man8",
+"en": "Na looks far away with her eyes. Tap Na’s eyes!",
+"vi": "Na nhìn ra xa bằng mắt. Con chạm vào mắt của Na nhé!"
+},
+{
+"part": "u2-man8",
+"en": "You found Na’s eyes!",
+"vi": "Con tìm ra mắt của Na rồi!"
+},
+{
+"part": "u2-man8",
+"en": "You looked again, and found Na’s eyes!",
+"vi": "Con nhìn lại và tìm ra mắt của Na rồi!"
+},
+{
+"part": "u2-man8",
+"en": "Eyes! Eyes!",
+"vi": "Mắt! Mắt!",
+"polly": true
+},
+{
+"part": "u2-man8",
+"en": "I see with my eyes.",
+"vi": "Mình nhìn bằng mắt.",
+"who": "Na"
+},
+{
+"part": "u2-man8",
+"en": "Look down: the stream, the forest, the bridge!",
+"vi": "Nhìn xuống kìa: con suối, khu rừng, cây cầu!"
+},
+{
+"part": "u2-man8",
+"en": "We walked all that way!",
+"vi": "Mình đã đi hết chừng ấy đường!",
+"who": "Lam"
+},
+{
+"part": "u2-man8",
+"en": "Something orange is next to the tree. Tap next to the tree!",
+"vi": "Có cái gì màu cam ở bên cạnh cái cây. Con chạm vào bên cạnh cái cây nhé!"
+},
+{
+"part": "u2-man8",
+"en": "Next to! Next to!",
+"vi": "Bên cạnh! Bên cạnh!",
+"polly": true
+},
+{
+"part": "u2-man8",
+"en": "Now it is between the two rocks. Tap between the rocks!",
+"vi": "Giờ nó ở giữa hai tảng đá. Con chạm vào giữa hai tảng đá nhé!"
+},
+{
+"part": "u2-man8",
+"en": "Between! Between!",
+"vi": "Ở giữa! Ở giữa!",
+"polly": true
+},
+{
+"part": "u2-man8",
+"en": "Polly flies down to look. Tap between the two rocks!",
+"vi": "Polly bay xuống xem. Con chạm vào giữa hai tảng đá nhé!"
+},
+{
+"part": "u2-man8",
+"en": "You found the place between the two rocks!",
+"vi": "Con tìm ra chỗ giữa hai tảng đá rồi!"
+},
+{
+"part": "u2-man8",
+"en": "You looked again, and found the place between the two rocks!",
+"vi": "Con nhìn lại và tìm ra chỗ giữa hai tảng đá rồi!"
+},
+{
+"part": "u2-man8",
+"en": "Now tap next to the tree!",
+"vi": "Giờ con chạm vào bên cạnh cái cây nhé!"
+},
+{
+"part": "u2-man8",
+"en": "You found the place next to the tree!",
+"vi": "Con tìm ra chỗ bên cạnh cái cây rồi!"
+},
+{
+"part": "u2-man8",
+"en": "You looked again, and found the place next to the tree!",
+"vi": "Con nhìn lại và tìm ra chỗ bên cạnh cái cây rồi!"
+},
+{
+"part": "u2-chung",
+"en": "That is next to the tree.",
+"vi": "Đó là bên cạnh cái cây."
+},
+{
+"part": "u2-chung",
+"en": "That is between the two rocks.",
+"vi": "Đó là giữa hai tảng đá."
+},
+{
+"part": "u2-man8",
+"en": "Ben looks through the binoculars.",
+"vi": "Ben nhìn qua ống nhòm."
+},
+{
+"part": "u2-man8",
+"en": "It runs behind the rock!",
+"vi": "Nó chạy ra sau tảng đá!"
+},
+{
+"part": "u2-man8",
+"en": "Something hides behind the rock. Tap it!",
+"vi": "Có cái gì trốn phía sau tảng đá. Con chạm vào nhé!"
+},
+{
+"part": "u2-man8",
+"en": "You found what is behind the rock: a tail!",
+"vi": "Con tìm ra thứ ở phía sau tảng đá: một cái đuôi!"
+},
+{
+"part": "u2-man8",
+"en": "You looked again, and found what is behind the rock: a tail!",
+"vi": "Con nhìn lại và tìm ra thứ ở phía sau tảng đá: một cái đuôi!"
+},
+{
+"part": "u2-man8",
+"en": "Now tap what is in front of the rock!",
+"vi": "Giờ con chạm vào thứ ở phía trước tảng đá nhé!"
+},
+{
+"part": "u2-man8",
+"en": "You found what is in front of the rock: the bird!",
+"vi": "Con tìm ra thứ ở phía trước tảng đá: chú chim!"
+},
+{
+"part": "u2-man8",
+"en": "You looked again, and found what is in front of the rock: the bird!",
+"vi": "Con nhìn lại và tìm ra thứ ở phía trước tảng đá: chú chim!"
+},
+{
+"part": "u2-man8",
+"en": "The tail is behind the rock.",
+"vi": "Cái đuôi ở phía sau tảng đá."
+},
+{
+"part": "u2-man8",
+"en": "The bird is in front of the rock.",
+"vi": "Chú chim ở phía trước tảng đá."
+},
+{
+"part": "u2-man8",
+"en": "You found the number four: four birds!",
+"vi": "Con tìm ra số bốn: bốn chú chim!"
+},
+{
+"part": "u2-man8",
+"en": "You looked again, and found the number four: four birds!",
+"vi": "Con nhìn lại và tìm ra số bốn: bốn chú chim!"
+},
+{
+"part": "u2-man8",
+"en": "Look at the birds in the tree. How many birds?",
+"vi": "Con nhìn mấy chú chim trên cây. Có mấy chú chim?"
+},
+{
+"part": "u2-man8",
+"en": "That is the number three.",
+"vi": "Đó là số ba."
+},
+{
+"part": "u2-man8",
+"en": "That is the number five.",
+"vi": "Đó là số năm."
+},
+{
+"part": "u2-man8",
+"en": "You found the number two: two rocks!",
+"vi": "Con tìm ra số hai: hai tảng đá!"
+},
+{
+"part": "u2-man8",
+"en": "You looked again, and found the number two: two rocks!",
+"vi": "Con nhìn lại và tìm ra số hai: hai tảng đá!"
+},
+{
+"part": "u2-man8",
+"en": "Now look at the rocks. How many rocks?",
+"vi": "Giờ con nhìn mấy tảng đá. Có mấy tảng đá?"
+},
+{
+"part": "u2-man8",
+"en": "That is the number one.",
+"vi": "Đó là số một."
+},
+{
+"part": "u2-man8",
+"en": "Listen! Tap the quiet one.",
+"vi": "Con nghe nhé! Con chạm vào cái kêu khẽ."
+},
+{
+"part": "u2-chung",
+"en": "You found the quiet one: the little bird!",
+"vi": "Con tìm ra cái kêu khẽ: chú chim nhỏ!"
+},
+{
+"part": "u2-chung",
+"en": "You looked again, and found the quiet one: the little bird!",
+"vi": "Con nhìn lại và tìm ra cái kêu khẽ: chú chim nhỏ!"
+},
+{
+"part": "u2-man8",
+"en": "You found the loud one: the bell!",
+"vi": "Con tìm ra cái kêu to: cái chuông!"
+},
+{
+"part": "u2-man8",
+"en": "You looked again, and found the loud one: the bell!",
+"vi": "Con nhìn lại và tìm ra cái kêu to: cái chuông!"
+},
+{
+"part": "u2-man8",
+"en": "The bell is loud.",
+"vi": "Cái chuông kêu to."
+},
+{
+"part": "u2-chung",
+"en": "The little bird is quiet.",
+"vi": "Chú chim nhỏ kêu khẽ."
+},
+{
+"part": "u2-man8",
+"en": "Bell, bird: they start the same!",
+"vi": "“Bell”, “bird”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Bell",
+"bird"
+]
+},
+{
+"part": "u2-man8",
+"en": "Which one starts like bell? Sun, or bird?",
+"vi": "Từ nào bắt đầu giống “bell”? “Sun” hay “bird”?",
+"tiengAnhTrongCauViet": [
+"bell",
+"Sun",
+"bird"
+]
+},
+{
+"part": "u2-man8",
+"en": "Bell, sun: they do not start the same.",
+"vi": "“Bell”, “sun”: hai từ này bắt đầu khác nhau.",
+"tiengAnhTrongCauViet": [
+"Bell",
+"sun"
+]
+},
+{
+"part": "u2-man8",
+"en": "You found it: it is afternoon!",
+"vi": "Con tìm ra rồi: bây giờ là buổi chiều!"
+},
+{
+"part": "u2-man8",
+"en": "You looked again, and found it: it is afternoon!",
+"vi": "Con nhìn lại và tìm ra rồi: bây giờ là buổi chiều!"
+},
+{
+"part": "u2-man8",
+"en": "The sun is low, and the sky is orange. Is it morning, afternoon, or night?",
+"vi": "Mặt trời xuống thấp, trời ngả màu cam. Bây giờ là buổi sáng, buổi chiều hay buổi tối?"
+},
+{
+"part": "u2-man8",
+"en": "That is the morning.",
+"vi": "Đó là buổi sáng."
+},
+{
+"part": "u2-man8",
+"en": "That is the night.",
+"vi": "Đó là buổi tối."
+},
+{
+"part": "u2-man8",
+"en": "Two big eyes are looking at us!",
+"vi": "Có hai con mắt to đang nhìn mình!",
+"who": "Ben"
+},
+{
+"part": "u2-man8",
+"en": "It is small, and it looks shy.",
+"vi": "Nó nhỏ xíu và có vẻ nhút nhát."
+},
+{
+"part": "u2-man8",
+"en": "Ben draws the two big eyes in the Clue Book.",
+"vi": "Ben vẽ hai con mắt to vào Sổ Manh Mối."
+},
+{
+"part": "u2-man8",
+"en": "Ben looks one more time.",
+"vi": "Ben nhìn thêm một lần nữa."
+},
+{
+"part": "u2-man8",
+"en": "Aaah, a giant eye!",
+"vi": "Á, một con mắt khổng lồ!",
+"who": "Ben"
+},
+{
+"part": "u2-man8",
+"en": "It went to the big tree.",
+"vi": "Nó chạy về phía cái cây to rồi.",
+"who": "Na"
+},
+{
+"part": "u2-man8",
+"en": "Let’s go and say hello, very quietly.",
+"vi": "Mình tới chào nó thật khẽ nhé."
+},
+{
+"part": "u2-man8",
+"en": "Clue nine: two big eyes, and it is very shy!",
+"vi": "Manh mối số chín: hai con mắt to, và nó rất nhút nhát!"
+},
+{
+"part": "u2-man8",
+"en": "To the big tree, on tiptoe!",
+"vi": "Nhón chân tới chỗ cái cây to nào!"
+},
+{
+"part": "u2-man9",
+"en": "The big tree, at the top of the hill.",
+"vi": "Cái cây to trên đỉnh đồi."
+},
+{
+"part": "u2-man9",
+"en": "Shh, on tiptoe!",
+"vi": "Suỵt, đi nhón chân thôi!",
+"who": "Na"
+},
+{
+"part": "u2-man9",
+"en": "A bed of leaves is between the two rocks. Tap between the rocks!",
+"vi": "Có một cái ổ lá ở giữa hai tảng đá. Con chạm vào giữa hai tảng đá nhé!"
+},
+{
+"part": "u2-man9",
+"en": "You found the bed between the two rocks!",
+"vi": "Con tìm ra cái ổ ở giữa hai tảng đá rồi!"
+},
+{
+"part": "u2-man9",
+"en": "You looked again, and found the bed between the two rocks!",
+"vi": "Con nhìn lại và tìm ra cái ổ ở giữa hai tảng đá rồi!"
+},
+{
+"part": "u2-man9",
+"en": "Someone peeks out next to the tree. Tap next to the tree!",
+"vi": "Có ai đó ló ra ở bên cạnh cái cây. Con chạm vào bên cạnh cái cây nhé!"
+},
+{
+"part": "u2-man9",
+"en": "You found who is next to the tree!",
+"vi": "Con tìm ra bạn ở bên cạnh cái cây rồi!"
+},
+{
+"part": "u2-man9",
+"en": "You looked again, and found who is next to the tree!",
+"vi": "Con nhìn lại và tìm ra bạn ở bên cạnh cái cây rồi!"
+},
+{
+"part": "u2-man9",
+"en": "A baby dinosaur!",
+"vi": "Một chú khủng long con!"
+},
+{
+"part": "u2-man9",
+"en": "It looks scared.",
+"vi": "Trông nó có vẻ sợ.",
+"who": "Ben"
+},
+{
+"part": "u2-man9",
+"en": "It loves fruit. Tap the mango, then tap the leaf!",
+"vi": "Nó thích ăn quả. Con chạm vào quả xoài, rồi chạm vào chiếc lá nhé!"
+},
+{
+"part": "u2-chung",
+"en": "You did both things, in order!",
+"vi": "Con làm đủ hai việc, đúng thứ tự!"
+},
+{
+"part": "u2-chung",
+"en": "You looked again, and did both things, in order!",
+"vi": "Con nhìn lại và làm đủ hai việc, đúng thứ tự!"
+},
+{
+"part": "u2-man9",
+"en": "First, the mango.",
+"vi": "Trước tiên là quả xoài."
+},
+{
+"part": "u2-man9",
+"en": "Then, the leaf.",
+"vi": "Sau đó là chiếc lá."
+},
+{
+"part": "u2-man9",
+"en": "Now tap the strawberry, then tap the leaf!",
+"vi": "Giờ con chạm vào quả dâu, rồi chạm vào chiếc lá nhé!"
+},
+{
+"part": "u2-chung",
+"en": "You did both things again, in order!",
+"vi": "Con lại làm đủ hai việc, đúng thứ tự!"
+},
+{
+"part": "u2-chung",
+"en": "You looked again, and did both things again, in order!",
+"vi": "Con nhìn lại và lại làm đủ hai việc, đúng thứ tự!"
+},
+{
+"part": "u2-man9",
+"en": "First, the strawberry.",
+"vi": "Trước tiên là quả dâu."
+},
+{
+"part": "u2-man9",
+"en": "Now you! Clap two times, then wave hello.",
+"vi": "Đến con! Con vỗ tay hai cái, rồi vẫy tay chào nhé."
+},
+{
+"part": "u2-man9",
+"en": "Clap, clap, and a wave: just like that!",
+"vi": "Vỗ, vỗ, rồi vẫy tay: đúng như thế!"
+},
+{
+"part": "u2-man9",
+"en": "It sniffs the mango, and takes a big bite!",
+"vi": "Nó ngửi quả xoài, rồi cắn một miếng thật to!"
+},
+{
+"part": "u2-man9",
+"en": "It says “pip”: let’s call it Pip!",
+"vi": "Nó kêu “pip”: mình gọi bạn ấy là Pip nhé!",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"pip"
+]
+},
+{
+"part": "u2-man9",
+"en": "Pip smells the mango. What does Pip smell with?",
+"vi": "Pip ngửi quả xoài. Pip ngửi bằng gì nhỉ?"
+},
+{
+"part": "u2-man9",
+"en": "You found the nose: Pip smells with its nose!",
+"vi": "Con tìm ra cái mũi: Pip ngửi bằng mũi!"
+},
+{
+"part": "u2-man9",
+"en": "You looked again, and found the nose: Pip smells with its nose!",
+"vi": "Con nhìn lại và tìm ra cái mũi: Pip ngửi bằng mũi!"
+},
+{
+"part": "u2-man9",
+"en": "Polly sings a song. What does Pip hear with?",
+"vi": "Polly hát một bài. Pip nghe bằng gì nhỉ?"
+},
+{
+"part": "u2-man9",
+"en": "You found the ear: Pip hears with its ears!",
+"vi": "Con tìm ra cái tai: Pip nghe bằng tai!"
+},
+{
+"part": "u2-man9",
+"en": "You looked again, and found the ear: Pip hears with its ears!",
+"vi": "Con nhìn lại và tìm ra cái tai: Pip nghe bằng tai!"
+},
+{
+"part": "u2-man9",
+"en": "Pip looks at Na. What does Pip see with?",
+"vi": "Pip nhìn Na. Pip nhìn bằng gì nhỉ?"
+},
+{
+"part": "u2-man9",
+"en": "You found the eye: Pip sees with its eyes!",
+"vi": "Con tìm ra con mắt: Pip nhìn bằng mắt!"
+},
+{
+"part": "u2-man9",
+"en": "You looked again, and found the eye: Pip sees with its eyes!",
+"vi": "Con nhìn lại và tìm ra con mắt: Pip nhìn bằng mắt!"
+},
+{
+"part": "u2-man9",
+"en": "That is an eye.",
+"vi": "Đó là con mắt."
+},
+{
+"part": "u2-man9",
+"en": "Pip eats a strawberry. What does Pip taste with?",
+"vi": "Pip ăn một quả dâu. Pip nếm bằng gì nhỉ?"
+},
+{
+"part": "u2-chung",
+"en": "You found the tongue: Pip tastes with its tongue!",
+"vi": "Con tìm ra cái lưỡi: Pip nếm bằng lưỡi!"
+},
+{
+"part": "u2-chung",
+"en": "You looked again, and found the tongue: Pip tastes with its tongue!",
+"vi": "Con nhìn lại và tìm ra cái lưỡi: Pip nếm bằng lưỡi!"
+},
+{
+"part": "u2-man9",
+"en": "Na strokes Pip’s back. What does Na touch with?",
+"vi": "Na vuốt lưng Pip. Na sờ bằng gì nhỉ?"
+},
+{
+"part": "u2-man9",
+"en": "You found the hand: Na touches with her hands!",
+"vi": "Con tìm ra bàn tay: Na sờ bằng tay!"
+},
+{
+"part": "u2-man9",
+"en": "You looked again, and found the hand: Na touches with her hands!",
+"vi": "Con nhìn lại và tìm ra bàn tay: Na sờ bằng tay!"
+},
+{
+"part": "u2-man9",
+"en": "Pip’s tail, and Pip’s arm: one is long. Tap the long one!",
+"vi": "Đuôi của Pip và tay của Pip: có một cái dài. Con chạm vào cái dài nhé!"
+},
+{
+"part": "u2-man9",
+"en": "You found the long one: the tail!",
+"vi": "Con tìm ra cái dài: cái đuôi!"
+},
+{
+"part": "u2-man9",
+"en": "You looked again, and found the long one: the tail!",
+"vi": "Con nhìn lại và tìm ra cái dài: cái đuôi!"
+},
+{
+"part": "u2-man9",
+"en": "Now tap the short one!",
+"vi": "Giờ con chạm vào cái ngắn nhé!"
+},
+{
+"part": "u2-man9",
+"en": "You found the short one: the arm!",
+"vi": "Con tìm ra cái ngắn: cánh tay!"
+},
+{
+"part": "u2-man9",
+"en": "You looked again, and found the short one: the arm!",
+"vi": "Con nhìn lại và tìm ra cái ngắn: cánh tay!"
+},
+{
+"part": "u2-man9",
+"en": "The tail is long.",
+"vi": "Cái đuôi thì dài."
+},
+{
+"part": "u2-man9",
+"en": "The arm is short.",
+"vi": "Cánh tay thì ngắn."
+},
+{
+"part": "u2-man9",
+"en": "You found it: orange, just like Pip!",
+"vi": "Con tìm ra rồi: màu cam, giống hệt Pip!"
+},
+{
+"part": "u2-man9",
+"en": "You looked again, and found it: orange, just like Pip!",
+"vi": "Con nhìn lại và tìm ra rồi: màu cam, giống hệt Pip!"
+},
+{
+"part": "u2-man9",
+"en": "They are all orange.",
+"vi": "Tất cả đều màu cam.",
+"who": "Na"
+},
+{
+"part": "u2-man9",
+"en": "Pip keeps a carrot, a leaf and a flower. What colour are they all?",
+"vi": "Pip cất một củ cà rốt, một chiếc lá và một bông hoa. Tất cả có màu gì?"
+},
+{
+"part": "u2-man9",
+"en": "That is blue.",
+"vi": "Đó là màu xanh."
+},
+{
+"part": "u2-man9",
+"en": "That is pink.",
+"vi": "Đó là màu hồng."
+},
+{
+"part": "u2-man9",
+"en": "Three toes, little hands, a round nose, a tail!",
+"vi": "Ba ngón chân, bàn tay nhỏ, cái mũi tròn, cái đuôi!",
+"who": "Ben"
+},
+{
+"part": "u2-man9",
+"en": "It was you, Pip!",
+"vi": "Chính là bạn đấy, Pip!"
+},
+{
+"part": "u2-man9",
+"en": "Ben draws a big heart in the Clue Book.",
+"vi": "Ben vẽ một trái tim to vào Sổ Manh Mối."
+},
+{
+"part": "u2-man9",
+"en": "Pip does everything Na does!",
+"vi": "Na làm gì, Pip làm theo nấy!"
+},
+{
+"part": "u2-man9",
+"en": "Pip! Pip!",
+"vi": "Pip! Pip!",
+"polly": true
+},
+{
+"part": "u2-man9",
+"en": "The sun goes down.",
+"vi": "Mặt trời sắp lặn rồi."
+},
+{
+"part": "u2-man9",
+"en": "Come with us, Pip: a party at the Playground!",
+"vi": "Đi với tụi mình nhé, Pip: về Sân chơi mở hội!",
+"who": "Lam"
+},
+{
+"part": "u2-man9",
+"en": "Clue ten: Pip is our new friend!",
+"vi": "Manh mối số mười: Pip là bạn mới của tụi mình!"
+},
+{
+"part": "u2-man9",
+"en": "Party! Party!",
+"vi": "Mở hội! Mở hội!",
+"polly": true
+},
+{
+"part": "u2-man10",
+"en": "Night at the Playground: lanterns on!",
+"vi": "Sân chơi buổi tối: thắp đèn lồng lên nào!"
+},
+{
+"part": "u2-man10",
+"en": "A party for Pip!",
+"vi": "Mở hội mừng Pip!",
+"who": "Lam"
+},
+{
+"part": "u2-man10",
+"en": "Pip has never seen a party before.",
+"vi": "Pip chưa thấy đêm hội bao giờ."
+},
+{
+"part": "u2-man10",
+"en": "Come and play our games, Pip!",
+"vi": "Vào chơi với tụi mình đi, Pip!",
+"who": "Ben"
+},
+{
+"part": "u2-man10",
+"en": "Game one! Tap the lantern, then tap the drum.",
+"vi": "Trò thứ nhất! Con chạm vào đèn lồng, rồi chạm vào cái trống nhé."
+},
+{
+"part": "u2-man10",
+"en": "First, the lantern.",
+"vi": "Trước tiên là đèn lồng."
+},
+{
+"part": "u2-man10",
+"en": "Then, the drum.",
+"vi": "Sau đó là cái trống."
+},
+{
+"part": "u2-man10",
+"en": "Now tap the bell, then tap the lantern!",
+"vi": "Giờ con chạm vào cái chuông, rồi chạm vào đèn lồng nhé!"
+},
+{
+"part": "u2-man10",
+"en": "First, the bell.",
+"vi": "Trước tiên là cái chuông."
+},
+{
+"part": "u2-man10",
+"en": "Then, the lantern.",
+"vi": "Sau đó là đèn lồng."
+},
+{
+"part": "u2-man10",
+"en": "Game two! Put Pip between Lam and Na.",
+"vi": "Trò thứ hai! Con đặt Pip vào giữa Lam và Na nhé."
+},
+{
+"part": "u2-man10",
+"en": "You put Pip between Lam and Na!",
+"vi": "Con đặt Pip vào giữa Lam và Na rồi!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and put Pip between Lam and Na!",
+"vi": "Con nhìn lại và đặt Pip vào giữa Lam và Na rồi!"
+},
+{
+"part": "u2-man10",
+"en": "That is not between Lam and Na.",
+"vi": "Đó chưa phải ở giữa Lam và Na."
+},
+{
+"part": "u2-man10",
+"en": "Now put Polly next to Ben!",
+"vi": "Giờ con đặt Polly ở bên cạnh Ben nhé!"
+},
+{
+"part": "u2-man10",
+"en": "You put Polly next to Ben!",
+"vi": "Con đặt Polly ở bên cạnh Ben rồi!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and put Polly next to Ben!",
+"vi": "Con nhìn lại và đặt Polly ở bên cạnh Ben rồi!"
+},
+{
+"part": "u2-man10",
+"en": "That is not next to Ben.",
+"vi": "Đó chưa phải bên cạnh Ben."
+},
+{
+"part": "u2-man10",
+"en": "Pip, pan: they start the same!",
+"vi": "“Pip”, “pan”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Pip",
+"pan"
+]
+},
+{
+"part": "u2-man10",
+"en": "Game three! Which one starts like Pip: pan, or sock?",
+"vi": "Trò thứ ba! Từ nào bắt đầu giống “Pip”: “pan” hay “sock”?",
+"tiengAnhTrongCauViet": [
+"Pip",
+"pan",
+"sock"
+]
+},
+{
+"part": "u2-man10",
+"en": "Pip, sock: they do not start the same.",
+"vi": "“Pip”, “sock”: hai từ này bắt đầu khác nhau.",
+"tiengAnhTrongCauViet": [
+"Pip",
+"sock"
+]
+},
+{
+"part": "u2-man10",
+"en": "Pan, pig: they start the same!",
+"vi": "“Pan”, “pig”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Pan",
+"pig"
+]
+},
+{
+"part": "u2-man10",
+"en": "Which one starts like pan? Hat, or pig?",
+"vi": "Từ nào bắt đầu giống “pan”? “Hat” hay “pig”?",
+"tiengAnhTrongCauViet": [
+"pan",
+"Hat",
+"pig"
+]
+},
+{
+"part": "u2-man10",
+"en": "Pan, hat: they do not start the same.",
+"vi": "“Pan”, “hat”: hai từ này bắt đầu khác nhau.",
+"tiengAnhTrongCauViet": [
+"Pan",
+"hat"
+]
+},
+{
+"part": "u2-man10",
+"en": "Game four! Share the cakes fairly, for Pip and Polly.",
+"vi": "Trò thứ tư! Con chia đều bánh cho Pip và Polly nhé."
+},
+{
+"part": "u2-man10",
+"en": "You shared them fairly: four for Pip, and four for Polly!",
+"vi": "Con chia đều rồi: Pip bốn cái, Polly bốn cái!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and shared them fairly: four for Pip, and four for Polly!",
+"vi": "Con nhìn lại và chia đều rồi: Pip bốn cái, Polly bốn cái!"
+},
+{
+"part": "u2-man10",
+"en": "Everybody dance!",
+"vi": "Cả nhà cùng nhảy nào!"
+},
+{
+"part": "u2-man10",
+"en": "Dance! Dance!",
+"vi": "Nhảy! Nhảy!",
+"polly": true
+},
+{
+"part": "u2-man10",
+"en": "Boom, boom, the drum! What do we hear with?",
+"vi": "Tùng, tùng, tiếng trống! Mình nghe bằng gì nhỉ?"
+},
+{
+"part": "u2-man10",
+"en": "Mmm, the cake smells good! What do we smell with?",
+"vi": "Ưm, bánh thơm quá! Mình ngửi bằng gì nhỉ?"
+},
+{
+"part": "u2-man10",
+"en": "Pip eats the cake. What does Pip taste with?",
+"vi": "Pip ăn bánh. Pip nếm bằng gì nhỉ?"
+},
+{
+"part": "u2-man10",
+"en": "How many lanterns for Pip’s party? Tap each one, and count!",
+"vi": "Đêm hội của Pip có mấy chiếc đèn lồng? Con chạm vào từng chiếc và đếm nhé!"
+},
+{
+"part": "u2-man10",
+"en": "You touched each one, and counted nine lanterns!",
+"vi": "Con chạm từng chiếc và đếm được chín chiếc đèn lồng!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and touched each one, and counted nine lanterns!",
+"vi": "Con nhìn lại và chạm từng chiếc và đếm được chín chiếc đèn lồng!"
+},
+{
+"part": "u2-man10",
+"en": "Pip wants to learn our words. Tap Lam’s knee!",
+"vi": "Pip muốn học từ của tụi mình. Con chạm vào đầu gối của Lam nhé!"
+},
+{
+"part": "u2-man10",
+"en": "Now tap Lam’s shoulder!",
+"vi": "Giờ con chạm vào vai của Lam nhé!"
+},
+{
+"part": "u2-man10",
+"en": "And now Lam’s toes!",
+"vi": "Còn bây giờ là ngón chân của Lam!"
+},
+{
+"part": "u2-man10",
+"en": "You found Lam’s toes!",
+"vi": "Con tìm ra ngón chân của Lam rồi!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and found Lam’s toes!",
+"vi": "Con nhìn lại và tìm ra ngón chân của Lam rồi!"
+},
+{
+"part": "u2-man10",
+"en": "Lam waves to Pip. Tap Lam’s elbow!",
+"vi": "Lam vẫy tay chào Pip. Con chạm vào khuỷu tay của Lam nhé!"
+},
+{
+"part": "u2-man10",
+"en": "Now tap Lam’s fingers!",
+"vi": "Giờ con chạm vào ngón tay của Lam nhé!"
+},
+{
+"part": "u2-man10",
+"en": "The drum, and the balloon: one is heavy. Tap the heavy one!",
+"vi": "Cái trống và quả bóng bay: có một thứ nặng. Con chạm vào thứ nặng nhé!"
+},
+{
+"part": "u2-man10",
+"en": "You found the heavy one: the drum!",
+"vi": "Con tìm ra thứ nặng: cái trống!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and found the heavy one: the drum!",
+"vi": "Con nhìn lại và tìm ra thứ nặng: cái trống!"
+},
+{
+"part": "u2-man10",
+"en": "Now tap the light one!",
+"vi": "Giờ con chạm vào thứ nhẹ nhé!"
+},
+{
+"part": "u2-man10",
+"en": "You found the light one: the balloon!",
+"vi": "Con tìm ra thứ nhẹ: quả bóng bay!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and found the light one: the balloon!",
+"vi": "Con nhìn lại và tìm ra thứ nhẹ: quả bóng bay!"
+},
+{
+"part": "u2-man10",
+"en": "The drum is heavy.",
+"vi": "Cái trống thì nặng."
+},
+{
+"part": "u2-man10",
+"en": "The balloon is light.",
+"vi": "Quả bóng bay thì nhẹ."
+},
+{
+"part": "u2-man10",
+"en": "Hot cocoa, and ice cream: one is cold. Tap the cold one!",
+"vi": "Ca cao nóng và kem: có một thứ lạnh. Con chạm vào thứ lạnh nhé!"
+},
+{
+"part": "u2-man10",
+"en": "You found the cold one: the ice cream!",
+"vi": "Con tìm ra thứ lạnh: cây kem!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and found the cold one: the ice cream!",
+"vi": "Con nhìn lại và tìm ra thứ lạnh: cây kem!"
+},
+{
+"part": "u2-man10",
+"en": "Now tap the hot one!",
+"vi": "Giờ con chạm vào thứ nóng nhé!"
+},
+{
+"part": "u2-man10",
+"en": "You found the hot one: the cocoa!",
+"vi": "Con tìm ra thứ nóng: cốc ca cao!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and found the hot one: the cocoa!",
+"vi": "Con nhìn lại và tìm ra thứ nóng: cốc ca cao!"
+},
+{
+"part": "u2-man10",
+"en": "The cocoa is hot.",
+"vi": "Cốc ca cao thì nóng."
+},
+{
+"part": "u2-man10",
+"en": "The ice cream is cold.",
+"vi": "Cây kem thì lạnh."
+},
+{
+"part": "u2-man10",
+"en": "Party flags! Which flag has four corners?",
+"vi": "Cờ hội đây! Lá cờ nào có bốn góc?"
+},
+{
+"part": "u2-man10",
+"en": "You found the flag with four corners!",
+"vi": "Con tìm ra lá cờ có bốn góc rồi!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and found the flag with four corners!",
+"vi": "Con nhìn lại và tìm ra lá cờ có bốn góc rồi!"
+},
+{
+"part": "u2-man10",
+"en": "And which flag has no corners?",
+"vi": "Còn lá cờ nào không có góc?"
+},
+{
+"part": "u2-man10",
+"en": "You found the flag with no corners!",
+"vi": "Con tìm ra lá cờ không có góc rồi!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and found the flag with no corners!",
+"vi": "Con nhìn lại và tìm ra lá cờ không có góc rồi!"
+},
+{
+"part": "u2-man10",
+"en": "A square has four corners.",
+"vi": "Hình vuông có bốn góc."
+},
+{
+"part": "u2-man10",
+"en": "A pine cone, and a balloon: one feels rough. Tap the rough one!",
+"vi": "Quả thông và quả bóng bay: có một thứ sần. Con chạm vào thứ sần nhé!"
+},
+{
+"part": "u2-man10",
+"en": "You found the rough one: the pine cone!",
+"vi": "Con tìm ra thứ sần: quả thông!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and found the rough one: the pine cone!",
+"vi": "Con nhìn lại và tìm ra thứ sần: quả thông!"
+},
+{
+"part": "u2-man10",
+"en": "Now tap the smooth one!",
+"vi": "Giờ con chạm vào thứ trơn nhé!"
+},
+{
+"part": "u2-man10",
+"en": "You found the smooth one: the balloon!",
+"vi": "Con tìm ra thứ trơn: quả bóng bay!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and found the smooth one: the balloon!",
+"vi": "Con nhìn lại và tìm ra thứ trơn: quả bóng bay!"
+},
+{
+"part": "u2-man10",
+"en": "The balloon feels smooth.",
+"vi": "Quả bóng bay thì trơn."
+},
+{
+"part": "u2-man10",
+"en": "Hide and seek! Who is behind Pip?",
+"vi": "Chơi trốn tìm nào! Ai ở phía sau Pip?"
+},
+{
+"part": "u2-man10",
+"en": "You found who is behind Pip: Na!",
+"vi": "Con tìm ra bạn ở phía sau Pip: Na!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and found who is behind Pip: Na!",
+"vi": "Con nhìn lại và tìm ra bạn ở phía sau Pip: Na!"
+},
+{
+"part": "u2-man10",
+"en": "And who is in front of Pip?",
+"vi": "Còn ai ở phía trước Pip?"
+},
+{
+"part": "u2-man10",
+"en": "You found who is in front of Pip: Polly!",
+"vi": "Con tìm ra bạn ở phía trước Pip: Polly!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and found who is in front of Pip: Polly!",
+"vi": "Con nhìn lại và tìm ra bạn ở phía trước Pip: Polly!"
+},
+{
+"part": "u2-man10",
+"en": "Na is behind Pip.",
+"vi": "Na ở phía sau Pip."
+},
+{
+"part": "u2-man10",
+"en": "Polly is in front of Pip.",
+"vi": "Polly ở phía trước Pip."
+},
+{
+"part": "u2-man10",
+"en": "Listen! Tap the loud one.",
+"vi": "Con nghe nhé! Con chạm vào cái kêu to."
+},
+{
+"part": "u2-man10",
+"en": "You found the loud one: the drum!",
+"vi": "Con tìm ra cái kêu to: cái trống!"
+},
+{
+"part": "u2-man10",
+"en": "You looked again, and found the loud one: the drum!",
+"vi": "Con nhìn lại và tìm ra cái kêu to: cái trống!"
+},
+{
+"part": "u2-man10",
+"en": "Now tap the quiet one!",
+"vi": "Giờ con chạm vào cái kêu khẽ nhé!"
+},
+{
+"part": "u2-man10",
+"en": "The drum is loud.",
+"vi": "Cái trống kêu to."
+},
+{
+"part": "u2-man10",
+"en": "Which one sounds like nose? Hat, or rose?",
+"vi": "Từ nào nghe giống “nose”? “Hat” hay “rose”?",
+"tiengAnhTrongCauViet": [
+"nose",
+"Hat",
+"rose"
+]
+},
+{
+"part": "u2-man10",
+"en": "Rose, toes: you found the rhyme!",
+"vi": "“Rose”, “toes”: con tìm ra vần rồi!",
+"tiengAnhTrongCauViet": [
+"Rose",
+"toes"
+]
+},
+{
+"part": "u2-man10",
+"en": "Which one sounds like rose? Toes, or leaf?",
+"vi": "Từ nào nghe giống “rose”? “Toes” hay “leaf”?",
+"tiengAnhTrongCauViet": [
+"rose",
+"Toes",
+"leaf"
+]
+},
+{
+"part": "u2-man10",
+"en": "Rose, leaf: they do not sound the same.",
+"vi": "“Rose”, “leaf”: hai từ này nghe không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Rose",
+"leaf"
+]
+},
+{
+"part": "u2-man10",
+"en": "Now you! Stomp your feet, and shake your shoulders!",
+"vi": "Đến con! Con giậm chân rồi lắc vai nhé!"
+},
+{
+"part": "u2-man10",
+"en": "You danced with Pip!",
+"vi": "Con nhảy cùng Pip rồi!"
+},
+{
+"part": "u2-man10",
+"en": "I feel proud.",
+"vi": "Mình thấy tự hào.",
+"who": "Lam"
+},
+{
+"part": "u2-man10",
+"en": "Ben puts a photo of Pip in the Clue Book.",
+"vi": "Ben dán ảnh của Pip vào Sổ Manh Mối."
+},
+{
+"part": "u2-man10",
+"en": "Pip yawns, and curls up to sleep.",
+"vi": "Pip ngáp rồi cuộn mình ngủ."
+},
+{
+"part": "u2-man10",
+"en": "Good night, Pip.",
+"vi": "Chúc Pip ngủ ngon.",
+"who": "Na"
+},
+{
+"part": "u2-man10",
+"en": "What will Pip eat for breakfast?",
+"vi": "Sáng mai Pip sẽ ăn gì nhỉ?"
+},
+{
+"part": "u2-man10",
+"en": "The last card: a photo with Pip!",
+"vi": "Tấm thẻ cuối cùng: ảnh chụp cùng Pip!"
+},
+{
+"part": "u2-man10",
+"en": "See you tomorrow, Pip!",
+"vi": "Hẹn gặp lại ngày mai nhé, Pip!"
+}
+]

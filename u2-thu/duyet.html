@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Trang duyệt · Unit 2 · Phiếu #6</title>
+<style>
+  :root{--ink:#3A1B49;--sun:#FFB81C;--paper:#FFF8E7;--card:#fff;--soft:#F3E9D2;--teal:#2BB6A3;--warm:#B5462F}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Nunito,"Avenir Next","Segoe UI",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+  header{background:var(--sun);border-bottom:4px solid var(--ink);padding:22px 18px 20px}
+  header .in,main{max-width:980px;margin:0 auto}
+  header small{font-weight:800;letter-spacing:.04em;text-transform:uppercase;font-size:13px}
+  h1{margin:4px 0 6px;font-size:clamp(26px,5vw,40px);line-height:1.12;font-weight:900}
+  header p{margin:0;max-width:62ch;font-weight:600}
+  main{padding:18px 14px 60px}
+  h2{font-size:24px;font-weight:900;margin:34px 0 10px;line-height:1.2}
+  h2 span{display:inline-block;background:var(--ink);color:#fff;border-radius:99px;font-size:15px;padding:2px 12px;margin-right:8px;vertical-align:3px}
+  p{margin:8px 0}
+  .play{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:16px 0 4px}
+  a.btn{display:inline-block;background:var(--teal);color:#fff;font-weight:900;font-size:20px;text-decoration:none;border:4px solid var(--ink);border-radius:18px;padding:12px 22px;box-shadow:4px 5px 0 var(--ink)}
+  a.btn.sec{background:#fff;color:var(--ink);font-size:16px;padding:9px 14px;box-shadow:3px 4px 0 var(--ink)}
+  a.btn:active{translate:2px 3px;box-shadow:1px 2px 0 var(--ink)}
+  .note{font-size:15px;opacity:.85}
+  .vids{display:grid;gap:16px;grid-template-columns:1fr}
+  .vid{background:var(--card);border:3px solid var(--ink);border-radius:18px;padding:12px;box-shadow:4px 5px 0 var(--ink)}
+  .vid h3{margin:0 0 2px;font-size:19px;font-weight:900}
+  .vid p{margin:0 0 8px;font-size:15px}
+  video{width:100%;height:auto;border-radius:10px;background:#231A33;display:block}
+  .tbl{overflow-x:auto;border:3px solid var(--ink);border-radius:16px;background:var(--card)}
+  table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+  th,td{padding:8px 10px;border-bottom:1.5px solid var(--soft);text-align:left;vertical-align:top}
+  thead th{background:var(--soft);font-weight:900}
+  tr:last-child td{border-bottom:0}
+  td.n,th.n{text-align:center;font-variant-numeric:tabular-nums}
+  .pick td:nth-child(2),.pick th:nth-child(2){background:#E6F7F3}
+  .lv a{font-weight:800;color:var(--warm)}
+  ol.qd{padding-left:26px;margin:8px 0}
+  ol.qd li{margin:5px 0;padding-left:2px}
+  .box{background:var(--card);border:3px solid var(--ink);border-radius:16px;padding:12px 16px}
+  code{background:var(--soft);border-radius:6px;padding:1px 5px;font-size:.9em}
+  @media (min-width:760px){ .vids{grid-template-columns:1fr 1fr} .vid.wide{grid-column:1 / -1} }
+</style>
+</head>
+<body>
+<header><div class="in">
+  <small>Chồi Ơi · Unit 2 (Chương 2) · Phiếu việc #6 · 25/12/2026</small>
+  <h1>Ba hướng truyện, một hướng chơi được, ba video</h1>
+  <p>Tớ chọn Hướng A “Dấu chân trên đồi” và làm trọn 11 màn. Cậu xem video, chơi thử, rồi duyệt danh sách quyết định ở cuối trang.</p>
+</div></header>
+<main>
+
+<div class="play">
+  <a class="btn" href="index.html">▶ Chơi thử Hướng A</a>
+  <a class="btn sec" href="index.html?lang=vi">Chơi bằng tiếng Việt</a>
+  <a class="btn sec" href="../">Trang chính Unit 1 (không đổi)</a>
+</div>
+<p class="note">Bản thử mở sẵn mọi màn, lưu tiến độ riêng, không gửi gì lên Google Sheet. Mở trên iPad nằm ngang. Giọng là giọng máy của chính thiết bị; máy nào chưa cài giọng tiếng Việt thì chữ vẫn sáng nhưng không có tiếng Việt.</p>
+
+<h2><span>1</span>Ba video</h2>
+<div class="vids">
+  <div class="vid wide"><h3>Video A · Hướng A chạy thật ({{A_PHUT}})</h3>
+    <p>Quay bản thử trong WebKit giả iPad nằm ngang, tốc độ thật, máy tự chơi như một bé. Mỗi màn: tên màn, vài trang tiêu biểu, thẻ manh mối. Ở Màn 4 máy cố ý chọn sai để cậu thấy app xử lý thế nào. Tiếng trong video là giọng máy Kokoro ghép sau, vì trình duyệt quay không thu được loa.</p>
+    <video controls playsinline preload="metadata" src="video/video-a.mp4"></video></div>
+  <div class="vid"><h3>Video B · Đêm hội đèn lồng ({{B_PHUT}})</h3>
+    <p>Truyện tranh động kể trọn chương, có 3 trang Làm chơi thật (đếm vòng, cân bập bênh, chia bánh).</p>
+    <video controls playsinline preload="metadata" src="video/video-b.mp4"></video></div>
+  <div class="vid"><h3>Video C · Tí hon trong vườn ({{C_PHUT}})</h3>
+    <p>Truyện tranh động kể trọn chương, có 3 trang Làm chơi thật (đếm chấm bọ rùa, sờ nóng/lạnh, chia dâu).</p>
+    <video controls playsinline preload="metadata" src="video/video-c.mp4"></video></div>
+</div>
+
+<h2><span>2</span>So sánh ba hướng</h2>
+<p>Phần học của 11 màn giống nhau ở cả ba hướng (bảng xoắn ốc bản 4). Chỉ truyện khác.</p>
+<div class="tbl pick"><table>
+<thead><tr><th></th><th>A · Dấu chân trên đồi</th><th>B · Đêm hội đèn lồng</th><th>C · Tí hon trong vườn</th></tr></thead>
+<tbody>
+<tr><th>Một câu</th><td>Lần theo dấu chân lạ lên đồi, mỗi chặng một manh mối, cuối cùng gặp khủng long con Pip.</td><td>Dựng mười gian hội chợ, thắp mười đèn lồng cho vòng quay quay.</td><td>Bị nhỏ lại bằng con kiến, băng qua khu vườn khổng lồ tìm mười giọt sương để lớn lại.</td></tr>
+<tr><th>Mục tiêu lớn</th><td>Ai để lại dấu chân?</td><td>Mở hội tối nay.</td><td>Lớn lại trước giờ cơm.</td></tr>
+<tr><th>Thứ thu thập</th><td>Thẻ manh mối, tranh Pip hiện dần</td><td>Đèn lồng</td><td>Giọt sương</td></tr>
+<tr><th>Đường đi giữa các màn</th><td>Một lối mòn liền từ Sân chơi lên đỉnh đồi rồi về</td><td>Các gian đứng cạnh nhau, không gian nào dẫn tới gian nào</td><td>Một hành trình liền qua khu vườn</td></tr>
+<tr><th>Hấp dẫn</th><td class="n">5</td><td class="n">4</td><td class="n">5</td></tr>
+<tr><th>Khớp giáo trình</th><td class="n">5</td><td class="n">4</td><td class="n">4</td></tr>
+<tr><th>Dễ làm</th><td class="n">4</td><td class="n">5</td><td class="n">2</td></tr>
+<tr><th>Dùng lại cho Unit 3, 4</th><td class="n">5</td><td class="n">3</td><td class="n">3</td></tr>
+<tr><th>Tổng (trên 20)</th><td class="n"><b>19</b></td><td class="n"><b>16</b></td><td class="n"><b>14</b></td></tr>
+<tr><th>Dùng lại thế nào</th><td>Unit 3: Pip đói, cả đội tìm món Pip ăn được. Unit 4: tìm nhà và gia đình cho Pip.</td><td>Unit 3: hội chợ ẩm thực. Unit 4 gượng.</td><td>Hợp Unit 5 (Plants) nhất. Unit 3 yếu.</td></tr>
+<tr><th>Điểm yếu</th><td>Mười nền ngoài trời phải vẽ. Phải giữ Pip không giống nhân vật có sẵn.</td><td>Lý do học chỉ là “trò của gian này”. Mạch truyện giữa các màn mỏng.</td><td>Gần như vẽ mới toàn bộ. Vài bài phải mượn đồ vật. Côn trùng có thể làm vài bé sợ.</td></tr>
+</tbody></table></div>
+<p class="note">Chi tiết từng hướng: <a href="https://github.com/minhtranlab/choioi/tree/main/docs/u2/ba-huong">docs/u2/ba-huong/</a>.</p>
+
+<h2><span>3</span>Hướng A · 11 màn, màn nào cũng chơi được</h2>
+<div class="tbl lv"><table>
+<thead><tr><th class="n">Màn</th><th>Nơi</th><th>Mới</th><th>Manh mối</th><th>Chơi</th><th>Truyện chia trang</th></tr></thead>
+<tbody>
+<tr><td class="n">0</td><td>Sân chơi</td><td>shoulder, knee, toe</td><td>Dấu chân ba ngón</td><td><a href="index.html?man=0">Mở</a></td><td><a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/huong-a-trang/man-00-san-choi.md">Đọc</a></td></tr>
+<tr><td class="n">1</td><td>Bờ suối</td><td>đếm 6–7 · nét tròn, cong, zigzag</td><td>Nó nhảy được qua suối</td><td><a href="index.html?man=1">Mở</a></td><td><a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/huong-a-trang/man-01-bo-suoi.md">Đọc</a></td></tr>
+<tr><td class="n">2</td><td>Rừng</td><td>nặng/nhẹ · nóng/lạnh</td><td>Nó nặng, ổ lá còn nóng</td><td><a href="index.html?man=2">Mở</a></td><td><a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/huong-a-trang/man-02-rung.md">Đọc</a></td></tr>
+<tr><td class="n">3</td><td>Cổng gỗ cũ</td><td>cạnh và góc · sần/trơn</td><td>Mảnh vỏ trứng trơn</td><td><a href="index.html?man=3">Mở</a></td><td><a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/huong-a-trang/man-03-cong-go.md">Đọc</a></td></tr>
+<tr><td class="n">4</td><td>Cầu dây</td><td>elbow, finger · trước/sau</td><td>Dấu tay ba ngón</td><td><a href="index.html?man=4">Mở</a></td><td><a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/huong-a-trang/man-04-cau-day.md">Đọc</a></td></tr>
+<tr><td class="n">5</td><td>Bãi cỏ picnic</td><td>nếm bằng lưỡi · chia đều</td><td>Nó thích ăn quả</td><td><a href="index.html?man=5">Mở</a></td><td><a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/huong-a-trang/man-05-bai-co.md">Đọc</a></td></tr>
+<tr><td class="n">6</td><td>Đồi hoa</td><td>ngửi bằng mũi · vần</td><td>Cái mũi tròn nhỏ xíu</td><td><a href="index.html?man=6">Mở</a></td><td><a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/huong-a-trang/man-06-doi-hoa.md">Đọc</a></td></tr>
+<tr><td class="n">7</td><td>Thác nước và hang</td><td>nghe, to tiếng/khẽ · âm đầu</td><td>Nó kêu “pip”, có đuôi</td><td><a href="index.html?man=7">Mở</a></td><td><a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/huong-a-trang/man-07-thac.md">Đọc</a></td></tr>
+<tr><td class="n">8</td><td>Chòi ngắm</td><td>nhìn bằng mắt · bên cạnh/ở giữa</td><td>Hai mắt to, nhút nhát</td><td><a href="index.html?man=8">Mở</a></td><td><a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/huong-a-trang/man-08-choi-ngam.md">Đọc</a></td></tr>
+<tr><td class="n">9</td><td>Gặp Pip</td><td>việc nào giác quan nào · lệnh hai bước</td><td>Pip là bạn mới</td><td><a href="index.html?man=9">Mở</a></td><td><a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/huong-a-trang/man-09-gap-pip.md">Đọc</a></td></tr>
+<tr><td class="n">10</td><td>Đêm hội ở Sân chơi</td><td>ôn: 4 trạm cố định + 2 trạm theo lỗi của bé</td><td>Ảnh chụp cùng Pip</td><td><a href="index.html?man=10">Mở</a> · <a href="index.html?man=10&tram=all">đủ 11 trạm</a></td><td><a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/huong-a-trang/man-10-dem-hoi.md">Đọc</a></td></tr>
+</tbody></table></div>
+<p class="note">Màn 0–9 có {{TRANG}}. Tự duyệt hai vòng, điểm cuối của cả chương: truyện trôi 4 · logic 5 · giáo dục 5 · bé hiểu và chơi được 4 · hấp dẫn 5 (<a href="https://github.com/minhtranlab/choioi/blob/main/docs/u2/tu-duyet.md">docs/u2/tu-duyet.md</a>).</p>
+
+<h2><span>4</span>Những điều tớ tự quyết, cậu duyệt giúp</h2>
+<div class="box"><ol class="qd">
+<li>Giữ 11 màn (0–9 và màn ôn 10), đúng bảng xoắn ốc bản 4.</li>
+<li>Chọn Hướng A vì điều học nào cũng là một manh mối và các màn nối nhau bằng nhân quả.</li>
+<li>Nhân vật mới là khủng long con Pip, tự vẽ, tới Màn 9 mới lộ mặt; tên lấy từ tiếng kêu “pip”.</li>
+<li>Thứ thu thập là thẻ manh mối trong Sổ Manh Mối của Ben; tranh “Ai để lại dấu chân?” hiện dần từng phần của Pip.</li>
+<li>Thêm một trang ngoài bảng ở Màn 4: Polly làm mẫu “in front of / behind” trước khi bé bị hỏi.</li>
+<li>Luật 2 câu được đếm thế này: câu kể và câu lệnh giữa hai lần bé làm; không đếm câu khen đầu tiên, tiếng Polly nhại một từ, câu chỉ nói khi bé sai, số đếm.</li>
+<li>Âm đầu hỏi kiểu “Which one starts like sun? Sock, or hat?”, không đọc âm rời, vì giọng máy đọc âm rời không ổn.</li>
+<li>Vần dùng nose, rose, toes; từ gây nhiễu là hat, leaf, ear.</li>
+<li>Chế độ tiếng Việt: Chồi nói tiếng Việt cả câu; từ tiếng Anh chỉ giữ ở trang vần và âm đầu, do giọng Anh đọc.</li>
+<li>“Thêm một” ở Màn 6 cho bé đếm lại (7 thêm 1 là 8), không chọn số, vì mặt số 6–10 thuộc Unit 3.</li>
+<li>Màn 10 chọn 2 trạm theo lỗi của bé trong 11 nhóm; bé chưa sai gì thì lấy “giác quan” và “đếm”.</li>
+<li>Cảnh hài chia đều: Lam 3, Na 3, Ben 3, Polly góp mặt 3, Pip 1; Màn 0 và Màn 10 không có cảnh hài riêng.</li>
+<li>Vùng chạm tối thiểu 64×64 px (trước tớ đặt 68) để hàng 9–10 đồ vật vừa iPad mini.</li>
+<li>Polly chạm được và kéo được trong Unit 2; ở Unit 1 Polly không nhận chạm.</li>
+<li>Mỗi bạn một cao độ giọng máy: Chồi 1,1 · Ben 1,26 · Lam 1,42 · Na 1,72 · Polly 2,0.</li>
+<li>Nhãn Đọc / Xem / Làm hiện ở góc trang để người duyệt thấy loại trang; bản thật có thể bỏ (<code>?nhan=0</code>).</li>
+<li>Bản thử lưu riêng, không ghi vào tiến độ Unit 1, không gửi Google Sheet; trang đầu là Sổ Manh Mối, mở sẵn mọi màn.</li>
+<li>Đẩy thẳng lên <code>main</code>; mọi thứ nằm trong <code>u2-thu/</code>, <code>art/u2/</code>, <code>tools/u2/</code>, <code>docs/u2/</code>; <code>index.html</code> ở gốc không đổi.</li>
+<li><code>voice/tools/tao_giong.py</code> thêm 2 dòng để đọc cả <code>voice/pending-unit2.json</code> ({{CAU}} câu); gói giọng Unit 1 không đụng tới.</li>
+<li>Video B và C kể bằng tiếng Việt (giọng máy Piper) để cậu duyệt nhanh; video A để nguyên tiếng Anh như bé sẽ nghe.</li>
+</ol></div>
+
+<h2><span>5</span>Kết quả kiểm trước khi giao</h2>
+<div class="tbl"><table>
+<thead><tr><th>Kiểm</th><th>Kết quả</th></tr></thead>
+<tbody>
+{{KIEM}}
+</tbody></table></div>
+<p class="note">Chưa thử được trên iPad thật: giọng máy của iPad nghe ra sao, micro và phát lại giọng bé, kéo thả bằng ngón tay, vuốt lật trang, và việc Safari có cho giọng tiếng Việt hay không. Báo cáo đầy đủ: <a href="https://github.com/minhtranlab/choioi/blob/main/docs/bao-cao/6_2026-12-25.md">docs/bao-cao/6_2026-12-25.md</a>.</p>
+
+</main>
+</body>
+</html>

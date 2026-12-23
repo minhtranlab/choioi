@@ -7,7 +7,7 @@
 const U2={L:[],ART:window.U2ART||{},q:new URLSearchParams(location.search),TRIAL:true};
 const u2S=()=>{ if(!S.u2) S.u2={done:{},att:[],names:0}; return S.u2 };
 const u2RM=()=>{ try{ return matchMedia('(prefers-reduced-motion: reduce)').matches }catch(e){ return false } };
-const u2log=o=>{ (window.__u2log=window.__u2log||[]).push({t:Math.round(performance.now()),li:RUN&&RUN.u2?RUN.u2.li:null,pg:RUN&&RUN.u2?RUN.u2.pg:null,...o}) };
+const u2log=o=>{ if(o.t==null) o.t=Math.round(performance.now()); else o.ts=Math.round(performance.now()); o.li=RUN&&RUN.u2?RUN.u2.li:null; o.pg=RUN&&RUN.u2?RUN.u2.pg:null; (window.__u2log=window.__u2log||[]).push(o) };   // the same object: what is known later (how a line was said, when it ended) shows in the log
 const u2ms=ms=>Math.max(1,ms*SPEED);
 const u2clean=s=>String(s).replace(/\*/g,'');
 /* sound effects of Unit 2: made from the app's own tone() and noise() */
@@ -43,7 +43,7 @@ function u2caption(text,sub,who,lang){ const c=$('#caption'); const segs=u2segs(
   c.innerHTML=`<div class="en u2line">${chip}${html}</div>${sub?`<div class="vi">${esc(u2clean(sub).replace(/[“”]/g,''))}</div>`:''}`;
   c.querySelectorAll('.u2line span').forEach(s=>spans.push(s)); return {segs,spans} }
 const U2Q={chain:Promise.resolve(),cur:null,react:null};
-function u2stop(){ const c=U2Q.cur; if(c&&c.stop) c.stop() }
+function u2stop(why){ const c=U2Q.cur; if(c&&c.stop&&(why==='turn'||c.q)) c.stop(why||'answer') }   // an early answer stops the question itself, never another line
 /** say one line. opt.who: C (Chồi), Lam, Na, Ben, P (Polly), Bac. Lines never overlap; a line that answers a tap never cuts one that
  *  Chồi is telling (it waits, or is left out when it only names the thing tapped). Resolves after the line and a short pause. */
 function say(en,vi,opt={}){
@@ -61,11 +61,11 @@ function u2line(en,vi,opt,run,react){
   const {segs,spans}=u2caption(text,sub===text?'':sub,who,lang);
   const clean=u2clean(text), wordsOf=segs.map(g=>g.t.split(/\s+/).filter(Boolean)); let base=0; const offs=wordsOf.map(w=>{ const b=base; base+=w.length; return b });
   const rate=(lang==='vi'?1:.9)*cfg.r*(window.__vrate||1)*(inDev()&&DEV.fast?1.6:1);
-  const L={ev:'say',who,lang,text:clean,en:u2clean(en),vi:u2clean(vi||''),segs:segs.map(g=>[g.lang,g.t]),mode:'',react:!!react}; u2log(L);
+  const L={ev:'say',who,lang,text:clean,en:u2clean(en),vi:u2clean(vi||''),segs:segs.map(g=>[g.lang,g.t]),mode:'',react:!!react,q:!!opt.q,replay:!!opt.replay,tap:!!(opt._tap||TAPNOW)}; u2log(L);
   return new Promise((res,rej)=>{
     let done=false, timers=[], utter=null; const T=(f,ms)=>{ const id=setTimeout(f,ms); timers.push(id); return id };
     const light=i=>{ spans.forEach((s,k)=>{ s.classList.toggle('on',k<=i); s.classList.toggle('now',k===i) }) };
-    let endDone; const doneP=new Promise(r=>endDone=r); const me={react,done:doneP,stop:()=>fin(true)}; U2Q.cur=me; SAYN++;
+    let endDone; const doneP=new Promise(r=>endDone=r); const me={react,q:!!opt.q,done:doneP,stop:w=>{ L.why=w||''; fin(true) }}; U2Q.cur=me; SAYN++;
     if(who==='C') mood('talk'); else document.querySelectorAll(`.u2c[data-who="${who==='P'?'Polly':who}"]`).forEach(x=>x.classList.add('talk')); try{ Music.level(.3) }catch(e){}
     function fin(cut){ if(done) return; done=true; timers.forEach(clearTimeout); if(cut){ try{ speechSynthesis.cancel() }catch(e){} try{ voiceStop() }catch(e){} }
       spans.forEach(s=>{ s.classList.add('on'); s.classList.remove('now') }); SAYN=Math.max(0,SAYN-1); if(U2Q.cur===me) U2Q.cur=null; endDone(); L.end=Math.round(performance.now()); L.cut=!!cut;
@@ -76,7 +76,7 @@ function u2line(en,vi,opt,run,react){
     /* the words light up over `total` ms, each for as long as its syllables */
     const timed=(si,total,then)=>{ const ws=wordsOf[si], g=segs[si], syl=ws.map(w=>Math.max(.6,u2syl(w,g.lang))), sum=syl.reduce((a,b)=>a+b,0)||1; let t=0; ws.forEach((w,k)=>{ T(()=>light(offs[si]+k),t); t+=total*.94*syl[k]/sum }); if(then) T(then,total) };
     const D=window.__u2dur;   // filming: every line lasts exactly as long as its sound track made beforehand (no device voice)
-    if(D||HASH==='time'||(inDev()&&DEV.mute)||window.__u2mute){ const tot=D&&D[lang+'|'+who+'|'+clean]||segs.reduce((a,g)=>a+u2estMs(g.t,g.lang,rate),0); L.mode='timed'; L.dur=tot;
+    if(D||(HASH==='time'&&!window.__u2tts)||(inDev()&&DEV.mute)||window.__u2mute){ const tot=D&&D[lang+'|'+who+'|'+clean]||segs.reduce((a,g)=>a+u2estMs(g.t,g.lang,rate),0); L.mode='timed'; L.dur=tot;
       const each=segs.map(g=>u2estMs(g.t,g.lang,rate)), sum=each.reduce((a,b)=>a+b,0)||1; let t=0; segs.forEach((g,si)=>{ const d=tot*each[si]/sum; T(()=>timed(si,d),t); t+=d }); T(()=>fin(),tot*SPEED<1?1:tot); return }
     /* recorded voice, once the whole chapter has it */
     if(run&&run.u2&&run.u2.rec){ L.mode='rec'; const set=vSet(lang);
@@ -188,7 +188,7 @@ async function u2turn(sc){ const nx=el(`<button class="u2turn nextbtn" aria-labe
   sc.pg.addEventListener('pointerdown',dn); sc.pg.addEventListener('pointerup',up);
   if(AUTO) setTimeout(go,HASH==='auto'?12:Math.max(200,(U2.q.get('lat')?+U2.q.get('lat'):900)*SPEED));
   try{ await g.p }finally{ clearTimeout(t); Hand.hide(); sc.pg.removeEventListener('pointerdown',dn); sc.pg.removeEventListener('pointerup',up) }
-  SFX.soft(); u2stop(); nx.remove() }
+  SFX.soft(); u2stop('turn'); nx.remove() }
 /** the new page comes: the old one turns over like paper (a fade when the device asks for less motion) */
 async function u2show(sc,old){ const c=$('#card'); if(old&&old.pg.isConnected){ c.insertBefore(sc.pg,old.pg); old.pg.classList.add('out');
     const K=u2RM()?[{opacity:1},{opacity:0}]:[{transform:'rotateY(0deg)',filter:'brightness(1)'},{transform:'rotateY(-62deg)',filter:'brightness(.86)',offset:.55},{transform:'rotateY(-108deg)',filter:'brightness(.7)'}];
@@ -351,8 +351,8 @@ async function u2page(L,i,old){ const P=u2resolve(L,i), sc=u2scene(P); RUN.u2.pg
     for(const l of P.say||[]) await say(l[1],l[2],{who:l[0],q:false});
     if(P.anim) await u2anim(sc,P.anim);
     if(P.do){ const D=P.do, steps=Array.isArray(D)?D:[D];
-      for(const d of steps){ RUN.u2.first=true; if(d.pre) await u2anim(sc,d.pre); if(d.cmd){ RUN.qfn=()=>say(d.cmd[0],d.cmd[1],{replay:true}); await say(d.cmd[0],d.cmd[1],{q:true}) } RUN.gate=true; turn('kid');
-        await U2DO[d.k](sc,d,P); turn(null);
+      for(const d of steps){ RUN.u2.first=true; if(d.pre) await u2anim(sc,d.pre); if(d.cmd){ RUN.qfn=()=>say(d.cmd[0],d.cmd[1],{replay:true}); await say(d.cmd[0],d.cmd[1],{q:true}) } RUN.gate=true; turn('kid'); sc.box.classList.add('u2busy');
+        try{ await U2DO[d.k](sc,d,P) }finally{ sc.box.classList.remove('u2busy') } turn(null);
         if(d.then&&!(d.k==='tap'||d.k==='pick')) await u2anim(sc,d.then);
         if(d.done) await u2anim(sc,d.done); if(d.pr) await u2praise(d.pr,RUN.u2.first!==false); if(d.end) for(const l of d.end) await say(l[1],l[2],{who:l[0],q:false}) } }
     if(P.after) await u2anim(sc,P.after);
@@ -388,16 +388,18 @@ function u2walk(L,all){ if(L.build) L.build(L,all); const pages=[];
     ops(P.after); act('lật trang'); pages.push({t:P.t,n:P.n||'',funny:!!P.funny,ev,kinds:(P.do?(Array.isArray(P.do)?P.do:[P.do]):[]).map(d=>d.k),sk:[...new Set((P.do?(Array.isArray(P.do)?P.do:[P.do]):[]).flatMap(d=>[d.sk,...(d.rounds||[]).map(R=>R.sk)]).filter(Boolean))]}) });
   const ev=[]; if(L.build&&all) L.build(L); if(L.clue) ev.push({k:'say',role:'story',who:'C',en:u2clean(L.clue[1]),vi:u2clean(L.clue[2])}); (L.bye||[]).forEach(l=>ev.push({k:'say',role:l[0]==='P'&&u2clean(l[1]).split(/\s+/).length<=4?'echo':'story',who:l[0],en:u2clean(l[1]),vi:u2clean(l[2])})); ev.push({k:'act',what:'lật trang'});
   pages.push({t:'the',n:'Thẻ manh mối vào sổ',ev,kinds:[],sk:[]}); return pages }
-async function u2level(li,from=0,to=null){ const L=U2.L[li]; ac(); try{ Music.start() }catch(e){}
+/** play a chapter. from…to: only those pages (no clue card). list: only these pages, in this order (for filming; to==='end': then the clue card) */
+async function u2level(li,from=0,to=null,list=null){ const L=U2.L[li]; ac(); try{ if(!window.__u2nomusic) Music.start() }catch(e){}
   RUN={aborted:false,start:Date.now(),lesson:100+li,u2:{li,pg:0,rec:false},replay:!!(u2S().done[li])}; abortFns.clear(); document.body.classList.add('u2'); renderPlay();
   try{ if(TALL.matches) onTurn() }catch(e){}
   try{ const s=window.speechSynthesis; if(s&&!AUTO){ const u=new SpeechSynthesisUtterance(' '); u.volume=0; s.speak(u) } }catch(e){}   // Safari: the first words must come from a touch
   if(L.build) L.build(L);   // the review chapter chooses its stations from what this child needs
   RUN.u2.rec=u2allRecorded(L); u2log({ev:'level',li,rec:RUN.u2.rec,lang:S.lang,name:S.child&&S.child.name});
   let ended=false, sc=null;
-  try{ $('#card').innerHTML=''; const last=to==null?L.pages.length-1:Math.min(to,L.pages.length-1);
-    for(let i=from;i<=last;i++){ sc=await u2page(L,i,sc); u2S().at={li,pg:i+1}; saveLocal() }
-    if(to==null){ await u2clue(li,sc); ended=true } }
+  try{ $('#card').innerHTML=''; const last=to==null||to==='end'?L.pages.length-1:Math.min(to,L.pages.length-1);
+    const seq=list||[...Array(Math.max(0,last-from+1)).keys()].map(k=>k+from);
+    for(const i of seq){ if(window.__u2sai) window.__autoWrong=window.__u2sai[li+':'+i]||0; sc=await u2page(L,i,sc); if(!list){ u2S().at={li,pg:i+1}; saveLocal() } }
+    if(list?to==='end':to==null){ await u2clue(li,sc); ended=!list } }
   catch(e){ if(e!==ABORT) console.error(e) }
   const silent=RUN.silent; RUN.aborted=true; [...abortFns].forEach(f=>{ try{ f() }catch(e){} }); abortFns.clear(); Hand.hide(); unpinHand(); try{ speechSynthesis.cancel() }catch(e){} try{ Music.stop() }catch(e){}
   if(ended){ u2S().done[li]=(u2S().done[li]||0)+1; u2S().at=null; save() }

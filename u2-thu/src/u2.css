@@ -12,7 +12,7 @@ body.u2 #card{padding:0;gap:0;background:#FFF8E6;perspective:2200px}
 .u2p.hide{visibility:hidden}
 .u2p.gone{opacity:0;pointer-events:none}
 .u2p[data-live]{cursor:pointer}
-.u2p[data-live]::before,.u2z[data-live]::before,.u2opt::before{content:'';position:absolute;left:50%;top:50%;translate:-50% -50%;width:max(100%,var(--hit,68px));height:max(100%,var(--hit,68px));border-radius:16px}
+.u2p[data-live]::before,.u2z[data-live]::before,.u2opt::before,.u2p[data-zone]::before,.u2zone[data-zone]::before{content:'';position:absolute;left:50%;top:50%;translate:-50% -50%;width:max(100%,var(--hit,64px));height:max(100%,var(--hit,64px));border-radius:16px}
 .u2z{position:absolute;translate:-50% -50%;border:0;background:none;padding:0;z-index:6;border-radius:50%;-webkit-tap-highlight-color:transparent}
 .u2z.show{background:radial-gradient(circle,rgba(255,210,31,.75) 0 42%,rgba(255,210,31,0) 70%);animation:u2pulse 1s ease-in-out infinite}
 .u2z.ring{box-shadow:0 0 0 3px rgba(255,255,255,.95),0 0 0 5px rgba(58,27,73,.35)}
@@ -73,7 +73,7 @@ body.u2 #card{padding:0;gap:0;background:#FFF8E6;perspective:2200px}
 .u2trace .gd0{fill:none;stroke:rgba(58,27,73,.28);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
 .u2trace .ln0{fill:none;stroke:#fff;stroke-width:4.4;stroke-linecap:round;stroke-linejoin:round}
 .u2trace .ln{fill:none;stroke:var(--tc,#E8607E);stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
-.u2start{position:absolute;translate:-50% -50%;width:max(11cqh,68px);aspect-ratio:1;border-radius:50%;background:rgba(63,190,125,.9);border:4px solid #fff;box-shadow:0 0 0 3px var(--pl);z-index:6;animation:u2pulse 1s ease-in-out infinite;pointer-events:none}
+.u2start{position:absolute;translate:-50% -50%;width:max(11cqh,68px);aspect-ratio:1;border-radius:50%;background:rgba(63,190,125,.9);border:4px solid #fff;box-shadow:0 0 0 3px var(--pl);z-index:30;animation:u2pulse 1s ease-in-out infinite}
 /* off-screen moves: the "you do it" clock */
 .u2body{position:absolute;right:4%;top:6%;z-index:8;width:15cqh;aspect-ratio:1}
 .u2body svg{width:100%;height:100%}.u2body circle.pr{fill:none;stroke:#58B592;stroke-width:5;stroke-linecap:round;transform:rotate(-90deg);transform-origin:50% 50%;stroke-dasharray:132;stroke-dashoffset:132}
@@ -129,3 +129,9 @@ body.u2 .caption .u2who{display:inline-block;font:900 .62em Nunito,sans-serif;fo
 .u2card svg{width:78%;height:auto}.u2card b{font:900 clamp(15px,4.6cqh,26px) Nunito,sans-serif;color:var(--pl);text-align:center}
 .u2card i{font:900 clamp(13px,3.6cqh,20px) Nunito,sans-serif;font-style:normal;color:#C2315A;border:3px solid #C2315A;border-radius:10px;padding:0 10px;rotate:-6deg}
 @media (prefers-reduced-motion: reduce){ .u2pg{animation:none!important} .u2hop,.u2shake,.u2wig{animation-iteration-count:1!important} .u2turn.nextbtn.show{animation-duration:3s} }
+
+/* while a task waits for the child, the things of the picture that are not part of it let the touch through (a zone under a prop, a thing behind another) */
+.u2box.u2busy .u2p:not([data-live]):not([data-hold]):not([data-zone]),.u2box.u2busy .u2p:not([data-live]):not([data-hold]):not([data-zone]) *{pointer-events:none}
+/* Polly is a thing of the scene (Unit 1: not touchable); in the book she answers a tap and can be picked up */
+.u2box .sthing.u2c{pointer-events:auto}
+.u2box .u2z[data-live]{pointer-events:auto!important}

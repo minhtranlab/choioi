@@ -1,6 +1,6 @@
 /* MÀN 5 · Bãi cỏ picnic (The Picnic Meadow)
    ⭐ nếm bằng lưỡi (tongue) · ➕ chia đều · 🔁 elbow/finger · trước/sau · đếm 10 · mặt số 1–5 (số trên đĩa) */
-(()=>{ const BX=[44,52,60,68,76], berry=(i,b0)=>['d'+(i+1),'do/dau',BX[i%5],i<5?(b0||18):(b0?b0-13:5),5.6,{z:4}], TEAM=[['Lam',9,3,{w:17}],['Na',25,3,{w:17}],['Ben',92,3,{w:17,dir:'trai'}],['Polly',60,52,{w:8}]], MAT=['tham','do/tham',60,1,46];
+(()=>{ const BX=[39.6,49.8,60,70.2,80.4], berry=(i,b0)=>['d'+(i+1),'do/dau',BX[i%5],i<5?(b0||19.5):(b0?b0-14:5),5.6,{z:4}], TEAM=[['Lam',9,3,{w:17}],['Na',25,3,{w:17}],['Ben',92,3,{w:17,dir:'trai'}],['Polly',60,52,{w:8}]], MAT=['tham','do/tham',60,1,46];
 U2.L[5]={key:'bai-co',en:'The Picnic Meadow',vi:'Bãi cỏ picnic',bg0:'bai-co',
  clue:['do/xoai-can','Clue six: it loves fruit!','Manh mối số sáu: nó thích ăn quả!'],
  bye:[['C','Something smells sweet, up on the hill!','Trên đồi có mùi gì thơm quá!']],
@@ -11,9 +11,9 @@ U2.L[5]={key:'bai-co',en:'The Picnic Meadow',vi:'Bãi cỏ picnic',bg0:'bai-co',
   do:{k:'count',ids:[...Array(10).keys()].map(i=>'d'+(i+1)),sk:'L2.M.NUM.06',c:'count:10',cmd:['How many strawberries? Tap each one, and count!','Có mấy quả dâu? Con chạm vào từng quả và đếm nhé!'],pr:['You touched each one, and counted ten strawberries!','Con chạm từng quả và đếm được mười quả dâu!']}},
  {t:'doc',n:'Mười quả dâu, chia cho hai bạn',cast:[['Lam',12,3,{w:17}],['Na',93,3,{w:17,dir:'trai'}],['Polly',50,56,{w:8}]],props2:[['tham','do/tham',53,1,54]],
   say:[['C','Ten strawberries, for Lam and Na.','Mười quả dâu cho Lam và Na.'],['C','Let’s share them fairly: the same for each friend.','Mình chia đều nhé: mỗi bạn được bằng nhau.']]},
- {t:'lam',n:'Mới phụ: chia đều',props:[['tham','do/tham',50,1,74],['pa','do/dia',25,5,25,{z:2}],['pb','do/dia',75,5,25,{z:2}],...[...Array(10).keys()].map(i=>['d'+(i+1),'do/dau',[41,45.5,50,54.5,59][i%5],i<5?8:19,5.6,{z:4}])],
-  cast:[['Lam',8,14,{w:15}],['Na',92,14,{w:15,dir:'trai'}],['Polly',50,62,{w:8}]],
-  do:{k:'share',items:[...Array(10).keys()].map(i=>'d'+(i+1)),plates:['pa','pb'],names:[['Lam','Lam'],['Na','Na']],numUp:21,lift:4.2,spread:5.4,sk:'L2.M.GRP.01',cmd:['One for Lam, one for Na. Put the strawberries on the two plates!','Một quả cho Lam, một quả cho Na. Con đặt dâu vào hai cái đĩa nhé!'],
+ {t:'lam',n:'Mới phụ: chia đều',props:[['tham','do/tham',50,1,74],['pa','do/dia',11.5,5,21,{z:2}],['pb','do/dia',88.5,5,21,{z:2}],...[...Array(10).keys()].map(i=>['d'+(i+1),'do/dau',[29.6,39.8,50,60.2,70.4][i%5],i<5?6:20.5,5.6,{z:4}])],
+  cast:[['Lam',9,16,{w:15}],['Na',91,16,{w:15,dir:'trai'}],['Polly',50,62,{w:8}]],
+  do:{k:'share',items:[...Array(10).keys()].map(i=>'d'+(i+1)),plates:['pa','pb'],names:[['Lam','Lam'],['Na','Na']],numUp:16,lift:4,spread:4.6,sk:'L2.M.GRP.01',cmd:['One for Lam, one for Na. Put the strawberries on the two plates!','Một quả cho Lam, một quả cho Na. Con đặt dâu vào hai cái đĩa nhé!'],
    pr:['You shared them fairly: five for Lam, and five for Na!','Con chia đều rồi: Lam năm quả, Na năm quả!']}},
  {t:'xem',n:'Ăn thôi',cast:[['Lam',16,3,{w:18}],['Na',86,3,{w:18,dir:'trai'}],['Polly',51,56,{w:8}]],props:[['tham','do/tham',51,1,46],['pa','do/dia',40,7,17,{z:2}],['pb','do/dia',62,7,17,{z:2}],['e1','do/dau',37,10,5,{z:4}],['e2','do/dau',43,10,5,{z:4}],['e3','do/dau',59,10,5,{z:4}],['e4','do/dau',65,10,5,{z:4}]],
   anim:[['par',[['say','C','Yum, yum! The same for each friend.','Măm, măm! Mỗi bạn được bằng nhau.'],['seq',[['sfx','crunch'],['hide','e1'],['hide','e3'],['wait',600],['sfx','crunch'],['hide','e2'],['hide','e4'],['par',[['pose','lam','nhay',900],['pose','na','nhay',900]]]]]]],['cls','polly','u2hop',800]]},

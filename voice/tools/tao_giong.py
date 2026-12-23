@@ -260,6 +260,8 @@ def cmd_lines(a):
     """what to record: every line already in the new voice (kept), the parts of voice/pending-unit1.json,
     and every line the app said in a test run (--log)"""
     pend = json.load(open(os.path.join(VOICE, 'pending-unit1.json'), encoding='utf-8'))
+    p2 = os.path.join(VOICE, 'pending-unit2.json')   # Unit 2 (written by tools/u2/xuat.py): the same shape, parts u2-chung, u2-man0 … u2-man10
+    if os.path.exists(p2): pend = pend + json.load(open(p2, encoding='utf-8'))
     parts = a.parts.split(',') if a.parts else None; out = collections.OrderedDict()
     def add(lang, text, slow, who, part, key=None):
         # a kid's line (Lam, Na, Ben) is keyed "@" + the line, in the kid's own voice; the app falls back to Chồi's recording

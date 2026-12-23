@@ -1,0 +1,54 @@
+# Công cụ của bản thử Unit 2 (`u2-thu/`)
+
+Bản thử Unit 2 dùng lại engine Unit 1: `build.py` chép `index.html` ở gốc sang `u2-thu/index.html`, đổi vài đường dẫn và chỗ lưu, rồi nối thêm lớp sách truyện (`u2-thu/src/u2.css`, `u2-may.js`), hình (`art/u2/`) và 11 file màn (`u2-thu/src/man-NN.js`). Trang chính Unit 1 không bị đụng tới.
+
+| Lệnh | Làm gì |
+|---|---|
+| `python3 tools/u2/ve.py` | Vẽ lại hình SVG vào `art/u2/nen` (nền) và `art/u2/do` (đồ vật, Pip). Hình từng màn nằm trong `ve_1.py` (Màn 1–5), `ve_2.py` (Màn 6–10). |
+| `python3 tools/u2/build.py` | Dựng `u2-thu/index.html`. Chạy sau mỗi lần sửa file màn, CSS, máy hay hình. |
+| `python3 tools/u2/tu_choi.py --man 0-10` | Máy tự chơi từng màn. `--sai 0.6`: cố ý chọn sai. `--lang vi`. `--browser webkit`. `--rm`: giảm chuyển động. `--anh THƯ_MỤC`: chụp từng trang. `--them tram=all`: Màn 10 mở đủ 11 trạm ôn. |
+| `python3 tools/u2/kiem_cau.py` | Kiểm luật "tối đa 2 câu trước mỗi lần bé làm" cho mọi màn. |
+| `python3 tools/u2/xuat.py` | Xuất `docs/u2/huong-a-trang/*.md` (truyện chia trang) và `voice/pending-unit2.json` (câu cho giọng thật). |
+| `python3 tools/test/u2_giong_may.py` | Mọi câu hiện ra đều được gọi đọc (giọng máy), tiếng Anh và tiếng Việt. |
+| `python3 tools/test/u2_be_cham.py` | Bé chạm liên tục: không câu nào của Chồi bị cắt. |
+| `python3 tools/test/u2_vung_cham.py` | Vùng chạm ≥ 64×64 trên iPad (WebKit), không bị đè. |
+| `python3 tools/u2/video/quay_a.py` | Quay Video A (bản thử chạy thật, có tiếng). Trang được quay: `video/chon_trang.json`. |
+| `python3 tools/u2/video/ve_phac.py && python3 tools/u2/video/phim_bc.py` | Vẽ hình phác và quay Video B, C (hai hướng so sánh). |
+
+## Tham số trên địa chỉ của bản thử
+
+`u2-thu/index.html?man=4&trang=5-7&lang=vi&ten=Na`
+
+| Tham số | Nghĩa |
+|---|---|
+| `man=N` | Mở thẳng Màn N. |
+| `trang=a-b` | Chỉ chơi từ trang a tới trang b (không hiện thẻ manh mối). |
+| `lang=en` / `lang=vi` | Tiếng. |
+| `ten=Na` | Tên bé. |
+| `moi=1` | Xoá tiến độ của bản thử trước khi chơi. |
+| `khoa=1` | Khoá các màn chưa tới lượt (mặc định bản thử mở hết). |
+| `nhan=0` | Ẩn nhãn Đọc / Xem / Làm ở góc trang. |
+| `tram=all` | Màn 10: mở đủ 11 trạm ôn thay vì 2 trạm theo dữ liệu. |
+| `sai=0.5` | Máy tự chơi cố ý chọn sai với xác suất này. |
+| `#auto` / `#time` | Máy tự chơi thật nhanh / ở nhịp thật. |
+
+## Thêm hay sửa một trang
+
+Mỗi trang là một đối tượng trong `pages` của file màn:
+
+```js
+{t:'lam', n:'Mới: đếm 6 viên đá',            // loại trang (doc · xem · lam) và tên trang
+ bg:'bo-suoi',                               // nền (art/u2/nen); bỏ trống: giữ nền trang trước
+ cast:[['Lam',17,3,{w:16}]],                 // các bạn: tên, x%, cách đáy %, {w: bề rộng %, pose, f: mặt, dir}
+ props:[['s1','do/da-buoc',23,13,11]],       // đồ vật: id, hình, x%, cách đáy %, bề rộng %
+ say:[['C','Look, stepping stones!','Nhìn kìa, có đá để bước qua!']],   // lời: ai nói, tiếng Anh, tiếng Việt
+ do:{k:'count', ids:['s1','s2'], cmd:['Tap each stone, and count!','Con chạm vào từng viên và đếm nhé!'], pr:['You counted…','Con đếm được…']}}
+```
+
+Các việc của trang Làm (`k`): `tap` chạm · `count` chạm và đếm · `pick` chọn một đáp án (thẻ hoặc đồ vật trong tranh, có `rounds`) · `drag` kéo thả · `share` chia đều vào hai chỗ · `trace` di ngón tay theo nét · `hold` nhấn giữ · `mic` nói vào micro · `body` việc ngoài màn hình · `seq` lệnh hai bước · `name` tìm tên mình.
+
+Từ mới của màn viết giữa hai dấu sao (`*heavy*`). Trong câu tiếng Việt, từ tiếng Anh viết trong ngoặc kép cong (`“nose”`) để giọng Anh đọc.
+
+## Khi có giọng thật
+
+`xuat.py` đã ghi mọi câu vào `voice/pending-unit2.json` theo đúng dạng của `pending-unit1.json` (phần `u2-chung`, `u2-man0` … `u2-man10`; câu của Lam, Na, Ben có `who`). `voice/tools/tao_giong.py lines` đọc cả hai file. Khi mọi câu của một màn đã có trong gói giọng, màn đó tự chuyển sang phát giọng ghi âm (cùng cách tìm câu như Unit 1), không phải sửa gì trong `u2-may.js`. Việc còn lại lúc đó: cho `pack` biết các phần `u2-man*` để xếp nhóm file.

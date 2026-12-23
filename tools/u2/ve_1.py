@@ -78,17 +78,19 @@ do('bua', 28, 32, f'<rect x="12" y="10" width="5" height="20" rx="2" fill="{WOOD
 do('nang', 40, 40, sun(20, 20, 8))
 do('bong-ram', 40, 22, f'<ellipse cx="20" cy="12" rx="19" ry="9" fill="#5B6E9C" opacity=".35"/>')
 # ================================================================== MÀN 4 · Cầu dây
-b = sky() + cloud(30, 6, .8) + cloud(130, 14, .7) + cloud(-110, 10, .8) + cloud(250, 12, .8) + hill_far(72)
-b += f'<path d="M-400 96 H24 V340 H-400Z" fill="#C9B79A" {S()}/><path d="M176 96 H600 V340 H176Z" fill="#C9B79A" {S()}/>'
-b += f'<path d="M-400 84 H18 Q26 86 24 96 H-400Z" fill="#8FE0A6" {S()}/><path d="M600 84 H182 Q174 86 176 96 H600Z" fill="#8FE0A6" {S()}/>'
-b += f'<path d="M24 118 Q100 110 176 118 V340 H24Z" fill="{WATER}"/><path d="M40 126 q8 -4 16 0 q8 4 16 0 M110 132 q8 -4 16 0 q8 4 16 0 M70 140 q8 -4 16 0" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>'
-b += ''.join(f'<path d="M{x} 100 l-4 10 M{x+8} 104 l-3 12" stroke="#A8957A" stroke-width="1.6" stroke-linecap="round"/>' for x in (-20, 2, 190, 210, 232))
-b += f'<path d="M22 74 Q100 92 178 74" fill="none" stroke="{PL}" stroke-width="3.4" stroke-linecap="round"/><path d="M22 74 Q100 92 178 74" fill="none" stroke="#D9B98A" stroke-width="1.8" stroke-linecap="round"/>'
-b += ''.join(f'<path d="M{x} {74+ (1-((x-100)/78)**2)*9:.1f} V100" stroke="#B5845C" stroke-width="1.2"/>' for x in range(34, 170, 16))
-b += f'<path d="M22 100 H178" stroke="{PL}" stroke-width="3" stroke-linecap="round"/>'
-b += ''.join(f'<rect x="{x}" y="66" width="8" height="36" rx="2.5" fill="{WOOD2}" {S()}/>' for x in (16, 176))
-b += tree(-30, 88, 1.1) + tree(236, 88, 1.1) + bush(-64, 96, .8) + bush(270, 96, .8)
-nen('cau-day', b)
+def cau_day(x0=22, x1=178):   # the rope bridge between two cliffs; x0, x1: where its deck starts and ends (a close view: 6 and 194)
+    m = (x0 + x1) / 2; hw = (x1 - x0) / 2
+    b = sky() + cloud(30, 6, .8) + cloud(130, 14, .7) + cloud(-110, 10, .8) + cloud(250, 12, .8) + hill_far(72)
+    b += f'<path d="M-400 96 H{x0+2} V340 H-400Z" fill="#C9B79A" {S()}/><path d="M{x1-2} 96 H600 V340 H{x1-2}Z" fill="#C9B79A" {S()}/>'
+    b += f'<path d="M-400 84 H{x0-4} Q{x0+4} 86 {x0+2} 96 H-400Z" fill="#8FE0A6" {S()}/><path d="M600 84 H{x1+4} Q{x1-4} 86 {x1-2} 96 H600Z" fill="#8FE0A6" {S()}/>'
+    b += f'<path d="M{x0+2} 118 Q{m} 110 {x1-2} 118 V340 H{x0+2}Z" fill="{WATER}"/><path d="M40 126 q8 -4 16 0 q8 4 16 0 M110 132 q8 -4 16 0 q8 4 16 0 M70 140 q8 -4 16 0" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>'
+    b += ''.join(f'<path d="M{x} 100 l-4 10 M{x+8} 104 l-3 12" stroke="#A8957A" stroke-width="1.6" stroke-linecap="round"/>' for x in (x0 - 42, x0 - 20, x1 + 12, x1 + 32, x1 + 54))
+    b += f'<path d="M{x0} 74 Q{m} 92 {x1} 74" fill="none" stroke="{PL}" stroke-width="3.4" stroke-linecap="round"/><path d="M{x0} 74 Q{m} 92 {x1} 74" fill="none" stroke="#D9B98A" stroke-width="1.8" stroke-linecap="round"/>'
+    b += ''.join(f'<path d="M{x} {74 + (1 - ((x - m) / hw) ** 2) * 9:.1f} V100" stroke="#B5845C" stroke-width="1.2"/>' for x in range(int(x0) + 12, int(x1) - 8, 16))
+    b += f'<path d="M{x0} 100 H{x1}" stroke="{PL}" stroke-width="3" stroke-linecap="round"/>'
+    b += ''.join(f'<rect x="{x}" y="66" width="8" height="36" rx="2.5" fill="{WOOD2}" {S()}/>' for x in (x0 - 6, x1 - 2))
+    return b + tree(x0 - 52, 88, 1.1) + tree(x1 + 58, 88, 1.1) + bush(x0 - 86, 96, .8) + bush(x1 + 92, 96, .8)
+nen('cau-day', cau_day()); nen('cau-day-gan', cau_day(6, 194))
 do('van-cau', 20, 8, f'<rect x="1.5" y="1.5" width="17" height="5" rx="1.5" fill="{WOOD3}" {S(1.5)}/>')
 do('nap-tron', 22, 22, f'<circle cx="11" cy="11" r="9" fill="{WOOD3}" {S(1.8)}/>')
 do('mieng-tg', 24, 22, f'<path d="M12 2 L22 20 H2Z" fill="{WOOD3}" {S(1.8)}/>')
