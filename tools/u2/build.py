@@ -27,6 +27,8 @@ m = re.search(r"\nif\(HASH==='new'\)\{[^\n]*\n</script>", s)
 if not m: sys.exit('build: không thấy dòng khởi động')
 s = s[:m.start()] + "\n/* u2-thu: khởi động nằm ở phần Unit 2 bên dưới */\n</script>" + s[m.end():]
 sub("if(!FAST&&HASH!=='dev'&&HASH!=='time') setTimeout(voiceWant,200);", "/* u2-thu: giọng máy; gói giọng Unit 1 không tải trước */")
+# a quick tap on a thing to press and hold while the app plays by itself: there is no helping hand then (only met in the tests)
+sub('stopH.wrong();', 'stopH.wrong&&stopH.wrong();')
 art = {}
 for p in sorted(glob.glob(os.path.join(ROOT, 'art', 'u2', '**', '*.svg'), recursive=True)):
     if os.sep + 'phac' + os.sep in p: continue   # sketches for the two comparison videos (tools/u2/video): not part of the trial

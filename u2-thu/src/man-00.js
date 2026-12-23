@@ -6,7 +6,7 @@ U2.L[0]={key:'san-choi',en:'The Playground',vi:'Sân chơi',bg0:'san-choi',
  pages:[
  {t:'lam',n:'Chìa khoá vàng mở cổng',bg:'san-choi',
   cast:[['Lam',12,3,{w:17}],['Na',88,3,{w:17,dir:'trai'}],['Ben',26,3,{w:17}],['Polly',50,66,{w:8}]],
-  props:[['cong','do/cong',52,26,44],['khoa','chia-khoa-vang',72,8,11,{stk:1,rot:-20}]],
+  props:[['cong','do/cong',52,26,44],['khoa','chia-khoa-vang',72,8,11,{stk:1}]],
   say:[['C','Here is the playground gate.','Đây là cổng sân chơi.']],
   do:{k:'tap',ids:['khoa'],cmd:['Tap the yellow key!','Con chạm vào chìa khoá vàng nhé!'],
    then:{khoa:[['par',[['mv','khoa',52,44,500,{arc:10}],['sfx','magic']]],['hide','khoa'],['art','cong','do/cong-mo'],['sfx','creak'],['par',[['pose','lam','nhay',1200],['pose','na','nhay',1200],['pose','ben','nhay',1200],['fly','polly',50,74,500]]]]},

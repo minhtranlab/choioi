@@ -261,7 +261,9 @@ const U2DO={
       const at=D.at&&D.at[t.dataset.id]; setOff(t,0,0); await u2mv(t,at?at[0]:zp.x+(D.stack?0:((k-1)%3-1)*sp),at?at[1]:zp.b+(D.lift==null?zw*.18:D.lift)+(D.stack?(k-1)*D.stack:Math.floor((k-1)/3)*sp*.9),320,{arc:4}); t.style.zIndex=3; SFX.pop(); if(D.onPut&&D.onPut[t.dataset.id]) await u2anim(sc,D.onPut[t.dataset.id]); left--; if(!left) g.done(); return true };
     holdPlace(sc.box,items,()=>zones,{put,want}); items.forEach(t=>{ t.dataset.live='1' });
     const hh=u2hint(()=>items.find(x=>!x.dataset.used),{kind:'place',zones:D.think?()=>zones:null,to:t=>want(t)});
-    if(AUTO) (async()=>{ for(const t of items){ await u2wait(u2kidMs()); if(!RUN||RUN.aborted) return; if(u2wrongNow()){ const wz=zones.find(z=>z!==want(t)); if(wz){ t.click(); await u2wait(160); wz.click(); await u2wait(700*SPEED+200) } } t.click(); await u2wait(160); want(t).click(); await u2wait(520*SPEED+120) } })();
+    if(AUTO) (async()=>{ for(const t of items){ await u2wait(u2kidMs()); if(!RUN||RUN.aborted) return; if(u2wrongNow()){ const wz=zones.find(z=>z!==want(t)); if(wz){ t.click(); await u2wait(160); wz.click(); await u2wait(700*SPEED+200) } } t.click(); await u2wait(160); want(t).click(); await u2wait(520*SPEED+120) }
+      let over=false; g.p.then(()=>{ over=true },()=>{ over=true });   // keep at it while a real finger may be moving things too (the tapping test)
+      for(let n=0;n<300&&!over;n++){ await u2wait(u2kidMs()+300*SPEED); if(!RUN||RUN.aborted||over) return; const t=items.find(x=>!x.dataset.used); if(t){ t.click(); await u2wait(160); want(t).click() } } })();
     try{ await g.p }finally{ hh(); items.forEach(t=>{ delete t.dataset.live; delete t.dataset.hold; delete t.dataset.used }); zones.forEach(z=>delete z.dataset.zone) } if(wrong===0) u2rec(D.sk,D.c,true); RUN.u2.first=wrong===0 },
   /* share fairly between two plates: {items:[ids], plates:[idA,idB], names:[[en,vi],[en,vi]]} */
   async share(sc,D){ const items=D.items.map(i=>sc.ids[i]), plates=D.plates.map(i=>sc.ids[i]), where=new Map(), half=items.length/2; let tries=0; const g=gate();
@@ -272,7 +274,12 @@ const U2DO={
     holdPlace(sc.box,items,()=>plates,{put}); items.forEach(t=>{ t.dataset.live='1' });
     const hh=u2hint(()=>items.find(x=>!where.has(x)),{kind:'place',zones:()=>plates});
     if(AUTO) (async()=>{ const bad=u2wrongNow(); for(const [k,t] of items.entries()){ await u2wait(u2kidMs()); if(!RUN||RUN.aborted) return; t.click(); await u2wait(160); plates[bad&&k===items.length-1?(k+1)%2:k%2].click(); await u2wait(420*SPEED+120) }
-      if(bad){ await u2wait(u2kidMs()+2500*SPEED); const more=count(0)>count(1)?0:1, t=items.find(x=>where.get(x)===more); if(t){ t.click(); await u2wait(160); plates[1-more].click() } } })();
+      if(bad){ await u2wait(u2kidMs()+2500*SPEED); const more=count(0)>count(1)?0:1, t=items.find(x=>where.get(x)===more); if(t){ t.click(); await u2wait(160); plates[1-more].click() } }
+      // keep at it until the two sides are the same (a real finger may be moving things at the same time: the tapping test)
+      let over=false; g.p.then(()=>{ over=true },()=>{ over=true });
+      for(let n=0;n<300&&!over;n++){ await u2wait(u2kidMs()+300*SPEED); if(!RUN||RUN.aborted||over) return; const un=items.find(x=>!where.has(x));
+        if(un){ un.click(); await u2wait(160); plates[count(0)<=count(1)?0:1].click(); continue }
+        const a=count(0), b=count(1); if(a!==b){ const more=a>b?0:1, t=items.find(x=>where.get(x)===more); if(t){ t.click(); await u2wait(160); plates[1-more].click() } } } })();
     try{ await g.p }finally{ hh(); items.forEach(t=>{ delete t.dataset.live; delete t.dataset.hold }); plates.forEach(z=>delete z.dataset.zone) } u2rec(D.sk,D.c||'share',tries===0); RUN.u2.first=tries===0 },
   /* trace: move a finger along a line, a curve, a zigzag, a circle. {path:[[x,y]…] in % of the box (y from the top), mover:id, col} */
   async trace(sc,D){ const pts=u2path(D.path,D.smooth!==false), N=pts.length-1, box=sc.box, mover=D.mover&&sc.ids[D.mover], S2=p=>`${(p[0]*2).toFixed(1)},${(p[1]*1.4).toFixed(1)}`;
