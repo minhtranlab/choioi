@@ -30660,6 +30660,4444 @@
 "who": "chồi",
 "g": "u4-man10"
 },
+"1l0iu5b": {
+"k": "Con ký lên trang nhật ký nhé: tô chữ của con!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1r5x8sc": {
+"k": "Con ký lên trang nhật ký nhé: tô hai chữ đầu của tên con!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1u89ioh": {
+"k": "Con viết được hai chữ của tên mình rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"15na20e": {
+"k": "Con viết tên mình nhé: tô từng chữ một!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1xf4lb6": {
+"k": "Con viết được tên mình rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"3hfzax": {
+"k": "Một với ba là bốn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"o6udq8": {
+"k": "Hai với hai là bốn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1bge4qt": {
+"k": "Ba với một là bốn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"tsynbq": {
+"k": "Một với bốn là năm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1xkz94k": {
+"k": "Hai với ba là năm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1edix9s": {
+"k": "Ba với hai là năm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1bwkngy": {
+"k": "Bốn với một là năm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"f9jz9g": {
+"k": "Con tìm ra cái chậu rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1anzc34": {
+"k": "Con nhìn lại và tìm ra cái chậu rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1mtjrjc": {
+"k": "Con tìm ra đất rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1r17zr0": {
+"k": "Con nhìn lại và tìm ra đất rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1a02co5": {
+"k": "Con tìm ra hạt rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"113ogfl": {
+"k": "Con nhìn lại và tìm ra hạt rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"5qf2t5": {
+"k": "Đó là hạt.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"14v43qc": {
+"k": "Đó là đất.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"7xoh6a": {
+"k": "Đó là cái chậu.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"14skilw": {
+"k": "Con chạm vào “leaf”, cái lá nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"jyf1fi": {
+"k": "Con tìm ra cái lá rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1t7efw2": {
+"k": "Con nhìn lại và tìm ra cái lá rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"17sm1rq": {
+"k": "“Root”, cái rễ, ở đâu?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"11di1bs": {
+"k": "Con tìm ra cái rễ rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1eazprw": {
+"k": "Con nhìn lại và tìm ra cái rễ rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1mawmyz": {
+"k": "Con tìm ra cái thân rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"dsz61z": {
+"k": "Con nhìn lại và tìm ra cái thân rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"24z8nb": {
+"k": "Con tìm ra bông hoa rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1cmandv": {
+"k": "Con nhìn lại và tìm ra bông hoa rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"ae4ttd": {
+"k": "Đó là bông hoa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1j4egp8": {
+"k": "Đó là cái lá.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"gsgu85": {
+"k": "Đó là cái thân.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"7a00k6": {
+"k": "Đó là cái rễ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"6t4st1": {
+"k": "Tiếp theo là màu vàng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1j8ea1z": {
+"k": "Rồi tới màu gì nữa?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"9oerao": {
+"k": "Cây cần nước!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1o26ds": {
+"k": "Cây cần nắng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"ukql8g": {
+"k": "Đó là con cá. Cây cần nắng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1wbykxz": {
+"k": "Con tách năm theo hai cách rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"hgg6j7": {
+"k": "Con nhìn lại và tách năm theo hai cách rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1xwcbop": {
+"k": "Cách này giống lúc nãy rồi. Con thử cách khác nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"9u2c5b": {
+"k": "“Orange” bắt đầu bằng chữ “o”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"c3u3t0": {
+"k": "“Orange” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"sy7i1o": {
+"k": "Còn trên trời, cây cần gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"sempvy": {
+"k": "@Na:Đây là cái mầm. Nó có hai cái lá.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-chung",
+"who": "Na",
+"g": "u5-chung"
+},
+"1uixxys": {
+"k": "Chữ đó là chữ đầu của “orange”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"lhiio8": {
+"k": "Thiếu số bốn!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"pg1039": {
+"k": "Thiếu số tám!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"ujkgru": {
+"k": "Số năm đứng trước số sáu. Con đếm tiếp nhé: sáu, bảy…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"23vx9b": {
+"k": "Thiếu nước thì cây rũ xuống!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"nv5ehr": {
+"k": "Thiếu nắng thì cây vàng và gầy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"2kkyd9": {
+"k": "Cây đó xanh và khoẻ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"2cg9hn": {
+"k": "Cây đó rũ xuống.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"8ll0i1": {
+"k": "Cây đó vàng và gầy.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1e6a5zk": {
+"k": "“Nest” bắt đầu bằng chữ “n”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"q8yenr": {
+"k": "“Nose” bắt đầu bằng chữ “n”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"3dbj1w": {
+"k": "Chữ đó là chữ đầu của “nest”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1chw1en": {
+"k": "Con viết được chữ “k” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"10loqs3": {
+"k": "Con nhìn lại và viết được chữ “k” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"36bkjw": {
+"k": "Con nghĩ xem: lúc đầu tiên thì có gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"z0xegr": {
+"k": "Đó là mầm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"79yyzm": {
+"k": "Đó là cây.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"3mhbnx": {
+"k": "Hai và ba là hai phần của năm!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"10edhhs": {
+"k": "“Kite” bắt đầu bằng chữ “k”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1ds4lxe": {
+"k": "“Key” bắt đầu bằng chữ “k”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1dp1x7h": {
+"k": "Chữ đó là chữ đầu của “kite”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"byrw56": {
+"k": "Hạt, mầm, cây!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1kl1unl": {
+"k": "Cái mũ là hình tam giác!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"q9u2ac": {
+"k": "Cái đầu là hình tròn!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"i827m5": {
+"k": "Cái thân là hình vuông!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"14e51vi": {
+"k": "Chữ đó là chữ đầu của “insect”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"gh0qvt": {
+"k": "Cả đội đã về tới Sân chơi, mang theo một món quà từ Vịnh Dương Xỉ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1poy078": {
+"k": "@Na:Túi hạt giống mẹ Pip tặng đây!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man0",
+"who": "Na",
+"g": "u5-man0"
+},
+"j4ybab": {
+"k": "Na mở túi: những hạt nhỏ lăn ra, và có một hạt thật to!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"97fwrs": {
+"k": "@Ben:Chúng sẽ mọc thành cây gì nhỉ?",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man0",
+"who": "Ben",
+"g": "u5-man0"
+},
+"r58gyd": {
+"k": "Ben cần mười hạt để gieo. Con bỏ mười hạt vào tô, xong thì rung chuông nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"l42hqg": {
+"k": "Con đếm ra đúng mười hạt rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"lu6b64": {
+"k": "Con nhìn lại và đếm ra đúng mười hạt rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1wz8pob": {
+"k": "Chưa đủ mười đâu! Con đếm rồi bỏ thêm nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1gacfu9": {
+"k": "Mười hạt là đủ rồi! Giờ con rung chuông nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"kieoo0": {
+"k": "Ngon quá! Còn hạt không?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"11cg11z": {
+"k": "Con chim ăn hạt!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1k3sqw8": {
+"k": "Polly nhìn hai hạt còn lại. Con chim ăn gì nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"wmbpv5": {
+"k": "@Lam:Hạt to thì không được đâu Polly: hạt đó để gieo mà!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man0",
+"who": "Lam",
+"g": "u5-man0"
+},
+"1a9271n": {
+"k": "Để gieo!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"mjnr76": {
+"k": "Không ai biết hạt to sẽ thành cây gì.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"qwrb63": {
+"k": "@Ben:Mình gieo nó xuống, rồi sẽ biết thôi!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man0",
+"who": "Ben",
+"g": "u5-man0"
+},
+"2w8m0u": {
+"k": "@Na:Cái gì đây nhỉ?",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man0",
+"who": "Na",
+"g": "u5-man0"
+},
+"1mraoh6": {
+"k": "Đây là “pot”, cái chậu.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"bwg4o0": {
+"k": "Mình trồng cây trong “pot”, cái chậu. Con chạm vào cái chậu nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"133uxsz": {
+"k": "“Soil” là đất, mềm và có màu nâu. Con chạm vào đất nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1gw37kk": {
+"k": "Còn cái nho nhỏ này là “seed”, hạt giống. Con chạm vào hạt nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"pgv0mh": {
+"k": "@Lam:Đây là hạt giống.",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man0",
+"who": "Lam",
+"g": "u5-man0"
+},
+"1mlok9d": {
+"k": "Hạt sẽ lớn lên thành cây, như cái cây cạnh hàng rào này.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1ms46tp": {
+"k": "@Lam:Lại xem nó có những gì nào!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man0",
+"who": "Lam",
+"g": "u5-man0"
+},
+"1gs1khl": {
+"k": "Cái cây có bốn bộ phận. Con chạm vào từng bộ phận nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"cdfflp": {
+"k": "Đây là “flower”, bông hoa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"14db1jb": {
+"k": "Đây là “leaf”, cái lá.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1ovdux3": {
+"k": "Đây là “stem”, cái thân.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1kzfp1i": {
+"k": "Nằm dưới đất là “root”, cái rễ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"im17qs": {
+"k": "Con chạm vào “stem”, cái thân nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"f9m4qs": {
+"k": "Con chạm vào “flower”, bông hoa nữa nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"78gwas": {
+"k": "@Na:Rồi một ngày, hạt của tụi mình cũng thành cây như thế!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man0",
+"who": "Na",
+"g": "u5-man0"
+},
+"1rci45s": {
+"k": "Nhưng Sân chơi chỉ có một cái chậu, và không có đất.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"81hfmw": {
+"k": "@Lam:Mình ra chợ hoa đi!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man0",
+"who": "Lam",
+"g": "u5-man0"
+},
+"1ibmg5f": {
+"k": "Ben mở một cuốn Nhật ký cây: trang đầu là túi hạt giống.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"z3r337": {
+"k": "Một trang cho Nhật ký cây: túi hạt giống!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1vk8s0z": {
+"k": "Giờ chơi rồi! Con bắt sáu hạt cho Polly nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"8cykb9": {
+"k": "Rộp rộp! Polly được sáu hạt rồi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1selm9s": {
+"k": "Tiếp theo, mình ra chợ hoa mua chậu và đất nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"w7l6s7": {
+"k": "Chợ hoa đầy hoa là hoa, và dì Sáu cũng ở đây.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1p576gn": {
+"k": "@DiSau:Chào các con!",
+"s": "vieneu|Thục Đoan|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "DiSau",
+"g": "u5-man1"
+},
+"ctps6l": {
+"k": "Mình cần “soil”, đất, để gieo hạt. Con chạm vào bao đất nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"fe6bh2": {
+"k": "Con tìm ra bao đất rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"vyjd0y": {
+"k": "Con nhìn lại và tìm ra bao đất rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"r2rcmw": {
+"k": "Mình cần cả một cái “pot”, chậu không nữa. Con chạm vào cái chậu không nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"19eyigo": {
+"k": "Còn “flowers”, những bông hoa, ở đâu?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1jsfqg6": {
+"k": "Con tìm ra hoa rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"4me4uq": {
+"k": "Con nhìn lại và tìm ra hoa rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1ntx5dx": {
+"k": "Chậu đó đang có hoa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1jf6wxe": {
+"k": "Đó là bao đất.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"metqqs": {
+"k": "Đó là cái chậu không.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1936ae7": {
+"k": "Dì Sáu xếp chậu thành một hàng: vàng, hồng, vàng, hồng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1dtk7wf": {
+"k": "@Na:Đó là một “pattern”, một mẫu lặp lại!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4|en:af_heart",
+"part": "u5-man1",
+"who": "Na",
+"g": "u5-man1"
+},
+"1jbgexr": {
+"k": "Mấy cái chậu bị để lẫn rồi. Con xếp vàng với vàng, hồng với hồng nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1gy7hm1": {
+"k": "Con xếp theo màu rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1hmtc2t": {
+"k": "Con nhìn lại và xếp theo màu rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"r1mljc": {
+"k": "Bên này toàn màu vàng, bên kia toàn màu hồng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1h87kpw": {
+"k": "Chậu đó màu hồng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1prsrz9": {
+"k": "Chậu đó màu vàng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1auzr9k": {
+"k": "Con nhìn hàng trên: vàng, hồng, vàng, hồng. Con xếp một hàng y như thế lên kệ dưới nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1ltav8j": {
+"k": "Con xếp được đúng mẫu đó rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"qlqhvr": {
+"k": "Con nhìn lại và xếp được đúng mẫu đó rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1rlvshl": {
+"k": "Con nhìn cái chậu ngay phía trên chỗ đó nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"2qa71p": {
+"k": "Ôi không: một chú chó con chạy qua, hai cái chậu lăn đi mất!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1mhdmaf": {
+"k": "Vàng, hồng, vàng, hồng… Tiếp theo là màu gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1ggrrir": {
+"k": "Màu hồng: mẫu đã liền lại rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"65yq96": {
+"k": "Chậu đó màu vàng. Con đọc lại cả hàng xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"spkc3x": {
+"k": "Chậu đó màu hồng. Con đọc lại cả hàng xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"bpug5h": {
+"k": "Hàng chậu lại thành mẫu như cũ, dì Sáu vui lắm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"zidtnx": {
+"k": "@Ben:Giờ tụi mình mua chậu được rồi.",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man1",
+"who": "Ben",
+"g": "u5-man1"
+},
+"sgd52k": {
+"k": "@Ben:Dì cho con xin sáu cái chậu ạ!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man1",
+"who": "Ben",
+"g": "u5-man1"
+},
+"14w2jgc": {
+"k": "Con bỏ sáu cái chậu vào giỏ của Ben, xong thì rung chuông nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"xhzi9h": {
+"k": "Con đếm ra đúng sáu cái chậu rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1boed15": {
+"k": "Con nhìn lại và đếm ra đúng sáu cái chậu rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"bs8qh9": {
+"k": "Chưa đủ sáu đâu! Con đếm rồi bỏ thêm nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1o53fah": {
+"k": "Sáu cái là đủ rồi! Giờ con rung chuông nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1yemx30": {
+"k": "Trái! Phải! Trái!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1j9rvsy": {
+"k": "@Ben:Polly ơi! Mình có nhìn thấy gì đâu!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man1",
+"who": "Ben",
+"g": "u5-man1"
+},
+"nimbl3": {
+"k": "Xin lỗi! Xin lỗi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"89zekl": {
+"k": "Dì Sáu có một cây cam, nhưng tấm biển của nó bị rơi mất chữ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"ze8bwp": {
+"k": "@Lam:“Orange” bắt đầu bằng chữ gì nhỉ?",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4|en:af_heart",
+"part": "u5-man1",
+"who": "Lam",
+"g": "u5-man1"
+},
+"5gcihs": {
+"k": "“Orange”, “octopus”: hai từ bắt đầu giống nhau!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"dxhh0a": {
+"k": "Từ nào bắt đầu giống “orange”: “octopus” hay “apple”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"4qbys9": {
+"k": "“Orange”, “apple”: hai từ này bắt đầu không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"tkzz2i": {
+"k": "Con tìm ra chữ “o” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"appb1q": {
+"k": "Con nhìn lại và tìm ra chữ “o” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"e6petq": {
+"k": "“Orange” và “octopus” bắt đầu bằng chữ “o”. Con chạm vào chữ “o” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1g90ivi": {
+"k": "Chữ đó là chữ đầu của “cat”: nó hở một bên.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"hd3np4": {
+"k": "Chữ đó là chữ đầu của “duck”: nó có một nét sổ cao.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1x28xiw": {
+"k": "Tấm biển cần có chữ. Con viết chữ “o” cho cây cam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1dz1ew3": {
+"k": "Con viết được chữ “o” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"wv0tqn": {
+"k": "Con nhìn lại và viết được chữ “o” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"zuf6y1": {
+"k": "Dì Sáu tặng cả đội một bao đất để cảm ơn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1x32zx1": {
+"k": "@Lam:Chậu, đất, hạt: mình về gieo thôi!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man1",
+"who": "Lam",
+"g": "u5-man1"
+},
+"1izoamz": {
+"k": "Trang hai của Nhật ký cây: hàng chậu hoa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1vslynn": {
+"k": "Một trang cho Nhật ký cây: hàng chậu hoa!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"44i7op": {
+"k": "Giờ chơi rồi! Con chạm vào các chậu hoa để chơi nhạc nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"ihig4y": {
+"k": "Vàng, hồng, vàng, hồng: bài nhạc vui quá!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"hm6007": {
+"k": "Tiếp theo, mình về Sân chơi gieo hạt nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"rl2ofe": {
+"k": "Về tới Sân chơi, cạnh hàng rào có một góc đầy nắng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1ehh62b": {
+"k": "@Na:Đây là khu vườn của tụi mình!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man2",
+"who": "Na",
+"g": "u5-man2"
+},
+"bpxrs1": {
+"k": "Lam xếp chậu thành hàng: to, nhỏ, to, nhỏ… Tiếp theo là chậu gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"76gnr2": {
+"k": "Tiếp theo là chậu to!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1azwd3o": {
+"k": "Rồi tới chậu gì nữa?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1ui80k": {
+"k": "Chậu nhỏ: to, nhỏ, to, nhỏ!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"jsehel": {
+"k": "Đó là chậu to. Con đọc lại cả hàng xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"13mbzjh": {
+"k": "Đó là chậu nhỏ. Con đọc lại cả hàng xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"o968dn": {
+"k": "Tới giờ gieo hạt rồi! Trước tiên con chạm bao đất, sau đó hạt, cuối cùng bình nước.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1pi5mw2": {
+"k": "Trước tiên, sau đó, cuối cùng: gieo xong hạt rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"c8ii9w": {
+"k": "Chưa đúng! Trước tiên bao đất, sau đó hạt, cuối cùng bình nước.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"cnuzqi": {
+"k": "Trước tiên là đất.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1wbsz1t": {
+"k": "Sau đó là hạt.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"g73l8": {
+"k": "Cuối cùng là nước.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1ah556f": {
+"k": "Cây cần “soil”, đất, và cây cần “water”, nước.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1dzkxhu": {
+"k": "@Ben:Nó còn cần một thứ nữa!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man2",
+"who": "Ben",
+"g": "u5-man2"
+},
+"16v3n0p": {
+"k": "Lam để chậu dưới gầm cầu trượt, chỗ tối. Cây cần “sun”, nắng: con kéo chậu ra chỗ nắng nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1bji0yc": {
+"k": "Chậu ra chỗ nắng rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"g1jrbg": {
+"k": "@Ben:Cây cần nắng.",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man2",
+"who": "Ben",
+"g": "u5-man2"
+},
+"548g98": {
+"k": "Hạt đang khát. Cây cần gì nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"e0m4ev": {
+"k": "Đó là quả bóng. Cây khát thì cần nước.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"l0xbdx": {
+"k": "Đó là cái mũ. Cây khát thì cần nước.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"nfi3ju": {
+"k": "Hạt muốn có ánh sáng và chỗ ấm. Cây cần gì nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"k1wo56": {
+"k": "Đó là cái bánh. Cây cần nắng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1babeuc": {
+"k": "Cây cần đất!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"n9vbyq": {
+"k": "Rễ muốn có một cái giường mềm. Cây cần gì nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1glzw7o": {
+"k": "Đó là cái hộp. Cây cần đất.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"553d6t": {
+"k": "Đó là quả chuối. Cây cần đất.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1bdl2iq": {
+"k": "@Lam:Tưới cho tất cả nào!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man2",
+"who": "Lam",
+"g": "u5-man2"
+},
+"1gndt8l": {
+"k": "Nước nữa! Nữa đi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1ouwys5": {
+"k": "@Lam:Ối, xin lỗi nhé!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man2",
+"who": "Lam",
+"g": "u5-man2"
+},
+"fsdiop": {
+"k": "Năm hạt nhỏ, và hai cái chậu.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"m9wi7": {
+"k": "@Na:Mỗi chậu mấy hạt đây?",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man2",
+"who": "Na",
+"g": "u5-man2"
+},
+"huvk1r": {
+"k": "Mình thử với bốn hạt trước. Con chia cho hai chậu bằng nhau nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"kuc1hm": {
+"k": "Chậu một có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Chậu hai nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1skigrm": {
+"k": "Chậu hai có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Chậu một nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"16mgbh9": {
+"k": "Giờ là cả năm hạt! Con bỏ vào mỗi chậu vài hạt, chia thế nào cũng được.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"hu8p57": {
+"k": "Con chia năm hạt theo một cách khác được không?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"nrwndg": {
+"k": "Có một chậu chưa có hạt nào! Chậu nào cũng phải có hạt nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"erobo6": {
+"k": "Hạt to được riêng cái chậu to nhất.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1n20ex4": {
+"k": "@Ben:Hạt của mình gieo vào ly trong, để nhìn được bên trong.",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man2",
+"who": "Ben",
+"g": "u5-man2"
+},
+"1cs7a8z": {
+"k": "Lam để dành được một hạt cam, và hạt cam có riêng một cái chậu nhỏ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"jw8x3b": {
+"k": "Lớn đi! Lớn đi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1y93jyz": {
+"k": "@Na:Hạt cần thời gian mà, Polly.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man2",
+"who": "Na",
+"g": "u5-man2"
+},
+"12hqqdp": {
+"k": "Thời gian à? Ồ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1luo7fl": {
+"k": "Đất, nước, nắng: hạt có đủ những thứ nó cần rồi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"bbqhp1": {
+"k": "@Lam:Chúc các hạt nhỏ ngủ ngon!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man2",
+"who": "Lam",
+"g": "u5-man2"
+},
+"44iczt": {
+"k": "Trang ba của Nhật ký cây: ngày gieo hạt.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"2pkwsc": {
+"k": "Một trang cho Nhật ký cây: ngày gieo hạt!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"16757lp": {
+"k": "Giờ chơi rồi! Con chạm vào những giọt nước nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"7t1rdb": {
+"k": "Tí tách! Bảy giọt nước cho hạt rồi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"yuckon": {
+"k": "Tiếp theo, mình chờ xem: cái gì sẽ chui lên khỏi mặt đất?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"xitb4h": {
+"k": "Sáng nào Lam cũng chạy ra xem mấy cái chậu.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1xkxpe": {
+"k": "@Lam:Vẫn chưa có gì!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man3",
+"who": "Lam",
+"g": "u5-man3"
+},
+"153vrp4": {
+"k": "Sáng nay đất khô rồi. Cây cần gì nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1nac8xa": {
+"k": "Đó là cái bánh. Đất khô thì cần nước.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"iotyws": {
+"k": "Đó là con cá. Đất khô thì cần nước.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"17lblwk": {
+"k": "Đó là cái chuông. Cây cần nắng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1t0hkup": {
+"k": "Đó là cái mũ. Cây cần nắng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"tpdbj3": {
+"k": "@Ben:Nhìn ly của mình này: có cái gì trăng trắng chui ra khỏi hạt!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man3",
+"who": "Ben",
+"g": "u5-man3"
+},
+"1nqxbhu": {
+"k": "Đó là “root”, cái rễ: rễ ra trước tiên.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"137ahh": {
+"k": "Dưới mặt đất, mọi thứ trông như thế này. Con chạm vào “root”, cái rễ nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1s95cf": {
+"k": "Rễ ra trước tiên!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"cl6hse": {
+"k": "Sau đó “stem”, cái thân, đội đất chui lên. Con chạm vào cái thân nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1i04hmd": {
+"k": "Cuối cùng lá mở ra. Con chạm vào một “leaf”, cái lá nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1ut3i0s": {
+"k": "@Na:Năm, bốn, ba, hai, một…",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man3",
+"who": "Na",
+"g": "u5-man3"
+},
+"11cpftx": {
+"k": "@Na:Lam ơi dậy đi: hạt thành mầm rồi kìa!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man3",
+"who": "Na",
+"g": "u5-man3"
+},
+"142k09e": {
+"k": "Cái mầm là thứ mới của hôm nay!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1e370lz": {
+"k": "Đây là trang nhật ký hôm qua, còn đây là cái chậu hôm nay. Con chạm vào thứ mới có nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"17eba2v": {
+"k": "Cái chậu thì hôm qua đã có rồi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"7ub3ld": {
+"k": "Bình tưới thì hôm qua đã có rồi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1cgnoiy": {
+"k": "Con vẽ cái mầm vào Nhật ký cây nhé! Vẽ xong thì chạm vào dấu tích xanh.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1lg9bwb": {
+"k": "Con vẽ cái mầm vào nhật ký rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1lfa2vz": {
+"k": "Con nhìn lại và vẽ cái mầm vào nhật ký rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1tle2yy": {
+"k": "@Na:Hạt to ơi, bạn dậy chưa?",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man3",
+"who": "Na",
+"g": "u5-man3"
+},
+"1csieay": {
+"k": "Cốc, cốc!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1nxlb75": {
+"k": "Chim sẻ đang làm tổ trên cái cây của Sân chơi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"tdw1hg": {
+"k": "@Ben:Mình làm một tấm biển để không ai rung cây nhé!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man3",
+"who": "Ben",
+"g": "u5-man3"
+},
+"iewgdm": {
+"k": "“Nest”, “nose”: hai từ bắt đầu giống nhau!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1mr40nc": {
+"k": "Từ nào bắt đầu giống “nest”: “nose” hay “leaf”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1yrretd": {
+"k": "“Nest”, “leaf”: hai từ này bắt đầu không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"jlkfzt": {
+"k": "Con tìm ra chữ “n” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"nm3szh": {
+"k": "Con nhìn lại và tìm ra chữ “n” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"adkjuw": {
+"k": "“Nest” và “nose” bắt đầu bằng chữ “n”. Con chạm vào chữ “n” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"qbbhvt": {
+"k": "Chữ đó là chữ đầu của “monkey”: nó có hai cái bướu.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1syeuo2": {
+"k": "Tấm biển cần có chữ. Con viết chữ “n” cho tổ chim nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1qh83yc": {
+"k": "Con viết được chữ “n” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"13ti5mo": {
+"k": "Con nhìn lại và viết được chữ “n” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1o45yt3": {
+"k": "Năm viên sỏi đẹp cho hai cái chậu. Con bỏ vào mỗi chậu vài viên nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"wn8gy1": {
+"k": "Giờ con chia năm viên sỏi theo một cách khác nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"uce5yg": {
+"k": "Có một chậu chưa có viên nào! Chậu nào cũng phải có sỏi nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1gi2nxc": {
+"k": "Tấm biển đứng cạnh cái cây: chữ “n” của “nest”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"ry2zn1": {
+"k": "@Lam:Còn hạt to thì vẫn đang ngủ!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man3",
+"who": "Lam",
+"g": "u5-man3"
+},
+"1cklrp6": {
+"k": "Trang bốn của Nhật ký cây: cái mầm đầu tiên.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"10erufx": {
+"k": "Một trang cho Nhật ký cây: cái mầm đầu tiên!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"mlrrxy": {
+"k": "Ai đang trốn thế? Con chạm vào các chậu to nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"10nqhb8": {
+"k": "Tiếp theo, các chậu được đánh số, và có một cái cây cần mình giúp.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1qlb0jb": {
+"k": "Ben làm thẻ số, để nhật ký biết chậu nào là chậu nào.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1qrxw5l": {
+"k": "@Ben:Một, hai, ba, bốn, năm!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man4",
+"who": "Ben",
+"g": "u5-man4"
+},
+"x0ixd6": {
+"k": "Mấy tấm thẻ bị lộn xộn rồi. Con chạm theo thứ tự, từ một tới năm nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"k97zmv": {
+"k": "Chim sẻ mượn một tấm thẻ về treo trước tổ, như một cái số nhà tí hon!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"4916du": {
+"k": "Con nhìn các tấm thẻ: một, hai, ba, rồi tới năm. Thiếu số nào nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"ny70zm": {
+"k": "Số hai có rồi. Con đếm tiếp nhé: một, hai, ba…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"19k47qr": {
+"k": "Số sáu đứng sau số năm. Con đếm tiếp nhé: một, hai, ba…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"xcaqea": {
+"k": "Ly của Ben cũng có thẻ: sáu, bảy, rồi tới chín, mười. Thiếu số nào nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"jlnyqn": {
+"k": "Số mười có rồi. Con đếm tiếp nhé: sáu, bảy…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"u3yrat": {
+"k": "Chậu số bốn trông không khoẻ: nó gục đầu xuống.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"gshqe4": {
+"k": "@Lam:Ôi không, mình thấy buồn quá.",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man4",
+"who": "Lam",
+"g": "u5-man4"
+},
+"shdy7p": {
+"k": "Hôm nay cây đó rũ xuống rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"b6vrpd": {
+"k": "Hôm qua cây nào cũng đứng thẳng. Hôm nay cây nào trông khác đi?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1f724gy": {
+"k": "Cây đó vẫn giống hôm qua.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1m22ss9": {
+"k": "Nó cần nước!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1vo4iuk": {
+"k": "Thiếu nước thì cây rũ xuống. Có nước, cây lại đứng dậy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1tdvblz": {
+"k": "Đất khô và cứng: Lam quên tưới rồi! Cái cây này cần gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"kilr7r": {
+"k": "Nắng thì có rồi. Con nhìn chỗ đất khô xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"iq60u4": {
+"k": "Đó là cái bánh. Con nhìn chỗ đất khô xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"emngs4": {
+"k": "Còn ly số hai đâu rồi? Polly giấu nó dưới gầm cầu trượt cho an toàn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1m3l9kw": {
+"k": "An toàn! Rất an toàn!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1qf8vzh": {
+"k": "Ở chỗ tối, cái cây vàng và gầy. Con kéo nó ra chỗ nắng nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"io5u4y": {
+"k": "Sau mấy hôm phơi nắng, nó xanh trở lại rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"6a3pfm": {
+"k": "Ben vẽ ba cái cây. Cây nào thiếu nước?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"d9s816": {
+"k": "Cây nào thiếu nắng?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1359o38": {
+"k": "Còn cây nào có đủ nước và nắng?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"76e82x": {
+"k": "Đủ nước, đủ nắng: cây xanh tốt!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"17cd5sl": {
+"k": "@Na:Cái cây xanh tốt.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man4",
+"who": "Na",
+"g": "u5-man4"
+},
+"o94zfw": {
+"k": "@Lam:Thật là nhiều nước đây!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man4",
+"who": "Lam",
+"g": "u5-man4"
+},
+"cwi85t": {
+"k": "@Ben:Đừng tưới nhiều quá, Lam ơi!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man4",
+"who": "Ben",
+"g": "u5-man4"
+},
+"c7b87z": {
+"k": "Tớ có phải cây đâu!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1scy8yx": {
+"k": "Ben làm thẻ chữ cho cuốn nhật ký. “Nest” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"8lw7mg": {
+"k": "Còn “nose” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"wmfcix": {
+"k": "@Na:Đây là cái cây. Nó xanh trở lại rồi.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man4",
+"who": "Na",
+"g": "u5-man4"
+},
+"kg0ywz": {
+"k": "Nhìn chậu to kìa: mặt đất có một vết nứt nhỏ!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1wixzso": {
+"k": "@Ben:Sắp có gì đó chui lên rồi…",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man4",
+"who": "Ben",
+"g": "u5-man4"
+},
+"15pe1gi": {
+"k": "Trang năm của Nhật ký cây: cái cây xanh trở lại.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1i14clk": {
+"k": "Một trang cho Nhật ký cây: cái cây xanh trở lại!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1wg6grv": {
+"k": "Giờ chơi rồi! Con chạm vào các thẻ số để chơi nhạc nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"12ey25u": {
+"k": "Một, hai, ba, bốn, năm: thẻ nào cũng hát!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"jbvxhz": {
+"k": "Tiếp theo, hạt to thức dậy, và mình ra công viên nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1cw6bqm": {
+"k": "Cuối cùng hạt to cũng mọc, và nó lớn nhanh tới mức nghiêng hẳn sang một bên!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"17rbycn": {
+"k": "@Ben:Nó cần một cây que để tựa vào.",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man5",
+"who": "Ben",
+"g": "u5-man5"
+},
+"16m8ygj": {
+"k": "Công viên có những cái cây thật cao, và dưới gốc cây có nhiều cành khô.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"ictt6m": {
+"k": "@Na:Cái cây to cũng là một cái cây, nhưng thật là lớn!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man5",
+"who": "Na",
+"g": "u5-man5"
+},
+"ognimw": {
+"k": "Cạnh cổng công viên có một cái cây rũ xuống, đất thì khô. Nó cần gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"16gciir": {
+"k": "Cây rũ thì cần nước!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1cysl3a": {
+"k": "Còn cây này đứng trong chỗ tối: nó vàng và gầy. Nó cần gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"j6zcf3": {
+"k": "Cây vàng thì cần nắng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"kt16z2": {
+"k": "Đó là nước.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1bak602": {
+"k": "Đó là mặt trời.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"ucb0zl": {
+"k": "Đó là con cá. Cây đâu có cần cá!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"qr2wn9": {
+"k": "Cây nào trong công viên cũng có số: sáu, bảy, rồi tới chín. Thiếu số nào nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"17muts1": {
+"k": "Số mười đứng sau số chín. Con đếm tiếp nhé: sáu, bảy…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1afpieo": {
+"k": "Đây là bốn cái cây nữa: ba, rồi tới năm, sáu. Thiếu số nào nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"kuidbq": {
+"k": "Số hai đứng trước số ba. Con đếm tiếp nhé: ba…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1wdlmu7": {
+"k": "Số bảy đứng sau số sáu. Con đếm tiếp nhé: ba…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1j6cvv8": {
+"k": "Cái cây to rất cao: nó cần một cây que dài. Con chạm vào cây que dài nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1t3s9qw": {
+"k": "Con tìm ra cây que dài rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"tkyzvo": {
+"k": "Con nhìn lại và tìm ra cây que dài rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"15zay6v": {
+"k": "Mấy cây đậu thì thấp. Con chạm vào cây que ngắn nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"z34q6n": {
+"k": "Con tìm ra cây que ngắn rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"11b6qaj": {
+"k": "Con nhìn lại và tìm ra cây que ngắn rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1ti3wqw": {
+"k": "Đó là cây que dài.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"vby9q1": {
+"k": "Đó là cây que ngắn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1bttodb": {
+"k": "Lam có sáu que, Na có bốn que. Con chạm vào nhóm có nhiều que hơn nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"60lnlg": {
+"k": "Sáu thì nhiều hơn bốn!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"12jbrrg": {
+"k": "Còn nhóm nào ít hơn?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"efvzfm": {
+"k": "Bốn thì ít hơn sáu!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"xpsxgv": {
+"k": "Nhóm đó có sáu que.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1h02z79": {
+"k": "Nhóm đó có bốn que.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1bowf2m": {
+"k": "Bảy thì nhiều hơn năm!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"3ls4g4": {
+"k": "Ben viết hai số vào nhật ký. Số nào nhiều hơn: năm hay bảy?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"au5347": {
+"k": "Năm thì ít hơn. Con nghĩ tới năm que và bảy que xem.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"70lub3": {
+"k": "Ba thì ít hơn tám!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"7ekvuo": {
+"k": "Số nào ít hơn: tám hay ba?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"x5m2u6": {
+"k": "Tám thì nhiều hơn. Con nghĩ tới tám que và ba que xem.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"xybldt": {
+"k": "Mười thì nhiều hơn chín!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1lahv2n": {
+"k": "Còn số nào nhiều hơn: mười hay chín?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"fz6hm7": {
+"k": "Chín thì ít hơn. Mười đứng sau chín mà.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1egnw62": {
+"k": "@Ben:Mình tìm được cây que dài nhất công viên!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man5",
+"who": "Ben",
+"g": "u5-man5"
+},
+"ygbcyc": {
+"k": "Uyyy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"171pz3x": {
+"k": "@Ben:Xin lỗi nhé, cây que này dài quá!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man5",
+"who": "Ben",
+"g": "u5-man5"
+},
+"yt4z2z": {
+"k": "Trên cây có một con diều bị mắc!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1wxz99f": {
+"k": "@Ben:Mình sẽ vẽ con diều vào nhật ký.",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man5",
+"who": "Ben",
+"g": "u5-man5"
+},
+"1pdxa2f": {
+"k": "“Kite”, “key”: hai từ bắt đầu giống nhau!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"6ap24d": {
+"k": "Từ nào bắt đầu giống “kite”: “key” hay “sun”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"f8166i": {
+"k": "“Kite”, “sun”: hai từ này bắt đầu không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"4c0hg6": {
+"k": "Con tìm ra chữ “k” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"kyrria": {
+"k": "Con nhìn lại và tìm ra chữ “k” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"tdz4dt": {
+"k": "“Kite” và “key” bắt đầu bằng chữ “k”. Con chạm vào chữ “k” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1dxcvsb": {
+"k": "Ben muốn viết chữ của con diều cạnh hình vẽ. Con viết chữ “k” cho con diều nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1ipuigh": {
+"k": "Tớ giữ được rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1i9xv6d": {
+"k": "Cứu với! Xin chào! Cứu với!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"c0veil": {
+"k": "@Na:Bám chắc vào, Polly!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man5",
+"who": "Na",
+"g": "u5-man5"
+},
+"ybyfpn": {
+"k": "Về tới vườn, Lam buộc cái cây to vào cây que dài.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"pg1xkx": {
+"k": "@Lam:Giờ thì nó đứng thẳng rồi!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man5",
+"who": "Lam",
+"g": "u5-man5"
+},
+"m82ooy": {
+"k": "Thịch, thịch: có ai đang ở ngoài cổng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"mivgcj": {
+"k": "@Na:Ai thế nhỉ?",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man5",
+"who": "Na",
+"g": "u5-man5"
+},
+"1o881ls": {
+"k": "Trang sáu của Nhật ký cây: cái cây to và cây que chống.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1a9i0ax": {
+"k": "Một trang cho Nhật ký cây: cái cây to và cây que chống!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"pbveep": {
+"k": "Giờ chơi rồi! Con bắt những chiếc lá đang bay nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"18dcwj1": {
+"k": "Nhiều lá quá! Con bắt được tám chiếc.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"y8jyr4": {
+"k": "Tiếp theo: ai đang gõ cổng thế nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1ogrj2l": {
+"k": "@Na:Pip, bạn lên chơi với tụi mình!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man6",
+"who": "Na",
+"g": "u5-man6"
+},
+"1qvu3ju": {
+"k": "Mẹ Pip đã dắt Pip đi ngược dòng sông suốt cả quãng đường.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1ksxj1g": {
+"k": "Pip nhìn mấy cái chậu: hạt của mẹ thành cây cả rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"qtuko4": {
+"k": "@Lam:Cây to còn cao hơn cả Pip đấy!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man6",
+"who": "Lam",
+"g": "u5-man6"
+},
+"128fwch": {
+"k": "Tám thì nhiều hơn sáu!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1cbrh99": {
+"k": "Pip đếm lá: một cây có sáu lá, một cây có tám lá. Số nào nhiều hơn?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"x002om": {
+"k": "Sáu thì ít hơn tám.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"w2xomv": {
+"k": "Bốn thì ít hơn chín!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"z3b5sj": {
+"k": "Còn số nào ít hơn: bốn hay chín?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1j1aula": {
+"k": "Chín thì nhiều hơn bốn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1b9b64y": {
+"k": "Ben giở nhật ký ra cho Pip xem thì các trang rơi hết xuống đất!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"l9iyrw": {
+"k": "@Ben:Ôi không: trang nào trước nhỉ?",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man6",
+"who": "Ben",
+"g": "u5-man6"
+},
+"bobk2d": {
+"k": "Cái cây lớn lên thế nào? Con chạm các trang theo thứ tự: trước tiên, sau đó, cuối cùng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"ubg8i6": {
+"k": "Hạt, mầm, cây: cái cây lớn lên như thế đấy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1yvd5n": {
+"k": "Trước tiên là “seed”, hạt.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1i01elf": {
+"k": "Sau đó là “sprout”, mầm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"2zjs5c": {
+"k": "Cuối cùng là “plant”, cây.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1h8i6hw": {
+"k": "Pip muốn xem lại hết. Con chạm vào “sprout”, cái mầm nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"9bn4me": {
+"k": "Con tìm ra cái mầm rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"nyz4bm": {
+"k": "Con nhìn lại và tìm ra cái mầm rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"o8smr4": {
+"k": "Sau cái mầm là gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"2snhmg": {
+"k": "Sau mầm là cây!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1ebucwm": {
+"k": "Còn đầu tiên thì có gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1vfyl3a": {
+"k": "Đầu tiên là hạt!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"17s2dd0": {
+"k": "@Ben:Trước tiên là hạt, sau đó là mầm.",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man6",
+"who": "Ben",
+"g": "u5-man6"
+},
+"1gig9ay": {
+"k": "Pip làm cái hạt, rồi làm cái mầm…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"vsme9r": {
+"k": "…và giờ thì làm cái cây!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"3njnec": {
+"k": "Diễn cái cây xong thì Pip đói bụng, và Pip hít hít mấy cái cây nhỏ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"hz7pm": {
+"k": "@Na:Đừng mà Pip: cây của tụi mình đấy!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man6",
+"who": "Na",
+"g": "u5-man6"
+},
+"lhiv7l": {
+"k": "Mẹ Pip ăn lá!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1jeyq2h": {
+"k": "Mẹ Pip cũng đói rồi. Mẹ Pip ăn gì nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1m0ixzz": {
+"k": "Đó là con cá. Mẹ Pip ăn lá cơ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"oy3c5p": {
+"k": "Đó là cái bánh. Mẹ Pip ăn lá cơ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"hig90k": {
+"k": "Pip thích chuối nhất!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"yl4iuz": {
+"k": "Còn Pip thì thích ăn gì nhất?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"ptt898": {
+"k": "Đó là viên sỏi mà!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"xog964": {
+"k": "Đó là cái chuông mà!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"uf4voj": {
+"k": "Năm chiếc lá cho bữa trưa: đĩa nhỏ của Pip, đĩa to của mẹ. Con bỏ vào mỗi đĩa vài chiếc nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"uu3j30": {
+"k": "Năm chiếc lá, chia làm hai phần!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1ihnbgf": {
+"k": "Có một cái đĩa chưa có gì! Đĩa nào cũng phải có lá nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"3dm1m2": {
+"k": "Năm cây đậu sống trong hai cái chậu dài.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"t8e0n9": {
+"k": "@Ben:Bên này hai cây, bên kia ba cây.",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man6",
+"who": "Ben",
+"g": "u5-man6"
+},
+"1px7qrz": {
+"k": "Bên này hai cây, bên kia ba cây. Hai và ba là hai phần của số mấy?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"c6o24p": {
+"k": "Đó là số bốn. Con đếm hết các cây xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1vh9dgn": {
+"k": "Đó là số sáu. Con đếm hết các cây xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"oh743m": {
+"k": "Ba và hai cũng là hai phần của năm!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1da994u": {
+"k": "Ben chuyển một cây sang chậu bên kia. Thẻ nào vẽ đúng hai phần lúc này?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1v8rm8k": {
+"k": "Thẻ đó là một và bốn. Con đếm từng chậu xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1d9m58f": {
+"k": "Thẻ đó là hai và hai. Con đếm từng chậu xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1lugq1e": {
+"k": "Pip thấy mấy tấm thẻ chữ. “Kite” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"rf67cc": {
+"k": "“Nest” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"104dyvk": {
+"k": "Còn “key” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1n5ynf4": {
+"k": "Mẹ Pip đi bộ về Vịnh Dương Xỉ, còn Pip ở lại chơi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"22wprq": {
+"k": "@Lam:Nhìn lên kìa Pip: cái cây to có nụ rồi!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man6",
+"who": "Lam",
+"g": "u5-man6"
+},
+"oix9fr": {
+"k": "Trang bảy của Nhật ký cây: hạt, mầm, cây.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1a6o3dv": {
+"k": "Một trang cho Nhật ký cây: hạt, mầm, cây!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1y8y10s": {
+"k": "Pip đang trốn đấy! Con chạm vào các bụi cây nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1op8x31": {
+"k": "Ú oà! Con tìm ra Pip rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"u5ll3w": {
+"k": "Tiếp theo, có mấy chú chim đói bụng ghé qua, và mình dựng một người bạn cho khu vườn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"sbwzwf": {
+"k": "Sáng nay lá đậu thủng lỗ chỗ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1ghxnfq": {
+"k": "@Ben:Có mấy chú chim sẻ đói bụng vừa ăn sáng ở đây!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man7",
+"who": "Ben",
+"g": "u5-man7"
+},
+"gmhibb": {
+"k": "Ben gieo thêm một hạt nữa. Chậu nào mới chỉ có “seed”, hạt?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"mcw0fv": {
+"k": "Sau hạt là gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1an2wrv": {
+"k": "Sau hạt là mầm!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"18fgnmn": {
+"k": "Còn sau mầm?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"sivk3l": {
+"k": "@Na:Mình làm một bạn bù nhìn đi: một bạn bù nhìn thân thiện!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man7",
+"who": "Na",
+"g": "u5-man7"
+},
+"15yyhhw": {
+"k": "Trong kho còn mấy tấm ván hình ngày trước.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1n2kmax": {
+"k": "Bốn tấm ván để làm bù nhìn. Con chạm vào hình tam giác nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1px6ami": {
+"k": "Con nhìn lại và tìm ra hình tam giác rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"100wmhq": {
+"k": "Hình nào là hình chữ nhật?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"cwo5rh": {
+"k": "Con nhìn lại và tìm ra hình chữ nhật rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1o6ygp8": {
+"k": "Hình nào không có góc?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"k885id": {
+"k": "Hình tròn không có góc!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"l3bv3b": {
+"k": "Con chạm vào hình vuông nữa nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"hpz6jy": {
+"k": "Con nhìn lại và tìm ra hình vuông rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"cxaqux": {
+"k": "Đó là hình chữ nhật.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1k0smwl": {
+"k": "Con ghép bù nhìn từ bốn tấm hình nhé! Hình nào đặt vào chỗ của hình đó.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"kbv41w": {
+"k": "Con ghép được bù nhìn từ bốn hình rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1ep0ce0": {
+"k": "Con nhìn lại và ghép được bù nhìn từ bốn hình rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1xhzcdz": {
+"k": "Hình tam giác là cái mũ nhọn, ở trên cùng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"tm3j95": {
+"k": "Hình tròn là cái đầu.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1s7g4c0": {
+"k": "Hình vuông là cái thân.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1mr3q42": {
+"k": "Hình chữ nhật dài làm hai cánh tay.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1vjst24": {
+"k": "Hình tam giác làm mũ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1uhuztn": {
+"k": "Hình tròn làm đầu.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1suea2y": {
+"k": "Hình vuông làm thân.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"353b8r": {
+"k": "Hình chữ nhật làm tay.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"vz5kh4": {
+"k": "Áaa! Ai thế kia?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1ukwuat": {
+"k": "Chim sẻ chẳng sợ chút nào: nó còn thích cái mũ nữa!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1a2dj2q": {
+"k": "Con nhìn bạn bù nhìn xem. Cái mũ là hình gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"hp2dx5": {
+"k": "Cái đầu là hình gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1oyjaqp": {
+"k": "Hai cánh tay là hình gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1edt909": {
+"k": "Hai cánh tay là một hình chữ nhật!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"j76eis": {
+"k": "Còn cái thân?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"yuagdg": {
+"k": "Giờ chim sẻ đậu trên bạn bù nhìn, lá đậu được yên.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1wo8189": {
+"k": "@Ben:Nhìn kìa: có mấy bạn côn trùng nhỏ tới thăm cái nụ!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man7",
+"who": "Ben",
+"g": "u5-man7"
+},
+"1khomqy": {
+"k": "Lá này có hai bạn bọ rùa, lá kia có ba bạn. Hai và ba là hai phần của số mấy?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1c9ibg1": {
+"k": "Đó là số sáu. Con đếm hết các bạn bọ rùa xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"oxsgvj": {
+"k": "Đó là số bốn. Con đếm hết các bạn bọ rùa xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1en26uq": {
+"k": "Một và bốn cũng là hai phần của năm!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1gtueu6": {
+"k": "Một bạn bọ rùa bay sang lá bên kia! Thẻ nào vẽ đúng hai phần lúc này?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"funp7m": {
+"k": "Thẻ đó là hai và ba. Con đếm từng chiếc lá xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"16qrau0": {
+"k": "Thẻ đó là ba và hai. Con đếm từng chiếc lá xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"8ydq55": {
+"k": "“Insect”, “ink”: hai từ bắt đầu giống nhau!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"15j2kkc": {
+"k": "Bọ rùa là một loài “insect”, côn trùng. Từ nào bắt đầu giống “insect”: “apple” hay “ink”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"5p3qor": {
+"k": "“Insect”, “apple”: hai từ này bắt đầu không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"k9l8xk": {
+"k": "Con tìm ra chữ “i” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"hr3wlg": {
+"k": "Con nhìn lại và tìm ra chữ “i” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"hj587z": {
+"k": "“Insect” và “ink” bắt đầu bằng chữ “i”. Con chạm vào chữ “i” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"z7zu56": {
+"k": "Chữ đó là chữ đầu của “table”: nó có một nét ngang nhỏ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"riie22": {
+"k": "Ben làm một tấm biển: mời các bạn côn trùng! Con viết chữ “i”: nét sổ trước, rồi tới dấu chấm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"199e5dp": {
+"k": "Con viết được chữ “i” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1xlwcxt": {
+"k": "Con nhìn lại và viết được chữ “i” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"11codva": {
+"k": "Tấm biển cắm cạnh cái nụ: chữ “i” của “insect”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"12zgket": {
+"k": "@Lam:Chào mừng các bạn côn trùng nhỏ!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man7",
+"who": "Lam",
+"g": "u5-man7"
+},
+"amc7pp": {
+"k": "@Ben:Polly ơi! Chân bạn dính đầy mực kìa!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man7",
+"who": "Ben",
+"g": "u5-man7"
+},
+"14vrjbn": {
+"k": "Mực! Mực! Mực!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"tao700": {
+"k": "@Na:Đây là cái nụ. Nó to và xanh.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man7",
+"who": "Na",
+"g": "u5-man7"
+},
+"hf17d9": {
+"k": "Trang tám của Nhật ký cây: bạn bù nhìn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1b66orl": {
+"k": "Một trang cho Nhật ký cây: bạn bù nhìn!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"13t7egv": {
+"k": "Giờ chơi rồi! Con chạm vào các bạn côn trùng nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"c2ou0x": {
+"k": "Vo ve! Con gặp được tám bạn côn trùng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"13rq0d0": {
+"k": "Tiếp theo: cái nụ to sắp nở rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"ezku2v": {
+"k": "Sáng sớm, cái nụ to bắt đầu mở ra.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"16uxx22": {
+"k": "@Lam:Mọi người ơi, ra đây nhanh lên!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man8",
+"who": "Lam",
+"g": "u5-man8"
+},
+"1jppj75": {
+"k": "Đó là một bông hướng dương: một bông hướng dương thật to, cao hơn cả Lam!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1r04bkg": {
+"k": "Cây hướng dương của mình có đủ bốn bộ phận. Con chạm vào “stem”, cái thân cao nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"78ww82": {
+"k": "Con chạm vào “flower”, bông hoa nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1iqxqp2": {
+"k": "Con chạm vào “leaf”, cái lá nữa nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1cq1k3v": {
+"k": "Nó quay về phía mặt trời: cây cần nắng mà!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"z2psre": {
+"k": "Suốt cả ngày, bông hướng dương cứ quay mặt đi. Nó quay về phía cái gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1ktitma": {
+"k": "Đó là cái chuông. Con nghĩ xem: cây cần gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1t5auv2": {
+"k": "Đó là con cá. Con nghĩ xem: cây cần gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"17ows64": {
+"k": "Mười thì nhiều hơn sáu!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1ky45p2": {
+"k": "Cây hướng dương có mười lá, cây đậu có sáu lá. Số nào nhiều hơn?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"ly3bup": {
+"k": "Sáu thì ít hơn mười.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"19mbw2i": {
+"k": "Pip muốn kể cho mẹ nghe mọi chuyện về khu vườn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"qu06py": {
+"k": "@Ben:Pip cầm tranh trong nhật ký đi, mỗi tranh nói hai điều nhé!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man8",
+"who": "Ben",
+"g": "u5-man8"
+},
+"1539twy": {
+"k": "Na sẽ tả các bức tranh. Con chạm vào Na, rồi chạm vào bức tranh mà Na tả nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"d5mya0": {
+"k": "@Na:Đây là bông hoa. Nó màu vàng.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man8",
+"who": "Na",
+"g": "u5-man8"
+},
+"11yrtgq": {
+"k": "Na tả bông hoa đấy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"uwhyrx": {
+"k": "@Na:Đây là cái hạt. Nó nhỏ xíu.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man8",
+"who": "Na",
+"g": "u5-man8"
+},
+"1r8ec2t": {
+"k": "Na tả cái hạt đấy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1jav4qv": {
+"k": "Na tả cái mầm đấy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1t4khcz": {
+"k": "Bức đó vẽ mấy cái hạt.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1gpf1li": {
+"k": "Bức đó vẽ cái mầm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"efwkxl": {
+"k": "Bức đó vẽ bông hoa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1no5qhz": {
+"k": "@Lam:Đây là bông hướng dương.",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man8",
+"who": "Lam",
+"g": "u5-man8"
+},
+"tlyxfc": {
+"k": "Giờ con nói: nó cao lắm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"e4uspl": {
+"k": "@Lam:Nó cao lắm.",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man8",
+"who": "Lam",
+"g": "u5-man8"
+},
+"fula26": {
+"k": "Giờ con nói liền cả hai câu nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"ykdugj": {
+"k": "@Lam:Đây là bông hướng dương. Nó cao lắm.",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man8",
+"who": "Lam",
+"g": "u5-man8"
+},
+"fxsvtp": {
+"k": "@Lam:Mình có cao bằng bông hướng dương không?",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man8",
+"who": "Lam",
+"g": "u5-man8"
+},
+"1hrg7e5": {
+"k": "Cả khi có Pip đứng lên trên cũng chưa bằng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"xozmgr": {
+"k": "Tớ cao này!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"3ixwg5": {
+"k": "Con ghép một bông hướng dương cho bìa nhật ký nhé! Hình nào đặt vào chỗ của hình đó.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1o8rbox": {
+"k": "Con ghép được bông hoa từ một hình tròn, một hình chữ nhật và ba hình tam giác!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"jr7otx": {
+"k": "Con nhìn lại và ghép được bông hoa từ một hình tròn, một hình chữ nhật và ba hình tam giác!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"8ixme2": {
+"k": "Hình chữ nhật dài là cái thân.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1llf7pu": {
+"k": "Hình tròn là giữa bông hoa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1v34ru": {
+"k": "Mấy hình tam giác là cánh hoa, ở trên cùng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"h5tken": {
+"k": "Trang nhật ký nào cũng có một chữ. “Insect” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1xlzkoj": {
+"k": "“Insect” bắt đầu bằng chữ “i”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"tsjv8n": {
+"k": "“Kite” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"99176f": {
+"k": "Còn “nest” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"s61qkn": {
+"k": "Cuốn nhật ký sắp đầy rồi: giờ nó cần một cái bìa có tên người làm vườn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"h1dy64": {
+"k": "@Na:Là con đấy!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man8",
+"who": "Na",
+"g": "u5-man8"
+},
+"182fza2": {
+"k": "Cuốn Nhật ký cây này là của người làm vườn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"uot6qd": {
+"k": "Mặt bông hướng dương đầy hạt mới: một ít để gieo, một ít cho Polly.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1rcf126": {
+"k": "Hạt! Cuối cùng cũng có!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1ffzxxq": {
+"k": "Cả đội gieo sáu hạt vào sáu cái chậu nhỏ: quà tặng mẹ Pip.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1b1aqew": {
+"k": "@Lam:Còn bây giờ, mở tiệc vườn thôi!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man8",
+"who": "Lam",
+"g": "u5-man8"
+},
+"10tj0ym": {
+"k": "Một trang cho Nhật ký cây: bông hướng dương!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1ward13": {
+"k": "Giờ chơi rồi! Con chạm vào các bông hướng dương để chơi nhạc nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"5zeeq4": {
+"k": "Mỗi bông hướng dương hát một nốt riêng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"wjm2ke": {
+"k": "Tiếp theo: tiệc vườn mừng bông hướng dương!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"2mfs84": {
+"k": "Buổi chiều ở khu vườn: mở tiệc mừng bông hướng dương, trước khi Pip về nhà!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1bes5f1": {
+"k": "@Lam:Trò nào cũng là trò làm vườn.",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man9",
+"who": "Lam",
+"g": "u5-man9"
+},
+"1hcy9o7": {
+"k": "Trò đầu tiên: Na tả một bức tranh. Con chạm vào Na, rồi chạm vào bức tranh mà Na tả nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"16gfqvt": {
+"k": "@Na:Đây là bạn bù nhìn. Bạn ấy có một cái mũ.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man9",
+"who": "Na",
+"g": "u5-man9"
+},
+"je0tv9": {
+"k": "Na tả bạn bù nhìn đấy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"4kqc34": {
+"k": "@Na:Đây là cái cây. Nó màu xanh.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man9",
+"who": "Na",
+"g": "u5-man9"
+},
+"woxrb2": {
+"k": "Na tả cái cây đấy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1eo5kll": {
+"k": "Bức đó vẽ cây đậu.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"ts2gd3": {
+"k": "Bức đó vẽ bông hướng dương.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"13ekstw": {
+"k": "Bức đó vẽ bạn bù nhìn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1mx0zag": {
+"k": "Tới lượt con: con tả bông hướng dương nhé! Con chạm vào micro.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"uohhqa": {
+"k": "@Na:Đây là bông hướng dương. Nó màu vàng.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man9",
+"who": "Na",
+"g": "u5-man9"
+},
+"drqizj": {
+"k": "Khách nào cũng có một thẻ chữ. “Key” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"7itpu4": {
+"k": "“Ink” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"xn6sj9": {
+"k": "“Ink” bắt đầu bằng chữ “i”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"fba6pv": {
+"k": "“Nose” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1y65e7i": {
+"k": "Còn “octopus” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"5i7dgc": {
+"k": "“Octopus” bắt đầu bằng chữ “o”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1q1po34": {
+"k": "Con viết chữ đầu của “key” lên tấm thẻ nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"90fmkn": {
+"k": "Một và bốn là hai phần của năm!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1kij8en": {
+"k": "Polly một hạt, còn bốn hạt để Pip mang về. Một và bốn là hai phần của số mấy?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"j5qxqy": {
+"k": "Đó là số ba. Con đếm hết các hạt xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"elwkdy": {
+"k": "Đó là số bốn. Con đếm hết các hạt xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1jp9ya8": {
+"k": "Hai và ba cũng là hai phần của năm!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1cfd02l": {
+"k": "Polly lấy thêm một hạt nữa! Thẻ nào vẽ đúng hai phần lúc này?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1spv5ka": {
+"k": "Thẻ đó là ba và hai. Con đếm từng đĩa xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"14eywmc": {
+"k": "Thẻ đó là một và bốn. Con đếm từng đĩa xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1guj8no": {
+"k": "Cờ cho bữa tiệc: vàng, xanh, vàng, xanh… Tiếp theo là màu gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1oqa6mo": {
+"k": "Màu xanh: mẫu cứ thế nối dài!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"d7qnys": {
+"k": "Lá cờ đó màu vàng. Con đọc lại cả hàng xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"y6mcl8": {
+"k": "Lá cờ đó màu xanh. Con đọc lại cả hàng xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1l9we08": {
+"k": "Trò của bữa tiệc: cây đang khát thì cần gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1u7la4c": {
+"k": "Đó là cái bánh. Cây khát thì cần nước.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"fw84ai": {
+"k": "Đó là cái chuông. Cây khát thì cần nước.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"zmbvvr": {
+"k": "Đó là đất: cây cũng cần đất, nhưng đất đâu có ở trên trời.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1bpp9tm": {
+"k": "Thiếu số sáu!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1kwojqk": {
+"k": "Mấy chậu cây con được gắn thẻ: bốn, năm, rồi tới bảy, tám. Thiếu số nào nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"rsqrbo": {
+"k": "Số chín đứng sau số tám. Con đếm tiếp nhé: bốn, năm…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1wykmkt": {
+"k": "Số ba đứng trước số bốn. Con đếm tiếp nhé: bốn, năm…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"5n0p1r": {
+"k": "Thiếu số chín!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1tmorm9": {
+"k": "Thẻ mới đây: sáu, bảy, tám, rồi tới mười. Thiếu số nào nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"2r884": {
+"k": "Số năm đứng trước số sáu. Con đếm tiếp nhé: sáu, bảy, tám…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1erlkf6": {
+"k": "Số bảy có rồi. Con đếm tiếp nhé: sáu, bảy, tám…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"f3zuvw": {
+"k": "Trò của bữa tiệc: con chạm vào “seed”, hạt nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1lk7x5h": {
+"k": "Con chạm vào “soil”, đất nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"jpt9q1": {
+"k": "Con chạm vào “pot”, cái chậu nữa nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"hdj7zk": {
+"k": "Trò của bữa tiệc: “root”, cái rễ, ở đâu?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"ux5lie": {
+"k": "Con chạm vào “stem”, cái thân nữa nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"195z6jg": {
+"k": "Trò của bữa tiệc: cây nào thiếu nước?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"wv3rb3": {
+"k": "Còn cây nào thiếu nắng?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"emzw43": {
+"k": "Trò của bữa tiệc: cái cây lớn lên thế nào? Con chạm các trang theo thứ tự nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1lhne2n": {
+"k": "Trước tiên là hạt.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"5fy6xv": {
+"k": "Sau đó là mầm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"5s5860": {
+"k": "Cuối cùng là cây.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"5o54j7": {
+"k": "Bông hoa là thứ mới!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"15hiodo": {
+"k": "Đây là trang nhật ký có cái nụ, còn đây là cái cây hôm nay. Con chạm vào thứ mới có nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"10lqi9f": {
+"k": "Cái chậu thì trước đó đã có rồi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1k1fnpd": {
+"k": "Bình tưới thì trước đó đã có rồi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"o13yyy": {
+"k": "Chín thì nhiều hơn bảy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"d6hxbd": {
+"k": "Trò của bữa tiệc: số nào nhiều hơn, bảy hay chín?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"x8eh3n": {
+"k": "Bảy thì ít hơn chín.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"t8x4gy": {
+"k": "Hai thì ít hơn năm!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1l9kjpc": {
+"k": "Còn số nào ít hơn: hai hay năm?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"non2zb": {
+"k": "Năm thì nhiều hơn hai.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1aj6zqz": {
+"k": "Trò của bữa tiệc: bốn hạt hướng dương, hai cái đĩa. Con bỏ vào mỗi đĩa vài hạt nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"skcjli": {
+"k": "Con tách bốn theo hai cách rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"7am44a": {
+"k": "Con nhìn lại và tách bốn theo hai cách rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1ojoar5": {
+"k": "Giờ con chia bốn hạt theo một cách khác nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"klmckj": {
+"k": "Có một cái đĩa chưa có gì! Đĩa nào cũng phải có hạt nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"hd7xpy": {
+"k": "Bạn bù nhìn cũng tới dự tiệc! Cái mũ của bạn ấy là hình gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"7fc9v3": {
+"k": "Con đứng dậy, cùng cả đội đọc bài vè hạt giống nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"cz1pqy": {
+"k": "Con lớn lên y như một cái cây thật!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"qmro92": {
+"k": "Con nhìn lại và lớn lên y như một cái cây thật!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1qar1yr": {
+"k": "“I am a seed, small and round.”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"52cakg": {
+"k": "“I grow up, up, up to the sun!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"bwg1fh": {
+"k": "@Lam:Tụi mình trồng được cả một khu vườn, mình thấy tự hào.",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man9",
+"who": "Lam",
+"g": "u5-man9"
+},
+"udqnlp": {
+"k": "Trang cuối của Nhật ký cây: cả đội bên bông hướng dương.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1aadhbv": {
+"k": "Sáu cái chậu nhỏ đã lên mầm: quà tặng mẹ Pip.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"47qx3f": {
+"k": "@Ben:Pip mang về nhà được rồi!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man9",
+"who": "Ben",
+"g": "u5-man9"
+},
+"1u6vnii": {
+"k": "@Na:Vịnh Dương Xỉ ở xa lắm, mà mấy cái chậu thì nặng.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man9",
+"who": "Na",
+"g": "u5-man9"
+},
+"1vkab4n": {
+"k": "Mình tới đó bằng cách nào đây?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"uym3hc": {
+"k": "Cuốn Nhật ký cây đã đầy: đây là bìa của nó!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"14kc3v8": {
+"k": "Giờ chơi rồi! Con bắt hạt hướng dương cho Polly nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"l0mtb1": {
+"k": "Cuối cùng Polly cũng được ăn hạt thoả thích!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1g33stx": {
+"k": "Hẹn gặp con trên đường tới Vịnh Dương Xỉ nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
 "1xayhga": {
 "k": "Bụi cây!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",

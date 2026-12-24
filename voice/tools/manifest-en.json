@@ -30198,6 +30198,4416 @@
 "who": "chồi",
 "g": "u4-man10"
 },
+"12pqf9y": {
+"k": "Sign your diary page: trace your letter!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1d5h9zr": {
+"k": "Sign your diary page: trace two letters of your name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"kjrxc4": {
+"k": "You wrote two letters of your name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"3657hd": {
+"k": "Write your name: trace every letter!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1kh9m5e": {
+"k": "You wrote your name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1lty73e": {
+"k": "One and three make four.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"lo1urq": {
+"k": "Two and two make four.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"uvpp2e": {
+"k": "Three and one make four.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1y2apam": {
+"k": "One and four make five.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"n13ppw": {
+"k": "Two and three make five.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"zzsmng": {
+"k": "Three and two make five.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1x4pb3o": {
+"k": "Four and one make five.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"hns0bv": {
+"k": "You found the pot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"sn3u76": {
+"k": "You looked again, and found the pot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1y78dx1": {
+"k": "You found the soil!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"150s98u": {
+"k": "You looked again, and found the soil!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"10tj5iz": {
+"k": "You found the seed!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1u6lfz4": {
+"k": "You looked again, and found the seed!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"3l819y": {
+"k": "That is the seed.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1h8aok": {
+"k": "That is the soil.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"192lz5y": {
+"k": "That is the pot.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1v2vn8m": {
+"k": "Tap the leaf!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1im0kls": {
+"k": "You found the leaf!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"q54bbr": {
+"k": "You looked again, and found the leaf!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"f6kdr6": {
+"k": "Where is the root?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1qyghy8": {
+"k": "You found the root!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"kqy8f3": {
+"k": "You looked again, and found the root!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1fgdpq7": {
+"k": "You found the stem!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1yf3yck": {
+"k": "You looked again, and found the stem!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"fep3e1": {
+"k": "You found the flower!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"19mtscu": {
+"k": "You looked again, and found the flower!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"15es7xk": {
+"k": "That is the flower.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"8spq35": {
+"k": "That is the leaf.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"qbt96a": {
+"k": "That is the stem.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"2ia8m9": {
+"k": "That is the root.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1jr29lg": {
+"k": "Yellow comes next!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1uitjw6": {
+"k": "And then?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1pl2vzy": {
+"k": "A plant needs water!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"nodwy1": {
+"k": "A plant needs sun!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"vzkydo": {
+"k": "That is a fish. A plant needs sun.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"avvigq": {
+"k": "You split five in two ways!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"rrbdyp": {
+"k": "You looked again, and split five in two ways!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1wslebu": {
+"k": "That is the same as before. Try another way!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1k19erg": {
+"k": "Orange starts with o!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1apmlle": {
+"k": "Which letter does orange start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1oe0xdp": {
+"k": "And what does it need from the sky?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1xjpa6v": {
+"k": "@Na:This is a sprout. It has two leaves.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-chung",
+"who": "Na",
+"g": "u5-chung"
+},
+"19bo1cb": {
+"k": "That letter is for orange.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"rr837y": {
+"k": "Four is missing!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1uppwvv": {
+"k": "Eight is missing!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"14t49ew": {
+"k": "Five comes before six. Count on: six, seven…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"g6lsuj": {
+"k": "No water: the plant droops!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1ns20av": {
+"k": "No sun: the plant is pale and thin!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1qow7d6": {
+"k": "That plant is green and strong.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1phy08": {
+"k": "That plant droops.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"7cm1vr": {
+"k": "That plant is pale and thin.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"716hqx": {
+"k": "Nest starts with n!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"12to7qy": {
+"k": "Nose starts with n!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1j8flur": {
+"k": "That letter is for nest.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"fqq5bu": {
+"k": "You wrote the letter k!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"qvuwux": {
+"k": "You looked again, and wrote the letter k!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1lhdbuv": {
+"k": "Think: what was there at the very start?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"dweo4q": {
+"k": "That is the sprout.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1bgx4sk": {
+"k": "That is the plant.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"xv5nzi": {
+"k": "Two and three are parts of five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"in4arr": {
+"k": "Kite starts with k!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1a8bgnh": {
+"k": "Key starts with k!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"aek7ec": {
+"k": "That letter is for kite.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"ipgcyd": {
+"k": "Seed, sprout, plant!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"7czooj": {
+"k": "The hat is a triangle!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"1cx1pty": {
+"k": "The head is a circle!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"iy5yux": {
+"k": "The body is a square!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"flfpo1": {
+"k": "That letter is for insect.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-chung",
+"who": "chồi",
+"g": "u5-chung"
+},
+"g9lk8v": {
+"k": "The team is back at the Playground, with a present from Fern Cove.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1bsfiub": {
+"k": "@Na:The bag of seeds from Pip’s mum!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man0",
+"who": "Na",
+"g": "u5-man0"
+},
+"16sj4nu": {
+"k": "Na opens the bag: little seeds roll out, and one very big seed!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1l8wvu": {
+"k": "@Ben:What will grow from them?",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man0",
+"who": "Ben",
+"g": "u5-man0"
+},
+"epmub2": {
+"k": "Ben needs ten seeds to plant. Put ten in the bowl, then ring the bell!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"112ikdy": {
+"k": "You counted out ten seeds!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"dzoc7z": {
+"k": "You looked again, and counted out ten seeds!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1jbrm63": {
+"k": "Not ten yet! Count, and put in some more.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1p416rx": {
+"k": "Yum! More seeds?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"hf800f": {
+"k": "A bird eats seeds!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"12a8ojg": {
+"k": "Polly looks at the two seeds left. What does a bird eat?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"9za8vi": {
+"k": "@Lam:Not the big one, Polly: that seed is for planting!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man0",
+"who": "Lam",
+"g": "u5-man0"
+},
+"1kc7tj2": {
+"k": "For planting!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"pwdhtj": {
+"k": "Nobody knows what the big seed will be.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"voy242": {
+"k": "@Ben:We plant it, and then we will see!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man0",
+"who": "Ben",
+"g": "u5-man0"
+},
+"1v9hiff": {
+"k": "This is a pot.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"rit861": {
+"k": "We plant in a pot. Tap the pot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"zyc1kz": {
+"k": "Soil is soft and brown. Tap the soil!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1o7uqw2": {
+"k": "And this little thing is a seed. Tap the seed!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1cts9ub": {
+"k": "@Lam:This is a seed.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man0",
+"who": "Lam",
+"g": "u5-man0"
+},
+"i5s6nv": {
+"k": "A seed grows into a plant, like this one by the fence.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"gtppyw": {
+"k": "@Lam:Come and look at all its parts!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man0",
+"who": "Lam",
+"g": "u5-man0"
+},
+"17k18z5": {
+"k": "A plant has four parts. Tap each part!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1hb4ptb": {
+"k": "This is the flower.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"16juzti": {
+"k": "This is a leaf.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"tjdkxl": {
+"k": "This is the stem.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"qs3yzj": {
+"k": "Down in the soil is the root.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"vzdo71": {
+"k": "Tap the stem!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"z0ysoq": {
+"k": "And tap the flower!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"t2rqf6": {
+"k": "@Na:One day, our seeds will be plants, too!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man0",
+"who": "Na",
+"g": "u5-man0"
+},
+"1927m22": {
+"k": "But the Playground has only one pot, and no soil.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1k5h7rg": {
+"k": "@Lam:Let’s go to the flower market!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man0",
+"who": "Lam",
+"g": "u5-man0"
+},
+"1dtq8j3": {
+"k": "Ben starts a Plant Diary: page one is the bag of seeds.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"da7wfu": {
+"k": "A page for the Plant Diary: the bag of seeds!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1480jo4": {
+"k": "Play time! Catch six seeds for Polly!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1no1qiy": {
+"k": "Crunch, crunch! Polly got six seeds.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"pjnmzo": {
+"k": "Next, we go to the flower market for pots and soil.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man0",
+"who": "chồi",
+"g": "u5-man0"
+},
+"1u64irv": {
+"k": "The flower market is full of flowers, and Auntie Sau is here too.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1h51ob1": {
+"k": "@DiSau:Hello, children!",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u5-man1",
+"who": "DiSau",
+"g": "u5-man1"
+},
+"1ygriww": {
+"k": "We need soil for our seeds. Tap the bag of soil!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1gyjq73": {
+"k": "We need an empty pot, too. Tap the empty pot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"tzgaex": {
+"k": "And where are the flowers?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1jhj7jq": {
+"k": "You found the flowers!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"u08w2j": {
+"k": "You looked again, and found the flowers!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1mgdccn": {
+"k": "That pot has flowers in it.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"rderct": {
+"k": "That is the bag of soil.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1y9h6zl": {
+"k": "That is the empty pot.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1b6grpn": {
+"k": "Auntie Sau puts her pots in a row: yellow, pink, yellow, pink.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"16ibsnx": {
+"k": "@Na:It is a pattern!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man1",
+"who": "Na",
+"g": "u5-man1"
+},
+"11ujiwo": {
+"k": "Some pots got mixed up. Put yellow with yellow, and pink with pink!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"9e1rr1": {
+"k": "You sorted them by colour!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1o94in0": {
+"k": "You looked again, and sorted them by colour!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1pp50xq": {
+"k": "These are all yellow, and those are all pink.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"hrpbnq": {
+"k": "That one is pink.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1a1417m": {
+"k": "That one is yellow.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1tqf9di": {
+"k": "Look at the top row: yellow, pink, yellow, pink. Make the same row on the shelf below!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"o86d51": {
+"k": "You made the same pattern!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1teqkqw": {
+"k": "You looked again, and made the same pattern!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1c8gtby": {
+"k": "Look at the pot just above that place.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"12wr9ts": {
+"k": "Oh no: a puppy runs by, and two pots roll away!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"fjgb36": {
+"k": "Yellow, pink, yellow, pink… What comes next?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1o6e7d6": {
+"k": "Pink: the pattern is back!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"4aww2h": {
+"k": "That one is yellow. Say the row again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"z89v4l": {
+"k": "That one is pink. Say the row again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"ao9zlb": {
+"k": "The row is a pattern again, and Auntie Sau is happy.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"qi1oj8": {
+"k": "@Ben:Now we can buy our pots.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man1",
+"who": "Ben",
+"g": "u5-man1"
+},
+"5f5aug": {
+"k": "@Ben:Can I have six pots, please?",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man1",
+"who": "Ben",
+"g": "u5-man1"
+},
+"1clwgwm": {
+"k": "Put six pots in Ben’s basket, then ring the bell!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1rnvkkp": {
+"k": "You counted out six pots!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"mjm7km": {
+"k": "You looked again, and counted out six pots!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1ft78n8": {
+"k": "Not six yet! Count, and put in some more.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"19od85c": {
+"k": "Left! Right! Left!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1fdkzr4": {
+"k": "@Ben:Polly! I cannot see a thing!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man1",
+"who": "Ben",
+"g": "u5-man1"
+},
+"14u8eqv": {
+"k": "Sorry! Sorry!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"elx9e": {
+"k": "Auntie Sau has an orange tree, but its sign has lost a letter.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"zbe5zj": {
+"k": "@Lam:What letter does orange start with?",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man1",
+"who": "Lam",
+"g": "u5-man1"
+},
+"1ye7hei": {
+"k": "Orange, octopus: they start the same!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1wwqqv": {
+"k": "Which one starts like orange: octopus, or apple?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"8ol8v0": {
+"k": "Orange, apple: they do not start the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"15r9wbb": {
+"k": "You found the letter o!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1eytyfk": {
+"k": "You looked again, and found the letter o!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"18620mg": {
+"k": "Orange and octopus start with o. Tap the letter o!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"jbyie6": {
+"k": "That letter is for cat: it is open on one side.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"b24fk7": {
+"k": "That letter is for duck: it has a tall stick.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"q24zsc": {
+"k": "The sign needs its letter. Write o for orange!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"18l5zva": {
+"k": "You wrote the letter o!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"11z0705": {
+"k": "You looked again, and wrote the letter o!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1nmng5s": {
+"k": "Auntie Sau gives the team a bag of soil, to say thank you.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1j8ryug": {
+"k": "@Lam:Pots, soil, seeds: let’s go and plant!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man1",
+"who": "Lam",
+"g": "u5-man1"
+},
+"174h4wj": {
+"k": "Page two of the Plant Diary: the row of flower pots.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"inp48h": {
+"k": "A page for the Plant Diary: the row of flower pots!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"1focxm5": {
+"k": "Play time! Tap the flower pots, and make music!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"jp1744": {
+"k": "Yellow, pink, yellow, pink: what a happy song!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"16l1sw3": {
+"k": "Next, we go back to the Playground and plant the seeds.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man1",
+"who": "chồi",
+"g": "u5-man1"
+},
+"trbrmj": {
+"k": "Hello, children!",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u5-man1",
+"who": "DiSau",
+"g": "u5-man1"
+},
+"1l3rwcz": {
+"k": "Back at the Playground, there is a sunny corner by the fence.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"yh4vea": {
+"k": "@Na:This is our garden!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man2",
+"who": "Na",
+"g": "u5-man2"
+},
+"1eg55j5": {
+"k": "Lam lines up the pots: big, small, big, small… What comes next?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1vqp6t0": {
+"k": "A big pot comes next!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1nje8y5": {
+"k": "A small pot: big, small, big, small!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"degj53": {
+"k": "That is a big pot. Say the row again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1odn6fa": {
+"k": "That is a small pot. Say the row again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"giht2v": {
+"k": "Time to plant! First tap the soil, then the seed, last the water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"fhf6k3": {
+"k": "First, then, last: the seed is planted!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"2xicxw": {
+"k": "Not yet! First the soil, then the seed, last the water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1svslpb": {
+"k": "First, the soil.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"621gnc": {
+"k": "Then, the seed.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"pcl3yn": {
+"k": "Last, the water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"kg9yym": {
+"k": "A plant needs soil, and a plant needs water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1uttw8a": {
+"k": "@Ben:It needs one more thing!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man2",
+"who": "Ben",
+"g": "u5-man2"
+},
+"1jtbhyq": {
+"k": "Lam put the pot under the slide, in the dark. A plant needs sun: move the pot into the sun!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"19y5ia0": {
+"k": "Now the pot is in the sun!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"om5x8v": {
+"k": "@Ben:A plant needs sun.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man2",
+"who": "Ben",
+"g": "u5-man2"
+},
+"1fwtbse": {
+"k": "The seed is thirsty. What does a plant need?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1rt1yyx": {
+"k": "That is a ball. A thirsty plant needs water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"10116az": {
+"k": "That is a hat. A thirsty plant needs water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"ji7mk0": {
+"k": "The seed wants light, and a warm place. What does a plant need?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"4upvhi": {
+"k": "That is a cake. A plant needs sun.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"op1eee": {
+"k": "A plant needs soil!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"14yz7vh": {
+"k": "The roots want a soft bed. What does a plant need?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1sju0as": {
+"k": "That is a box. A plant needs soil.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1k9ou9e": {
+"k": "That is a banana. A plant needs soil.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"zzuxqd": {
+"k": "@Lam:Water for everyone!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man2",
+"who": "Lam",
+"g": "u5-man2"
+},
+"igla2i": {
+"k": "More water! More!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1u9n7ys": {
+"k": "@Lam:Oops, sorry!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man2",
+"who": "Lam",
+"g": "u5-man2"
+},
+"14crnru": {
+"k": "Five little seeds, and two pots.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"10gi35h": {
+"k": "@Na:How many seeds go in each pot?",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man2",
+"who": "Na",
+"g": "u5-man2"
+},
+"1sgtf02": {
+"k": "Start with four seeds. Give each pot the same!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1jn4ek5": {
+"k": "Pot one has more. That is not fair! Move one to Pot two.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"16pi3r1": {
+"k": "Pot two has more. That is not fair! Move one to Pot one.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"154fbsk": {
+"k": "Now all five seeds! Put some in each pot, any way you like.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"gkhxzf": {
+"k": "Can you split five another way?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"ap64se": {
+"k": "One pot has no seeds! Put some in each pot.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"9qoy9y": {
+"k": "The big seed gets the biggest pot, all to itself.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"yo9msi": {
+"k": "@Ben:My seeds go in clear cups, so we can look inside.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man2",
+"who": "Ben",
+"g": "u5-man2"
+},
+"128nc09": {
+"k": "Lam saved a seed from an orange, and it gets its own little pot.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1kbbfsd": {
+"k": "Grow! Grow! Grow!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1i0sxmt": {
+"k": "@Na:Seeds need time, Polly.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man2",
+"who": "Na",
+"g": "u5-man2"
+},
+"1o819wu": {
+"k": "Time? Oh.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1t4b2en": {
+"k": "Soil, water, sun: the seeds have all they need.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"z7olj9": {
+"k": "@Lam:Good night, little seeds!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man2",
+"who": "Lam",
+"g": "u5-man2"
+},
+"nddvf7": {
+"k": "Page three of the Plant Diary: the day we planted.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"86h6zf": {
+"k": "A page for the Plant Diary: the day we planted!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"1n8srha": {
+"k": "Play time! Tap the drops of water!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"ftv8i7": {
+"k": "Drip, drop! Seven drops for the seeds.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"l4jwyr": {
+"k": "Next, we wait and watch: what will come out of the soil?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man2",
+"who": "chồi",
+"g": "u5-man2"
+},
+"hwipp4": {
+"k": "Every morning, Lam runs to look at the pots.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1ttw98h": {
+"k": "@Lam:Nothing yet!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man3",
+"who": "Lam",
+"g": "u5-man3"
+},
+"o1gmzi": {
+"k": "The soil is dry this morning. What does a plant need?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"115alfh": {
+"k": "That is a cake. Dry soil needs water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1k9010n": {
+"k": "That is a fish. Dry soil needs water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"dpggl3": {
+"k": "That is a bell. A plant needs sun.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1v0uygt": {
+"k": "That is a hat. A plant needs sun.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1qm0hfq": {
+"k": "@Ben:Look at my cup: something white is coming out of the seed!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man3",
+"who": "Ben",
+"g": "u5-man3"
+},
+"1yzvoi9": {
+"k": "It is the root: the root comes first.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1jjpw4l": {
+"k": "This is what happens under the soil. Tap the root!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"uxivdi": {
+"k": "The root comes first!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"lrpd6x": {
+"k": "Then the stem pushes up. Tap the stem!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1jdfdkg": {
+"k": "And last, the leaves open. Tap a leaf!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"15ck5ew": {
+"k": "You found a leaf!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"18025pj": {
+"k": "You looked again, and found a leaf!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"155hcxl": {
+"k": "That is a leaf.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"v1khqs": {
+"k": "@Na:Five, four, three, two, one…",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man3",
+"who": "Na",
+"g": "u5-man3"
+},
+"1o2yjlt": {
+"k": "@Na:Lam, wake up: the seeds are sprouts now!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man3",
+"who": "Na",
+"g": "u5-man3"
+},
+"1yw8zj": {
+"k": "The sprout is new today!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"uhfr0f": {
+"k": "Here is yesterday’s page, and here is the pot today. Tap the new thing!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"12jtfpa": {
+"k": "The pot was there yesterday.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1aejkwq": {
+"k": "The watering can was there yesterday.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"66wmd6": {
+"k": "Draw the sprout in your Plant Diary! Tap the green tick when you finish.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"142uimq": {
+"k": "You drew the sprout in your diary!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"19e9bb7": {
+"k": "You looked again, and drew the sprout in your diary!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1azwyks": {
+"k": "@Na:Big seed, are you awake?",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man3",
+"who": "Na",
+"g": "u5-man3"
+},
+"1ttzpno": {
+"k": "Knock, knock!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"c5yiyf": {
+"k": "The sparrow is making a nest in the Playground tree.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"6y7oa9": {
+"k": "@Ben:Let’s make a sign, so nobody shakes the tree!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man3",
+"who": "Ben",
+"g": "u5-man3"
+},
+"k2rmjy": {
+"k": "Nest, nose: they start the same!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"15nzjcx": {
+"k": "Which one starts like nest: nose, or leaf?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1bdvjse": {
+"k": "Nest, leaf: they do not start the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1fqyqsa": {
+"k": "You found the letter n!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"n7ujkd": {
+"k": "You looked again, and found the letter n!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1y9qc2q": {
+"k": "Nest and nose start with n. Tap the letter n!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"v0fl4m": {
+"k": "That letter is for monkey: it has two bumps.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"7wuynv": {
+"k": "The sign needs its letter. Write n for nest!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"ylh5eb": {
+"k": "You wrote the letter n!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1tpzlvc": {
+"k": "You looked again, and wrote the letter n!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"nvqo5w": {
+"k": "Five pretty stones for the two pots. Put some in each pot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"v9z0qh": {
+"k": "Now split the five stones another way!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1ore0u8": {
+"k": "One pot has no stones! Put some in each pot.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1ftdair": {
+"k": "The sign stands by the tree: n for nest.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1b5rbos": {
+"k": "@Lam:And the big seed is still sleeping!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man3",
+"who": "Lam",
+"g": "u5-man3"
+},
+"41ys54": {
+"k": "Page four of the Plant Diary: the first sprout.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"o4kxko": {
+"k": "A page for the Plant Diary: the first sprout!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"1h8mn4i": {
+"k": "Who is hiding? Tap the big pots!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"11x3ust": {
+"k": "Next, the pots get numbers, and one plant needs our help.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man3",
+"who": "chồi",
+"g": "u5-man3"
+},
+"18dyfta": {
+"k": "Ben makes number tags, so the diary knows which pot is which.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1g8f1dn": {
+"k": "@Ben:One, two, three, four, five!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man4",
+"who": "Ben",
+"g": "u5-man4"
+},
+"pojwjo": {
+"k": "The tags are all mixed up. Tap them in order, from one to five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"96s8tq": {
+"k": "The sparrow borrows a tag for its nest, like a little door number!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1o1zfg1": {
+"k": "Look at the tags: one, two, three, then five. Which number is missing?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"fjornx": {
+"k": "Two is there already. Count on: one, two, three…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"7znnro": {
+"k": "Six comes after five. Count on: one, two, three…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"5rb23w": {
+"k": "Ben’s cups have tags, too: six, seven, then nine, ten. Which number is missing?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1781l4f": {
+"k": "Ten is there already. Count on: six, seven…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"xgkh30": {
+"k": "Pot number four does not look well: it hangs its head.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"edyvtw": {
+"k": "@Lam:Oh no, I feel sad.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man4",
+"who": "Lam",
+"g": "u5-man4"
+},
+"1frrwlv": {
+"k": "That plant is drooping today!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"6y8jq5": {
+"k": "Yesterday, every plant stood up straight. Which one looks different today?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1uipsyi": {
+"k": "That plant looks the same as yesterday.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"nvrzgd": {
+"k": "It needs water!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"xp3wfl": {
+"k": "With no water, a plant droops. With water, it stands up again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1oh8f89": {
+"k": "The soil is dry and hard: Lam forgot the water! What does this plant need?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"144mrwg": {
+"k": "It has sun already. Look at the dry soil!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"keb8t9": {
+"k": "That is a cake. Look at the dry soil!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"yp4l1h": {
+"k": "And where is cup number two? Polly hid it under the slide, to keep it safe.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"zejxd5": {
+"k": "Safe! Very safe!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"n30095": {
+"k": "In the dark, the plant is pale and thin. Move it into the sun!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"ceo2v3": {
+"k": "After some days in the sun, it is green again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1x4l891": {
+"k": "Ben draws three plants. Which plant had no water?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"13rpsx8": {
+"k": "Which plant had no sun?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"pzh2qc": {
+"k": "And which plant had water and sun?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"lbe4sz": {
+"k": "Water and sun: the plant is green!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1u9przp": {
+"k": "@Na:The plant is green.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man4",
+"who": "Na",
+"g": "u5-man4"
+},
+"h9schv": {
+"k": "@Lam:Lots and lots of water!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man4",
+"who": "Lam",
+"g": "u5-man4"
+},
+"pe5wh7": {
+"k": "@Ben:Not too much, Lam!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man4",
+"who": "Ben",
+"g": "u5-man4"
+},
+"16cq408": {
+"k": "I’m not a plant!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"10lzmje": {
+"k": "Ben makes letter tags for the diary. Which letter does nest start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1ppx48": {
+"k": "And which letter does nose start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1ioemkm": {
+"k": "@Na:This is a plant. It is green again.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man4",
+"who": "Na",
+"g": "u5-man4"
+},
+"14he2c2": {
+"k": "And look at the big pot: the soil has a little crack!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"141ympd": {
+"k": "@Ben:Something is coming…",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man4",
+"who": "Ben",
+"g": "u5-man4"
+},
+"loubdd": {
+"k": "Page five of the Plant Diary: the plant is green again.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1xi0dk5": {
+"k": "A page for the Plant Diary: the plant is green again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"13pf288": {
+"k": "Play time! Tap the number tags, and make music!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1qztjd": {
+"k": "One, two, three, four, five: every tag sings!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"1e81pad": {
+"k": "Next, the big seed wakes up, and we go to the park.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man4",
+"who": "chồi",
+"g": "u5-man4"
+},
+"14nnpnh": {
+"k": "The big seed is up at last, and it grows so fast that it leans over!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1cfn4d1": {
+"k": "@Ben:It needs a stick to hold on to.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man5",
+"who": "Ben",
+"g": "u5-man5"
+},
+"1wbmezu": {
+"k": "The park has very tall trees, and sticks on the ground below.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"qe1ko6": {
+"k": "@Na:A tree is a very big plant!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man5",
+"who": "Na",
+"g": "u5-man5"
+},
+"1x8rjam": {
+"k": "By the park gate, one plant droops, and its soil is dry. What does it need?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"u5z38m": {
+"k": "A drooping plant needs water!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1nvi5po": {
+"k": "This one stood in the dark: it is pale and thin. What does it need?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"bnbiyh": {
+"k": "A pale plant needs sun!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"qr7nnr": {
+"k": "That is water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1x0ercd": {
+"k": "That is the sun.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"dpkaiz": {
+"k": "That is a fish. A plant does not need a fish!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1332adt": {
+"k": "Every tree in the park has a number: six, seven, then nine. Which number is missing?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"b6bmdu": {
+"k": "Ten comes after nine. Count on: six, seven…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1bz78tj": {
+"k": "Here are four more trees: three, then five, six. Which number is missing?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1dwz28h": {
+"k": "Two comes before three. Count on: three…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"ug8s3r": {
+"k": "Seven comes after six. Count on: three…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1mkw33u": {
+"k": "The big plant is tall: it needs a long stick. Tap the long stick!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1jdx8te": {
+"k": "You found the long stick!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"ymrril": {
+"k": "You looked again, and found the long stick!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1b76ygk": {
+"k": "The bean plants are small. Tap the short stick!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1uba5ac": {
+"k": "You found the short stick!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"bktoy1": {
+"k": "You looked again, and found the short stick!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"hu2axr": {
+"k": "That is the long stick.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"n0j6d": {
+"k": "That is the short stick.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"w9n6fl": {
+"k": "Lam has six sticks, and Na has four. Tap the group with more!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1nillpm": {
+"k": "Six is more than four!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1gm0jni": {
+"k": "And which group has less?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1rq8op2": {
+"k": "Four is less than six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"zm4hsm": {
+"k": "That group has six sticks.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1qs8qrg": {
+"k": "That group has four sticks.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1lzh3ax": {
+"k": "Seven is more than five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1wjper3": {
+"k": "Ben writes two numbers in the diary. Which number is more: five, or seven?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"8sdm5j": {
+"k": "Five is less. Think of five sticks, and seven sticks.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1ykbm71": {
+"k": "Three is less than eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1eyxxi3": {
+"k": "Which number is less: eight, or three?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"eywg4u": {
+"k": "Eight is more. Think of eight sticks, and three sticks.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"s9icw3": {
+"k": "Ten is more than nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"15c4e37": {
+"k": "And which is more: ten, or nine?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1yrjbq4": {
+"k": "Nine is less. Ten comes after nine.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"13jzuk3": {
+"k": "@Ben:I found the longest stick in the park!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man5",
+"who": "Ben",
+"g": "u5-man5"
+},
+"1hcws3a": {
+"k": "@Ben:Sorry, this stick is very long!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man5",
+"who": "Ben",
+"g": "u5-man5"
+},
+"8nahl5": {
+"k": "Up in a tree, a kite is stuck!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"13m4y4": {
+"k": "@Ben:I will draw the kite in the diary.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man5",
+"who": "Ben",
+"g": "u5-man5"
+},
+"122s6wz": {
+"k": "Kite, key: they start the same!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1myzcpu": {
+"k": "Which one starts like kite: key, or sun?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1tvwuhj": {
+"k": "Kite, sun: they do not start the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1ylpqur": {
+"k": "You found the letter k!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"m4e3w4": {
+"k": "You looked again, and found the letter k!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"rmzzcf": {
+"k": "Kite and key start with k. Tap the letter k!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"137x5ys": {
+"k": "Ben wants the kite’s letter next to his drawing. Write k for kite!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"zmgj1g": {
+"k": "I have got it!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"flge1y": {
+"k": "Help! Hello! Help!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"ynobrx": {
+"k": "@Na:Hold on, Polly!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man5",
+"who": "Na",
+"g": "u5-man5"
+},
+"db3rck": {
+"k": "Back in the garden, Lam ties the big plant to the long stick.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"16wq0n1": {
+"k": "@Lam:Now it stands up straight!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man5",
+"who": "Lam",
+"g": "u5-man5"
+},
+"1oq1rex": {
+"k": "Thump, thump: someone is at the gate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1b0mrml": {
+"k": "@Na:Who can it be?",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man5",
+"who": "Na",
+"g": "u5-man5"
+},
+"pk4lzj": {
+"k": "Page six of the Plant Diary: the big plant and its stick.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"1bb6hd9": {
+"k": "A page for the Plant Diary: the big plant and its stick!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"o7szwz": {
+"k": "Play time! Catch the falling leaves!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"115hvul": {
+"k": "So many leaves! You caught eight.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"krxg1c": {
+"k": "Next: who is knocking at the gate?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man5",
+"who": "chồi",
+"g": "u5-man5"
+},
+"mea0o6": {
+"k": "@Na:Pip, you came to play!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man6",
+"who": "Na",
+"g": "u5-man6"
+},
+"2p4x23": {
+"k": "Pip’s mum walked with Pip all the way up the river.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1du4dij": {
+"k": "Pip looks at the pots: the seeds from mum are plants now!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"cb6str": {
+"k": "@Lam:And the big one is taller than you, Pip!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man6",
+"who": "Lam",
+"g": "u5-man6"
+},
+"10v1hbz": {
+"k": "Eight is more than six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"em4li2": {
+"k": "Pip counts the leaves: one plant has six, and one has eight. Which number is more?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"3b4w6w": {
+"k": "Six is less than eight.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"138weo4": {
+"k": "Four is less than nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1aap17": {
+"k": "And which number is less: four, or nine?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1nbty9l": {
+"k": "Nine is more than four.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"13qp38y": {
+"k": "Ben opens the diary to show Pip, and the pages fall out!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1jies51": {
+"k": "@Ben:Oh no: which one comes first?",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man6",
+"who": "Ben",
+"g": "u5-man6"
+},
+"7chxvu": {
+"k": "How does a plant grow? Tap the pages in order: first, then, last.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"rdp44h": {
+"k": "Seed, sprout, plant: that is how it grows!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"xz2e2l": {
+"k": "First, a seed.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1wn8xa4": {
+"k": "Then, a sprout.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1co0ph9": {
+"k": "Last, a plant.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"vvnca": {
+"k": "Pip wants to see them all again. Tap the sprout!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"zjnqlz": {
+"k": "You found the sprout!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1dwhzwo": {
+"k": "You looked again, and found the sprout!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"17lnmwx": {
+"k": "What comes after the sprout?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"uzxxkv": {
+"k": "After the sprout comes the plant!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"7urbwi": {
+"k": "And what was there first of all?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1lp1kl4": {
+"k": "First of all, a seed!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"k4rw7x": {
+"k": "@Ben:First a seed, then a sprout.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man6",
+"who": "Ben",
+"g": "u5-man6"
+},
+"dwl70m": {
+"k": "Pip plays the seed, then the sprout…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1ijnlmj": {
+"k": "…and now the plant!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"zfz9rf": {
+"k": "All that growing makes Pip hungry, and Pip sniffs the little plants.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"v40kxo": {
+"k": "@Na:No, Pip: not our plants!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man6",
+"who": "Na",
+"g": "u5-man6"
+},
+"17musni": {
+"k": "Pip’s mum is hungry, too. What does she eat?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"f0jprk": {
+"k": "That is a fish. Pip’s mum eats leaves.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"12z2ppa": {
+"k": "That is a cake. Pip’s mum eats leaves.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"qfyqms": {
+"k": "Pip loves bananas!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"15qc018": {
+"k": "And what does Pip love to eat?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"11d17k9": {
+"k": "That is a stone!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"pim39v": {
+"k": "That is a bell!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1pikdv3": {
+"k": "Five leaves for lunch: a small plate for Pip, a big plate for mum. Put some on each plate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"13bmok3": {
+"k": "Five leaves, in two parts!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"j6xwle": {
+"k": "One plate is empty! Put some on each plate.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"oaeql6": {
+"k": "Five bean plants live in two long pots.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1c9dy5x": {
+"k": "@Ben:Two here, and three there.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man6",
+"who": "Ben",
+"g": "u5-man6"
+},
+"1cl498f": {
+"k": "Two plants here, and three plants there. Two and three are parts of which number?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"u323v0": {
+"k": "That is four. Count all the plants!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"8s6nnk": {
+"k": "That is six. Count all the plants!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"rfa642": {
+"k": "Three and two are parts of five, too!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"iwe6yh": {
+"k": "Ben moves one plant across. Which card shows the two parts now?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1l9wa0t": {
+"k": "That card shows one and four. Count each pot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"133t8en": {
+"k": "That card shows two and two. Count each pot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1xqec60": {
+"k": "Pip finds the letter tags. Which letter does kite start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"mht8lm": {
+"k": "Which letter does nest start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"156okps": {
+"k": "And which letter does key start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"15l416b": {
+"k": "Mum walks home to Fern Cove, and Pip stays to play.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1prps6j": {
+"k": "@Lam:Look up, Pip: the big plant has a bud!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man6",
+"who": "Lam",
+"g": "u5-man6"
+},
+"s5aisi": {
+"k": "Page seven of the Plant Diary: seed, sprout, plant.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"ny7htv": {
+"k": "A page for the Plant Diary: seed, sprout, plant!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1hzx1r6": {
+"k": "Pip is hiding! Tap the bushes.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"ve0k43": {
+"k": "Peekaboo! You found Pip!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"3ods6g": {
+"k": "Next, some hungry birds come, and we build a friend for the garden.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man6",
+"who": "chồi",
+"g": "u5-man6"
+},
+"1fsvs3l": {
+"k": "This morning, the bean leaves are full of little holes.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"8bcb8l": {
+"k": "@Ben:Some hungry sparrows had breakfast here!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man7",
+"who": "Ben",
+"g": "u5-man7"
+},
+"fplb4d": {
+"k": "Ben plants one more seed. Which pot has only a seed?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1carmq5": {
+"k": "What comes after the seed?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"29c79h": {
+"k": "After the seed comes the sprout!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1v9epyx": {
+"k": "And after the sprout?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1rqm3zw": {
+"k": "@Na:Let’s make a scarecrow: a friendly one!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man7",
+"who": "Na",
+"g": "u5-man7"
+},
+"256u25": {
+"k": "In the shed are the old shape boards.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"7lyys": {
+"k": "Four boards for the scarecrow. Tap the triangle!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"3i31xs": {
+"k": "You found the triangle!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1lm3wyr": {
+"k": "You looked again, and found the triangle!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1b7r9wd": {
+"k": "Which one is the rectangle?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"rfxde9": {
+"k": "You found the rectangle!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"z1untc": {
+"k": "You looked again, and found the rectangle!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"6uwazl": {
+"k": "Which shape has no corners?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"ppxleo": {
+"k": "The circle has no corners!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"19ipiq9": {
+"k": "You found the square!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"14jd2eu": {
+"k": "You looked again, and found the square!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"z1j8l4": {
+"k": "That is a rectangle.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1206l6p": {
+"k": "Build the scarecrow from four shapes! Put each shape in its place.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"z174k0": {
+"k": "You made a scarecrow from four shapes!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1jcms8t": {
+"k": "You looked again, and made a scarecrow from four shapes!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1jmr3cw": {
+"k": "The triangle is the pointed hat, at the very top.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1gnvb4z": {
+"k": "The circle is the head.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1jkyqcg": {
+"k": "The square is the body.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1b1o4sy": {
+"k": "The long rectangle makes the two arms.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1p7qqxx": {
+"k": "A triangle for the hat.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"voq64o": {
+"k": "A circle for the head.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"11bc4bl": {
+"k": "A square for the body.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"byomtm": {
+"k": "A rectangle for the arms.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1v1xuvh": {
+"k": "Aaah! Who is that?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"6wclw5": {
+"k": "The sparrow is not scared at all: it likes the hat!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"bzrjag": {
+"k": "Look at our scarecrow. What shape is the hat?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"16ckg22": {
+"k": "What shape is the head?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"grq78v": {
+"k": "What shape are the arms?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1oa3px6": {
+"k": "The arms are a rectangle!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1ing49o": {
+"k": "And the body?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1o6jfrj": {
+"k": "Now the sparrows sit on the scarecrow, and the leaves are safe.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1l9m1f4": {
+"k": "@Ben:Look: little insects have come to the bud!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man7",
+"who": "Ben",
+"g": "u5-man7"
+},
+"184x0ry": {
+"k": "Two ladybirds on this leaf, and three on that leaf. Two and three are parts of which number?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"12n4pe8": {
+"k": "That is six. Count all the ladybirds!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1o5786s": {
+"k": "That is four. Count all the ladybirds!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1m13cjg": {
+"k": "One and four are parts of five, too!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1qukbia": {
+"k": "One ladybird flies across! Which card shows the two parts now?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1kmfvk6": {
+"k": "That card shows two and three. Count each leaf!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1p0juz2": {
+"k": "That card shows three and two. Count each leaf!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"n9wyj5": {
+"k": "Insect, ink: they start the same!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"hr7ewp": {
+"k": "A ladybird is an insect. Which one starts like insect: apple, or ink?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"w9y46i": {
+"k": "Insect, apple: they do not start the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"2wn879": {
+"k": "You found the letter i!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1iavhr6": {
+"k": "You looked again, and found the letter i!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"4qwgkv": {
+"k": "Insect and ink start with i. Tap the letter i!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"91em3q": {
+"k": "That letter is for table: it has a little bar.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"qmrzsr": {
+"k": "Ben makes a sign: insects are welcome! Write i: the line first, then the dot.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"10u291o": {
+"k": "You wrote the letter i!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"5sit53": {
+"k": "You looked again, and wrote the letter i!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"kkupip": {
+"k": "The sign stands by the bud: i for insect.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"lh9klj": {
+"k": "@Lam:Welcome, little insects!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man7",
+"who": "Lam",
+"g": "u5-man7"
+},
+"a0dluj": {
+"k": "@Ben:Polly! Your feet are full of ink!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man7",
+"who": "Ben",
+"g": "u5-man7"
+},
+"1yci3jw": {
+"k": "Ink! Ink! Ink!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"mlx04t": {
+"k": "@Na:This is a bud. It is big and green.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man7",
+"who": "Na",
+"g": "u5-man7"
+},
+"rergtg": {
+"k": "Page eight of the Plant Diary: our scarecrow.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"tmvvvb": {
+"k": "A page for the Plant Diary: our scarecrow!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"5aakg5": {
+"k": "Play time! Tap the little insects!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"iwjuoz": {
+"k": "Buzz, buzz! You met eight insects.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"1wzuv3": {
+"k": "Next: the big bud is ready to open!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man7",
+"who": "chồi",
+"g": "u5-man7"
+},
+"5qhvzf": {
+"k": "Early in the morning, the big bud begins to open.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1c819t4": {
+"k": "@Lam:Everybody, come quick!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man8",
+"who": "Lam",
+"g": "u5-man8"
+},
+"csq22p": {
+"k": "It is a sunflower: a great big sunflower, taller than Lam!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"uq6f1c": {
+"k": "Our sunflower has all four parts. Tap the tall stem!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1t72gmb": {
+"k": "Tap the flower!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"lzq7ab": {
+"k": "And tap the leaf!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1inlm1e": {
+"k": "It turns to the sun: a plant needs sun!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"18zxx9o": {
+"k": "All day long, the sunflower turns its face. What does it turn to?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"rz0i8s": {
+"k": "That is a bell. Think: what does a plant need?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"125cwyj": {
+"k": "That is a fish. Think: what does a plant need?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"bp1kuj": {
+"k": "Ten is more than six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"4hblvz": {
+"k": "The sunflower has ten leaves, and the bean plant has six. Which number is more?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"b597es": {
+"k": "Six is less than ten.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"qb0b9y": {
+"k": "Pip wants to tell mum everything about the garden.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"mksp8x": {
+"k": "@Ben:Take the diary pictures, Pip, and say two things about each one!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man8",
+"who": "Ben",
+"g": "u5-man8"
+},
+"16slgmc": {
+"k": "Na tells about her pictures. Tap Na, then tap the picture she tells about!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1jezarx": {
+"k": "@Na:This is a flower. It is yellow.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man8",
+"who": "Na",
+"g": "u5-man8"
+},
+"15o0f2p": {
+"k": "Na told about the flower!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1hib6gs": {
+"k": "@Na:This is a seed. It is small.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man8",
+"who": "Na",
+"g": "u5-man8"
+},
+"1o9t72b": {
+"k": "Na told about the seed!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1o8a2dr": {
+"k": "Na told about the sprout!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"vf1pzd": {
+"k": "That picture shows the seeds.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1ollg0a": {
+"k": "That picture shows the sprout.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"tctnt4": {
+"k": "That picture shows the flower.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"n1jy4z": {
+"k": "@Lam:This is a sunflower.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man8",
+"who": "Lam",
+"g": "u5-man8"
+},
+"1w96qg2": {
+"k": "Now say: it is tall.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1lfn5hl": {
+"k": "@Lam:It is tall.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man8",
+"who": "Lam",
+"g": "u5-man8"
+},
+"1mn44l0": {
+"k": "Now say the two together!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"eia13": {
+"k": "@Lam:This is a sunflower. It is tall.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man8",
+"who": "Lam",
+"g": "u5-man8"
+},
+"1my07li": {
+"k": "@Lam:Am I as tall as the sunflower?",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man8",
+"who": "Lam",
+"g": "u5-man8"
+},
+"l792oy": {
+"k": "Not even with Pip on top!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1drqmgw": {
+"k": "I am tall!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"tn4ou5": {
+"k": "Make a sunflower for the cover of the diary! Put each shape in its place.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"recol5": {
+"k": "You made a flower from a circle, a rectangle and three triangles!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1y1ytda": {
+"k": "You looked again, and made a flower from a circle, a rectangle and three triangles!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"144r4uf": {
+"k": "The long rectangle is the stem.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"d78d09": {
+"k": "The circle is the middle of the flower.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"11pmxwe": {
+"k": "The triangles are the petals, at the top.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"4fkjlt": {
+"k": "Every page of the diary gets a letter. Which letter does insect start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"aswx6w": {
+"k": "Insect starts with i!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1m8re17": {
+"k": "Which letter does kite start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"aeyodt": {
+"k": "And which letter does nest start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"6uu3jr": {
+"k": "The diary is nearly full: now it needs a cover, with the gardener’s name.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"17k8hc3": {
+"k": "@Na:That is you!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man8",
+"who": "Na",
+"g": "u5-man8"
+},
+"1a1bmte": {
+"k": "This Plant Diary belongs to its gardener.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"18p1idw": {
+"k": "The sunflower’s face is full of new seeds: some to plant, and some for Polly.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1rrsypq": {
+"k": "Seeds! At last!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1afac4f": {
+"k": "The team plants six seeds in six little pots: a present for Pip’s mum.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1pp8r77": {
+"k": "@Lam:And now, a garden party!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man8",
+"who": "Lam",
+"g": "u5-man8"
+},
+"1p4e5ea": {
+"k": "A page for the Plant Diary: the sunflower!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"18gck82": {
+"k": "Play time! Tap the sunflowers, and make music!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1laus9g": {
+"k": "Every sunflower sings its own note!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"nl6vym": {
+"k": "Next: a garden party for the sunflower!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man8",
+"who": "chồi",
+"g": "u5-man8"
+},
+"1xtuebs": {
+"k": "Afternoon in the garden: a party for the sunflower, before Pip goes home!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1uh05sw": {
+"k": "@Lam:Every game is a garden game.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man9",
+"who": "Lam",
+"g": "u5-man9"
+},
+"v3sge9": {
+"k": "First game: Na tells about a picture. Tap Na, then tap the picture she tells about!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"ivtv6l": {
+"k": "@Na:This is a scarecrow. It has a hat.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man9",
+"who": "Na",
+"g": "u5-man9"
+},
+"1wl0quj": {
+"k": "Na told about the scarecrow!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"wffmne": {
+"k": "@Na:This is a plant. It is green.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man9",
+"who": "Na",
+"g": "u5-man9"
+},
+"1fxvo31": {
+"k": "Na told about the plant!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"g34kck": {
+"k": "That picture shows the bean plant.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"13z5jn0": {
+"k": "That picture shows the sunflower.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"luejie": {
+"k": "That picture shows the scarecrow.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1rbrdr6": {
+"k": "Your turn: tell about the sunflower! Tap the microphone.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"veeea9": {
+"k": "@Na:This is a sunflower. It is yellow.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man9",
+"who": "Na",
+"g": "u5-man9"
+},
+"rhl5ws": {
+"k": "Every guest gets a letter card. Which letter does key start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1ryuktq": {
+"k": "Which letter does ink start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"qt2pxe": {
+"k": "Ink starts with i!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1e1vi4v": {
+"k": "Which letter does nose start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1q9wvta": {
+"k": "And which letter does octopus start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"152r7nf": {
+"k": "Octopus starts with o!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"ty6mon": {
+"k": "Write the first letter of key on its card!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"16xj71g": {
+"k": "One and four are parts of five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"4zsm1g": {
+"k": "One seed for Polly, and four seeds for Pip to take home. One and four are parts of which number?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"18rz456": {
+"k": "That is three. Count all the seeds!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"b500hy": {
+"k": "That is four. Count all the seeds!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"j7nn5m": {
+"k": "Two and three are parts of five, too!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1toqt82": {
+"k": "Polly takes one more! Which card shows the two parts now?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"5pa8ig": {
+"k": "That card shows three and two. Count each plate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"sc5iq8": {
+"k": "That card shows one and four. Count each plate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1msbtoz": {
+"k": "Flags for the party: yellow, green, yellow, green… What comes next?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"gf9clz": {
+"k": "Green: the pattern goes on!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1hfih9b": {
+"k": "That flag is yellow. Say the row again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"14hcf3k": {
+"k": "That flag is green. Say the row again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"hlvayg": {
+"k": "Party game: what does a thirsty plant need?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1af6e90": {
+"k": "That is a cake. A thirsty plant needs water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"pwdlu5": {
+"k": "That is a bell. A thirsty plant needs water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1dai36h": {
+"k": "That is soil: a plant needs it too, but it is not in the sky.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"uzqlkg": {
+"k": "Six is missing!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1r33thh": {
+"k": "The baby pots get tags: four, five, then seven, eight. Which number is missing?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"188271d": {
+"k": "Nine comes after eight. Count on: four, five…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1v9ba4v": {
+"k": "Three comes before four. Count on: four, five…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"m5dr1a": {
+"k": "Nine is missing!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"2chv45": {
+"k": "New tags: six, seven, eight, then ten. Which number is missing?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"jck12h": {
+"k": "Five comes before six. Count on: six, seven, eight…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"13rt0kq": {
+"k": "Seven is there already. Count on: six, seven, eight…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"10wita9": {
+"k": "Party game: tap the seed!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1yis2nj": {
+"k": "Tap the soil!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1hr26vi": {
+"k": "And tap the pot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1lqxmky": {
+"k": "Party game: where is the root?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"7y1k34": {
+"k": "And tap the stem!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"ny2ee7": {
+"k": "Party game: which plant had no water?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1xkcg5p": {
+"k": "And which plant had no sun?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1s901qh": {
+"k": "Party game: how does a plant grow? Tap the pages in order.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"w6xi2e": {
+"k": "The flower is new!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"bzs0sg": {
+"k": "Here is the page with the bud, and here is the plant today. Tap the new thing!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"12pci87": {
+"k": "The pot was there before.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1oy88p7": {
+"k": "The watering can was there before.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"kcumr9": {
+"k": "Nine is more than seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1fgfv55": {
+"k": "Party game: which number is more, seven or nine?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"px2flg": {
+"k": "Seven is less than nine.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"56j1d4": {
+"k": "Two is less than five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"voj522": {
+"k": "And which is less: two, or five?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"v5513x": {
+"k": "Five is more than two.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"t39bah": {
+"k": "Party game: four sunflower seeds, two plates. Put some on each plate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"gr8ixy": {
+"k": "You split four in two ways!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"s4ecm9": {
+"k": "You looked again, and split four in two ways!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1fvrbu5": {
+"k": "Now split the four seeds another way!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1ecigwp": {
+"k": "The scarecrow came to the party! What shape is its hat?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1va7j8r": {
+"k": "What shape is its head?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"aovzz9": {
+"k": "And its body?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"norcns": {
+"k": "Stand up, and do the seed rhyme with us!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"7sxg5n": {
+"k": "You grew like a real plant!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"ufl30c": {
+"k": "You looked again, and grew like a real plant!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"83fcli": {
+"k": "I am a seed, small and round.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"ueddbz": {
+"k": "I grow up, up, up to the sun!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"30ckpy": {
+"k": "@Lam:We grew a garden, and I feel proud.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man9",
+"who": "Lam",
+"g": "u5-man9"
+},
+"1wzzict": {
+"k": "The last page of the Plant Diary: everyone by the sunflower.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"hfqxx": {
+"k": "The six little pots have sprouts already: a present for Pip’s mum.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"n4z2i8": {
+"k": "@Ben:Pip can take them home!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u5-man9",
+"who": "Ben",
+"g": "u5-man9"
+},
+"10fwqks": {
+"k": "@Na:Fern Cove is far away, and the pots are heavy.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u5-man9",
+"who": "Na",
+"g": "u5-man9"
+},
+"mx6kqc": {
+"k": "How will we get there?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"1am31g3": {
+"k": "The Plant Diary is full: here is its cover!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"30z2dq": {
+"k": "Play time! Catch the sunflower seeds for Polly!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"exyrm2": {
+"k": "At last, Polly has all the seeds she wants!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"4q2o4c": {
+"k": "See you on the way to Fern Cove!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
 "3ekiml": {
 "k": "A bush!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
