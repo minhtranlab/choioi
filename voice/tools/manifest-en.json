@@ -19341,6 +19341,5844 @@
 "who": "chồi",
 "g": "u2-man10"
 },
+"16tsfap": {
+"k": "This is the first letter of your name. Trace it, from the green dot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"130oy1x": {
+"k": "Sign the menu card: trace your letter!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"62zapu": {
+"k": "You wrote the first letter of your name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"yawn59": {
+"k": "Now tap the banana!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1wsd42n": {
+"k": "That is an apple.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"vkpdpe": {
+"k": "That is a banana.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1qlch77": {
+"k": "That is an orange.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"be1ipe": {
+"k": "Those are grapes.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1noy9ws": {
+"k": "That is the number two.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"j8b0p3": {
+"k": "You found the number six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"14f2ks4": {
+"k": "You looked again, and found the number six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"hzcu82": {
+"k": "That is the number six.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"v0r7q9": {
+"k": "That is the number seven.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1cb62ho": {
+"k": "You found it: sun starts with s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1rxdq1x": {
+"k": "You looked again, and found it: sun starts with s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"7lgqkc": {
+"k": "That card says: under.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1ujnx3r": {
+"k": "An apple is a fruit.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"zm4q1": {
+"k": "A carrot is a vegetable.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"9udq8v": {
+"k": "Milk is a drink.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"q88pu4": {
+"k": "A banana is a fruit.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"rhais1": {
+"k": "Pip wants a vegetable. Which one is a vegetable?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"lydomd": {
+"k": "And which one is a drink?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"rbrpl8": {
+"k": "You found the drink: juice!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1ffb45f": {
+"k": "You looked again, and found the drink: juice!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"ao1w9e": {
+"k": "Juice is a drink.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"123q2q2": {
+"k": "You found the number eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"17mlu0x": {
+"k": "You looked again, and found the number eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"5z2fw7": {
+"k": "That is the number eight.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"w5qg2m": {
+"k": "Milk starts like mango.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1mlbhg2": {
+"k": "Salt is salty.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"sylja6": {
+"k": "You found Pip’s sour face!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1kua9gf": {
+"k": "You looked again, and found Pip’s sour face!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1p2q2nt": {
+"k": "You found Pip’s sweet face!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1f49s9i": {
+"k": "You looked again, and found Pip’s sweet face!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1fav2o": {
+"k": "That is Pip’s sweet face.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1wgq41v": {
+"k": "That is Pip’s sour face.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1fxjz6r": {
+"k": "That is Pip’s salty face.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"14kbar3": {
+"k": "Sun starts with s.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"upe790": {
+"k": "You found it: apple starts with a!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"31jefd": {
+"k": "You looked again, and found it: apple starts with a!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"uc81pt": {
+"k": "That is the letter a, like apple.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"4scbjb": {
+"k": "You found the vegetable: a carrot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"x5dkuu": {
+"k": "You looked again, and found the vegetable: a carrot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"5z7grj": {
+"k": "You found the number nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1qr7de2": {
+"k": "You looked again, and found the number nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1qj00al": {
+"k": "You found the juicy one: the watermelon!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1bq1564": {
+"k": "You looked again, and found the juicy one: the watermelon!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"12j188i": {
+"k": "And which one is juicy?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"zhjy0a": {
+"k": "A cake is soft.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1txhfue": {
+"k": "An orange is juicy.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"v6x5rk": {
+"k": "You found it: six, and one less, is five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"13bzg2v": {
+"k": "You looked again, and found it: six, and one less, is five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"8c1d72": {
+"k": "You found the number ten!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"xeanp1": {
+"k": "You looked again, and found the number ten!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"148c3u": {
+"k": "That is the number nine.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"6sxgkg": {
+"k": "You found the bread!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1u0fnrl": {
+"k": "You looked again, and found the bread!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1och64s": {
+"k": "That is an egg.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"pyrrss": {
+"k": "That is bread.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"s9m2ck": {
+"k": "Which one does Na like?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"iwd6pj": {
+"k": "Which one does Ben not like?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"ulu8yx": {
+"k": "You found it: Ben does not like onion!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1s3j99g": {
+"k": "You looked again, and found it: Ben does not like onion!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1ems84g": {
+"k": "@Ben:I don’t like onion!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-chung",
+"who": "Ben",
+"g": "u3-chung"
+},
+"yzs41r": {
+"k": "That is a fish.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"irhnfr": {
+"k": "That is chicken.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"k5j3w4": {
+"k": "That is an onion.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1w1jqm1": {
+"k": "You found it: table starts with t!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"2ur27s": {
+"k": "You looked again, and found it: table starts with t!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"ntovib": {
+"k": "You found it: tea starts with t!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1b5gysi": {
+"k": "You looked again, and found it: tea starts with t!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"l8r3w9": {
+"k": "That is the letter s, like sun.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"176zj07": {
+"k": "You found the crunchy one: the spring roll!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"dwgudg": {
+"k": "You looked again, and found the crunchy one: the spring roll!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"12a6wkq": {
+"k": "A spring roll is crunchy.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1ak9rln": {
+"k": "And apple?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"3xd9q8": {
+"k": "That is the letter t, like table.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1bslgsr": {
+"k": "You found the chicken!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1krv1hi": {
+"k": "You looked again, and found the chicken!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"9rmthy": {
+"k": "You found it: Pip starts with p!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"m8zqs7": {
+"k": "You looked again, and found it: Pip starts with p!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"3iuty": {
+"k": "That is the number four.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"1mfiscj": {
+"k": "That is the number ten.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"em4ztk": {
+"k": "@Ben:Can I have some juice, please?",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-chung",
+"who": "Ben",
+"g": "u3-chung"
+},
+"1611wrr": {
+"k": "That is the letter p, like Pip.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"liffi2": {
+"k": "And which tray has fewer than the plates?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"s1ek9": {
+"k": "You found it: fewer spoons than plates!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"yai1li": {
+"k": "You looked again, and found it: fewer spoons than plates!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-chung",
+"who": "chồi",
+"g": "u3-chung"
+},
+"192lxwl": {
+"k": "Pip is still asleep in the sandpit.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"yu3ha2": {
+"k": "That noise is Pip’s tummy!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"1uzcoiz": {
+"k": "You found the sad face! Pip feels sad.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"a98n22": {
+"k": "You looked again, and found the sad face! Pip feels sad.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"1xfhzfq": {
+"k": "Pip is hungry. How does Pip feel?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"z2o8t5": {
+"k": "That face is happy.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"2olt2k": {
+"k": "That face is angry.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"u9u7hd": {
+"k": "@Na:I have a basket of fruit for you, Pip!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man0",
+"who": "Na",
+"g": "u3-man0"
+},
+"1oqtnwe": {
+"k": "Pip has never seen fruit before.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"13zze5p": {
+"k": "@Ben:What is this?",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man0",
+"who": "Ben",
+"g": "u3-man0"
+},
+"n904aa": {
+"k": "It is an apple!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"1xiocdb": {
+"k": "Now you! Tap each fruit, and hear its name.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"1innym0": {
+"k": "An apple.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"1fu6jgx": {
+"k": "A banana.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"cdcqt2": {
+"k": "An orange.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"km0985": {
+"k": "Grapes.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"12ffh5f": {
+"k": "Pip sniffs the orange. Tap the orange!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"1uuai16": {
+"k": "You found the orange!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"1ajscm5": {
+"k": "You looked again, and found the orange!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"3xhmkf": {
+"k": "You found the banana!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"1gakzi4": {
+"k": "You looked again, and found the banana!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"17edrtp": {
+"k": "Pip pulls one more fruit out of the basket.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"8d9o5k": {
+"k": "Pip does not know its name.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"r0ortx": {
+"k": "@Na:It is a mango!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man0",
+"who": "Na",
+"g": "u3-man0"
+},
+"k1ysgz": {
+"k": "Pip licks the mango. Mmm!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"1616765": {
+"k": "You found the tongue! Pip tastes with its tongue.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"k8e9qm": {
+"k": "You looked again, and found the tongue! Pip tastes with its tongue.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"1sbd9t3": {
+"k": "Pip tastes the mango. What does Pip taste with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"vjtvqg": {
+"k": "How many grapes? Tap each one, and count!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"1d1fj1a": {
+"k": "You touched each one, and counted ten grapes!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"1afeqb5": {
+"k": "You looked again, and touched each one, and counted ten grapes!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"e7nb9w": {
+"k": "You looked again, and found the number three!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"15gs0m3": {
+"k": "@Ben:Pip likes bananas! I will start a menu for Pip.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man0",
+"who": "Ben",
+"g": "u3-man0"
+},
+"1a09evd": {
+"k": "Three bananas for Pip. Find the number three!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"5u1dud": {
+"k": "Look, Pip sees one more red apple…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"u7rk0l": {
+"k": "@Lam:That is my ball, Pip!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man0",
+"who": "Lam",
+"g": "u3-man0"
+},
+"1p2wj9o": {
+"k": "@Lam:It is my ball, not an apple!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man0",
+"who": "Lam",
+"g": "u3-man0"
+},
+"twel6x": {
+"k": "The basket is empty, and Pip’s tummy still rumbles.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"xzp4i7": {
+"k": "@Lam:Let’s go to the fruit stall!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man0",
+"who": "Lam",
+"g": "u3-man0"
+},
+"d8kkor": {
+"k": "Card one for Pip’s Menu: bananas!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"jgephi": {
+"k": "Play time! Catch the fruit for Pip!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"m5cmdo": {
+"k": "You caught six fruits for Pip!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"19jg6n8": {
+"k": "Come on, Pip! The fruit stall is just outside the gate.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"1ygqdml": {
+"k": "You said it, just like Ben!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"127idwm": {
+"k": "Here is Miss Ba’s fruit stall.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"k6wch": {
+"k": "@CoBa:Good morning, little friends!",
+"s": "kokoro|af_bella|0.8|gap0.6|v3",
+"part": "u3-man1",
+"who": "CoBa",
+"g": "u3-man1"
+},
+"16c6lnd": {
+"k": "How many apples? Tap each one, and count!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"1snxrni": {
+"k": "You touched each one, and counted six apples!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"kw9p59": {
+"k": "You looked again, and touched each one, and counted six apples!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"1g95wwp": {
+"k": "@CoBa:Six apples: this is the number six.",
+"s": "kokoro|af_bella|0.8|gap0.6|v3",
+"part": "u3-man1",
+"who": "CoBa",
+"g": "u3-man1"
+},
+"6ziln": {
+"k": "How many oranges? Tap each one, and count!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"1vetkrv": {
+"k": "You touched each one, and counted seven oranges!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"qyukle": {
+"k": "You looked again, and touched each one, and counted seven oranges!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"b3olif": {
+"k": "@CoBa:Seven oranges: this is the number seven.",
+"s": "kokoro|af_bella|0.8|gap0.6|v3",
+"part": "u3-man1",
+"who": "CoBa",
+"g": "u3-man1"
+},
+"8ggeo8": {
+"k": "Six apples for Pip. Find the number six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"hns1oi": {
+"k": "Now find the number seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"b02qt4": {
+"k": "You found the number seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"1hp4ncj": {
+"k": "You looked again, and found the number seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"1c4o9vg": {
+"k": "Pip finds a pink fruit with green tips.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"1dfvq6": {
+"k": "@Lam:I don’t know this one!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man1",
+"who": "Lam",
+"g": "u3-man1"
+},
+"s08ytj": {
+"k": "@Na:What is this?",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man1",
+"who": "Na",
+"g": "u3-man1"
+},
+"nyq8ci": {
+"k": "@CoBa:It is a dragon fruit!",
+"s": "kokoro|af_bella|0.8|gap0.6|v3",
+"part": "u3-man1",
+"who": "CoBa",
+"g": "u3-man1"
+},
+"hyzw6s": {
+"k": "Miss Ba calls: grapes! Tap the grapes.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"1hybhsk": {
+"k": "You found the grapes!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"bcqvn3": {
+"k": "You looked again, and found the grapes!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"bn29jo": {
+"k": "Now tap the apple!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"17fkoou": {
+"k": "You found the apple!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"wr47fr": {
+"k": "You looked again, and found the apple!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"powcc2": {
+"k": "That is a dragon fruit.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"cph82k": {
+"k": "You heard it: sun and six start the same!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"1a1ntyn": {
+"k": "You looked again, and heard it: sun and six start the same!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"1rq4ssc": {
+"k": "Which one starts like sun: six, or apple?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"1h29u94": {
+"k": "Apple starts like ant.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"8ddeqp": {
+"k": "@CoBa:I write my signs with chalk.",
+"s": "kokoro|af_bella|0.8|gap0.6|v3",
+"part": "u3-man1",
+"who": "CoBa",
+"g": "u3-man1"
+},
+"60yoco": {
+"k": "Sun, six, seven: they all start with this letter, s.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"2prk9l": {
+"k": "You found it: seven starts with s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"1dbzxtg": {
+"k": "You looked again, and found it: seven starts with s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"7s0kxy": {
+"k": "Which one starts with this letter: apple, or seven?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"1kb4w59": {
+"k": "And now: sun, or banana?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"74nvf1": {
+"k": "Banana starts like ball.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"17qlz4s": {
+"k": "One orange rolls along the stall. Move your finger along the curvy line!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"quf4je": {
+"k": "You drew a curvy line, all the way!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"bt465h": {
+"k": "You looked again, and drew a curvy line, all the way!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"1nirdq3": {
+"k": "Help Miss Ba write the letter s. Start at the green dot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"2hlqfm": {
+"k": "You wrote the letter s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"1utg1jl": {
+"k": "You looked again, and wrote the letter s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"dnfbfq": {
+"k": "S for six! S for seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"yglcoj": {
+"k": "@CoBa:Let me count my green mangoes.",
+"s": "kokoro|af_bella|0.8|gap0.6|v3",
+"part": "u3-man1",
+"who": "CoBa",
+"g": "u3-man1"
+},
+"104nxtq": {
+"k": "@CoBa:Number seven is a parrot!",
+"s": "kokoro|af_bella|0.8|gap0.6|v3",
+"part": "u3-man1",
+"who": "CoBa",
+"g": "u3-man1"
+},
+"jqljaz": {
+"k": "@Ben:Pip likes grapes! Card two for the menu.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man1",
+"who": "Ben",
+"g": "u3-man1"
+},
+"1xppkz": {
+"k": "Seven grapes for Pip. Tap the sign with the number seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"12c5jyb": {
+"k": "One orange rolls off the stall…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"an8muy": {
+"k": "@Lam:After it, into the market!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man1",
+"who": "Lam",
+"g": "u3-man1"
+},
+"128yzyr": {
+"k": "Card two: Pip likes grapes!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"7k1wdo": {
+"k": "Play time! Catch the rolling oranges!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"b21ijt": {
+"k": "You caught seven oranges!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"y6bamb": {
+"k": "Quick! Follow the orange into the market!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man1",
+"who": "chồi",
+"g": "u3-man1"
+},
+"14gm0cw": {
+"k": "Good morning, little friends!",
+"s": "kokoro|af_bella|0.8|gap0.6|v3",
+"part": "u3-man1",
+"who": "CoBa",
+"g": "u3-man1"
+},
+"1o6gexw": {
+"k": "Six apples: this is the number six.",
+"s": "kokoro|af_bella|0.8|gap0.6|v3",
+"part": "u3-man1",
+"who": "CoBa",
+"g": "u3-man1"
+},
+"qsk9pw": {
+"k": "Seven oranges: this is the number seven.",
+"s": "kokoro|af_bella|0.8|gap0.6|v3",
+"part": "u3-man1",
+"who": "CoBa",
+"g": "u3-man1"
+},
+"1xldkjj": {
+"k": "It is a dragon fruit!",
+"s": "kokoro|af_bella|0.8|gap0.6|v3",
+"part": "u3-man1",
+"who": "CoBa",
+"g": "u3-man1"
+},
+"99qnaq": {
+"k": "I write my signs with chalk.",
+"s": "kokoro|af_bella|0.8|gap0.6|v3",
+"part": "u3-man1",
+"who": "CoBa",
+"g": "u3-man1"
+},
+"47hi80": {
+"k": "Let me count my green mangoes.",
+"s": "kokoro|af_bella|0.8|gap0.6|v3",
+"part": "u3-man1",
+"who": "CoBa",
+"g": "u3-man1"
+},
+"vqjhcr": {
+"k": "Number seven is a parrot!",
+"s": "kokoro|af_bella|0.8|gap0.6|v3",
+"part": "u3-man1",
+"who": "CoBa",
+"g": "u3-man1"
+},
+"1bdy8xd": {
+"k": "The orange rolls into the market…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"1csgyxg": {
+"k": "@DiSau:Oh dear, my crate!",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u3-man2",
+"who": "DiSau",
+"g": "u3-man2"
+},
+"1u58sv9": {
+"k": "Oranges, everywhere! Tap the orange between the two baskets.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"dwi1wo": {
+"k": "You found the orange between the two baskets!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"3u3ssr": {
+"k": "You looked again, and found the orange between the two baskets!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"z7d21a": {
+"k": "Now tap the orange behind the crate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"1hmqcbc": {
+"k": "You found the orange behind the crate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"e1ul3d": {
+"k": "You looked again, and found the orange behind the crate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"1djjp76": {
+"k": "That orange is between the two baskets.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"qothx0": {
+"k": "That orange is behind the crate.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"fsxe4n": {
+"k": "That orange is in front of the crate.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"fh38p7": {
+"k": "You found it: Polly is on the crate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"luue9i": {
+"k": "You looked again, and found it: Polly is on the crate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"xrh6c4": {
+"k": "Where is Polly: on the crate, or under the table?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"dfea0l": {
+"k": "@Na:Polly is on the crate.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man2",
+"who": "Na",
+"g": "u3-man2"
+},
+"1ppy79u": {
+"k": "@DiSau:My fruit, my vegetables, my drinks: all mixed up!",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u3-man2",
+"who": "DiSau",
+"g": "u3-man2"
+},
+"sa7tzk": {
+"k": "Let’s help Auntie Sau.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"9ohwrx": {
+"k": "Four new things for Pip. Tap each one, and hear its name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"1exmwnb": {
+"k": "A carrot.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"1o52v7o": {
+"k": "Milk.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"1mt9ry2": {
+"k": "Water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"f7ocdf": {
+"k": "Juice.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"1fj602u": {
+"k": "@Lam:They are all green!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man2",
+"who": "Lam",
+"g": "u3-man2"
+},
+"1sh9tk8": {
+"k": "@DiSau:All green, but not all the same kind!",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u3-man2",
+"who": "DiSau",
+"g": "u3-man2"
+},
+"1il1mpj": {
+"k": "@Lam:They are all green.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man2",
+"who": "Lam",
+"g": "u3-man2"
+},
+"1efdnfu": {
+"k": "@DiSau:Fruit goes here, and vegetables go here.",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u3-man2",
+"who": "DiSau",
+"g": "u3-man2"
+},
+"1s7bd56": {
+"k": "@DiSau:And drinks go in the blue crate.",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u3-man2",
+"who": "DiSau",
+"g": "u3-man2"
+},
+"kud7xb": {
+"k": "Fruit, vegetables, drinks. Put each one in its crate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"176ww1v": {
+"k": "You put each one in its crate: fruit, vegetables and drinks!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"mq5w82": {
+"k": "You looked again, and put each one in its crate: fruit, vegetables and drinks!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"51eb5i": {
+"k": "A cucumber is a vegetable.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"15ek11t": {
+"k": "Water is a drink.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"11zgzv9": {
+"k": "You found the vegetable: a cabbage!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"qpbiti": {
+"k": "You looked again, and found the vegetable: a cabbage!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"k5ry79": {
+"k": "An orange is a fruit.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"1n7bdnd": {
+"k": "A cabbage is a vegetable.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"iu5f2h": {
+"k": "But where is Pip?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"1d4vga2": {
+"k": "@Na:This cabbage has eyes!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man2",
+"who": "Na",
+"g": "u3-man2"
+},
+"1pp2m3k": {
+"k": "@Na:Pip is in the crate.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man2",
+"who": "Na",
+"g": "u3-man2"
+},
+"o69ukd": {
+"k": "How many bottles of water? Tap each one, and count!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"u3jr5n": {
+"k": "You touched each one, and counted eight bottles!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"liifdq": {
+"k": "You looked again, and touched each one, and counted eight bottles!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"hoh7is": {
+"k": "@DiSau:Eight bottles: this is the number eight.",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u3-man2",
+"who": "DiSau",
+"g": "u3-man2"
+},
+"10vmock": {
+"k": "Find the number eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"o101mp": {
+"k": "Now find the number six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"fi9pad": {
+"k": "You found it: soup starts with s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"d2ey66": {
+"k": "You looked again, and found it: soup starts with s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"1dssq2j": {
+"k": "Auntie Sau sells soup too. Which one starts with s: soup, or milk?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"vv94us": {
+"k": "Write s for soup on the board!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"1uqwt56": {
+"k": "You wrote the letter s again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"ovwzdx": {
+"k": "You looked again, and wrote the letter s again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"7lefdu": {
+"k": "Pip crunches a carrot, and wants one more.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"1mv3t2h": {
+"k": "@DiSau:Listen: a bell, outside the market!",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u3-man2",
+"who": "DiSau",
+"g": "u3-man2"
+},
+"vq1wox": {
+"k": "Card three: Pip likes carrots!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"1yg4mb8": {
+"k": "Who is hiding? Tap the crates!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"336c7l": {
+"k": "You found Pip and two little birds!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"v844ht": {
+"k": "Ding, ding! Who is ringing that bell?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man2",
+"who": "chồi",
+"g": "u3-man2"
+},
+"1lsa95u": {
+"k": "Oh dear, my crate!",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u3-man2",
+"who": "DiSau",
+"g": "u3-man2"
+},
+"ke9qoo": {
+"k": "My fruit, my vegetables, my drinks: all mixed up!",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u3-man2",
+"who": "DiSau",
+"g": "u3-man2"
+},
+"1s0plt2": {
+"k": "All green, but not all the same kind!",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u3-man2",
+"who": "DiSau",
+"g": "u3-man2"
+},
+"x87mtw": {
+"k": "Fruit goes here, and vegetables go here.",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u3-man2",
+"who": "DiSau",
+"g": "u3-man2"
+},
+"1y98h9c": {
+"k": "And drinks go in the blue crate.",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u3-man2",
+"who": "DiSau",
+"g": "u3-man2"
+},
+"1lb3q1m": {
+"k": "Eight bottles: this is the number eight.",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u3-man2",
+"who": "DiSau",
+"g": "u3-man2"
+},
+"1w7pdoz": {
+"k": "Listen: a bell, outside the market!",
+"s": "kokoro|bf_emma|0.8|gap0.6|v3",
+"part": "u3-man2",
+"who": "DiSau",
+"g": "u3-man2"
+},
+"1ltfl5x": {
+"k": "The bell is Uncle Tu’s fruit cart.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"fhih9g": {
+"k": "@BacTu:Come and taste, little ones!",
+"s": "kokoro|bm_george|0.8|gap0.6|v3",
+"part": "u3-man3",
+"who": "BacTu",
+"g": "u3-man3"
+},
+"100oxtn": {
+"k": "Pip smells the ripe mango. What does Pip smell with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"mq5ljn": {
+"k": "And what will Pip taste with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1ywgj56": {
+"k": "Uncle Tu has three tastes for Pip. Tap the ripe mango!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"10d5lqk": {
+"k": "@BacTu:The mango is sweet!",
+"s": "kokoro|bm_george|0.8|gap0.6|v3",
+"part": "u3-man3",
+"who": "BacTu",
+"g": "u3-man3"
+},
+"1lxvuv1": {
+"k": "Sweet! Sweet!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"7v1t2j": {
+"k": "Now tap the lime for Pip!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"hfk0rq": {
+"k": "@BacTu:The lime is sour!",
+"s": "kokoro|bm_george|0.8|gap0.6|v3",
+"part": "u3-man3",
+"who": "BacTu",
+"g": "u3-man3"
+},
+"1dotw13": {
+"k": "Sour! Sour!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"15gfs2c": {
+"k": "And now a little salt!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1opaopo": {
+"k": "You gave Pip three tastes: sweet, sour and salty!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"14lvsp3": {
+"k": "You looked again, and gave Pip three tastes: sweet, sour and salty!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1uk0hds": {
+"k": "@BacTu:Salt is salty!",
+"s": "kokoro|bm_george|0.8|gap0.6|v3",
+"part": "u3-man3",
+"who": "BacTu",
+"g": "u3-man3"
+},
+"7d2ayv": {
+"k": "Salty! Salty!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"le146d": {
+"k": "Which one is sour? Tap it!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"mqvvat": {
+"k": "You found the sour one: the lime!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1debt1y": {
+"k": "You looked again, and found the sour one: the lime!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1ls8m53": {
+"k": "And which one is salty?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"qsiww6": {
+"k": "You found the salty one: the salt!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"qj8huv": {
+"k": "You looked again, and found the salty one: the salt!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"p8mgc5": {
+"k": "Now, the sweet one!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"dkp2v5": {
+"k": "You found the sweet one: the mango!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1rge4c2": {
+"k": "You looked again, and found the sweet one: the mango!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"obz98k": {
+"k": "The mango is sweet.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"12gu5ia": {
+"k": "The lime is sour.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1cjx7bq": {
+"k": "A green mango is sour. Which face will Pip make?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"s03wvs": {
+"k": "A banana is sweet. Which face now?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"13x5qzz": {
+"k": "@BacTu:An apple for you, Pip?",
+"s": "kokoro|bm_george|0.8|gap0.6|v3",
+"part": "u3-man3",
+"who": "BacTu",
+"g": "u3-man3"
+},
+"pm70dn": {
+"k": "Apple starts with this letter, a.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1m2aqn": {
+"k": "You found it: ant starts with a!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"6fa9ta": {
+"k": "You looked again, and found it: ant starts with a!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"19niqrb": {
+"k": "Which one starts with a: ant, or sun?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"17w1tdv": {
+"k": "And now: milk, or apple?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1cgrm9u": {
+"k": "You found it: they all start with s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1dtwt4v": {
+"k": "You looked again, and found it: they all start with s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"qjcpa0": {
+"k": "Sweet, sour, salty: which letter do they start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1qphcek": {
+"k": "Uncle Tu peels an orange, round and round. Move your finger around it!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"11pbtfs": {
+"k": "You drew a round line, all the way around!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"kgjwot": {
+"k": "You looked again, and drew a round line, all the way around!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"16lll3o": {
+"k": "Now the letter a: round, up, and down. Start at the green dot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1e6alxw": {
+"k": "You wrote the letter a!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1dgln3": {
+"k": "You looked again, and wrote the letter a!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"kzjk5a": {
+"k": "A for apple! A for ant!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"whgu6m": {
+"k": "Uncle Tu needs a drink for the ice box. Which one is a drink?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1bj4gle": {
+"k": "And which one is a vegetable?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1swo7zb": {
+"k": "You found it: Polly is next to the cart!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"14dvt6a": {
+"k": "You looked again, and found it: Polly is next to the cart!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1jthjwp": {
+"k": "Where is Polly: on the cart, or next to the cart?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"1d0yvm9": {
+"k": "That card says: on.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"cmehlj": {
+"k": "@Ben:Polly is next to the cart.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man3",
+"who": "Ben",
+"g": "u3-man3"
+},
+"11yqavi": {
+"k": "Eight slices of apple for the team. Find the number eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"3k3zql": {
+"k": "One more lick of lime for Pip…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"5b318m": {
+"k": "@Ben:It can’t be that sour!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man3",
+"who": "Ben",
+"g": "u3-man3"
+},
+"1k12k28": {
+"k": "No more lime: Pip wants the sweet mango!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"349j1j": {
+"k": "@Ben:Sweet mango goes on the menu.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man3",
+"who": "Ben",
+"g": "u3-man3"
+},
+"2a55d": {
+"k": "Card four: Pip likes sweet mango!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"57t5ki": {
+"k": "Play time! Tap the glasses, and make music!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"k8ukqs": {
+"k": "You played a sweet song on the glasses!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"ooy77f": {
+"k": "Sniff, sniff! Warm bread, across the street!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man3",
+"who": "chồi",
+"g": "u3-man3"
+},
+"auc92b": {
+"k": "Come and taste, little ones!",
+"s": "kokoro|bm_george|0.8|gap0.6|v3",
+"part": "u3-man3",
+"who": "BacTu",
+"g": "u3-man3"
+},
+"lu2tzt": {
+"k": "The mango is sweet!",
+"s": "kokoro|bm_george|0.8|gap0.6|v3",
+"part": "u3-man3",
+"who": "BacTu",
+"g": "u3-man3"
+},
+"13asyl7": {
+"k": "The lime is sour!",
+"s": "kokoro|bm_george|0.8|gap0.6|v3",
+"part": "u3-man3",
+"who": "BacTu",
+"g": "u3-man3"
+},
+"1nfaaiz": {
+"k": "Salt is salty!",
+"s": "kokoro|bm_george|0.8|gap0.6|v3",
+"part": "u3-man3",
+"who": "BacTu",
+"g": "u3-man3"
+},
+"1r2487w": {
+"k": "An apple for you, Pip?",
+"s": "kokoro|bm_george|0.8|gap0.6|v3",
+"part": "u3-man3",
+"who": "BacTu",
+"g": "u3-man3"
+},
+"n1kc78": {
+"k": "The warm smell is Miss Nam’s bread cart.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"li4pjm": {
+"k": "@CoNam:Hot bread, fresh from the oven!",
+"s": "kokoro|af_nova|0.8|gap0.6|v3",
+"part": "u3-man4",
+"who": "CoNam",
+"g": "u3-man4"
+},
+"h38jy1": {
+"k": "Two new things for Pip. Tap each one, and hear its name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"15ezpkh": {
+"k": "Bread.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1xrsown": {
+"k": "An egg.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1mhtrqj": {
+"k": "Miss Nam lifts the lid: look quickly!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1uy8i1r": {
+"k": "How many eggs were in the pan?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1g1j5n9": {
+"k": "You saw three eggs, quick as a wink!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"s3pugk": {
+"k": "You looked again, and saw three eggs, quick as a wink!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"18jp1f2": {
+"k": "That card has two dots.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1m5dovd": {
+"k": "That card has one dot.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1dmag9p": {
+"k": "Six loaves, for Lam and Na. Put the same on each tray!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1xojyhx": {
+"k": "You shared them fairly: three for Lam, and three for Na!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1mvv31g": {
+"k": "You looked again, and shared them fairly: three for Lam, and three for Na!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"b9wsvm": {
+"k": "Four hungry friends line up at the cart.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"44ghh2": {
+"k": "@CoNam:One loaf for each of you!",
+"s": "kokoro|af_nova|0.8|gap0.6|v3",
+"part": "u3-man4",
+"who": "CoNam",
+"g": "u3-man4"
+},
+"r7ar23": {
+"k": "One loaf for each friend. Tap the loaves, one by one!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1doxk19": {
+"k": "You found it: more bread than friends!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1n6vq0s": {
+"k": "You looked again, and found it: more bread than friends!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1e1tvey": {
+"k": "One loaf has no friend. Which group has more: the bread, or the friends?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1xd3swr": {
+"k": "Every friend has a loaf, and one loaf is left.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"kqhai5": {
+"k": "Now the eggs: one for each friend. Tap the eggs!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"3y3c2f": {
+"k": "You found it: fewer eggs than friends!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"co3g2i": {
+"k": "You looked again, and found it: fewer eggs than friends!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1jixyeu": {
+"k": "@CoNam:One more egg, for Pip!",
+"s": "kokoro|af_nova|0.8|gap0.6|v3",
+"part": "u3-man4",
+"who": "CoNam",
+"g": "u3-man4"
+},
+"ow6zjb": {
+"k": "Pip has no egg! Which group has fewer: the eggs, or the friends?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"3s8s19": {
+"k": "There are four friends, and only three eggs.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"fk3gdm": {
+"k": "And a cup of juice for each friend. Tap the cups!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"fjc6q8": {
+"k": "You found it: the cups and the friends are the same!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1m8cw4p": {
+"k": "You looked again, and found it: the cups and the friends are the same!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"ebd51b": {
+"k": "Every friend has a cup, and no cup is left. Which is the same as the friends: the cups, or the bread?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"fzn95p": {
+"k": "One loaf is left: there is more bread than friends.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1agytmk": {
+"k": "How many loaves on the tray? Tap each one, and count!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1u12run": {
+"k": "You touched each one, and counted nine loaves!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"92ikyi": {
+"k": "You looked again, and touched each one, and counted nine loaves!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"q97ecb": {
+"k": "@CoNam:Nine loaves: this is the number nine.",
+"s": "kokoro|af_nova|0.8|gap0.6|v3",
+"part": "u3-man4",
+"who": "CoNam",
+"g": "u3-man4"
+},
+"8d57rd": {
+"k": "Find the number nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"m14vw3": {
+"k": "Miss Nam puts something sour in the bread. Which one is sour?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1ttgrmp": {
+"k": "You found the sour one: the pickles!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"xzk6ko": {
+"k": "You looked again, and found the sour one: the pickles!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1hap02u": {
+"k": "And which one is sweet?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1arzrfp": {
+"k": "You found the sweet one: the sugar!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"7sgvru": {
+"k": "You looked again, and found the sweet one: the sugar!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1sd0pzz": {
+"k": "Sugar is sweet.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"5at6ar": {
+"k": "Pickles are sour.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"10xr61c": {
+"k": "Which one starts with a: apple, or bread?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"miwtsg": {
+"k": "Bread starts like banana.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"eet6rt": {
+"k": "Write a for apple on the board!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1uzar3w": {
+"k": "You wrote the letter a again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1s13tdf": {
+"k": "You looked again, and wrote the letter a again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"dbo0ik": {
+"k": "@Lam:One big, crunchy bite!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man4",
+"who": "Lam",
+"g": "u3-man4"
+},
+"n9ydk5": {
+"k": "Hey! Hey!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1j8gdoc": {
+"k": "Pip eats a whole loaf: bread goes on the menu.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1ew3p72": {
+"k": "@Na:I know a bench in the park!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man4",
+"who": "Na",
+"g": "u3-man4"
+},
+"18cve8p": {
+"k": "Card five: Pip likes bread!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"hmjp1i": {
+"k": "Play time! Tap the little birds!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"1dd3fgb": {
+"k": "Tweet, tweet! You found nine birds.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"vmosw5": {
+"k": "To the park, with our bread and fruit!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man4",
+"who": "chồi",
+"g": "u3-man4"
+},
+"ghs6mo": {
+"k": "Hot bread, fresh from the oven!",
+"s": "kokoro|af_nova|0.8|gap0.6|v3",
+"part": "u3-man4",
+"who": "CoNam",
+"g": "u3-man4"
+},
+"14r8h0g": {
+"k": "One loaf for each of you!",
+"s": "kokoro|af_nova|0.8|gap0.6|v3",
+"part": "u3-man4",
+"who": "CoNam",
+"g": "u3-man4"
+},
+"1w2prss": {
+"k": "One more egg, for Pip!",
+"s": "kokoro|af_nova|0.8|gap0.6|v3",
+"part": "u3-man4",
+"who": "CoNam",
+"g": "u3-man4"
+},
+"kvzgjt": {
+"k": "Nine loaves: this is the number nine.",
+"s": "kokoro|af_nova|0.8|gap0.6|v3",
+"part": "u3-man4",
+"who": "CoNam",
+"g": "u3-man4"
+},
+"2muivh": {
+"k": "The friends stop at a bench in the park.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"3i7s7f": {
+"k": "@Na:Picnic time, Pip!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man5",
+"who": "Na",
+"g": "u3-man5"
+},
+"rc90f0": {
+"k": "Pip tries three foods. Tap the carrot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"rj3aa": {
+"k": "@Lam:The carrot is crunchy!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man5",
+"who": "Lam",
+"g": "u3-man5"
+},
+"j5q5jl": {
+"k": "Crunchy! Crunchy!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1h3dcrn": {
+"k": "@Na:The banana is soft!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man5",
+"who": "Na",
+"g": "u3-man5"
+},
+"xfljwv": {
+"k": "Soft! Soft!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"l7texk": {
+"k": "And now the watermelon!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"42128p": {
+"k": "You gave Pip three bites: crunchy, soft and juicy!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"k1zwx0": {
+"k": "You looked again, and gave Pip three bites: crunchy, soft and juicy!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"68p97a": {
+"k": "@Ben:The watermelon is juicy!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man5",
+"who": "Ben",
+"g": "u3-man5"
+},
+"7xi1wd": {
+"k": "Juicy! Juicy!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1t55aju": {
+"k": "Which one is juicy? Tap it!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1pzv5iy": {
+"k": "And which one is crunchy?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1t14y46": {
+"k": "You found the crunchy one: the carrot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"ibylnr": {
+"k": "You looked again, and found the crunchy one: the carrot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1rbbzk1": {
+"k": "Now, the soft one!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1t2pawa": {
+"k": "You found the soft one: the banana!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1e5bift": {
+"k": "You looked again, and found the soft one: the banana!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"npnwqx": {
+"k": "The carrot is crunchy.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"2dejct": {
+"k": "The banana is soft.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"p6h2gw": {
+"k": "The watermelon is juicy.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"tq9b8j": {
+"k": "Three more foods for Pip. Which one is crunchy?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"10tfbx7": {
+"k": "You found the crunchy one: the cucumber!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"2q3m8u": {
+"k": "You looked again, and found the crunchy one: the cucumber!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"j66mrx": {
+"k": "You found the juicy one: the orange!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1pks79k": {
+"k": "You looked again, and found the juicy one: the orange!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"cu29et": {
+"k": "You found the soft one: the cake!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"xzj46i": {
+"k": "You looked again, and found the soft one: the cake!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"o416qm": {
+"k": "A cucumber is crunchy.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"17yotr": {
+"k": "Listen to Pip’s bite!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"mi2zgb": {
+"k": "Which bite is so loud?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"8c12w4": {
+"k": "You heard it: the crunchy carrot is loud!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"s73wwb": {
+"k": "You looked again, and heard it: the crunchy carrot is loud!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"z4qc2q": {
+"k": "And which bite is so quiet?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"8bc7u0": {
+"k": "You heard it: the soft banana is quiet!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1fezpr": {
+"k": "You looked again, and heard it: the soft banana is quiet!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"17mben6": {
+"k": "A carrot is crunchy and loud.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1handse": {
+"k": "A banana is soft and quiet.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"dhz2kn": {
+"k": "@Na:I have a big watermelon!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man5",
+"who": "Na",
+"g": "u3-man5"
+},
+"zxqsq5": {
+"k": "Na cuts it into slices for everyone.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"jjdqql": {
+"k": "How many slices on the tray? Tap each one, and count!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"17tpthh": {
+"k": "You touched each one, and counted seven slices!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1gzl26a": {
+"k": "You looked again, and touched each one, and counted seven slices!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1r4yxeu": {
+"k": "Pip eats one slice: that is one less. Seven, and one less: how many now?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"tw27p1": {
+"k": "You found it: seven, and one less, is six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"gnzpx8": {
+"k": "You looked again, and found it: seven, and one less, is six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"19l6gm6": {
+"k": "That is seven. One slice is gone now.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"ww748": {
+"k": "That is five. Count the slices!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"xy072o": {
+"k": "Pip eats one more slice. Six, and one less: how many now?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"7em93n": {
+"k": "That is seven. Count the slices!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"11jel8w": {
+"k": "That is six. One more slice is gone.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"7fgh38": {
+"k": "You found it: five, and one more, is six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"ytdgzj": {
+"k": "You looked again, and found it: five, and one more, is six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"9whle5": {
+"k": "Na puts one more slice on the tray. Five, and one more: how many now?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"xbm9ok": {
+"k": "That is four. Count the slices!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1wk2wuf": {
+"k": "That is five. There is one more slice now.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"odyznb": {
+"k": "Pip does not eat the seeds. Tap each seed, and count!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"16igeay": {
+"k": "You touched each one, and counted ten seeds!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"6qfwev": {
+"k": "You looked again, and touched each one, and counted ten seeds!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"x4ryfo": {
+"k": "@Ben:Ten seeds: this is the number ten.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man5",
+"who": "Ben",
+"g": "u3-man5"
+},
+"85hjc8": {
+"k": "Find the number ten!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"18vvri1": {
+"k": "@Na:Here is a cup for you, Pip!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man5",
+"who": "Na",
+"g": "u3-man5"
+},
+"rzmoa4": {
+"k": "One cup for each friend, but Pip has no cup! Which group has fewer: the cups, or the friends?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1o7dim4": {
+"k": "You found it: fewer cups than friends!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"cioob9": {
+"k": "You looked again, and found it: fewer cups than friends!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1kj02n0": {
+"k": "There are four friends, and only three cups.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1wgmnum": {
+"k": "And which group has more?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"encyq": {
+"k": "You found it: more friends than cups!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1wq08i1": {
+"k": "You looked again, and found it: more friends than cups!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1wg1alc": {
+"k": "There are only three cups, and four friends.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"i64g8o": {
+"k": "What is left in the basket? Find the bread!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"18jf036": {
+"k": "And where is the egg?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"pifwcx": {
+"k": "You found the egg!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"4fjo34": {
+"k": "You looked again, and found the egg!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1unmizx": {
+"k": "That is cheese.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"153jfds": {
+"k": "Nine grapes for Polly. Find the number nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"b0z29n": {
+"k": "@Na:This orange is so juicy!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man5",
+"who": "Na",
+"g": "u3-man5"
+},
+"17vtfp": {
+"k": "@Ben:Now my glasses are juicy!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man5",
+"who": "Ben",
+"g": "u3-man5"
+},
+"185dngj": {
+"k": "Pip eats the last slice, down to the skin.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"q55wjv": {
+"k": "@Ben:Juicy watermelon goes on the menu.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man5",
+"who": "Ben",
+"g": "u3-man5"
+},
+"18o2tmr": {
+"k": "Card six: Pip likes juicy watermelon!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1p7si43": {
+"k": "Play time! Catch the juicy slices for Pip!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1dqcphr": {
+"k": "You caught ten juicy slices for Pip!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1vzdhfm": {
+"k": "It is lunch time: off to the noodle shop!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man5",
+"who": "chồi",
+"g": "u3-man5"
+},
+"1xx5q6a": {
+"k": "It is lunch time at the noodle shop.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1bz7xu1": {
+"k": "@Na:Three bowls of noodle soup, please!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man6",
+"who": "Na",
+"g": "u3-man6"
+},
+"sive0j": {
+"k": "@Ben:I feel hungry!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man6",
+"who": "Ben",
+"g": "u3-man6"
+},
+"1nzrwt": {
+"k": "Three more dishes come to the table. Tap each one, and hear its name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"ayikm2": {
+"k": "Rice.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"dqiuuw": {
+"k": "A fish.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1y3a2ty": {
+"k": "Chicken.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"15fzixg": {
+"k": "@Lam:I like fish!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man6",
+"who": "Lam",
+"g": "u3-man6"
+},
+"rfuo8k": {
+"k": "@Na:I like chicken!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man6",
+"who": "Na",
+"g": "u3-man6"
+},
+"14887jt": {
+"k": "What do you like? Tap one!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1tn64mh": {
+"k": "@Lam:I like rice!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man6",
+"who": "Lam",
+"g": "u3-man6"
+},
+"bjyyt5": {
+"k": "@Lam:I like chicken!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man6",
+"who": "Lam",
+"g": "u3-man6"
+},
+"lsypou": {
+"k": "Now tap one that you don’t like!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"r271me": {
+"k": "@Na:I don’t like onion!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man6",
+"who": "Na",
+"g": "u3-man6"
+},
+"1yemqbe": {
+"k": "@Na:I don’t like lime!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man6",
+"who": "Na",
+"g": "u3-man6"
+},
+"1hlnd4z": {
+"k": "@Na:I don’t like tomato!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man6",
+"who": "Na",
+"g": "u3-man6"
+},
+"9ndg9g": {
+"k": "You found it: Na likes chicken!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"fp1ktr": {
+"k": "You looked again, and found it: Na likes chicken!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1kn280y": {
+"k": "Table starts with this letter, t.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1pu83sz": {
+"k": "Which one starts with t: table, or sun?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1h6lnos": {
+"k": "And now: apple, or tea?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"14zc36b": {
+"k": "Apple starts with a.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"hdqo31": {
+"k": "You found it: they all start with t!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"kyyzhs": {
+"k": "You looked again, and found it: they all start with t!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1f2yebs": {
+"k": "Tomato, tea, table: which letter do they start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"o9ije8": {
+"k": "Chopsticks are straight. Draw a straight line down!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"9gl2pq": {
+"k": "You drew a straight line down!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"12qlts3": {
+"k": "You looked again, and drew a straight line down!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"14jywas": {
+"k": "Now a straight line across!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1cicxgh": {
+"k": "You drew a straight line across!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1g0bi7o": {
+"k": "You looked again, and drew a straight line across!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1j7imha": {
+"k": "The letter t is two straight lines: down, then across. Start at the green dot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"16fou7x": {
+"k": "You wrote the letter t!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"vaf59a": {
+"k": "You looked again, and wrote the letter t!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"d8fj8l": {
+"k": "T for table! T for tea!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"17u5mb1": {
+"k": "Pip wants something crunchy. Which one is crunchy?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"15fo0os": {
+"k": "And which one is soft?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1pwx8si": {
+"k": "You found the soft one: the rice!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"bhpn1p": {
+"k": "You looked again, and found the soft one: the rice!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"dl7j0a": {
+"k": "Rice is soft.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"zi2it6": {
+"k": "Ten spring rolls for the table. Find the number ten!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1m3fesw": {
+"k": "Pip eats one spring roll. Ten, and one less: how many now?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"m514t7": {
+"k": "You found it: ten, and one less, is nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"mx9kn8": {
+"k": "You looked again, and found it: ten, and one less, is nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"12db0jy": {
+"k": "That is ten. One spring roll is gone now.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"ud0evv": {
+"k": "That is eight. Count the spring rolls!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1gkpcdc": {
+"k": "Na squeezes lime into her soup. Which face is the sour face?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"talye5": {
+"k": "Ben adds a little salt. Which face is the salty face?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1b22efa": {
+"k": "You found Pip’s salty face!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"ril661": {
+"k": "You looked again, and found Pip’s salty face!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"r5mzmr": {
+"k": "Pip finds the end of a very long noodle…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"2b2vrr": {
+"k": "@Lam:Hey, that is my bowl!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man6",
+"who": "Lam",
+"g": "u3-man6"
+},
+"vyl99h": {
+"k": "Slurp! Slurp!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"ujds7": {
+"k": "Pip eats a whole fish, and licks the plate.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1i4777b": {
+"k": "@Ben:Pip likes fish: that goes on the menu.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man6",
+"who": "Ben",
+"g": "u3-man6"
+},
+"x462gk": {
+"k": "Card seven: Pip likes fish!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"ynbo2l": {
+"k": "Play time! Tap the bowls, and make music!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"1vegnsb": {
+"k": "You played a song on the bowls!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"15guquj": {
+"k": "Now let’s shop for Pip’s party: off to the supermarket!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man6",
+"who": "chồi",
+"g": "u3-man6"
+},
+"mdrs0y": {
+"k": "The supermarket has everything for a party.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1j1ajnp": {
+"k": "@Ben:I have the shopping list!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man7",
+"who": "Ben",
+"g": "u3-man7"
+},
+"1jtoqv6": {
+"k": "Ben’s list says six eggs. Which tray has six eggs?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"etupsq": {
+"k": "You found the tray with six eggs!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"xi4het": {
+"k": "You looked again, and found the tray with six eggs!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"q958hi": {
+"k": "That tray has five eggs. Count them!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1lf7zge": {
+"k": "Now the list says eight cookies. Which tray has eight cookies?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1vd19a": {
+"k": "You found the tray with eight cookies!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"pvh5yv": {
+"k": "You looked again, and found the tray with eight cookies!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"17y1iiq": {
+"k": "That tray has seven cookies. Count them!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1lyeara": {
+"k": "Here is a tray of milk. Which number goes with it?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"7txqfz": {
+"k": "You found it: seven cartons, number seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"m0gtia": {
+"k": "You looked again, and found it: seven cartons, number seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"uo0pkg": {
+"k": "That is six. Count the milk!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1u5lyld": {
+"k": "That is ten. Count the milk!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1cg8mcx": {
+"k": "And a tray of strawberries. Which number goes with it?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1mygd68": {
+"k": "You found it: ten strawberries, number ten!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"va7cqj": {
+"k": "You looked again, and found it: ten strawberries, number ten!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"8rwc1q": {
+"k": "That is six. Count the strawberries!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1drucz5": {
+"k": "That is seven. Count the strawberries!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"pf9pe7": {
+"k": "Each tray needs its number. Put each number on its tray!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"fdhftr": {
+"k": "You gave each tray its number: three, five and nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1nyc2ri": {
+"k": "You looked again, and gave each tray its number: three, five and nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"71jo6l": {
+"k": "Count the things on that tray!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"km6a6c": {
+"k": "@Na:Look, a cookie is a circle!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man7",
+"who": "Na",
+"g": "u3-man7"
+},
+"ehbw4r": {
+"k": "Food has shapes too.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1qf91k5": {
+"k": "Four snacks, four shapes. Tap each one, and hear its shape!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"13f61v": {
+"k": "The cookie is a circle.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1ah3gq3": {
+"k": "The cracker is a square.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1ldwxm2": {
+"k": "The cheese is a triangle.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"xv5fp6": {
+"k": "The chocolate is a rectangle.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"3aqjfu": {
+"k": "Three more foods on the shelf. Which one is a triangle?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"13otwti": {
+"k": "You found the triangle: the sandwich!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"lmacfl": {
+"k": "You looked again, and found the triangle: the sandwich!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1m2in3i": {
+"k": "And which one is a square?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"grx2fv": {
+"k": "You found the square: the rice cake!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"xo0lcm": {
+"k": "You looked again, and found the square: the rice cake!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1al42bl": {
+"k": "Now, the circle!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"t68mkr": {
+"k": "You found the circle: the orange!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1ip2sp4": {
+"k": "You looked again, and found the circle: the orange!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"s6wtx8": {
+"k": "That one is a square.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"18mfkil": {
+"k": "That one is a triangle.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1h9e72x": {
+"k": "That one is a circle.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1oivkhx": {
+"k": "A square has four sides, all the same. Which one is the square?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"qvhzst": {
+"k": "You found the square: four sides, all the same!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1rggb3y": {
+"k": "You looked again, and found the square: four sides, all the same!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"os2dwe": {
+"k": "A rectangle has two long sides and two short sides. Which one is the rectangle?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"vgzqh3": {
+"k": "You found the rectangle: two long sides, two short sides!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1lks51c": {
+"k": "You looked again, and found the rectangle: two long sides, two short sides!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"zv6z4t": {
+"k": "You found it: a triangle has three sides!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"cszsga": {
+"k": "You looked again, and found it: a triangle has three sides!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"19pk7zr": {
+"k": "One of these has three sides. Which one?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"39wdf": {
+"k": "A circle has no sides.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1sh5xsj": {
+"k": "A rectangle has four sides.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"d84v37": {
+"k": "One snack for the trolley. Which one do you like?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1eldya0": {
+"k": "@Na:I like cookies!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man7",
+"who": "Na",
+"g": "u3-man7"
+},
+"1q3tzia": {
+"k": "@Na:I like cheese!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man7",
+"who": "Na",
+"g": "u3-man7"
+},
+"11g9rg3": {
+"k": "@Na:I like chocolate!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man7",
+"who": "Na",
+"g": "u3-man7"
+},
+"1x7v5sa": {
+"k": "Tomato is on the list. Which letter does tomato start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"g9e28d": {
+"k": "You found it: tomato starts with t!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1lotzxe": {
+"k": "You looked again, and found it: tomato starts with t!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"csopas": {
+"k": "And sandwich?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"n5z49z": {
+"k": "You found it: sandwich starts with s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"138us2o": {
+"k": "You looked again, and found it: sandwich starts with s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"713ubi": {
+"k": "Write t for tomato on the board!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1lru5cx": {
+"k": "You wrote the letter t again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"65p3h2": {
+"k": "You looked again, and wrote the letter t again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1litubd": {
+"k": "The list says chicken. Find the chicken!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1jv39qy": {
+"k": "And where is the rice?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"ty3idj": {
+"k": "You found the rice!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1f3vqrs": {
+"k": "You looked again, and found the rice!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"d9ixol": {
+"k": "That is rice.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"r28wq8": {
+"k": "The trolley is very, very full…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"8c936i": {
+"k": "@Lam:Pip is not on the list!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man7",
+"who": "Lam",
+"g": "u3-man7"
+},
+"14ot5kq": {
+"k": "Pip drinks a whole carton of milk.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"w4h7ms": {
+"k": "@Ben:A milk moustache: milk goes on the menu!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man7",
+"who": "Ben",
+"g": "u3-man7"
+},
+"165nnn5": {
+"k": "Card eight: Pip likes milk!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"c8mqz9": {
+"k": "Play time! Catch the snacks for the party!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1muj8ql": {
+"k": "You caught eight snacks for the party!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"106gd13": {
+"k": "Na’s mum is baking today: let’s take it all to her kitchen!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man7",
+"who": "chồi",
+"g": "u3-man7"
+},
+"1efte1q": {
+"k": "Na’s mum is baking a cake for the party.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"hxq5n4": {
+"k": "@Me:Come in, little cooks!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"v6g9oz": {
+"k": "Look at the kitchen table. Tap each thing, and hear its name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"yo4ll7": {
+"k": "Flour.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"7n8rhm": {
+"k": "A cake.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1993qeu": {
+"k": "@Lam:What is this?",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man8",
+"who": "Lam",
+"g": "u3-man8"
+},
+"xsai5e": {
+"k": "@Me:It is a whisk!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"dwa0ha": {
+"k": "@Ben:Can I have an egg, please?",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man8",
+"who": "Ben",
+"g": "u3-man8"
+},
+"1qmq71y": {
+"k": "@Me:Here you are, Ben!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"l7glug": {
+"k": "@Lam:Can I have the flour, please?",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man8",
+"who": "Lam",
+"g": "u3-man8"
+},
+"1hhnkin": {
+"k": "@Me:Here you are, Lam!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"11zlcq2": {
+"k": "@Me:Here you are, Na!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"cvjlcv": {
+"k": "Please! Please!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"qjyen4": {
+"k": "Who asked nicely?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"3kirjh": {
+"k": "You found it: Na asked nicely, with please!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"r2yv1e": {
+"k": "You looked again, and found it: Na asked nicely, with please!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"g2tjbi": {
+"k": "@Na:Can I have a strawberry, please?",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man8",
+"who": "Na",
+"g": "u3-man8"
+},
+"1d8fpgp": {
+"k": "Pip just hopped. Na said please!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"14z1upx": {
+"k": "Your turn to ask Mum! Tap what you want.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1rfpihp": {
+"k": "@Me:Here you are!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"fbdhsp": {
+"k": "@Na:Can I have some milk, please?",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man8",
+"who": "Na",
+"g": "u3-man8"
+},
+"euoxno": {
+"k": "@Na:Can I have an egg, please?",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man8",
+"who": "Na",
+"g": "u3-man8"
+},
+"1citlu": {
+"k": "@Me:Pat-a-cake, pat-a-cake, baker’s man, bake me a cake as fast as you can!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"q4omzw": {
+"k": "@Me:Pat it, and prick it, and mark it with p, and put it in the oven for Pip and me!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"13z9zlz": {
+"k": "Pip starts with this letter, p.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"pq1g9s": {
+"k": "Which one starts with p: Pip, or sun?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1h8i690": {
+"k": "You found it: pan starts with p!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"oppuzp": {
+"k": "You looked again, and found it: pan starts with p!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"10mbc55": {
+"k": "And now: tea, or pan?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"li1guc": {
+"k": "Tea starts with t.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"15t4b4h": {
+"k": "You found it: they all start with p!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1r5n6xg": {
+"k": "You looked again, and found it: they all start with p!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"9xzkau": {
+"k": "Please, pan, Pip: which letter do they start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1mw59c7": {
+"k": "Now the letter p: down, up, and round. Start at the green dot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"dl8zoh": {
+"k": "You wrote the letter p!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"2fzapu": {
+"k": "You looked again, and wrote the letter p!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"17h3osm": {
+"k": "P for Pip! P for please!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1fjjswr": {
+"k": "You found the tray with six strawberries!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1nvvav4": {
+"k": "You looked again, and found the tray with six strawberries!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1tc6mtc": {
+"k": "The cake needs six strawberries. Which tray has six?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1l800hz": {
+"k": "That tray has nine strawberries. Count them!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"18qo966": {
+"k": "Pip eats one strawberry. Six, and one less: how many now?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"a1rbti": {
+"k": "That is six. One strawberry is gone now.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1j73zte": {
+"k": "That is four. Count the strawberries!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"mj2dnj": {
+"k": "The kitchen has shapes too. Which one is a circle?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"3qbwfp": {
+"k": "You found the circle: the plate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"k667no": {
+"k": "You looked again, and found the circle: the plate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"16ol35p": {
+"k": "You found the square: the napkin!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1wfmghu": {
+"k": "You looked again, and found the square: the napkin!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1tj26bq": {
+"k": "Now, the rectangle!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"4ote66": {
+"k": "You found the rectangle: the cutting board!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"18zb6e9": {
+"k": "You looked again, and found the rectangle: the cutting board!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"gy88y9": {
+"k": "The plate is a circle.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1o359h0": {
+"k": "The cutting board is a rectangle.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1tin8nh": {
+"k": "The napkin is a square.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1gh9oey": {
+"k": "Time to bake. Tap the cake, then tap the oven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1tnszl8": {
+"k": "You did both: first the cake, then the oven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"iidth": {
+"k": "You looked again, and did both: first the cake, then the oven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"16ngii2": {
+"k": "First, the cake.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"zlgxrt": {
+"k": "Then, the oven.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"cj79my": {
+"k": "The oven is on. Which one is hot?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"124i00w": {
+"k": "You found the hot one: the oven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"em0sx": {
+"k": "You looked again, and found the hot one: the oven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1pe6oga": {
+"k": "And which one is cold?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1vf4b01": {
+"k": "You found the cold one: the ice box!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"ygev1w": {
+"k": "You looked again, and found the cold one: the ice box!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"6uuxzh": {
+"k": "The oven is hot.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"jdnjye": {
+"k": "The ice box is cold.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"12g25in": {
+"k": "Polly wants to help with the flour…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"18hpcn9": {
+"k": "@Na:Polly is a white parrot now!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man8",
+"who": "Na",
+"g": "u3-man8"
+},
+"rnidzh": {
+"k": "A-choo!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1cadmzh": {
+"k": "The cake is ready, and Pip gets the first slice.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"n1xul4": {
+"k": "@Ben:Pip likes cake: that goes on the menu!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man8",
+"who": "Ben",
+"g": "u3-man8"
+},
+"16zbaff": {
+"k": "Card nine: Pip likes cake!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1j88ua4": {
+"k": "Play time! Tap the pots and bowls, and make music!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"1b88wys": {
+"k": "You played a kitchen song!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"11ty62b": {
+"k": "The party is at the Playground: let’s carry the cake there!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man8",
+"who": "chồi",
+"g": "u3-man8"
+},
+"m6gt7g": {
+"k": "Come in, little cooks!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"vebi72": {
+"k": "It is a whisk!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"17idizm": {
+"k": "Here you are, Ben!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"ypwj1n": {
+"k": "Here you are, Lam!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"1nrl2ti": {
+"k": "Here you are, Na!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"fkm86x": {
+"k": "Here you are!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"qu265q": {
+"k": "Pat-a-cake, pat-a-cake, baker’s man, bake me a cake as fast as you can!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"1i74ow8": {
+"k": "Pat it, and prick it, and mark it with p, and put it in the oven for Pip and me!",
+"s": "kokoro|af_sarah|0.8|gap0.6|v3",
+"part": "u3-man8",
+"who": "Me",
+"g": "u3-man8"
+},
+"wpt2pf": {
+"k": "It is afternoon, and the friends set up the party.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"cofii7": {
+"k": "@Lam:Every seat gets a number!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man9",
+"who": "Lam",
+"g": "u3-man9"
+},
+"1fvtuq6": {
+"k": "Pip sits at number three. Four comes after three: tap the number after three!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"r15v4v": {
+"k": "You found it: four comes after three!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"8hmze0": {
+"k": "You looked again, and found it: four comes after three!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"hoozd0": {
+"k": "Two comes before three. Tap the number before three!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1s4f09w": {
+"k": "You found it: two comes before three!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"5vomsf": {
+"k": "You looked again, and found it: two comes before three!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"u832zg": {
+"k": "Na sits at five. Ben wants the seat after five: which one?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"wv04zx": {
+"k": "You found it: six comes after five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"5qyn4m": {
+"k": "You looked again, and found it: six comes after five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1obuz30": {
+"k": "Lam wants the seat before five. Which one is it?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1wfwpjq": {
+"k": "You found it: four comes before five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"8el0l5": {
+"k": "You looked again, and found it: four comes before five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1084bhn": {
+"k": "Pip sits at nine. Polly wants the seat after nine: which one?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"4ajw2q": {
+"k": "You found it: ten comes after nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1qtdkcp": {
+"k": "You looked again, and found it: ten comes after nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"7knsiu": {
+"k": "And Mum’s seat is before nine. Which one is it?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1x74w9d": {
+"k": "You found it: eight comes before nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"h7hvr4": {
+"k": "You looked again, and found it: eight comes before nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"178xml5": {
+"k": "One seat has no number. Which number comes after six, and before eight?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1hrlm4g": {
+"k": "You found it: seven is after six, and before eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"2q70a7": {
+"k": "You looked again, and found it: seven is after six, and before eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"18cmao6": {
+"k": "Eight, nine: which number comes after nine?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"x9f4pq": {
+"k": "Now the first seat: which number comes before six?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"17oizj0": {
+"k": "You found it: five comes before six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1p7llux": {
+"k": "You looked again, and found it: five comes before six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1k3qafr": {
+"k": "@Ben:Pip’s Menu has one empty place: you draw the last card!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man9",
+"who": "Ben",
+"g": "u3-man9"
+},
+"ah7548": {
+"k": "Draw a food for Pip, then tap the green tick!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"x7yw51": {
+"k": "You drew your own card for Pip’s Menu!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1ohtrrk": {
+"k": "You looked again, and drew your own card for Pip’s Menu!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1trzogs": {
+"k": "@Na:Tell us about your picture!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man9",
+"who": "Na",
+"g": "u3-man9"
+},
+"ivv23s": {
+"k": "Tap the microphone, and tell us!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"kjkuhy": {
+"k": "This is my picture for Pip!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"w0ulub": {
+"k": "@Na:Here you are, Ben!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man9",
+"who": "Na",
+"g": "u3-man9"
+},
+"1s1i6xe": {
+"k": "Ben writes the word party. Which letter does party start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"2f3x9x": {
+"k": "You found it: party starts with p!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1s1g5qc": {
+"k": "You looked again, and found it: party starts with p!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1ydmm1n": {
+"k": "And table?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"14jlfdk": {
+"k": "And seat?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"12um0zb": {
+"k": "You found it: seat starts with s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1qriv64": {
+"k": "You looked again, and found it: seat starts with s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1wbjsrq": {
+"k": "Write p for party on the board!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"8eejhx": {
+"k": "You wrote the letter p again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"d29kvu": {
+"k": "You looked again, and wrote the letter p again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1e7trpc": {
+"k": "Five plates on the top tray. Which tray has the same: the cups, or the spoons?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1snlye2": {
+"k": "You found it: five cups, the same as the plates!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"sxfj8n": {
+"k": "You looked again, and found it: five cups, the same as the plates!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"e70d71": {
+"k": "There are only four spoons: fewer than the plates.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"cg0psv": {
+"k": "There are five cups: the same as the plates.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1ebsqyq": {
+"k": "Fruit here, and drinks there. Put each one in its crate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"tlrkmn": {
+"k": "You put each one in its crate: fruit and drinks!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1k37sz6": {
+"k": "You looked again, and put each one in its crate: fruit and drinks!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1h2o517": {
+"k": "You found it: the cake is on the table!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1ad9f8o": {
+"k": "You looked again, and found it: the cake is on the table!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1p245p6": {
+"k": "Where is the cake: under the table, or on the table?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1d48b8q": {
+"k": "@Lam:The cake is on the table.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man9",
+"who": "Lam",
+"g": "u3-man9"
+},
+"1hi9g6j": {
+"k": "Fish, dish: you found the rhyme!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1l0dobk": {
+"k": "Which one sounds like fish? Dish, or cup?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1yo3ri3": {
+"k": "Fish, cup: they do not sound the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"hja21t": {
+"k": "Ice, rice: you found the rhyme!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"10pgra4": {
+"k": "Which one sounds like ice? Fish, or rice?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"15n3jpy": {
+"k": "Ice, fish: they do not sound the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1252kx9": {
+"k": "@Lam:We made a party: I feel proud!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man9",
+"who": "Lam",
+"g": "u3-man9"
+},
+"mp5luf": {
+"k": "Lam and Ben hang up the flags, but the wind comes…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1muwdm2": {
+"k": "@Na:We are wrapped up like a present!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man9",
+"who": "Na",
+"g": "u3-man9"
+},
+"sqyywz": {
+"k": "Surprise! Surprise!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1s4v4gn": {
+"k": "The table is ready, and the sun goes down.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"anq6e7": {
+"k": "@Ben:Pip’s Menu is full: time for the party!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man9",
+"who": "Ben",
+"g": "u3-man9"
+},
+"ay8lzk": {
+"k": "Card ten: your own picture for Pip!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1mq9txo": {
+"k": "Play time! Catch the balloons for the party!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"2oocgw": {
+"k": "You caught ten balloons for the party!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1ejl2hs": {
+"k": "The lanterns are on: let the party begin!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man9",
+"who": "chồi",
+"g": "u3-man9"
+},
+"1j8hg9i": {
+"k": "Night at the Playground: the party begins!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1i8pevd": {
+"k": "@Lam:A party with Pip’s Menu!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u3-man10",
+"who": "Lam",
+"g": "u3-man10"
+},
+"okykq9": {
+"k": "This morning, nobody knew what Pip likes to eat.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1dp4pqe": {
+"k": "@Ben:Now we have ten cards: let’s play!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man10",
+"who": "Ben",
+"g": "u3-man10"
+},
+"1hh21ez": {
+"k": "Game one! Which number comes after seven?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1wqnc5j": {
+"k": "You found it: eight comes after seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1466fce": {
+"k": "You looked again, and found it: eight comes after seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"ac6vnp": {
+"k": "And which number comes before four?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1prdtco": {
+"k": "You found it: three comes before four!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"8a1vld": {
+"k": "You looked again, and found it: three comes before four!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"aawvju": {
+"k": "Game two! Draw the party, then tap the green tick.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"kg6ehc": {
+"k": "You drew the party!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"hq51wb": {
+"k": "You looked again, and drew the party!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"m04o7g": {
+"k": "Now tap the microphone, and tell us about it!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1fpm56j": {
+"k": "This is the party!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1w9ohm5": {
+"k": "Game three! Ask for something at the table: tap one.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1h0n7hi": {
+"k": "@Na:Here you are!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man10",
+"who": "Na",
+"g": "u3-man10"
+},
+"zxg3d6": {
+"k": "@Ben:Can I have some cake, please?",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man10",
+"who": "Ben",
+"g": "u3-man10"
+},
+"1833es4": {
+"k": "@Ben:Can I have some watermelon, please?",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u3-man10",
+"who": "Ben",
+"g": "u3-man10"
+},
+"11e8ttn": {
+"k": "Game four! Which letter does sun start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"uf10c8": {
+"k": "And Pip?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"5litsp": {
+"k": "And tea?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1tlhqqt": {
+"k": "Lime juice for the party! Which face is the sour face?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1jf4vs5": {
+"k": "And a slice of cake. Which face is the sweet face?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"33apnk": {
+"k": "Cups of juice for the party. Which number goes with this tray?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"wgp99g": {
+"k": "You found it: eight cups, number eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1paoz37": {
+"k": "You looked again, and found it: eight cups, number eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"11stxui": {
+"k": "That is six. Count the cups!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1fir0jb": {
+"k": "That is ten. Count the cups!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1krylnb": {
+"k": "And a tray of cookies. Which number goes with it?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"mpa4q": {
+"k": "You found it: ten cookies, number ten!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"6jhzyr": {
+"k": "You looked again, and found it: ten cookies, number ten!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1n0xjq0": {
+"k": "That is six. Count the cookies!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"m3l163": {
+"k": "That is eight. Count the cookies!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"19wygqw": {
+"k": "Three party foods. Which one is crunchy?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"82ycmo": {
+"k": "A watermelon is juicy.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1s0jyhc": {
+"k": "Six plates on the top tray. Which tray has the same: the spoons, or the cups?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"yv6de4": {
+"k": "You found it: six cups, the same as the plates!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1vajvbz": {
+"k": "You looked again, and found it: six cups, the same as the plates!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"fs8o8t": {
+"k": "There are only five spoons: fewer than the plates.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"rvgdt5": {
+"k": "There are six cups: the same as the plates.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"p9qhx7": {
+"k": "Pip eats one strawberry. Eight, and one less: how many now?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"cni0vs": {
+"k": "You found it: eight, and one less, is seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1qrcm95": {
+"k": "You looked again, and found it: eight, and one less, is seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"9ttrpi": {
+"k": "That is nine. Count the strawberries!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"7afqyj": {
+"k": "That is eight. One strawberry is gone now.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"5cxz02": {
+"k": "Party snacks! Which one is a triangle?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"179yh3m": {
+"k": "You found the triangle: the cheese!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"azjv9h": {
+"k": "You looked again, and found the triangle: the cheese!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"9ts23k": {
+"k": "And which one is a rectangle?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"3ypbi4": {
+"k": "You found the rectangle: the chocolate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1bafqsj": {
+"k": "You looked again, and found the rectangle: the chocolate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1uzm4qt": {
+"k": "You found it: Na likes cake!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1opgtf4": {
+"k": "You looked again, and found it: Na likes cake!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1acue91": {
+"k": "@Na:I like cake!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man10",
+"who": "Na",
+"g": "u3-man10"
+},
+"kohqul": {
+"k": "That is a cake.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"1xz7idv": {
+"k": "Party food! Find the chicken.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"12866ev": {
+"k": "And where is the bread?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"3q3zc5": {
+"k": "@Na:Pat-a-cake, pat-a-cake, baker’s man, bake me a cake as fast as you can!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man10",
+"who": "Na",
+"g": "u3-man10"
+},
+"1vznjy7": {
+"k": "Pat-a-cake! Pat-a-cake!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"gddl8e": {
+"k": "Now you! Clap your hands, and pat your tummy!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"ejfiw3": {
+"k": "You clapped with Pip!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"mras45": {
+"k": "Pip eats, and eats, and eats…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"zoxudn": {
+"k": "Burp! Burp!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"13vhkh3": {
+"k": "@Na:Pip saves the last slice: who is it for?",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man10",
+"who": "Na",
+"g": "u3-man10"
+},
+"qgudne": {
+"k": "Maybe Pip has a family somewhere.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"2zs6vx": {
+"k": "Pip’s Menu is full: ten cards!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"xxip85": {
+"k": "You lit up the sky for Pip’s party!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
+"12njbp5": {
+"k": "Good night, Pip: see you tomorrow!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man10",
+"who": "chồi",
+"g": "u3-man10"
+},
 "3ekiml": {
 "k": "A bush!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",

@@ -29,7 +29,7 @@ section{background:var(--card);border:1px solid var(--line);border-radius:16px;p
 <body>
 <main>
 <header class="bar" style="justify-content:space-between">
- <div><h1>Giọng Chồi: nghe thử</h1><p class="muted">Mọi câu giọng mới. Bấm ▶ để nghe một câu, hoặc nghe liền cả phần. Mục đầu: những câu máy nghe chưa khớp chữ, Minh nên nghe. Chỉ Unit 2: thêm <code>?unit=2</code>.</p></div>
+ <div><h1>Giọng Chồi: nghe thử</h1><p class="muted">Mọi câu giọng mới. Bấm ▶ để nghe một câu, hoặc nghe liền cả phần. Mục đầu: những câu máy nghe chưa khớp chữ, Minh nên nghe. Chỉ một unit: thêm <code>?unit=2</code> … <code>?unit=7</code>.</p></div>
  <a href="../#">Mở app ▸</a>
 </header>
 <div class="bar"><span class="muted">Tiếng:</span><button data-lang="en" class="on">English</button><button data-lang="vi">Tiếng Việt</button></div>
@@ -38,11 +38,13 @@ section{background:var(--card);border:1px solid var(--line);border-radius:16px;p
 <script>
 const ROWS=/*ROWS*/null;
 const FLAG=/*FLAG*/[];
-const U2N={'u2-chung':'Unit 2 · Cơ chế chung'}; for(let i=0;i<=10;i++) U2N['u2-man'+i]='Unit 2 · Màn '+i;
+const UN={}; for(const part of Object.keys(ROWS)){ const m=/^u(\d+)-(chung|man(\d+))$/.exec(part); if(m) (UN[m[1]]=UN[m[1]]||{})[part]=`Unit ${m[1]} · `+(m[2]==='chung'?'Cơ chế chung':'Màn '+m[3]) }
+for(const u in UN) UN[u]=Object.fromEntries(Object.entries(UN[u]).sort((a,b)=>(a[0].endsWith('chung')?-1:+a[0].split('man')[1])-(b[0].endsWith('chung')?-1:+b[0].split('man')[1])));
 const U1N={chung:'Unit 1 · Cơ chế chung',man0:'Unit 1 · Màn 0',man1:'Unit 1 · Màn 1',man2:'Unit 1 · Màn 2',man3:'Unit 1 · Màn 3',man4:'Unit 1 · Màn 4',man5:'Unit 1 · Màn 5',man6:'Unit 1 · Màn 6',man7:'Unit 1 · Màn 7',sothu:'Unit 1 · Thành phố, sở thú',ngoai:'Unit 1 · Ngoài màn'};
 const UNIT=new URLSearchParams(location.search).get('unit');
-const NAMES=Object.assign({nghe:'Minh nên nghe (máy nghe chưa khớp chữ)'},UNIT==='1'?U1N:UNIT==='2'?U2N:Object.assign({},U2N,U1N));
-const ROWS2=()=>Object.assign({nghe:FLAG.filter(r=>UNIT!=='1'&&UNIT!=='2'||(UNIT==='2')===r[4].startsWith('u2-')).map(r=>[r[0],r[1],r[2]+'   · '+(NAMES[r[4]]||r[4])+' · máy nghe: '+r[5],r[3]])},ROWS);
+const unitOf=part=>{ const m=/^u(\d+)-/.exec(part); return m?m[1]:'1' };
+const NAMES=Object.assign({nghe:'Minh nên nghe (máy nghe chưa khớp chữ, âm rời của chữ)'},UNIT==='1'?U1N:UNIT?(UN[UNIT]||{}):Object.assign({},...Object.keys(UN).sort((a,b)=>b-a).map(u=>UN[u]),U1N));
+const ROWS2=()=>Object.assign({nghe:FLAG.filter(r=>!UNIT||unitOf(r[4])===UNIT).map(r=>[r[0],r[1],r[2]+'   · '+(NAMES[r[4]]||r[4])+' · '+r[5],r[3]])},ROWS);
 let LANG='en', ctx=null, cur=null, idx={}, bundles={}, stopAll=false;
 const ac=()=>ctx||(ctx=new (window.AudioContext||window.webkitAudioContext)());
 async function index(lang){ return idx[lang]||(idx[lang]=fetch(`${lang}.json`).then(r=>r.json())) }

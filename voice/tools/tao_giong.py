@@ -18,8 +18,9 @@ Câu đã tạo nằm sẵn trong voice/<lang>-NN.mp3; tools/manifest-<lang>.jso
 App đọc voice/<lang>.json như cũ ({n, c:{hash:[bundle,offset,length]}}), nên không cần sửa index.html.
 Các bundle cũ (giọng bản 2) giữ nguyên; giọng mới nằm ở các bundle phía sau.
 """
-import argparse, collections, hashlib, io, json, os, re, subprocess, sys, time
+import argparse, collections, glob, hashlib, io, json, os, re, subprocess, sys, time
 import numpy as np, soundfile as sf
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import am_roi   # letter sounds (Unit 3+)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 VOICE = os.path.dirname(HERE)
@@ -78,6 +79,8 @@ VI_SYL = {'hoa', 'sen', 'con'}                             # Vietnamese clapping
 QUOTES = '“”"'; READ = re.compile(r'[\wÀ-ỹ]')   # a piece with nothing to read (only marks) is left out (24/12: it was given to VieNeu, which made a sound for "?")
 SPAN = re.compile(r'"([^"]*[A-Za-z][^"]*)"|\b([A-Za-z]+(?:\s*-\s*[A-Za-z]+)+)\b|\b([A-Za-z]+)\b')
 # the English words of a Vietnamese line, as chat U1 writes them in pending-unit1.json ("tiengAnhTrongCauViet"), kept by key
+UNITS = [n for n in range(2, 10) if os.path.exists(os.path.join(VOICE, f'pending-unit{n}.json'))]
+NGUOI_NOI = {'mẹ Pip': 'Mum', 'Pip': 'Pip'}   # Unit 7 writes who in nguoiNoi; the app keys them "@Mum:" and "@Pip:"
 HINTS_PATH = os.path.join(HERE, 'tieng-anh-trong-cau-viet.json')
 HINTS = json.load(open(HINTS_PATH, encoding='utf-8')) if os.path.exists(HINTS_PATH) else {}
 def vi_spans(raw, phrases=None):
@@ -100,8 +103,10 @@ def vi_spans(raw, phrases=None):
     if READ.search(rest): out.append(('vi', rest if rest != raw[i:].strip().lstrip(QUOTES) else raw[i:].strip()))
     return out or [('vi', raw)]
 def mixed(key, lang, who):
-    """a Vietnamese line of Chồi's with English words in it"""
-    if lang != 'vi' or who != 'chồi': return False
+    """a Vietnamese line of Chồi's with English words in it; from Unit 3 on also a friend's or a grown-up's (key "@Ten:…" in HINTS):
+    their English words in their own English voice"""
+    if lang != 'vi': return False
+    if who != 'chồi': return key in HINTS
     t = KEYPFX.sub('', key)
     if t.startswith('~') and t[1:].lower() in EN_ALONE: return True
     return any(l == 'en' for s in sentences(t.lstrip('~')) for l, _ in vi_spans(s, HINTS.get(key)))
@@ -183,13 +188,15 @@ class KokoroEN:
     def __init__(self):
         from kokoro_onnx import Kokoro
         self.K = Kokoro(f'{MODELS}/kokoro-v1.0.onnx', f'{MODELS}/voices-v1.0.bin'); self.cl = {}
+    @staticmethod
+    def lang(voice): return 'en-gb' if str(voice)[:1] == 'b' else 'en-us'   # bf_ / bm_ voices read British English (25/12, Unit 3+ adults)
     def _carrier_len(self, carrier, voice, speed):
         k = (carrier, voice, speed)
         if k not in self.cl:
-            a, sr = self.K.create(carrier, voice=voice, speed=speed, lang='en-us'); self.cl[k] = len(trim(a, sr)) / sr
+            a, sr = self.K.create(carrier, voice=voice, speed=speed, lang=self.lang(voice)); self.cl[k] = len(trim(a, sr)) / sr
         return self.cl[k]
     def _after_carrier(self, s, voice, speed, carrier):
-        a, sr = self.K.create(carrier + ' ' + s, voice=voice, speed=speed, lang='en-us')
+        a, sr = self.K.create(carrier + ' ' + s, voice=voice, speed=speed, lang=self.lang(voice))
         cl = self._carrier_len(carrier, voice, speed); hop = int(sr * .01)
         env = np.array([np.sqrt(np.mean(a[i:i + hop] ** 2)) for i in range(0, len(a) - hop, hop)])
         quiet = env < max(env.max() * 0.02, 1e-4); lo = int(cl * 0.45 * 100); hi = min(len(env), int(cl * 1.6 * 100) + 10); i = lo
@@ -207,7 +214,7 @@ class KokoroEN:
             a, sr = self._after_carrier(s, voice, sp, c)
             if a is not None and len(a) > sr * 0.12: yield a, sr
         for sp in (speed, speed * 1.08):
-            a, sr = self.K.create(s, voice=voice, speed=sp, lang='en-us'); yield trim(a, sr), sr
+            a, sr = self.K.create(s, voice=voice, speed=sp, lang=self.lang(voice)); yield trim(a, sr), sr
 
 class VieNeuVI:
     """VieNeu-TTS v3 Turbo on CPU (ONNX). Its speed comes from the voice itself, so a calm voice is chosen."""
@@ -254,9 +261,15 @@ class VieNeuClone:
             a = trim(np.asarray(self.V.infer(s, ref_audio=ref, denoise=False), dtype=np.float32), 48000, th=0.012)
             if len(a) / 48000 > 1.0 + n * 0.5: continue
             yield a, 48000
+class VieNeuShift:
+    """a small voice from a VieNeu preset voice (Pip, the baby dinosaur): VieNeu reads, then a smaller vocal tract and a higher pitch"""
+    def __init__(self): self.V = engine('vieneu')
+    def candidates(self, s, c, speed):
+        for a, sr in self.V.candidates(s, c['voice'], speed): yield trim(shift_voice(a, sr, c.get('formant', 1), c.get('pitch', 1)), sr, th=0.012), sr
+WHOLE = ('kokoro_kid', 'vieneu_clone', 'vieneu_shift')   # engines that take the whole config
 ENG = {}
 def engine(name):
-    if name not in ENG: ENG[name] = {'kokoro': KokoroEN, 'vieneu': VieNeuVI, 'kokoro_kid': KokoroKid, 'vieneu_clone': VieNeuClone}[name]()
+    if name not in ENG: ENG[name] = {'kokoro': KokoroEN, 'vieneu': VieNeuVI, 'kokoro_kid': KokoroKid, 'vieneu_clone': VieNeuClone, 'vieneu_shift': VieNeuShift}[name]()
     return ENG[name]
 
 # ---------------------------------------------------------------- lines
@@ -269,11 +282,9 @@ def cmd_lines(a):
     """what to record: every line already in the new voice (kept), the parts of voice/pending-unit1.json,
     and every line the app said in a test run (--log)"""
     pend = json.load(open(os.path.join(VOICE, 'pending-unit1.json'), encoding='utf-8'))
-    p2 = os.path.join(VOICE, 'pending-unit2.json')   # Unit 2 (written by tools/u2/xuat.py): the same shape, parts u2-chung, u2-man0 … u2-man10
-    if os.path.exists(p2): pend = pend + json.load(open(p2, encoding='utf-8'))
-    p4 = os.path.join(VOICE, 'pending-unit4.json')   # Unit 4 (written by tools/u4/xuat.py): the same shape, parts u4-chung, u4-man0 … u4-man10
-    if os.path.exists(p4): pend = pend + json.load(open(p4, encoding='utf-8'))
-    parts = a.parts.split(',') if a.parts else None; out = collections.OrderedDict()
+    for n in UNITS:   # Unit 2 … (written by tools/uN/xuat.py): the same shape, parts uN-chung, uN-man0 …
+        pend = pend + json.load(open(os.path.join(VOICE, f'pending-unit{n}.json'), encoding='utf-8'))
+    parts = a.parts.split(',') if a.parts else None; out = collections.OrderedDict(); plain = []
     def add(lang, text, slow, who, part, key=None):
         # a kid's line (Lam, Na, Ben) is keyed "@" + the line, in the kid's own voice; the app falls back to Chồi's recording
         k = key or (('@' if who == 'kid' else '') + vkey(text, slow)); h = vhash(k)
@@ -282,18 +293,29 @@ def cmd_lines(a):
         for h, m in manifest(lang)['c'].items(): add(lang, None, None, m['who'], m['part'], key=m['k'])
     for x in pend:
         if parts and x['part'] not in parts: continue
-        who = x.get('who') or 'chồi'   # a friend's line (Lam, Na, Ben): in that friend's own voice, keyed "@Lam:" + the line
+        nn = str(x.get('nguoiNoi', '')); who = x.get('who') or next((w for k, w in NGUOI_NOI.items() if nn.startswith(k)), None) or 'chồi'
+        # a friend's or a grown-up's line (Lam, Na, Ben, CoBa…): in their own voice, keyed "@Lam:" + the line (Unit 7 writes mẹ Pip / Pip in nguoiNoi)
         for lang in ('en', 'vi'):
             add(lang, None, None, who, x['part'], key=(f'@{who}:' if who != 'chồi' else '') + vkey(x[lang], x.get('slow')))
+            if who not in ('chồi', 'kid', 'Lam', 'Na', 'Ben', 'Bac'): plain.append((lang, who, x['part'], vkey(x[lang], x.get('slow'))))
         eng = [w for w in x.get('tiengAnhTrongCauViet') or [] if not re.search(r'[À-ỹđĐ]', w)]   # “ộp” in “…” is a Vietnamese sound: VieNeu reads it
-        if eng: HINTS[vkey(x['vi'], x.get('slow'))] = eng
+        late = re.match(r'u(\d+)-', x['part']) and int(re.match(r'u(\d+)-', x['part']).group(1)) >= 3
+        if late: eng = eng + [l for l in re.findall(r'“([A-Za-z])”', x['vi']) if l not in eng]   # a letter in “…” (Unit 3+): its sound, in the English voice
+        if eng:
+            HINTS[vkey(x['vi'], x.get('slow'))] = eng
+            if late and who != 'chồi': HINTS[f'@{who}:' + vkey(x['vi'], x.get('slow'))] = eng
+    # a grown-up (CoBa, Me, Mum, Pip…): the apps' VOICE_WHO only knows Lam, Na, Ben, Bac, so they look for the line without "@Ten:".
+    # The same recording (their voice) goes under the plain key too, unless someone else says the very same words (then that line keeps it)
+    for lang, who, part, k in plain:
+        if (lang, vhash(k)) not in out: add(lang, None, None, who, part, key=k)
     json.dump(HINTS, open(HINTS_PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     kp = os.path.join(HERE, 'cau-ban-nho.json')   # each child's own voice: "@Lam:" + the line (ban_nho.py)
     if os.path.exists(kp):
         for x in json.load(open(kp, encoding='utf-8')):
             for lang in ('en', 'vi'):
                 add(lang, None, None, x['who'], 'chung', key=f"@{x['who']}:" + vkey(x[lang]))
-    for f in (a.log or []):
+    logs = sorted(glob.glob(os.path.join(HERE, 'u*-cau-ghep.json')))   # lines the apps build while running (cau_ghep.py; Unit 2: 8b)
+    for f in logs + [x for x in (a.log or []) if os.path.abspath(x) not in logs]:
         for li, en, vi, rate, *rest in json.load(open(f, encoding='utf-8')):
             if a.name:   # the test child's name -> {N}, as the app does
                 nm = re.compile(r'(^|[^\w])' + re.escape(a.name) + r'(?!\w)'); en = nm.sub(r'\1{N}', en); vi = nm.sub(r'\1{N}', vi)
@@ -324,12 +346,60 @@ def pick_best(e, c, s, lang, speed, whole):
         if best is None or sc > best[0]: best = (sc, to_sr(a, sr), heard)
         if sc >= 0.999: break
     return best
+# ---------------------------------------------------------------- letter sounds (Unit 3+: phonics, never the letter's name)
+LETTER = re.compile(r"(?<![\w’'\-])([A-Za-z])(?![\w’'\-])")
+NO_SOUND = ('prick it',)   # Pat-a-cake: "mark it with p" is the rhyme's letter name
+def late(o): m = re.match(r'u(\d+)-', str(o.get('part', ''))); return bool(m) and int(m.group(1)) >= 3
+def letter_pieces(t):
+    """[('t', text) | ('am', letter)] for one English sentence: a single letter is read as its sound
+    ("a", "A" and "I" only when they stand as a letter: "the letter a,", "with a!", "A for apple", "c… a… t.")"""
+    if any(x in t for x in NO_SOUND): return [('t', t)]
+    out, i = [], 0
+    for m in LETTER.finditer(t):
+        l = m.group(1); after = t[m.end():]; before = t[:m.start()]
+        if l in ('a', 'A', 'I') and not (re.match(r'\s*(?:[!?.,:;…]|for\b)', after) and not re.search(r'\b(?:is|was|what|such|quite)\s*$', before)): continue
+        if l.lower() not in am_roi.W: continue
+        out.append(('t', t[i:m.start()])); out.append(('am', l.lower())); i = m.end()
+    out.append(('t', t[i:]))
+    return [(k, x) for k, x in out if k == 'am' or READ.search(x)]
+AMC = {}
+def k_next_is_am(ps, x):
+    i = next((j for j, (k, y) in enumerate(ps) if k == 't' and y == x), None)
+    return i is not None and i + 1 < len(ps) and ps[i + 1][0] == 'am'
+def am_clip(letter, who):
+    """the sound of a letter in this speaker's English voice: cut from a word (am_roi.py), at SR_OUT"""
+    k = (letter, who)
+    if k not in AMC:
+        c = CFG['en'].get(who, CFG['en']['chồi']); K = engine('kokoro').K
+        base = c['voice'] if c['engine'] in ('kokoro', 'kokoro_kid') else CFG['en']['chồi']['voice']
+        try: x, sr = am_roi.letter_sound(K, letter, voice=base, lang=KokoroEN.lang(base))
+        except Exception: x, sr = am_roi.letter_sound(K, letter, voice=CFG['en']['chồi']['voice'])
+        if c['engine'] == 'kokoro_kid': x = shift_voice(x, sr, c.get('formant', 1), c.get('pitch', 1))
+        AMC[k] = loud(to_sr(np.asarray(x, dtype=np.float32), sr), -20.0)
+    return AMC[k]
 def make_line(o):
     lang, c = o['lang'], CFG[o['lang']][o['who']]; e = engine(c['engine']); text = spoken(o['key'], lang)
     speed = c.get('speed', 1) * (0.85 if KEYPFX.sub('', o['key']).startswith('~') else 1)
-    whole = c['engine'] in ('kokoro_kid', 'vieneu_clone')   # these take the whole config
+    whole = c['engine'] in WHOLE
     parts, info = [], []
     if mixed(o['key'], lang, o['who']): return make_mixed(o, speed)
+    raw = KEYPFX.sub('', o['key']).lstrip('~')
+    if lang == 'en' and late(o) and any(k == 'am' for s_ in sentences(raw) for k, _ in letter_pieces(s_)):
+        for s_ in sentences(raw):   # letters are found in the line as written ("c… a… t."), each spoken piece as spoken()
+            prev = None
+            for k, x in letter_pieces(s_):
+                if k == 'am':
+                    gap = 0.45 if prev == 'am' else (0.12 if prev else 0)
+                    parts += [np.zeros(int(gap * SR_OUT), np.float32), am_clip(x, o['who'])]; info.append([1.0, f'/{x}/', '(âm rời, cắt từ một từ)'])
+                else:
+                    t2 = spoken(x.strip(' ,:;…'), lang)
+                    if k_next_is_am(letter_pieces(s_), x) and not re.search(r'[!?.,:;]$', t2): t2 += ','   # the voice goes on into the sound, not down
+                    b = pick_best(e, c, t2, lang, speed, whole)
+                    if b is None: raise RuntimeError('no audio for ' + t2)
+                    parts += ([np.zeros(int(0.15 * SR_OUT), np.float32)] if prev else []) + [b[1]]; info.append([round(b[0], 2), t2, b[2]])
+                prev = k
+            parts.append(np.zeros(int(c.get('gap', CFG['gap']) * SR_OUT), np.float32))
+        return loud(np.concatenate(parts[:-1])), info
     groups = sentences(text)
     if whole and len(groups) > 1:   # a child says the line in one breath when it comes out clear; else sentence by sentence
         b = pick_best(e, c, text, lang, speed, whole)
@@ -349,9 +419,10 @@ def make_line(o):
         info.append([round(best[0], 2), s, best[2]]); parts += [best[1], np.zeros(int(c.get('gap', CFG['gap']) * SR_OUT), np.float32)]
     return loud(np.concatenate(parts[:-1])), info
 def make_mixed(o, slow_speed):
-    """Vietnamese sentence parts by VieNeu, English words by Kokoro af_heart (Chồi's English voice), 0.15 s apart inside a sentence"""
-    t = KEYPFX.sub('', o['key']); slow = t.startswith('~'); t = t.lstrip('~')
-    ce, cv = CFG['en']['chồi'], CFG['vi']['chồi']; sp_en = ce.get('speed', 1) * (0.85 if slow else 1)
+    """Vietnamese sentence parts by VieNeu, English words by Kokoro af_heart (Chồi's English voice), 0.15 s apart inside a sentence.
+    A friend's or a grown-up's line (Unit 3+): their own two voices. A single letter in “…” (Unit 3+): its sound (am_roi.py)"""
+    t = KEYPFX.sub('', o['key']); slow = t.startswith('~'); t = t.lstrip('~'); who = o['who']
+    ce, cv = CFG['en'].get(who, CFG['en']['chồi']), CFG['vi'].get(who, CFG['vi']['chồi']); sp_en = ce.get('speed', 1) * (0.85 if slow else 1)
     if t.lower() in EN_ALONE: sents = [[('en', t)]]
     else: sents = [vi_spans(x, HINTS.get(o['key'])) for x in sentences(t)]
     parts, info = [], []
@@ -359,8 +430,23 @@ def make_mixed(o, slow_speed):
         for j, (l, x) in enumerate(segs):
             txt = spoken(x, l)
             if j and l == 'vi' and txt[:1].isupper() and not x[:1].isupper(): txt = txt[0].lower() + txt[1:]
-            e, c, sp = (engine('kokoro'), ce, sp_en) if l == 'en' else (engine('vieneu'), cv, cv.get('speed', 1))
-            b = pick_best(e, c, txt, l, sp, False)
+            xs = x.replace('“', '').replace('”', '').strip()
+            lp = ([('am', xs[0].lower())] if re.fullmatch(r'[A-Za-z][!?.,:;…]*', xs) and xs[0].lower() in am_roi.W else letter_pieces(xs)) if l == 'en' and late(o) else []
+            # “a” / “A” alone in a Vietnamese line is always the letter (in English "a" can be a word, so letter_pieces asks more)
+            if any(k2 == 'am' for k2, _ in lp):   # a letter's sound (or c… a… t.)
+                prev = None
+                for k2, y in lp:
+                    if k2 == 'am':
+                        g = 0.45 if prev == 'am' else 0
+                        parts += [np.zeros(int(g * SR_OUT), np.float32), am_clip(y, who), np.zeros(int(0.15 * SR_OUT), np.float32)]; info.append([1.0, f'/{y}/', '(âm rời, cắt từ một từ)'])
+                    else:
+                        y2 = spoken(y.strip(' ,:;…'), 'en'); b = pick_best(engine(ce['engine']), ce, y2, 'en', sp_en, ce['engine'] in WHOLE)
+                        if b is None: raise RuntimeError('no audio for ' + y2)
+                        info.append([round(b[0], 2), f'en: {y2}', b[2]]); parts += [loud(b[1]), np.zeros(int(0.15 * SR_OUT), np.float32)]
+                    prev = k2
+                continue
+            e, c, sp = (engine(ce['engine']), ce, sp_en) if l == 'en' else (engine(cv['engine']), cv, cv.get('speed', 1))
+            b = pick_best(e, c, txt, l, sp, c['engine'] in WHOLE)
             if b is None: raise RuntimeError('no audio for ' + txt)
             info.append([round(b[0], 2), f'{l}: {txt}', b[2]]); parts += [loud(b[1]), np.zeros(int((0.3 if txt.endswith(',') else 0.15) * SR_OUT), np.float32)]
         parts[-1] = np.zeros(int(CFG['gap'] * SR_OUT), np.float32)
@@ -377,6 +463,7 @@ def cmd_make(a):
             if M['c'].get(h, {}).get('s') == s and M['c'][h].get('k') == o['key']: continue   # already in the bundles
             if os.path.exists(cache_path(lang, h, s)): continue
             todo.append(o)
+        if a.unit: todo = [o for o in todo if o['part'].startswith(f'u{a.unit}-')]   # --unit N: only that unit (Unit 3+ are made and pushed one by one)
         todo.sort(key=lambda o: ORDER.get(o['part'], 99))   # common lines and the first levels first
         print(lang, 'to make', len(todo), flush=True); t0 = time.time(); low = []
         for i, o in enumerate(todo):
@@ -393,7 +480,14 @@ def kbps(lang):
     k = CFG.get('mp3_kbps', 48); return int(k.get(lang, 48) if isinstance(k, dict) else k)
 def mp3(path, lang):
     return subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', path, '-ac', '1', '-ar', str(SR_OUT), '-c:a', 'libmp3lame', '-b:a', f'{kbps(lang)}k', '-f', 'mp3', '-'], capture_output=True, check=True).stdout
-U2 = ['u2-chung'] + [f'u2-man{i}' for i in range(11)]   # Unit 2 (u2-thu/): its own groups, after Unit 1's
+def unit_groups():
+    """Unit 2 … : the parts of voice/pending-unitN.json (uN-chung, uN-man0 …), each its own group, after Unit 1's"""
+    out = []
+    for n in UNITS:
+        ps = {x['part'] for x in json.load(open(os.path.join(VOICE, f'pending-unit{n}.json'), encoding='utf-8'))}
+        out += [f'u{n}-chung'] + sorted((q for q in ps if q != f'u{n}-chung'), key=lambda q: int(re.sub(r'\D', '', q.split('-')[1]) or 0))
+    return out
+U2 = unit_groups()   # (the name is from Unit 2; it holds every unit from 2 on)
 ORDER = {p: i for i, p in enumerate(['chung'] + [f'man{i}' for i in range(8)] + U2)}
 
 # ---------------------------------------------------------------- pack (the files the app reads)
@@ -443,7 +537,7 @@ def layout(lang, M):
     G = {g: [] for g in GROUPS}; seen = {}
     for idx, (h, m) in enumerate(M.items()):
         k = m['k']; kid = bool(re.match(r'^@[A-Za-z]+:', k)); text = KEYPFX.sub('', k)
-        if str(m.get('part', '')).startswith(('u2-', 'u4-')): g = m['part']   # Unit 2: the part xuat.py gave it, in the order of pending-unit2.json
+        if re.match(r'u\d+-', str(m.get('part', ''))): g = m['part']   # Unit 2 …: the part xuat.py gave it, in the order of pending-unitN.json
         elif k in FIX: g = FIX[k]; seen[h] = (-1, 0)                   # nhom-co-dinh.json: a line whose place is known (the greeting of every level: chung, first)
         elif k.startswith('@') and not kid: g = 'cu'                   # the old shared kid voice: never asked for now
         elif not U.get(h) and (h in T or text in zoo): g = 'sothu'; seen[h] = (0, T.get(h, 9))
@@ -475,8 +569,12 @@ def cmd_pack(a):
         for o in sorted((o for o in L if o['lang'] == lang), key=lambda o: ORDER.get(o['part'], 99)):
             h = vhash(o['key']); s = sig(lang, o['who'], o['key']); p = cache_path(lang, h, s)
             ok = M['c'].get(h, {}).get('s') == s and M['c'][h].get('k') == o['key'] and h in I['c']
-            if os.path.exists(p): fresh[h] = p; done.append(p)                # made since the last pack (new, changed, or redone)
-            elif not ok: missing += 1; print('  missing (run make):', lang, o['key']); continue
+            other = bool(a.unit) and not o['part'].startswith(f'u{a.unit}-')   # --unit N: only that unit's new lines now
+            if os.path.exists(p) and not other: fresh[h] = p; done.append(p)                # made since the last pack (new, changed, or redone)
+            elif not ok:
+                missing += 1
+                if not other: print('  missing (run make):', lang, o['key'])
+                continue
             newM[h] = {'k': o['key'], 's': s, 'part': o['part'], 'who': o['who']}
         G, U, T = layout(lang, newM)
         old = [h for h in I['c'] if h not in newM]                          # older voice, still not remade
@@ -553,6 +651,7 @@ def cmd_page(a):
         for h, m in M['c'].items(): rows.setdefault(m['part'], []).append([lang, h, m['k'], m['who']])
     # lines the recognizer heard less well when they were made (score < 0.8): listed first, for Minh to listen to (kept in can-nghe.json)
     cp = os.path.join(HERE, 'can-nghe.json'); flag = json.load(open(cp, encoding='utf-8')) if os.path.exists(cp) else {}
+    amseen = set()
     for lang in ('en', 'vi'):
         M = manifest(lang)
         for d in (os.path.join(CACHE, lang), os.path.join(CACHE, lang, 'packed')):
@@ -561,7 +660,11 @@ def cmd_page(a):
                 if not f.endswith('.json'): continue
                 j = json.load(open(os.path.join(d, f), encoding='utf-8')); h = vhash(j['key'])
                 if h not in M['c'] or M['c'][h]['k'] != j['key']: continue
-                if min(x[0] for x in j['info']) < 0.8: flag[f'{lang}|{h}'] = [lang, h, j['key'], j['who'], M['c'][h]['part'], ' / '.join(x[2] for x in j['info'])]
+                part = M['c'][h]['part']; ams = [x[1] for x in j['info'] if str(x[2]).startswith('(âm rời')]
+                if min(x[0] for x in j['info']) < 0.8: flag[f'{lang}|{h}'] = [lang, h, j['key'], j['who'], part, 'máy nghe: ' + ' / '.join(x[2] for x in j['info'] if not str(x[2]).startswith('(âm rời'))]
+                elif ams and any(f'{lang}|{a}|{part.split("-")[0]}' not in amseen for a in ams):   # the first line of each letter sound, per unit: Minh listens by ear
+                    flag[f'{lang}|{h}'] = [lang, h, j['key'], j['who'], part, 'âm rời ' + ' '.join(ams) + ' (cắt từ một từ): nghe bằng tai']
+                    amseen.update(f'{lang}|{a}|{part.split("-")[0]}' for a in ams)
                 else: flag.pop(f'{lang}|{h}', None)
     json.dump(flag, open(cp, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     tpl = open(os.path.join(HERE, 'nghe-thu.tpl.html'), encoding='utf-8').read()
@@ -572,7 +675,7 @@ def cmd_page(a):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
     p = sp.add_parser('lines'); p.add_argument('--parts', default='', help='e.g. chung,man0 (empty = all)'); p.add_argument('--log', nargs='*'); p.add_argument('--name', default='Bin', help='the child name used in the test run')
-    p = sp.add_parser('make'); p.add_argument('--lang', default='en,vi'); p.add_argument('--redo', default='', help='regex: make these lines again even if they exist')
-    p = sp.add_parser('pack'); p.add_argument('--lang', default='en,vi'); p.add_argument('--compact', action='store_true'); p.add_argument('--nhom', default='', help='write these groups again, in the order they are said, e.g. man0,man1'); p.add_argument('--dau', default='', help='groups whose new lines are said first in the level, e.g. man0')
+    p = sp.add_parser('make'); p.add_argument('--unit', default='', help='only this unit, e.g. 3'); p.add_argument('--lang', default='en,vi'); p.add_argument('--redo', default='', help='regex: make these lines again even if they exist')
+    p = sp.add_parser('pack'); p.add_argument('--unit', default='', help="only this unit's new lines, e.g. 3"); p.add_argument('--lang', default='en,vi'); p.add_argument('--compact', action='store_true'); p.add_argument('--nhom', default='', help='write these groups again, in the order they are said, e.g. man0,man1'); p.add_argument('--dau', default='', help='groups whose new lines are said first in the level, e.g. man0')
     sp.add_parser('page')
     a = ap.parse_args(); {'lines': cmd_lines, 'make': cmd_make, 'pack': cmd_pack, 'page': cmd_page}[a.cmd](a)

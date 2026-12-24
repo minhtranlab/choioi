@@ -98,6 +98,45 @@ Lưu ý: một màn Unit 2 chỉ phát giọng ghi âm khi **mọi** câu của 
 - **Câu app ghép lúc chạy** không có trong `pending-unit2.json`: trò chia đều nói "Na has more. That is not fair! Move one to Ben." khi bé chia chưa đều (Màn 5: Lam và Na; Màn 6: Na và Ben; Màn 10: Pip và Polly; 6 câu mỗi thứ tiếng). Danh sách: `u2-cau-ghep.json` (dạng file `--log`); lần đầu chạy `python3 tao_giong.py lines --log u2-cau-ghep.json`, sau đó các câu này nằm trong `manifest-<lang>.json` nên `lines` tự giữ. App đổi lời câu này hoặc thêm cặp tên thì sửa file rồi chạy lại. Khi `xuat.py` xuất được các câu này thì bỏ file.
 - Whisper của sherpa-onnx 2.x mặc định dừng ở 6 token mỗi giây, câu ngắn bị cắt chữ khi nghe lại: `transcribe` đặt lại giới hạn (`more_tokens`).
 
+### Unit 3 – 7 (phiếu #16, 25/12)
+
+`lines` đọc mọi file `voice/pending-unitN.json` có trong repo (N = 2 … 9; xuất bằng `python3 tools/uN/xuat.py`, không sửa tay). Mỗi phần thành một nhóm riêng (`u3-chung`, `u3-man0` …), theo thứ tự trong file. Câu trùng hệt một câu đã có (Unit 1, Unit 2 hoặc unit trước) giữ bản ghi cũ ở chỗ cũ. File mp3 và khoá cũ không đổi: `pack` chỉ thêm file mới.
+
+```bash
+for n in 3 4 5 6 7; do python3 tools/u$n/xuat.py; done
+python3 voice/tools/cau_ghep.py                     # câu app ghép lúc chạy -> voice/tools/uN-cau-ghep.json (lines tự đọc)
+python3 voice/tools/tao_giong.py lines
+python3 voice/tools/tao_giong.py make --unit 3      # chỉ Unit 3 (làm và đẩy từng unit)
+python3 voice/tools/tao_giong.py pack --unit 3      # chỉ gói câu mới của Unit 3
+python3 tools/test/u3_giong_that.py --may-that --lang en && python3 tools/test/u3_giong_that.py --may-that --lang vi
+python3 voice/tools/tao_giong.py page               # voice/nghe-thu.html?unit=3 … ?unit=7
+```
+
+**Người lớn (chốt 25/12).** Mỗi người một giọng, khoá `@Tên:câu` như các bạn nhỏ (tên là mã `who` trong app). Tiếng Anh: Kokoro đọc chậm 0,80 có từ mồi (như Chồi, Bác), giọng `bf_` / `bm_` đọc giọng Anh-Anh. Tiếng Việt: giọng có sẵn của VieNeu. Lý do chọn:
+
+| Người | Mã | Tiếng Anh | Tiếng Việt | Vì sao |
+|---|---|---|---|---|
+| cô Ba (sạp trái cây) | `CoBa` | `af_bella` | Mỹ Duyên (nữ, miền Nam) | người bán hàng vui, ấm; tên "cô Ba" là cách gọi miền Nam nên giọng Việt miền Nam |
+| dì Sáu (sạp rau, sọt) | `DiSau` | `bf_emma` | Thục Đoan (nữ, miền Nam) | lớn tuổi hơn cô Ba, hay "Ối"; giọng Anh-Anh trầm hơn để nghe khác cô Ba |
+| bác Tư (xe trái cây) | `BacTu` | `bm_george` | Thái Sơn (nam, miền Nam) | đàn ông lớn tuổi, giọng trầm; khác bác lái cần cẩu Unit 1 (`am_michael`, Hải Đăng) |
+| cô Năm (xe bánh mì) | `CoNam` | `af_nova` | Kim Thanh (nữ, miền Nam) | trẻ, sáng giọng, rao bánh |
+| mẹ Na | `Me` | `af_sarah` | Ngọc Linh (nữ, miền Bắc) | mẹ của bạn nhỏ nói giọng Bắc như Na; điềm, kể chuyện; khác Chồi (Đoan Trang) |
+| mẹ Pip (khủng long mẹ, Unit 7) | `Mum` | `af_kore` | Ngọc Trân (nữ, miền Trung) | giọng trầm, ấm, khác hẳn mọi người còn lại |
+| Pip (một câu: "Friends!" / "Bạn bè!") | `Pip` | `af_bella`, khoang giọng 1,3, cao độ 1,9 | Trúc Ly, khoang giọng 1,3, cao độ 1,9 (`vieneu_shift`) | khủng long con nói tiếng đầu tiên: nhỏ và cao hơn ba bạn nhỏ; thử 2,3 thì máy nghe "Thanks", 1,9 vẫn nghe ra |
+
+Không giọng người lớn nào trùng giọng của Chồi (`af_heart`, Đoan Trang), ba bạn nhỏ (`af_river`, `af_sky`, `bf_isabella`; mẫu từ Hải Đăng, Trúc Ly, Minh Đức) hay bác Unit 1. Unit 7 ghi người nói ở `nguoiNoi` ("mẹ Pip", "Pip"), app tìm khoá `@Mum:` và `@Pip:`: `lines` tự đổi. Câu Việt của người lớn hay bạn nhỏ có từ tiếng Anh (`tiengAnhTrongCauViet`, Unit 3+): từ tiếng Anh đọc bằng giọng tiếng Anh của chính người đó (Unit 1, 2 không đổi).
+
+**Âm rời của chữ (Unit 3+, `am_roi.py`).** Một chữ cái đứng riêng trong câu ("starts with s", "the letter a,", "S for six", chữ “s” trong câu Việt, "c… a… t.") đọc bằng âm, không đọc tên chữ. "a", "A", "I" chỉ là chữ cái khi đứng như chữ ("with a!", "A for apple"); "mark it with p" trong vè Pat-a-cake và "E-I-E-I-O" giữ tên chữ. Kokoro đọc riêng một âm (đưa thẳng ký hiệu âm) không ổn: hay thêm một nguyên âm hoặc một tiếng "ừ" trước, nên âm được **cắt từ một từ** Kokoro đọc bằng ký hiệu âm, chỗ cắt tìm bằng máy (đoạn im, đoạn có tiếng thanh, đoạn xì):
+- t, p, k (c): tiếng bật ở cuối "cat", "tap", "pick" (chỉ hơi bật, không kèm nguyên âm), 0,09–0,12 giây.
+- d, g: đầu "dog", "gap": tiếng thanh và tiếng bật, chưa tới nguyên âm, khoảng 0,1 giây.
+- s: tiếng xì cuối "kiss"; m, n: đoạn ngậm miệng ở đầu "mːː", "nːː" (Kokoro đọc dài; giữ phần gần như không có năng lượng từ 1 đến 3 kHz); kéo dài thành 0,45 giây ("sss", "mmm", "nnn").
+- a, o, i: nguyên âm của "cat", "cot", "kit" (giữa hai phụ âm), kéo thành 0,28 giây.
+Âm do giọng tiếng Anh của người nói (bạn nhỏ: từ `af_heart` rồi đổi khoang giọng và cao độ như giọng bạn đó). Trước âm nghỉ 0,12 giây, giữa hai âm ("c… a… t.") 0,45 giây; phần chữ trước âm đọc với dấu phẩy để giọng không hạ xuống như hết câu. Máy nghe không kiểm được âm rời, nên trang nghe đưa câu đầu tiên của mỗi âm, mỗi unit vào mục "Minh nên nghe".
+
+**Câu ghép lúc chạy (`cau_ghep.py`).** Hai kiểu: trò chia đều ("Lam has more. That is not fair! Move one to Na.", tên lấy từ `names:` của trang) và trang micro có bạn làm mẫu khi bé nói đúng ("You said it, just like Na!" / "Con nói giống hệt Na!"). `cau_ghep.py` đọc mã của `uN-thu/src/` (không sửa) và ghi `uN-cau-ghep.json`; `lines` tự đọc mọi file `u*-cau-ghep.json`.
+
+**Tiếng con vật, tiếng xe:** giữ tiếng tổng hợp có sẵn của app.
+
 ## Phần trong index.html (đã làm 21/10, commit 186183a; chat U1 sửa lại 22/10, commit 1c80eaf)
 1. **Tải trước theo màn, có màn chờ.** Màn có `I.p['chung']` và `I.p['man'+li]`: app chỉ chờ `p.chung` và file đầu `p['man'+li][0]` (22/10 tối, chat U1), màn chờ có thanh "Đang tải giọng nói của bài" với bóng bay và trò chạm bong bóng. Sau đó tải ngầm lần lượt: phần còn lại của màn, `sothu`, file đầu của màn kế tiếp, rồi `ngoai`; vào thành phố thì tải `sothu`, vào My Games / Fun Mix / hộp nhạc thì tải `ngoai`. Không tải trước `cu`. Giọng đã tải được giữ trong máy (Cache Storage, theo `h`).
 2. **Không lẫn giọng máy.** Câu thiếu bản ghi hoặc chưa tải kịp chỉ hiện chữ; không bao giờ đọc cả màn bằng giọng máy (bỏ từ 22/10).

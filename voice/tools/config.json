@@ -1,26 +1,158 @@
 {
  "version": 3,
  "gap": 0.6,
- "mp3_kbps": {"en": 48, "vi": 32},
+ "mp3_kbps": {
+  "en": 48,
+  "vi": 32
+ },
  "en": {
-  "chồi": {"engine": "kokoro", "voice": "af_heart", "speed": 0.70},
-  "kid":  {"engine": "kokoro", "voice": "af_sky",   "speed": 0.85},
-  "Lam":  {"engine": "kokoro_kid", "voice": "af_river",    "lang": "en-us", "speed": 1.0, "formant": 1.15, "pitch": 1.45, "gap": 0.4},
-  "Na":   {"engine": "kokoro_kid", "voice": "af_sky",      "lang": "en-us", "speed": 1.0, "formant": 1.15, "pitch": 1.55, "gap": 0.4},
-  "Ben":  {"engine": "kokoro_kid", "voice": "bf_isabella", "lang": "en-gb", "speed": 1.0, "formant": 1.12, "pitch": 1.25, "gap": 0.4},
-  "Bac":  {"engine": "kokoro", "voice": "am_michael", "speed": 0.80}
+  "chồi": {
+   "engine": "kokoro",
+   "voice": "af_heart",
+   "speed": 0.7
+  },
+  "kid": {
+   "engine": "kokoro",
+   "voice": "af_sky",
+   "speed": 0.85
+  },
+  "Lam": {
+   "engine": "kokoro_kid",
+   "voice": "af_river",
+   "lang": "en-us",
+   "speed": 1.0,
+   "formant": 1.15,
+   "pitch": 1.45,
+   "gap": 0.4
+  },
+  "Na": {
+   "engine": "kokoro_kid",
+   "voice": "af_sky",
+   "lang": "en-us",
+   "speed": 1.0,
+   "formant": 1.15,
+   "pitch": 1.55,
+   "gap": 0.4
+  },
+  "Ben": {
+   "engine": "kokoro_kid",
+   "voice": "bf_isabella",
+   "lang": "en-gb",
+   "speed": 1.0,
+   "formant": 1.12,
+   "pitch": 1.25,
+   "gap": 0.4
+  },
+  "Bac": {
+   "engine": "kokoro",
+   "voice": "am_michael",
+   "speed": 0.8
+  },
+  "CoBa": {
+   "engine": "kokoro",
+   "voice": "af_bella",
+   "speed": 0.8
+  },
+  "DiSau": {
+   "engine": "kokoro",
+   "voice": "bf_emma",
+   "speed": 0.8
+  },
+  "BacTu": {
+   "engine": "kokoro",
+   "voice": "bm_george",
+   "speed": 0.8
+  },
+  "CoNam": {
+   "engine": "kokoro",
+   "voice": "af_nova",
+   "speed": 0.8
+  },
+  "Me": {
+   "engine": "kokoro",
+   "voice": "af_sarah",
+   "speed": 0.8
+  },
+  "Mum": {
+   "engine": "kokoro",
+   "voice": "af_kore",
+   "speed": 0.8
+  },
+  "Pip": {
+   "engine": "kokoro_kid",
+   "voice": "af_bella",
+   "lang": "en-us",
+   "speed": 1.0,
+   "formant": 1.3,
+   "pitch": 1.9,
+   "gap": 0.4
+  }
  },
  "vi": {
-  "chồi": {"engine": "vieneu", "voice": "Đoan Trang"},
-  "kid":  {"engine": "vieneu", "voice": "Trúc Ly"},
-  "Lam":  {"engine": "vieneu_clone", "voice": "kid-ref/vi-Lam.wav", "gap": 0.4},
-  "Na":   {"engine": "vieneu_clone", "voice": "kid-ref/vi-Na.wav",  "gap": 0.4},
-  "Ben":  {"engine": "vieneu_clone", "voice": "kid-ref/vi-Ben.wav", "gap": 0.4},
-  "Bac":  {"engine": "vieneu", "voice": "Hải Đăng"}
+  "chồi": {
+   "engine": "vieneu",
+   "voice": "Đoan Trang"
+  },
+  "kid": {
+   "engine": "vieneu",
+   "voice": "Trúc Ly"
+  },
+  "Lam": {
+   "engine": "vieneu_clone",
+   "voice": "kid-ref/vi-Lam.wav",
+   "gap": 0.4
+  },
+  "Na": {
+   "engine": "vieneu_clone",
+   "voice": "kid-ref/vi-Na.wav",
+   "gap": 0.4
+  },
+  "Ben": {
+   "engine": "vieneu_clone",
+   "voice": "kid-ref/vi-Ben.wav",
+   "gap": 0.4
+  },
+  "Bac": {
+   "engine": "vieneu",
+   "voice": "Hải Đăng"
+  },
+  "CoBa": {
+   "engine": "vieneu",
+   "voice": "Mỹ Duyên"
+  },
+  "DiSau": {
+   "engine": "vieneu",
+   "voice": "Thục Đoan"
+  },
+  "BacTu": {
+   "engine": "vieneu",
+   "voice": "Thái Sơn"
+  },
+  "CoNam": {
+   "engine": "vieneu",
+   "voice": "Kim Thanh"
+  },
+  "Me": {
+   "engine": "vieneu",
+   "voice": "Ngọc Linh"
+  },
+  "Mum": {
+   "engine": "vieneu",
+   "voice": "Ngọc Trân"
+  },
+  "Pip": {
+   "engine": "vieneu_shift",
+   "voice": "Trúc Ly",
+   "formant": 1.3,
+   "pitch": 1.9,
+   "gap": 0.4
+  }
  },
  "_ghi_chú": {
   "kid": "giọng bạn nhỏ chung cũ (khoá @câu), giữ cho tới khi app tìm khoá @Tên:câu",
   "Lam/Na/Ben": "chốt 22/10. Tiếng Anh: Kokoro đọc ở tốc độ thường, không từ mồi, rồi thu nhỏ khoang giọng (formant) và nâng cao độ (pitch) thành giọng trẻ 5 tuổi. Tiếng Việt: VieNeu đọc theo giọng mẫu trẻ con trong kid-ref/ (mẫu = giọng VieNeu Hải Đăng / Trúc Ly / Minh Đức đổi khoang giọng và cao độ).",
-  "Bac": "bác lái cần cẩu (người lớn)"
+  "Bac": "bác lái cần cẩu (người lớn)",
+  "người lớn Unit 3+": "chốt 25/12 (phiếu #16), lý do trong README: cô Ba (CoBa), dì Sáu (DiSau), bác Tư (BacTu), cô Năm (CoNam), mẹ Na (Me), mẹ Pip (Mum)",
+  "Pip": "khủng long con, một câu (Unit 7): giọng nhỏ từ af_bella / Trúc Ly, thu nhỏ khoang giọng và nâng cao độ"
  }
 }
