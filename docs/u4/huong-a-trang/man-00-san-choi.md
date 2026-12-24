@@ -2,15 +2,16 @@
 
 ⭐ tiếng kêu của con vật quen: dog (woof), cat (meow), bird (tweet) · ➕ lượt lời · 🟡 tên dog, cat, bird, fish
 🔁 nghe, to tiếng/khẽ (Unit 2) · buồn (Unit 1) · mặt số 6 (Unit 3)
+Nối Unit 3 (Hướng A · Thực đơn của Pip): cuối Unit 3 Pip no bụng và gói một miếng bánh "cho mẹ"; Unit 4 mở đầu sáng hôm sau với miếng bánh đó.
 
 Thẻ bạn thú cuối màn: “A friend card: the little bird!” · *Thẻ bạn thú: chú chim nhỏ!*
 
-## Trang 1 · Đọc · Pip dậy sớm và nhìn về phía đồi
+## Trang 1 · Đọc · Pip dậy sớm, ôm miếng bánh để dành và nhìn về phía đồi
 
 - **Chồi:** This morning, Pip is not hungry.  
   *Sáng nay Pip hết đói rồi.*
-- **Chồi:** But Pip looks at the hill, and looks, and looks.  
-  *Nhưng Pip cứ nhìn mãi về phía ngọn đồi.*
+- **Chồi:** But Pip holds a piece of cake, and looks at the hill.  
+  *Nhưng Pip ôm một miếng bánh và cứ nhìn về phía ngọn đồi.*
 - → **Bé lật trang.**
 
 ## Trang 2 · Làm · Ôn: Pip thấy thế nào?
@@ -69,8 +70,8 @@ Kỹ năng: `L2.E.LS.06`
 
 - **Chồi:** Pip draws in the sand: a big one, two small ones, and big, big water.  
   *Pip vẽ lên cát: một con to, hai con nhỏ, và nước thật là to.*
-- **Na:** It is Pip’s family, and Pip misses home.  
-  *Đó là gia đình của Pip, và Pip nhớ nhà.*
+- **Na:** It is Pip’s family: the cake is for mum!  
+  *Đó là gia đình của Pip: miếng bánh là để dành cho mẹ!*
 - → **Bé lật trang.**
 
 ## Trang 7 · Làm · Mầm: tên con vật quen (dog, cat, bird, fish)
@@ -266,15 +267,15 @@ Kỹ năng: `L2.M.NUM.06`, `L2.M.NUM.07`
   *Con tìm ra số sáu rồi!*
 - → **Bé lật trang.**
 
-## Trang 15 · Làm · Thẻ bạn thú đầu tiên, bé tìm tên mình
+## Trang 15 · Làm · Thẻ bạn thú đầu tiên, bé ký chữ đầu của tên
 
 - **Chồi:** The little bird gives Ben a card for the Friends Book.  
   *Chú chim nhỏ tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
-- → **Bé chọn tên.**
-- Khen · **Chồi:** You found your name!  
-  *Con tìm ra tên mình rồi!*
+- **Chồi:** Sign the friend card: trace your letter!  
+  *Con ký tên lên thẻ bạn thú nhé: tô chữ của con!*
+- → **Bé tô chữ đầu của tên mình.**
+- Khen · **Chồi:** You wrote the first letter of your name!  
+  *Con viết được chữ đầu của tên mình rồi!*
 - → **Bé lật trang.**
 
 ## Thẻ bạn thú

@@ -459,15 +459,15 @@ Kỹ năng: `L2.E.LS.03`
   *Tụi mình sẽ gieo ở Sân chơi!*
 - → **Bé lật trang.**
 
-## Trang 21 · Làm · Ảnh cả nhà Pip vào sổ, bé tìm tên mình
+## Trang 21 · Làm · Ảnh cả nhà Pip vào sổ, bé ký chữ đầu của tên
 
 - **Chồi:** Ben puts a photo of Pip’s family in the Friends Book.  
   *Ben dán ảnh cả nhà Pip vào Sổ Bạn Thú.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
-- → **Bé chọn tên.**
-- Khen · **Chồi:** You found your name!  
-  *Con tìm ra tên mình rồi!*
+- **Chồi:** Sign the friend card: trace your letter!  
+  *Con ký tên lên thẻ bạn thú nhé: tô chữ của con!*
+- → **Bé tô chữ đầu của tên mình.**
+- Khen · **Chồi:** You wrote the first letter of your name!  
+  *Con viết được chữ đầu của tên mình rồi!*
 - → **Bé lật trang.**
 
 ## Trang 22 · Xem · Đom đóm bay lên, Pip ngủ bên mẹ

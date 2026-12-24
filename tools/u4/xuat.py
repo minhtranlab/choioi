@@ -35,7 +35,7 @@ idx = ['# Hướng A · Theo dòng nước về nhà: truyện chia trang', '',
        '- Bé không làm gì: bàn tay gợi ý hiện theo đồng hồ (kiểu chạm mới 4 giây → thêm 6 → thêm 8 → làm cùng bé; kiểu quen 5,5 → 8 → 10; câu cần nghĩ 8 giây, tay lướt dưới vùng lựa chọn).',
        '- Việc ngoài màn hình (vỗ tay, sờ mũi, giậm chân): không chạm, app chờ vài giây rồi đi tiếp.',
        '- Trang nói vào micro: micro luôn hiện, app phát lại giọng bé. Bé không nói thì Chồi nói cùng bé một lần rồi đi tiếp.',
-       '- Trang tìm tên: lần đầu chỉ có tên bé; những lần sau tên bé nằm giữa hai tên khác. Chồi không đọc tên bé.', '',
+       '- Trang ký tên (cuối mỗi màn): bé tô chữ đầu của tên mình lên thẻ bạn thú, từng nét một, bắt đầu từ chấm xanh (thói quen nối từ Unit 3). Chồi không đọc tên bé.', '',
        '## Các màn', '', '| Màn | Tên | Số trang (Đọc / Xem / Làm) | Học gì | File |', '|---|---|---|---|---|']
 tot = collections.Counter()
 for L in D['levels']:

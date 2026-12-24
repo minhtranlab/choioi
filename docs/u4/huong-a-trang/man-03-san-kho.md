@@ -222,15 +222,15 @@ Kỹ năng: `L2.E.WR.08`
   *Mèo mẹ bảo: ra ao thì đi lối này!*
 - → **Bé lật trang.**
 
-## Trang 14 · Làm · Thẻ bạn thú: cô mèo mẹ, bé tìm tên mình
+## Trang 14 · Làm · Thẻ bạn thú: cô mèo mẹ, bé ký chữ đầu của tên
 
 - **Chồi:** Mummy cat gives Ben a card for the Friends Book.  
   *Mèo mẹ tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
-- → **Bé chọn tên.**
-- Khen · **Chồi:** You found your name!  
-  *Con tìm ra tên mình rồi!*
+- **Chồi:** Sign the friend card: trace your letter!  
+  *Con ký tên lên thẻ bạn thú nhé: tô chữ của con!*
+- → **Bé tô chữ đầu của tên mình.**
+- Khen · **Chồi:** You wrote the first letter of your name!  
+  *Con viết được chữ đầu của tên mình rồi!*
 - → **Bé lật trang.**
 
 ## Thẻ bạn thú

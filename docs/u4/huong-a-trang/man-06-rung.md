@@ -243,15 +243,15 @@ Kỹ năng: `L2.E.WR.08`
   *Bạn ấy bảo: tới gặp bà voi già đi!*
 - → **Bé lật trang.**
 
-## Trang 15 · Làm · Thẻ bạn thú: chú khỉ con, bé tìm tên mình
+## Trang 15 · Làm · Thẻ bạn thú: chú khỉ con, bé ký chữ đầu của tên
 
 - **Chồi:** The little monkey gives Ben a card for the Friends Book.  
   *Chú khỉ con tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
-- → **Bé chọn tên.**
-- Khen · **Chồi:** You found your name!  
-  *Con tìm ra tên mình rồi!*
+- **Chồi:** Sign the friend card: trace your letter!  
+  *Con ký tên lên thẻ bạn thú nhé: tô chữ của con!*
+- → **Bé tô chữ đầu của tên mình.**
+- Khen · **Chồi:** You wrote the first letter of your name!  
+  *Con viết được chữ đầu của tên mình rồi!*
 - → **Bé lật trang.**
 
 ## Thẻ bạn thú

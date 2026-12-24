@@ -74,8 +74,8 @@ Kỹ năng: `L2.W.FOOD.01`, `L2.M.NUM.07`
   *Chú ngựa thích cà rốt. Con chạm vào củ cà rốt nhé!*
 - Nếu chọn sai · **Chồi:** That is an apple.  
   *Đó là quả táo.*
-- Nếu chọn sai · **Chồi:** That is a lettuce.  
-  *Đó là cây rau.*
+- Nếu chọn sai · **Chồi:** That is a banana.  
+  *Đó là quả chuối.*
 - → **Bé chọn.**
 - Khen · **Chồi:** You found the carrot!  
   *Con tìm ra củ cà rốt rồi!*
@@ -219,15 +219,15 @@ Kỹ năng: `L2.E.PH.08`
   *Bạn ấy bảo: đi qua sân kho là tới cái ao đấy!*
 - → **Bé lật trang.**
 
-## Trang 14 · Làm · Thẻ bạn thú: chú ngựa, bé tìm tên mình
+## Trang 14 · Làm · Thẻ bạn thú: chú ngựa, bé ký chữ đầu của tên
 
 - **Chồi:** The horse gives Ben a card for the Friends Book.  
   *Chú ngựa tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
-- → **Bé chọn tên.**
-- Khen · **Chồi:** You found your name!  
-  *Con tìm ra tên mình rồi!*
+- **Chồi:** Sign the friend card: trace your letter!  
+  *Con ký tên lên thẻ bạn thú nhé: tô chữ của con!*
+- → **Bé tô chữ đầu của tên mình.**
+- Khen · **Chồi:** You wrote the first letter of your name!  
+  *Con viết được chữ đầu của tên mình rồi!*
 - → **Bé lật trang.**
 
 ## Thẻ bạn thú

@@ -208,15 +208,15 @@ Kỹ năng: `L2.E.PH.09`
   *Bà bảo: nhà cháu ở Vịnh Dương Xỉ, ngay sau mỏm đá kia!*
 - → **Bé lật trang.**
 
-## Trang 16 · Làm · Thẻ bạn thú: bà rùa già, bé tìm tên mình
+## Trang 16 · Làm · Thẻ bạn thú: bà rùa già, bé ký chữ đầu của tên
 
 - **Chồi:** The old turtle gives Ben a card for the Friends Book.  
   *Bà rùa già tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
-- → **Bé chọn tên.**
-- Khen · **Chồi:** You found your name!  
-  *Con tìm ra tên mình rồi!*
+- **Chồi:** Sign the friend card: trace your letter!  
+  *Con ký tên lên thẻ bạn thú nhé: tô chữ của con!*
+- → **Bé tô chữ đầu của tên mình.**
+- Khen · **Chồi:** You wrote the first letter of your name!  
+  *Con viết được chữ đầu của tên mình rồi!*
 - → **Bé lật trang.**
 
 ## Thẻ bạn thú

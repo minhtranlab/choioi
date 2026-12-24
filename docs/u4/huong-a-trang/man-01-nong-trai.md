@@ -255,15 +255,15 @@ Kỹ năng: `L2.E.WR.08`
   *Cô ấy bảo: chú ngựa biết đường đấy!*
 - → **Bé lật trang.**
 
-## Trang 14 · Làm · Thẻ bạn thú: cô bò, bé tìm tên mình
+## Trang 14 · Làm · Thẻ bạn thú: cô bò, bé ký chữ đầu của tên
 
 - **Chồi:** The cow gives Ben a card for the Friends Book.  
   *Cô bò tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
-- → **Bé chọn tên.**
-- Khen · **Chồi:** You found your name!  
-  *Con tìm ra tên mình rồi!*
+- **Chồi:** Sign the friend card: trace your letter!  
+  *Con ký tên lên thẻ bạn thú nhé: tô chữ của con!*
+- → **Bé tô chữ đầu của tên mình.**
+- Khen · **Chồi:** You wrote the first letter of your name!  
+  *Con viết được chữ đầu của tên mình rồi!*
 - → **Bé lật trang.**
 
 ## Thẻ bạn thú

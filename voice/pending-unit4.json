@@ -134,14 +134,29 @@
 "vi": "Mười."
 },
 {
+"part": "u4-chung",
+"en": "Trace the first letter of your name, from the green dot!",
+"vi": "Con tô chữ đầu của tên mình nhé, bắt đầu từ chấm xanh!"
+},
+{
+"part": "u4-chung",
+"en": "Sign the friend card: trace your letter!",
+"vi": "Con ký tên lên thẻ bạn thú nhé: tô chữ của con!"
+},
+{
+"part": "u4-chung",
+"en": "You wrote the first letter of your name!",
+"vi": "Con viết được chữ đầu của tên mình rồi!"
+},
+{
 "part": "u4-man0",
 "en": "This morning, Pip is not hungry.",
 "vi": "Sáng nay Pip hết đói rồi."
 },
 {
 "part": "u4-man0",
-"en": "But Pip looks at the hill, and looks, and looks.",
-"vi": "Nhưng Pip cứ nhìn mãi về phía ngọn đồi."
+"en": "But Pip holds a piece of cake, and looks at the hill.",
+"vi": "Nhưng Pip ôm một miếng bánh và cứ nhìn về phía ngọn đồi."
 },
 {
 "part": "u4-man0",
@@ -224,8 +239,8 @@
 },
 {
 "part": "u4-man0",
-"en": "It is Pip’s family, and Pip misses home.",
-"vi": "Đó là gia đình của Pip, và Pip nhớ nhà.",
+"en": "It is Pip’s family: the cake is for mum!",
+"vi": "Đó là gia đình của Pip: miếng bánh là để dành cho mẹ!",
 "who": "Na"
 },
 {
@@ -1257,8 +1272,8 @@
 },
 {
 "part": "u4-man2",
-"en": "That is a lettuce.",
-"vi": "Đó là cây rau."
+"en": "That is a banana.",
+"vi": "Đó là quả chuối."
 },
 {
 "part": "u4-man2",
@@ -3777,8 +3792,8 @@
 },
 {
 "part": "u4-man9",
-"en": "It is Pip’s mum, and she was looking for Pip, too!",
-"vi": "Đó là mẹ của Pip, mẹ cũng đang đi tìm Pip!"
+"en": "It is Pip’s mum, and Pip gives her the cake!",
+"vi": "Đó là mẹ của Pip, và Pip tặng mẹ miếng bánh để dành!"
 },
 {
 "part": "u4-man9",
@@ -3886,8 +3901,8 @@
 },
 {
 "part": "u4-man9",
-"en": "Pip eats leaves.",
-"vi": "Pip ăn lá cây."
+"en": "Pip’s mum eats leaves.",
+"vi": "Mẹ của Pip ăn lá cây."
 },
 {
 "part": "u4-man9",

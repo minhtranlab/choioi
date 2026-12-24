@@ -17,8 +17,8 @@ Thẻ bạn thú cuối màn: “The last friend card: Pip’s mum!” · *Thẻ
 
 - **Mẹ Pip:** Pip, my little Pip!  
   *Pip, Pip bé bỏng của mẹ!*
-- **Chồi:** It is Pip’s mum, and she was looking for Pip, too!  
-  *Đó là mẹ của Pip, mẹ cũng đang đi tìm Pip!*
+- **Chồi:** It is Pip’s mum, and Pip gives her the cake!  
+  *Đó là mẹ của Pip, và Pip tặng mẹ miếng bánh để dành!*
 - → **Bé lật trang.**
 
 ## Trang 3 · Làm · Ôn Unit 1: I feel happy (lượt của Lam, lượt của bé)
@@ -91,8 +91,8 @@ Kỹ năng: `L2.W.ANIM.05`
   *Chú khỉ ăn chuối.*
 - Nếu chọn sai · **Chồi:** The cat eats fish.  
   *Cô mèo ăn cá.*
-- Nếu chọn sai · **Chồi:** Pip eats leaves.  
-  *Pip ăn lá cây.*
+- Nếu chọn sai · **Chồi:** Pip’s mum eats leaves.  
+  *Mẹ của Pip ăn lá cây.*
 - → **Bé kéo thả.**
 - Khen · **Chồi:** Everyone has the food they eat!  
   *Bạn nào cũng có món của mình rồi!*
@@ -278,15 +278,15 @@ Kỹ năng: `L2.M.POS.05`, `L2.W.ANIM.03`
   *Mẹ Pip bảo: cảm ơn các bạn, ở lại dự tiệc nhé!*
 - → **Bé lật trang.**
 
-## Trang 16 · Làm · Thẻ bạn thú cuối: mẹ của Pip, bé tìm tên mình
+## Trang 16 · Làm · Thẻ bạn thú cuối: mẹ của Pip, bé ký chữ đầu của tên
 
 - **Chồi:** Pip’s mum gives Ben the last card for the Friends Book.  
   *Mẹ Pip tặng Ben tấm thẻ cuối cùng để dán vào Sổ Bạn Thú.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
-- → **Bé chọn tên.**
-- Khen · **Chồi:** You found your name!  
-  *Con tìm ra tên mình rồi!*
+- **Chồi:** Sign the friend card: trace your letter!  
+  *Con ký tên lên thẻ bạn thú nhé: tô chữ của con!*
+- → **Bé tô chữ đầu của tên mình.**
+- Khen · **Chồi:** You wrote the first letter of your name!  
+  *Con viết được chữ đầu của tên mình rồi!*
 - → **Bé lật trang.**
 
 ## Thẻ bạn thú

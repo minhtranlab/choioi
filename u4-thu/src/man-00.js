@@ -16,7 +16,7 @@ U4.L[0]={key:'san-choi',en:'The Playground at Dawn',vi:'Sân chơi lúc sáng s�
  {t:'xem',n:'Ba bạn hỏi cùng một lúc',bg:N,cast:[...KIDS,PL],props:[pip(78,'pip-so')],
   anim:[['par',[['tag','t1',8,48,'What is wrong?',0,'Bạn sao thế?'],['tag','t2',22,58,'Are you cold?',0,'Bạn lạnh à?'],['tag','t3',36,48,'Are you lost?',0,'Bạn lạc à?'],['sfx','giggle'],['pose','lam','nhay',700],['pose','na','nhay',700],['pose','ben','nhay',700]]],['sfx','pip'],['art','pip','do/pip-o'],['wait',500],
    ['say','C','Lam, Na and Ben all talk at the same time.','Lam, Na và Ben nói cùng một lúc.'],['say','C','It is too loud: Pip cannot hear them.','Ồn quá, Pip không nghe ra ai nói gì.'],['untag','t1'],['untag','t2'],['untag','t3']]},
- {t:'lam',n:'Mới: lượt lời, từng bạn nói một',bg:N,cast:[...KIDS,PL],props:[pip(78,'pip-so')],
+ {t:'lam',n:'Mới: lượt lời, từng bạn nói một',bg:N,cast:[['Lam',8,4,{w:15}],['Na',27,4,{w:15}],['Ben',46,4,{w:15}],['Polly',61,4,{w:8}]],props:[pip(80,'pip-so')],
   do:{k:'tap',ids:['lam','na','ben'],sk:SK.ls6,c:'turn',cmd:['One at a time! Tap a friend, and listen.','Từng bạn nói một nhé! Con chạm vào một bạn rồi nghe.'],
    each:{lam:['My *turn*: What is wrong, Pip?','Tới *lượt* mình: Pip ơi, bạn sao thế?','Lam'],na:['My *turn*: Are you cold, Pip?','Tới *lượt* mình: Pip ơi, bạn lạnh à?','Na'],ben:['My *turn*: Are you lost, Pip?','Tới *lượt* mình: Pip ơi, bạn bị lạc à?','Ben']},
    end:[['C','Now Pip can hear every friend.','Giờ thì Pip nghe rõ từng bạn.']]}},

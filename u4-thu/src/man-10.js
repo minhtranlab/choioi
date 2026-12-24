@@ -47,7 +47,7 @@
  const HEAD=[
  {t:'doc',n:'Buổi chiều ở Vịnh Dương Xỉ: mở tiệc',bg:N,go:1,cast:TEAM,props:[PIP,MUM],
   say:[['C','Evening at Fern Cove: a party for Pip!','Buổi chiều ở Vịnh Dương Xỉ: mở tiệc mừng Pip!'],['Lam','All our animal friends are here.','Các bạn thú của tụi mình tới đủ cả rồi.']]},
- {t:'lam',n:'Trạm 1 · lượt lời: từng bạn chào mẹ Pip',bg:N,cast:TEAM,props:[PIP,MUM],
+ {t:'lam',n:'Trạm 1 · lượt lời: từng bạn chào mẹ Pip',bg:N,cast:[['Lam',8,4,{w:15}],['Na',27,4,{w:15}],['Ben',46,4,{w:15}]],props:[PIP,MUM],
   do:[{k:'tap',ids:['lam','na','ben'],sk:SK.ls6,c:'turn',cmd:['Say hello to Pip’s mum, one at a time. Tap a friend!','Từng bạn chào mẹ Pip nhé. Con chạm vào một bạn!'],
     each:{lam:['My turn: hello, I am Lam.','Tới lượt cháu: cháu chào cô, cháu là Lam.','Lam'],na:['My turn: hello, I am Na.','Tới lượt cháu: cháu chào cô, cháu là Na.','Na'],ben:['My turn: hello, I am Ben.','Tới lượt cháu: cháu chào cô, cháu là Ben.','Ben']}},
    {k:'mic',who:'Na',model:['Hello, Pip’s mum!','Cháu chào mẹ của Pip ạ!'],kws:['hello','mum','pip'],x:60,b:87,sk:SK.ls6}]},
