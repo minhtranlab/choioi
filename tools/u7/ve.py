@@ -148,7 +148,8 @@ def leafp(x, y, d=1, c='#58B592'): return f'<path d="M{x} {y} q{12*d} -10 {20*d}
 do('hat-giong', 50, 46, pot(18) + f'<path d="M25 8 Q30 12 28.5 16 Q27 18.5 25 18.5 Q23 18.5 21.5 16 Q20 12 25 8Z" fill="#B5733E" {S(1.4)}/>')
 do('mam', 50, 58, pot(30) + f'<path d="M25 26 V16" stroke="#3FA35B" stroke-width="3" stroke-linecap="round"/>' + leafp(25, 17, 1, '#7FD79A') + leafp(25, 19, -1, '#7FD79A'))
 do('cay-con', 50, 76, pot(48) + f'<path d="M25 44 V14" stroke="#3FA35B" stroke-width="3.4" stroke-linecap="round"/>' + leafp(25, 34, 1) + leafp(25, 28, -1) + leafp(25, 20, 1) + leafp(25, 16, -1))
-def bloom(x, y, r=7, c='#FF8FB1'): return ''.join(f'<circle cx="{x+math.cos(a)*r:.1f}" cy="{y+math.sin(a)*r:.1f}" r="{r*.72:.1f}" fill="{c}" {S(1.4)}/>' for a in [k*math.pi*2/5-math.pi/2 for k in range(5)]) + f'<circle cx="{x}" cy="{y}" r="{r*.6:.1f}" fill="#FFD21F" {S(1.4)}/>'
+def bloom(x, y, r=7, c='#FFD21F'):   # a sunflower (Unit 5: the big seeds of Pip's mum grow into sunflowers)
+    return ''.join(f'<ellipse transform="rotate({k*36} {x} {y})" cx="{x}" cy="{y-r*1.05:.1f}" rx="{r*.36:.1f}" ry="{r*.62:.1f}" fill="{c}" {S(1.2)}/>' for k in range(10)) + f'<circle cx="{x}" cy="{y}" r="{r*.66:.1f}" fill="#8A5A36" {S(1.4)}/>'
 do('cay-hoa', 50, 90, pot(62) + f'<path d="M25 58 V20" stroke="#3FA35B" stroke-width="3.4" stroke-linecap="round"/>' + leafp(25, 48, 1) + leafp(25, 40, -1) + leafp(25, 32, 1) + bloom(25, 15))
 do('cay-heo', 50, 76, pot(48) + f'<path d="M25 44 V26 Q25 14 38 18" stroke="#9BB86A" stroke-width="3.4" fill="none" stroke-linecap="round"/><path d="M25 36 q-12 2 -14 12 q10 0 14 -12z" fill="#C9C77A" {S(1.6)}/><path d="M25 30 q12 4 12 13 q-9 -2 -12 -13z" fill="#C9C77A" {S(1.6)}/>' + ''.join(f'<circle cx="{38+math.cos(a)*5:.1f}" cy="{21+math.sin(a)*5:.1f}" r="3.4" fill="#E9B7C4" {S(1.2)}/>' for a in [k*math.pi*2/5 for k in range(5)]) + f'<circle cx="38" cy="21" r="2.8" fill="#E8C95A" {S(1.2)}/>')
 do('cay-toi', 70, 80, f'<path d="M6 12 H64 V76 H6Z" fill="#6B5A7A" {S(2.2)}/><path d="M6 12 L0 2 H16 L22 12Z M64 12 L70 2 H54 L48 12Z" fill="#8E7BA0" {S(2)}/><g transform="translate(10 0)">' + pot(50) + f'<path d="M25 46 V22" stroke="#D9DFAE" stroke-width="3" stroke-linecap="round"/>' + leafp(25, 38, 1, '#E7EBC4') + leafp(25, 30, -1, '#E7EBC4') + '</g>')
@@ -171,6 +172,8 @@ def cake(cut):
     b = f'<ellipse cx="40" cy="38" rx="38" ry="5" fill="#fff" {S(1.6)}/><path d="M8 20 H72 V36 Q40 42 8 36Z" fill="#FFE3B8" {S(2)}/><path d="M8 20 Q40 12 72 20 Q40 28 8 20Z" fill="#FF9DB5" {S(2)}/><path d="M8 27 Q40 33 72 27" stroke="#F2676B" stroke-width="2.4" fill="none"/>'
     return b + f'<path d="M{cut} 15 V39" stroke="{PL}" stroke-width="2.4" stroke-dasharray="4 3"/><path d="M{cut-3} 8 h6 l-3 6z" fill="#B9B4C6" {S(1.2)}/>'
 do('banh-doi', 80, 44, cake(40)); do('banh-lech', 80, 44, cake(60))
+def hand(c): return f'<path d="M14 30 Q8 22 12 16 Q15 13 18 18 L20 22 V8 Q20 4 23 4 Q26 4 26 8 V18 V5 Q26 1 29 1 Q32 1 32 5 V18 V7 Q32 3 35 3 Q38 3 38 7 V20 V12 Q38 8 41 8 Q44 8 44 12 V30 Q44 42 32 42 H26 Q18 42 14 30Z" fill="{c}"/>'
+do('ban-tay-do', 54, 46, hand('#F2676B')); do('ban-tay-xanh', 54, 46, hand('#5DB7E8'))
 do('pip-sach', 60, 50, f'<path d="M4 44 Q16 30 30 40 Q44 30 56 44 V12 Q44 2 30 10 Q16 2 4 12Z" fill="#7FD79A" {S(2)}/><path d="M30 10 V40" stroke="#3FA35B" stroke-width="1.8"/>' + ''.join(f'<g transform="translate({x} {y}) scale(.5)"><ellipse cx="0" cy="6" rx="6" ry="7" fill="#8A6A3E"/><circle cx="-6" cy="-4" r="2.6" fill="#8A6A3E"/><circle cx="0" cy="-7" r="2.6" fill="#8A6A3E"/><circle cx="6" cy="-4" r="2.6" fill="#8A6A3E"/></g>' for x, y in [(14, 20), (20, 32), (42, 18), (46, 32)]))
 do('ve', 50, 28, f'<path d="M3 3 H47 V10 a4 4 0 0 0 0 8 V25 H3 V18 a4 4 0 0 0 0 -8Z" fill="#FFE98A" {S(1.8)}/><path d="M14 4 V24" stroke="{PL}" stroke-width="1.2" stroke-dasharray="2.4 2.4"/><path d="M20 10 H40 M20 17 H34" stroke="#C9955C" stroke-width="2" stroke-linecap="round"/>')
 do('ve-to', 100, 60, f'<path d="M4 4 H96 V22 a8 8 0 0 0 0 16 V56 H4 V38 a8 8 0 0 0 0 -16Z" fill="#FFF6D6" {S(2.2)}/><path d="M24 6 V54" stroke="{PL}" stroke-width="1.4" stroke-dasharray="3 3"/>' + wheel(14, 30, 5))
@@ -182,8 +185,13 @@ do('the-tho', 60, 60, card(face(22, 28, 12) + f'<path d="M38 24 H50 q5 0 5 -4 M3
 do('man-do', 120, 90, f'<path d="M2 2 H118 V84 q-9.7 6 -19.3 0 q-9.7 -6 -19.3 0 q-9.7 6 -19.3 0 q-9.7 -6 -19.3 0 q-9.7 6 -19.3 0 q-9.7 -6 -19.3 0Z" fill="#D9434E" {S(2.2)}/>' + ''.join(f'<path d="M{x} 4 V82" stroke="#B83340" stroke-width="1.8"/>' for x in range(14, 118, 13)) + f'<path d="M2 8 H118" stroke="#FFD21F" stroke-width="3"/>')
 do('quay', 90, 70, f'<rect x="6" y="30" width="78" height="38" rx="3" fill="#F6D9A6" {S(2.2)}/><path d="M2 30 H88 L80 10 H10Z" fill="#F2676B" {S(2.2)}/>' + ''.join(f'<path d="M{x} 10 L{x-4+ (x-45)*.09:.0f} 30" stroke="#fff" stroke-width="5"/>' for x in (24, 45, 66)) + f'<path d="M2 30 H88 L80 10 H10Z" fill="none" {S(2.2)}/><rect x="14" y="38" width="62" height="8" rx="2" fill="#E2B978"/>')
 do('bang-ten', 80, 34, f'<rect x="3" y="3" width="74" height="28" rx="6" fill="#fff" {S(2)}/>')
+# Unit 6 có hình của các thứ này từ tối 24/12: Unit 7 dùng đúng hình của Unit 6 (tools/u7/dung-lai.txt), không ghi bản vẽ riêng ra art/u7 nữa
+CUA_U6 = ['xe-tai', 'thuyen', 'dau-tau', 'toa-do', 'toa-xanh', 'xe-buyt', 'o-to', 'xe-dap', 'xe-may', 'may-bay', 'truc-thang', 've', 'dieu', 'binh-tuoi', 'la-thu']
 def write():
     n = 0
+    for k in CUA_U6:
+        ART.pop('do/' + k, None); p = os.path.join(OUT, 'do', k + '.svg')
+        if os.path.exists(p) and os.path.exists(os.path.join(ROOT, 'art', 'u6', 'do', ('thu-la' if k == 'la-thu' else k) + '.svg')): os.remove(p)
     for k, v in ART.items():
         p = os.path.join(OUT, k + '.svg'); os.makedirs(os.path.dirname(p), exist_ok=True)
         old = open(p, encoding='utf-8').read() if os.path.exists(p) else None

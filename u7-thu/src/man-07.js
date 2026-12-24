@@ -3,7 +3,7 @@
    🔁 khối nào lăn, khối nào chồng được (SHAPE.07, SHAPE.05) · kể lại một ngày: sáng, chiều, tối; first, next, last (POS.02, POS.05, LS.08) · tả sách bằng 2 câu (LS.07) · làm gì khi hồi hộp (FEEL.05)
    📖 My Book trang 7: trang của các bạn (dấu tay, dấu chân, một chiếc lông vũ) */
 (()=>{ const {A,KIDS,PL,pip,SK}=U7.H, K='san-khau', T='san-khau-tron', TEAM=[...KIDS,PL(48)];
- const STAMP={lam:['do/dau-tay',22,26,22],na:['do/tim',50,22,20],ben:['do/dau-tay',80,28,22],pip:['do/dau-chan',36,52,20],polly:['do/long-vu',70,52,20]};
+ const STAMP={lam:['do/ban-tay-do',22,26,22],na:['do/tim',50,22,20],ben:['do/ban-tay-xanh',80,28,22],pip:['do/dau-chan',36,52,20],polly:['do/long-vu',70,52,20]};
  const stamp=who=>sc=>{ const B=u7B(), p=B.p[7]||(B.p[7]={st:[],en:'My friends and me.',vi:'Các bạn và con.',who:'C'}); if(!p.st.some(q=>q[4]===who)) p.st.push([...STAMP[who],who]); save(); if(sc.ids.tr) sc.ids.tr.innerHTML=u7bookArt(7) };
 U7.L[7]=U7.withTram({key:'tong-duyet',en:'Getting Ready at the Theatre',vi:'Tổng duyệt ở nhà hát',bg0:'san-khau',
  clue:['sach:7','The last page: from your friends!','Trang cuối: của các bạn tặng con!'],

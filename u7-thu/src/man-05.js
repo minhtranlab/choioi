@@ -1,17 +1,17 @@
 /* MÀN 5 · Khu vườn ở sân chơi (The Garden at the Playground) · quay lại Unit 5: Plants
    📖 My Book trang 5: "A plant needs ___." · ⭐ thử thách (tuỳ chọn): thời tiết, mưa giúp cây (PLANT.06) · mẫu ABC (SORT.08)
    🔁 bộ phận của cây (PLANT.01) · hạt, mầm, cây: first, then, last (PLANT.05, POS.05) · số nào nhiều hơn (NUM.13) · 📊 1 trạm của Unit 5 theo dữ liệu
-   Unit 5 chưa có trên main lúc viết: khu vườn mọc từ túi hạt giống của mẹ Pip (gợi ý của Unit 4, và trang 1 Màn 0 Unit 6). Khớp lại khi Unit 5 xong. */
+   Khớp với Hướng A của Unit 5 ("Hạt to bí ẩn", docs/u5/ba-huong): hạt to của mẹ Pip mọc thành hướng dương ở góc vườn Sân chơi, cao hơn cả Lam. Hình cây ở đây là hình riêng của Unit 7 (art/u5 chưa có lúc vẽ). */
 (()=>{ const {A,KIDS,PL,pip,SK,bookDoc,bookPic,bookSay,stick}=U7.H, S0='san-choi', T='co-tron', TEAM=[...KIDS,PL(48)], LX=[8,18.5,29,39.5,50,60.5,71,81.5];
- const POTS=[['c1','do/cay-hoa',62,4,9],['c2','do/cay-hoa',74,4,9],['c3','do/cay-heo',87,4,9]];
+ const POTS=[['c1','do/cay-hoa',62,4,14],['c2','do/chau-cay',76,4,8],['c3','do/cay-heo',89,4,9]];
 U7.L[5]=U7.withTram({key:'khu-vuon',en:'The Garden at the Playground',vi:'Khu vườn ở sân chơi',bg0:'san-choi',
  clue:['sach:5','Page five: what a plant needs!','Trang năm: cây cần gì!'],
  bye:[['C','Next: the bus to the theatre.','Tiếp theo: xe buýt tới nhà hát.']],
  pages:[
  {t:'doc',n:'Về tới sân chơi',bg:S0,go:1,cast:TEAM,props:POTS,
-  say:[['C','The train stops in the city, near the playground.','Tàu dừng trong thành phố, gần sân chơi.'],['Lam','Our garden! Look how the plants grew.','Khu vườn của tụi mình! Nhìn cây lớn chưa kìa.']]},
+  say:[['C','The train stops in the city, near the playground.','Tàu dừng trong thành phố, gần sân chơi.'],['Lam','Our garden! The big sunflower is taller than me.','Khu vườn của tụi mình! Bông hướng dương to còn cao hơn cả mình.']]},
  {t:'doc',n:'Hạt của mẹ Pip đã nở hoa, một cây bị héo',bg:S0,cast:TEAM,props:POTS,
-  say:[['C','The seeds from Pip’s mum are flowers now.','Những hạt giống mẹ Pip tặng giờ đã nở hoa.'],['Na','But one plant hangs down: it is so dry.','Nhưng có một cây rũ xuống: nó khô quá.']]},
+  say:[['C','It grew from one of the big seeds from Pip’s mum.','Nó mọc lên từ một hạt to mà mẹ Pip tặng.'],['Na','But one little plant hangs down: it is so dry.','Nhưng có một cây con rũ xuống: nó khô quá.']]},
  {t:'lam',n:'Ôn: hoa, lá, thân, rễ',bg:'vuon-cat',de:'bốn phần của một cái cây',cast:[],props:[['re','do/bp-re',50,19.4,17,{on:'*'}],['than','do/bp-than',50,34,3.6,{on:'*'}],['la','do/bp-la',59.4,43,15,{on:'*'}],['hoa','do/bp-hoa',50,61,14,{on:'*',z:3}]],
   do:{k:'pick',opts:['hoa','la','than','re'],sk:SK('W.PLANT.01'),lab:[['That is the flower.','Đó là bông hoa.'],['That is a leaf.','Đó là chiếc lá.'],['That is the stem.','Đó là thân cây.'],['That is the root.','Đó là rễ cây.']],rounds:[
    {ok:'re',c:'part:root',ask:['Here is a plant, above and under the ground. Tap the root!','Đây là một cái cây, cả phần trên và dưới mặt đất. Con chạm vào rễ nhé!'],pr:['You found the root!','Con tìm ra rễ cây rồi!']},

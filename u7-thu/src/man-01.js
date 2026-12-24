@@ -28,7 +28,7 @@ U7.L[1]=U7.withTram({key:'xe-tai',en:'All Aboard the Truck',vi:'Lên xe tải',b
  bookDoc(1,D,[...KIDS],[pip(52,'pip'),XE],[['C','Now, page one of My Book: a page about feelings.','Giờ làm trang một của “My Book”: trang nói về cảm xúc.'],['Na','How do you feel today?','Hôm nay bạn cảm thấy thế nào?']]),
  bookPic(1,T,['face:happy','face:excited','face:proud','face:surprised','do/tim','do/pip-vui']),
  bookSay(1,T,'Na',[['face:happy','I feel happy.','Con thấy vui.',['happy']],['face:excited','I feel excited.','Con thấy hào hứng.',['excited']],['face:proud','I feel proud.','Con thấy tự hào.',['proud']]],['How do you feel? Choose one for your page!','Con cảm thấy thế nào? Con chọn một câu cho trang của mình nhé!'],['Page one says how you feel!','Trang một đã nói con cảm thấy thế nào rồi!']),
- {t:'xem',n:'Cảnh hài: Pip leo lên thùng xe',funny:1,bg:D,cast:[['Lam',30,4,{w:15}],PL(87,28,{on:'xe'})],props:[XE,pip(46,'pip')],
+ {t:'xem',n:'Cảnh hài: Pip leo lên thùng xe',funny:1,bg:D,cast:[['Lam',30,4,{w:15}],PL(88,22,{on:'xe'})],props:[XE,pip(46,'pip')],
   anim:[['say','C','Pip climbs into the truck.','Pip leo lên thùng xe.'],['mv','pip',56,8,500,{arc:6}],['sfx','thump'],['mv','pip',52,4,300],['say','Lam','I will push… one, two, whoa!','Để mình đẩy… một, hai, ối!'],['walk','lam',40,4,400],['par',[['mv','pip',71,15,500,{arc:10}],['rot','pip',360,500],['rot','lam',80,500]]],['sfx','thump'],
    ['par',[['say','P','Beep! Beep!','Bíp! Bíp!'],['sfx','beep'],['cls','polly','u7hop',700]]],['rot','lam',0,400],['face','lam','happy'],['sfx','giggle']]},
  {t:'lam',n:'Thử thách: thấy bạn buồn thì giúp',opt:'L2.W.FEEL.06',bg:T,cast:[['Na',14,4,{w:15}]],props:[['em','do/pip-khoc',52,4,11],MUM],
@@ -37,7 +37,7 @@ U7.L[1]=U7.withTram({key:'xe-tai',en:'All Aboard the Truck',vi:'Lên xe tải',b
  {t:'lam',n:'Ôn: xếp hộp theo màu, nói They are all red',bg:T,cast:[],props:[['od','do/o-do',13,3,22,{on:'*'}],['ox','do/o-xanh',87,3,22,{on:'*'}],['h1','do/hop-do',34,5,9,{z:4}],['h2','do/hop-lam',45,5,9,{z:4}],['h3','do/hop-do',56,5,9,{z:4}],['h4','do/hop-lam',67,5,9,{z:4}]],
   do:[{k:'drag',items:[['h1','od'],['h2','ox'],['h3','od'],['h4','ox']],at:{h1:[8,5],h3:[18,5],h2:[82,5],h4:[92,5]},sk:SK('M.SORT.01'),c:'sort:colour',cmd:['Red boxes on the red mat, blue boxes on the blue mat!','Hộp đỏ lên thảm đỏ, hộp xanh lên thảm xanh nhé!'],bad:['Look at the colour.','Con nhìn màu nhé.'],pr:['You sorted by colour!','Con xếp theo màu rồi!']},
    {k:'mic',who:'Lam',model:['They are all red.','Tất cả đều màu đỏ.'],kws:['red','all'],x:50,b:60,sk:SK('M.SORT.03'),pre:[['par',[['cls','h1','u7hop',600],['cls','h3','u7hop',600]]],['say','Lam','Look at this mat: They are all red.','Nhìn tấm thảm này xem: Tất cả đều màu đỏ.']]}]},
- {t:'doc',n:'Tạm biệt, hẹn tối nay',bg:D,cast:[PL(87,28,{on:'xe'})],props:[XE,['me','do/me-pip-vui',22,4,28,{z:2}],['em','do/pip-em',44,4,10]],
+ {t:'doc',n:'Tạm biệt, hẹn tối nay',bg:D,cast:[PL(88,22,{on:'xe'})],props:[XE,['me','do/me-pip-vui',22,4,28,{z:2}],['em','do/pip-em',44,4,10]],
   say:[['Mum','See you tonight, at the show!','Hẹn tối nay gặp ở buổi diễn nhé!'],['C','Everyone waves, and the truck rolls down to the port.','Ai cũng vẫy tay, rồi xe tải lăn bánh xuống bến cảng.']]},
  stick(1,T,[]),
 ]}); })();

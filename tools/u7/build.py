@@ -66,4 +66,4 @@ i = s.rindex('</body>')
 s = s[:i] + add + s[i:]
 out = os.path.join(ROOT, 'u7-thu', 'index.html')
 open(out, 'w', encoding='utf-8').write(s)
-print(f'u7-thu/index.html: {len(s)/1e6:.2f} MB, {len(art)} hình ({reused} dùng lại từ Unit 2–4), {len(js)-nfix-2} file màn')
+print(f'u7-thu/index.html: {len(s)/1e6:.2f} MB, {len(art)} hình ({reused} dùng lại từ Unit 2–6), {len(js)-nfix-2} file màn')
