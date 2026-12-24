@@ -54,7 +54,7 @@ Những chỗ hình được phép chạm nhau, và phải khai báo trong file 
 python3 tools/u2/chup.py --out /tmp/chup --to    # chụp mọi trang lúc bé đang làm và lúc trang xong, ghép thành tờ để xem bằng mắt
 ```
 
-`chup.py` in ra từng cặp hình đè nhau (theo khung vừa khít nét vẽ) mà không được khai báo `on` hay `de`. Kết quả phải là 0 cặp. Sau đó vẫn phải xem các tờ ghép bằng mắt: máy không thấy được hình trong nền đè nhau, cũng không thấy được thứ gì đang lơ lửng.
+`chup.py` in ra từng cặp hình đè nhau (theo khung vừa khít nét vẽ) mà không được khai báo `on` hay `de`. Kết quả phải là 0 cặp. Sau đó vẫn phải xem các tờ ghép bằng mắt. Máy không thấy được ba loại lỗi: hình trong nền đè nhau; thẻ, nhãn từ, ô chữ nằm trên một hình của nền (ở Unit 2: mặt trời nằm dưới hàng thẻ, nhãn từ nằm trên hàng rào); và thứ gì đang lơ lửng.
 
 ## 6. Luật cùng loại Minh đã góp ý ở Unit 1 (vẫn áp dụng)
 

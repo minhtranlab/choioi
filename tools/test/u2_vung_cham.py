@@ -33,7 +33,7 @@ HOOK = r"""()=>{ if(window.__T) return; window.__T=[]; const oc=HTMLElement.prot
           if(t&&miss&&t.closest('.u2z')) continue;              // the catch-all spot zm lies under the real spots on purpose
           if(t&&fly&&t.closest('.u2fly')) continue;             // two flying things crossing
           cov++; const k=t?name(t):'(ngoài màn hình)'; by[k]=(by[k]||0)+1 } }
-      const cx=r.left+r.width/2, cy=r.top+r.height/2, on=(x,y)=>{ const t=document.elementFromPoint(x,y); return !!t&&(t===e||e.contains(t)) };
+      const cx=r.left+r.width/2, cy=r.top+r.height/2, on=(x,y)=>{ const t=document.elementFromPoint(x,y); return !!t&&(t===e||e.contains(t)||(fly&&!!t.closest('.u2fly'))) };   // two flying things overlapping: a touch there pops one of them, either is right
       const ext=(dx,dy)=>{ let k=0; while(k<160&&on(cx+dx*(k+1),cy+dy*(k+1))) k++; return k };
       const ew=on(cx,cy)?ext(-1,0)+ext(1,0)+1:0, eh=on(cx,cy)?ext(0,-1)+ext(0,1)+1:0;
       window.__T.push({pg:RUN&&RUN.u2?RUN.u2.pg+1:null, el:name(e), w:Math.round(r.width), h:Math.round(r.height), ew, eh, cov, by}) }catch(err){} };

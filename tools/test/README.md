@@ -94,6 +94,6 @@ Ba bộ trên chạy engine Unit 1 qua chế độ dev. Bản thử Unit 2 có k
 |---|---|---|
 | `u2_giong_may.py` | Mọi câu hiện trên màn hình đều được gọi đọc bằng giọng máy; câu Việt có từ Anh thì từ Anh do giọng Anh đọc. Bé tên Na, tiếng Anh và tiếng Việt, đủ 11 màn (Màn 10 mở đủ trạm). | `python3 tools/test/u2_giong_may.py` |
 | `u2_be_cham.py` | Bé bấm chuột thật liên tục (khoảng 1 cú mỗi giây, có vuốt): không câu dẫn chuyện, câu lệnh hay câu khen nào bị cắt. Câu hỏi dừng khi bé chọn sớm là đúng luật phiếu #6, được đếm riêng. | `python3 tools/test/u2_be_cham.py` |
-| `u2_vung_cham.py` | WebKit giả iPad: mọi thứ bé phải chạm có vùng chạm ≥ 64×64 và không bị đè. | `python3 tools/test/u2_vung_cham.py --sizes ipad10,ipadmini` |
+| `u2_vung_cham.py` | WebKit giả iPad: mọi thứ bé phải chạm có vùng chạm ≥ 64×64 và không bị đè. Đo cả thứ đang bay trong trò thưởng (lúc đã vào hẳn trong trang). Không tính là bị đè: chỗ hứng cú chạm trượt `zm` nằm dưới các chỗ chạm thật, góc khung của hình tròn hoặc hình nghiêng. | `python3 tools/test/u2_vung_cham.py --sizes ipad10,ipadmini` |
 
 Máy tự chơi (kể cả cố ý chọn sai) và luật 2 câu: `tools/u2/tu_choi.py`, `tools/u2/kiem_cau.py` (xem `tools/u2/README.md`).
