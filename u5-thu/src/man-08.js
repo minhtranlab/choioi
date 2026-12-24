@@ -3,7 +3,7 @@
    🔁 ghép tranh từ hình · chữ i, rồi lẫn cả o, n, k, i · flower, leaf, stem, root trên cây đã lớn · cây cần gì · số nào nhiều hơn
    Hạt to là hoa hướng dương. Cuối màn cả đội gieo sáu chậu hướng dương con để tặng mẹ Pip (chỗ nối sang Unit 6). */
 (()=>{ const {A,KIDS,PL,SK,sign,pip}=U5.H, G='goc-vuon', T='goc-vuon-tron';
- const PARTS=[['re','do/bp-re',50,3,30,{z:1}],['than','do/bp-than',50,22,4.6,{z:2,on:'re'}],['la','do/bp-la',60,36,16,{z:3,on:'than'}],['hoa','do/dau-hoa',50,52,24,{z:4,on:'than'}]];
+ const PARTS=[['re','do/bp-re',50,1,30,{z:1}],['than','do/bp-than',50,26.5,4.6,{z:3,on:'re'}],['la','do/bp-la',62,40.5,16,{z:2,on:'than'}],['hoa','do/dau-hoa',50,64,20,{z:4,on:'than'}]];
 U5.L[8]={key:'hoa-no',en:'The Flower Opens',vi:'Hoa nở',bg0:'goc-vuon',
  clue:['do/nk-8','A page for the Plant Diary: the sunflower!','Một trang cho Nhật ký cây: bông hướng dương!'],
  bye:[['C','Next: a garden party for the sunflower!','Tiếp theo: tiệc vườn mừng bông hướng dương!']],
@@ -38,8 +38,8 @@ U5.L[8]={key:'hoa-no',en:'The Flower Opens',vi:'Hoa nở',bg0:'goc-vuon',
  {t:'xem',n:'Cảnh hài: ai cao bằng bông hoa?',funny:1,bg:T,cast:[['Lam',40,4,{w:15}],PL(14,{w:9})],props:[pip(22,'pip',{w:13}),A('to','huong-duong',64,4,{w:19,z:1})],
   anim:[['say','Lam','Am I as tall as the sunflower?','Mình có cao bằng bông hướng dương không?'],['pose','lam','nhay',600],['wait',500],['par',[['mv','pip',40,28,600,{arc:10}],['sfx','pip']]],['say','C','Not even with Pip on top!','Cả khi có Pip đứng lên trên cũng chưa bằng!'],
    ['fly','polly',64,60,900],['say','P','I am tall!','Tớ cao này!'],['par',[['rot','to',14,500],['mv','polly',74,52,500],['sfx','creak']]],['par',[['mv','polly',84,4,600],['sfx','slide']]],['par',[['rot','to',0,300],['mv','pip',22,4,500,{arc:8}],['sfx','giggle']]]]},
- {t:'lam',n:'Ôn: ghép bông hoa từ hình tròn, chữ nhật và tam giác để làm bìa',bg:T,guide:1,de:'các hình ghép sát nhau thành bông hoa',cast:[],props:[['zs','zone',22,5,4,{ar:.22}],['zc','zone',22,23,12,{ar:1}],['z1','zone',14.4,36.4,7,{ar:.92}],['z2','zone',22,39.4,7,{ar:.92}],['z3','zone',29.6,36.4,7,{ar:.92}],
-   A('tron','h-tron-nau',50,4,{w:12,z:3,on:'*'}),A('cn','h-cn-xanh',63,4,{w:4,z:3,on:'*'}),A('t1','h-tg-vang',74,4,{w:7,z:3,on:'*'}),A('t2','h-tg-vang',84,4,{w:7,z:3,on:'*'}),A('t3','h-tg-vang',94,4,{w:7,z:3,on:'*'})],
+ {t:'lam',n:'Ôn: ghép bông hoa từ hình tròn, chữ nhật và tam giác để làm bìa',bg:T,guide:1,de:'các hình ghép sát nhau thành bông hoa',cast:[],props:[['zs','zone',22,5,4,{ar:.22}],['zc','zone',22,30.7,12,{ar:1}],['z1','zone',11.6,48,10.2,{ar:.917}],['z2','zone',22,48,10.2,{ar:.917}],['z3','zone',32.4,48,10.2,{ar:.917}],
+   A('tron','h-tron-nau',46,4,{w:12,z:3,on:'*'}),A('cn','h-cn-xanh',58,4,{w:4,z:3,on:'*'}),A('t1','h-tg-vang',70,4,{w:10.2,z:3,on:'*'}),A('t2','h-tg-vang',81.2,4,{w:10.2,z:3,on:'*'}),A('t3','h-tg-vang',92.4,4,{w:10.2,z:3,on:'*'})],
   do:{k:'drag',items:[['cn','zs'],['tron','zc'],['t1','z1'],['t2','z2'],['t3','z3']],grp:{cn:'S',zs:'S',tron:'C',zc:'C',t1:'T',t2:'T',t3:'T',z1:'T',z2:'T',z3:'T'},spread:0,lift:0,sk:SK.sh6,c:'build:flower',
    cmd:['Make a sunflower for the cover of the diary! Put each shape in its place.','Con ghép một bông hướng dương cho bìa nhật ký nhé! Hình nào đặt vào chỗ của hình đó.'],
    bad:{cn:['The long rectangle is the stem.','Hình chữ nhật dài là cái thân.'],tron:['The circle is the middle of the flower.','Hình tròn là giữa bông hoa.'],t1:['The triangles are the petals, at the top.','Mấy hình tam giác là cánh hoa, ở trên cùng.'],t2:['The triangles are the petals, at the top.','Mấy hình tam giác là cánh hoa, ở trên cùng.'],t3:['The triangles are the petals, at the top.','Mấy hình tam giác là cánh hoa, ở trên cùng.']},

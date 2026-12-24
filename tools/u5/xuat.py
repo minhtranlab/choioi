@@ -14,28 +14,29 @@ try:
         D = pg.evaluate("""()=>({common:U5.COMMON, levels:window.__u5.L.map((L,i)=>({i,key:L.key,en:L.en,vi:L.vi,clue:L.clue,pool:L.pool||null,lines:window.__u5.lines(L),pages:window.__u5.walk(L,!!L.pool)}))})"""); b.close()
 finally:
     srv.terminate()
-KIND = {'doc': 'Đọc', 'xem': 'Xem', 'lam': 'Làm', 'the': 'Thẻ'}; WHO = {'C': 'Chồi', 'P': 'Polly', 'Lam': 'Lam', 'Na': 'Na', 'Ben': 'Ben', 'Bac': 'Bác', 'Mum': 'Mẹ Pip', 'Dog': 'Chó', 'Cat': 'Mèo', 'Bird': 'Chim', 'Cow': 'Bò', 'Pig': 'Lợn', 'Horse': 'Ngựa', 'Duck': 'Vịt'}
+KIND = {'doc': 'Đọc', 'xem': 'Xem', 'lam': 'Làm', 'the': 'Thẻ'}; WHO = {'C': 'Chồi', 'P': 'Polly', 'Lam': 'Lam', 'Na': 'Na', 'Ben': 'Ben', 'Bac': 'Bác', 'Mum': 'Mẹ Pip', 'DiSau': 'Dì Sáu', 'Dog': 'Chó', 'Cat': 'Mèo', 'Bird': 'Chim', 'Cow': 'Bò', 'Pig': 'Lợn', 'Horse': 'Ngựa', 'Duck': 'Vịt'}
 def head(li):   # what the chapter teaches: the comment at the top of its file
     src = open(os.path.join(ROOT, 'u5-thu', 'src', f'man-{li:02d}.js'), encoding='utf-8').read(); m = re.match(r'/\*(.*?)\*/', src, re.S)
     return [x.strip() for x in m.group(1).strip().split('\n')] if m else []
 out = os.path.join(ROOT, 'docs', 'u5', 'huong-a-trang'); os.makedirs(out, exist_ok=True)
 for f in os.listdir(out):
     if f.startswith('man-'): os.remove(os.path.join(out, f))
-idx = ['# Hướng A · Theo dòng nước về nhà: truyện chia trang', '',
+idx = ['# Hướng A · Hạt to bí ẩn: truyện chia trang', '',
        'Các file trong thư mục này do `tools/u5/xuat.py` viết ra từ chính dữ liệu màn của bản thử (`u5-thu/src/man-NN.js`), nên lời ở đây luôn trùng với lời trong app. Sửa lời thì sửa trong file màn, rồi chạy `python3 tools/u5/build.py && python3 tools/u5/xuat.py`.', '',
        '## Cách đọc', '',
        '- **Đọc**: trang truyện, tối đa 2 câu, bé nghe rồi lật trang. **Xem**: trang chỉ xem (cảnh chuyển động, cảnh hài). **Làm**: bé làm việc của trang, làm xong góc lật trang mới hiện.',
        '- Mỗi dòng lời: người nói, câu tiếng Anh, rồi câu tiếng Việt in nghiêng. Từ mới của màn nằm giữa hai dấu sao trong file màn và được tô trên màn hình.',
        '- "→ Bé …" là một lần bé làm. Trước mỗi lần bé làm có tối đa 2 câu (kiểm bằng `tools/u5/kiem_cau.py`).',
        '- "Nếu chọn sai" là câu Chồi chỉ nói khi bé chọn sai lựa chọn đó.', '',
-       '## Đúng, sai chung cho mọi trang Làm (luật phiếu #6, giữ nguyên ở phiếu #9)', '',
+       '## Đúng, sai chung cho mọi trang Làm (luật phiếu #6, giữ nguyên ở phiếu #13)', '',
        '- Lựa chọn chạm được ngay khi câu hỏi bắt đầu. Bé chọn đúng trước khi câu hỏi hết: câu hỏi dừng, Chồi khen luôn.',
        '- Bé chọn sai trước khi câu hỏi hết: không tính là sai. Chồi nói "Listen!" rồi đọc lại câu hỏi.',
        '- Bé chọn sai sau khi câu hỏi hết: Chồi nói lựa chọn đó là gì, rồi "Try again!". Sai lần thứ hai: bàn tay tới chỉ đáp án và ở lại đó.',
        '- Bé không làm gì: bàn tay gợi ý hiện theo đồng hồ (kiểu chạm mới 4 giây → thêm 6 → thêm 8 → làm cùng bé; kiểu quen 5,5 → 8 → 10; câu cần nghĩ 8 giây, tay lướt dưới vùng lựa chọn).',
        '- Việc ngoài màn hình (vỗ tay, sờ mũi, giậm chân): không chạm, app chờ vài giây rồi đi tiếp.',
        '- Trang nói vào micro: micro luôn hiện, app phát lại giọng bé. Bé không nói thì Chồi nói cùng bé một lần rồi đi tiếp.',
-       '- Trang ký tên (cuối mỗi màn): bé tô chữ đầu của tên mình lên thẻ bạn thú, từng nét một, bắt đầu từ chấm xanh (thói quen nối từ Unit 3). Chồi không đọc tên bé.', '',
+       '- Trang ký tên (cuối mỗi màn): bé tô tên mình lên trang nhật ký, từng nét một, bắt đầu từ chấm xanh. Màn 0–4 tô chữ đầu (thói quen nối từ Unit 3, 4), Màn 5–7 tô hai chữ đầu, Màn 8 và 9 tô cả tên. Chồi không đọc tên bé.',
+       '- Trang tách thành hai phần: bé kéo mọi thứ vào hai chỗ, cách nào cũng đúng miễn chỗ nào cũng có; Chồi nói lại hai phần ("Two and three make five."). Lượt hai phải là một cách khác; lặp lại cách cũ không tính là sai, Chồi chỉ nhắc thử cách khác.', '',
        '## Các màn', '', '| Màn | Tên | Số trang (Đọc / Xem / Làm) | Học gì | File |', '|---|---|---|---|---|']
 tot = collections.Counter()
 for L in D['levels']:
@@ -43,10 +44,10 @@ for L in D['levels']:
     if L['pool']: note = f"{len([P for P in pages if not P['n'].startswith('Trạm theo')])} trang cố định + 2 trong {len(L['pool'])} trạm theo dữ liệu"
     else: note = f"{len(pages)} ({cnt['doc']} / {cnt['xem']} / {cnt['lam']})"; tot.update(cnt)
     idx.append(f"| {li} | {L['vi']} · {L['en']} | {note} | {H[1] if len(H) > 1 else ''} | [{fn}]({fn}) |")
-    md = [f"# Màn {li} · {L['vi']} ({L['en']})", ''] + [h for h in H[1:]] + ['', f"Thẻ bạn thú cuối màn: “{L['clue'][1]}” · *{L['clue'][2]}*", '']
-    if L['pool']: md += ['Màn ôn: bốn trạm đầu luôn có. Hai trạm tiếp theo app chọn theo những điều bé chọn sai nhiều nhất ở Màn 0–9 (chưa có dữ liệu thì lấy "giác quan" và "đếm"). Dưới đây in đủ mọi trạm có thể gặp.', '']
+    md = [f"# Màn {li} · {L['vi']} ({L['en']})", ''] + [h for h in H[1:]] + ['', f"Trang nhật ký cuối màn: “{L['clue'][1]}” · *{L['clue'][2]}*", '']
+    if L['pool']: md += ['Màn ôn: bốn trạm đầu luôn có. Hai trạm tiếp theo app chọn theo những điều bé chọn sai nhiều nhất ở Màn 0–8 (chưa có dữ liệu thì lấy "cây cần gì" và "số còn thiếu"). Dưới đây in đủ mọi trạm có thể gặp.', '']
     for pi, P in enumerate(L['pages']):
-        t = '## Thẻ bạn thú' if P['t'] == 'the' else ('## ' + P['n'] + ' (chơi tự do, không có đúng sai)') if P['t'] == 'thuong' else f"## Trang {pi + 1} · {KIND[P['t']]} · {P['n']}" + (' · cảnh hài' if P.get('funny') else '')
+        t = '## Trang nhật ký cây' if P['t'] == 'the' else ('## ' + P['n'] + ' (chơi tự do, không có đúng sai)') if P['t'] == 'thuong' else f"## Trang {pi + 1} · {KIND[P['t']]} · {P['n']}" + (' · cảnh hài' if P.get('funny') else '')
         md.append(t)
         if P['sk']: md.append('Kỹ năng: ' + ', '.join(f'`{k}`' for k in P['sk']))
         md.append('')
@@ -56,14 +57,14 @@ for L in D['levels']:
             md.append(f"- {tag}**{WHO.get(e['who'], e['who'])}:** {e['en']}  \n  *{e['vi']}*")
         md.append('')
     open(os.path.join(out, fn), 'w', encoding='utf-8').write('\n'.join(md) + '\n')
-idx += ['', f"Màn 0–9 cộng lại: {sum(tot.values())} trang ({tot['doc']} Đọc, {tot['xem']} Xem, {tot['lam']} Làm)."]
+idx += ['', f"Màn 0–8 cộng lại: {sum(tot.values())} trang ({tot['doc']} Đọc, {tot['xem']} Xem, {tot['lam']} Làm)."]
 open(os.path.join(out, 'README.md'), 'w', encoding='utf-8').write('\n'.join(idx) + '\n')
 # ---- the lines for the recorded voice: same shape as voice/pending-unit1.json
 seen = collections.OrderedDict()
 def add(part, who, en, vi):
     en = en.strip(); vi = (vi or '').strip()
     if not en: return
-    w = who if who in ('Lam', 'Na', 'Ben', 'Bac') else None; k = (w, en, vi)
+    w = who if who in ('Lam', 'Na', 'Ben', 'DiSau') else None; k = (w, en, vi)
     if k in seen:
         if seen[k]['part'] != part: seen[k]['part'] = 'u5-chung'
         return

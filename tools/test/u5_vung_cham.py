@@ -20,7 +20,7 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SIZES = {'ipad10': (1180, 740), 'ipadmini': (1133, 660), 'ipadpro': (1366, 950)}
 UA = 'Mozilla/5.0 (iPad; CPU OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1'
-ap = argparse.ArgumentParser(); ap.add_argument('--levels', default='0,1,2,3,4,5,6,7,8,9,10'); ap.add_argument('--sizes', default='ipad10,ipadmini'); ap.add_argument('--min', type=int, default=64)
+ap = argparse.ArgumentParser(); ap.add_argument('--levels', default='0,1,2,3,4,5,6,7,8,9'); ap.add_argument('--sizes', default='ipad10,ipadmini'); ap.add_argument('--min', type=int, default=64)
 ap.add_argument('--jobs', type=int, default=2); ap.add_argument('--toc', type=float, default=0.35); ap.add_argument('--out', default='/tmp/u5-vung-cham.json'); A = ap.parse_args()
 HOOK = r"""()=>{ if(window.__T) return; window.__T=[]; const oc=HTMLElement.prototype.click;
   const name=e=>(e.dataset&&e.dataset.id?'#'+e.dataset.id+' ':'')+e.tagName.toLowerCase()+'.'+String(e.className&&e.className.baseVal!=null?e.className.baseVal:e.className).trim().replace(/\s+/g,'.').slice(0,50);

@@ -3,7 +3,7 @@
    🔁 đếm ra 10 (Unit 4) · con vật ăn gì (Unit 4: chim ăn hạt) · "What is this?" (Unit 3)
    Nối Unit 4: sáng hôm sau bữa tiệc ở Vịnh Dương Xỉ, cả đội đã về Sân chơi với túi hạt mẹ Pip tặng. */
 (()=>{ const {A,KIDS,PL,SK,sign}=U5.H, G='san-choi', T='san-choi-tron', XS=[30,40.4,50.8,61.2,71.6,82];
- const PLANT=(big)=>big?[['re','do/bp-re',50,3,30,{z:1}],['than','do/bp-than',50,22,4.6,{z:2,on:'re'}],['la','do/bp-la',60,38,16,{z:3,on:'than'}],['hoa','do/bp-hoa',50,58,18,{z:4,on:'than'}]]
+ const PLANT=(big)=>big?[['re','do/bp-re',50,1,30,{z:1}],['than','do/bp-than',50,26.5,4.6,{z:3,on:'re'}],['la','do/bp-la',62,42.5,16,{z:2,on:'than'}],['hoa','do/bp-hoa',50,64,18,{z:4,on:'than'}]]
    :[['re','do/bp-re',78,3,18,{z:1}],['than','do/bp-than',78,14.4,2.8,{z:2,on:'re'}],['la','do/bp-la',84,24,9.6,{z:3,on:'than'}],['hoa','do/bp-hoa',78,36,11,{z:4,on:'than'}]];
 U5.L[0]={key:'tui-hat',en:'The Seed Bag',vi:'Túi hạt giống',bg0:'san-choi',
  clue:['do/nk-0','A page for the Plant Diary: the bag of seeds!','Một trang cho Nhật ký cây: túi hạt giống!'],

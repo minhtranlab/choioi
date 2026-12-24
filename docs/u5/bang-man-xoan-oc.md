@@ -1,4 +1,4 @@
-# Unit 5 · Bảng màn xoắn ốc (bản 1, 24/12/2026 · phiếu #13)
+# Unit 5 · Bảng màn xoắn ốc (bản 2, 24/12/2026 · phiếu #13 · đã khớp với bản dựng `u5-thu/`)
 
 Chương 5 · Plants · 15 kỹ năng (14 chính + 1 Mầm: PLANT.01). **10 màn: 9 màn truyện (Màn 0–8) + 1 màn ôn (Màn 9).** Ba hướng truyện ở `docs/u5/ba-huong/` dùng chung bảng này. Cách làm theo `claude/u2-bang-man-xoan-oc.md` (bản 4); phần ôn khớp với `docs/u3/bang-man-xoan-oc.md` và `docs/u4/bang-man-xoan-oc.md` (cả hai đã có trên main lúc viết).
 
@@ -21,14 +21,14 @@ Chất keo chạy suốt chương, không tính là điều mới:
 | Màn | ⭐ Mới chính | ➕ Mới phụ | 🟡 Mầm | 🔁 Ôn |
 |---|---|---|---|---|
 | 0 | từ của việc trồng cây: seed, soil, pot; "This is a ___." | – | bộ phận của cây: flower, leaf, stem, root (PLANT.01) | <u>đếm ra 10</u> (đếm hạt trong túi) · <u>con vật ăn gì</u> (chim ăn hạt) · **"What is this?"** (nền cho "This is a ___.") |
-| 1 | mẫu AB: chép lại, rồi xếp tiếp (SORT.06) | âm đầu và chữ **o** (orange, octopus); tô chữ o | – | seed, soil, pot · flower, leaf · *xếp theo màu, "They are all ___" (nền cho mẫu)* · <u>đếm ra 6</u> · **"Can I have ___, please?"** · <u>chữ c, d</u> (nền cho chữ mới: o khác c ở chỗ khép kín) |
-| 2 | cây cần gì: soil, water, sun; "A plant needs ___." (PLANT.02) | tách một nhóm (4, rồi 5) thành hai phần theo nhiều cách (ADD.04) | – | mẫu AB · chữ o · <u>first, then, last</u> (ba bước gieo hạt) · <u>gộp đến 5</u> (nền cho tách) · chia đều (U2, nền cho tách) |
-| 3 | ghi nhật ký cây: nhìn xem cái gì đổi khác, rồi vẽ lại (PLANT.04) | âm đầu và chữ **n** (nest, nose); tô chữ n | – | cây cần gì · tách 5 theo cách khác · root, stem, leaf (rễ ra trước) · chữ o |
-| 4 | thiếu nước, thiếu ánh sáng thì cây ra sao (PLANT.03); "The plant is ___." | số còn thiếu trong dãy: trong 1–5, rồi trong 6–10 (NUM.14) | – | nhìn xem cái gì đổi khác · chữ n (lẫn o, m) · cây cần gì · <u>xếp số 1–10</u> (nền cho số còn thiếu) · **số liền trước, liền sau** (nền) · *buồn, "I feel sad"* |
-| 5 | số nào nhiều hơn, số nào ít hơn: có đồ vật kèm mặt số, rồi chỉ còn mặt số (NUM.13) | âm đầu và chữ **k** (kite, key); tô chữ k | – | thiếu nước, thiếu sáng · số còn thiếu trong 1–10 · **nhiều hơn/ít hơn bằng ghép một–một, ghép số với nhóm** (nền) · dài/ngắn (U2: que dài, que ngắn) |
+| 1 | mẫu AB: chép lại, rồi xếp tiếp (SORT.06) | âm đầu và chữ **o** (orange, octopus); tô chữ o | – | seed, soil, pot · flower · *xếp theo màu, "They are all ___" (nền cho mẫu)* · <u>đếm ra 6</u> · **"Can I have ___, please?"** · <u>chữ c, d</u> (nền cho chữ mới: o khác c ở chỗ khép kín) |
+| 2 | cây cần gì: soil, water, sun; "A plant needs ___." (PLANT.02) | tách một nhóm (4, rồi 5) thành hai phần theo nhiều cách (ADD.04) | – | mẫu AB (to, nhỏ) · chữ o (lẫn c, d) · <u>first, then, last</u> (ba bước gieo hạt) · chia đều 4 hạt (U2, nền cho tách) · <u>gộp</u> (Chồi nói lại "Two and two make four.") |
+| 3 | ghi nhật ký cây: nhìn xem cái gì đổi khác, rồi vẽ lại (PLANT.04) | âm đầu và chữ **n** (nest, nose); tô chữ n | – | cây cần gì · tách 5 theo cách khác · root, stem, leaf (rễ ra trước) · chữ o (lẫn với n, m) |
+| 4 | thiếu nước, thiếu ánh sáng thì cây ra sao (PLANT.03); "The plant is ___." | số còn thiếu trong dãy: trong 1–5, rồi trong 6–10 (NUM.14) | – | nhìn xem cái gì đổi khác · chữ n (lẫn o, m) · cây cần gì · <u>xếp số 1–5</u> (nền cho số còn thiếu) · **số liền sau** (chỉ là lời gợi ý "đếm tiếp" khi bé chọn sai) · *buồn* (mặt Lam, không có trang hỏi) |
+| 5 | số nào nhiều hơn, số nào ít hơn: có đồ vật kèm mặt số, rồi chỉ còn mặt số (NUM.13) | âm đầu và chữ **k** (kite, key); tô chữ k | – | thiếu nước, thiếu sáng · số còn thiếu trong 1–10 · **nhiều hơn** (hai nhóm que có kèm mặt số, nền cho so hai số) · dài/ngắn (U2: que dài, que ngắn) |
 | 6 | cây lớn lên theo thứ tự: seed, sprout, plant; "First a seed, then a sprout." (PLANT.05) | một số gồm hai phần, gọi tên hai phần: "2 and 3 are parts of 5." (GRP.03) | – | số nào nhiều hơn · chữ k (lẫn n, o) · tách 5 (nền cho hai phần) · <u>first, then, last</u> (nền cho thứ tự) · <u>con vật ăn gì</u> (Pip ăn lá) |
-| 7 | ghép một bức tranh từ các hình và gọi tên hình đã dùng (SHAPE.06) | âm đầu và chữ **i** (insect, ink); tô chữ i | – | seed, sprout, plant · hai phần của 5 · *tròn, vuông, tam giác, chữ nhật* và cạnh, góc (U2) (nền cho ghép hình) · chữ k |
-| 8 | tả một bức tranh bằng hai câu (LS.07) | tô cả tên mình (WR.07) | – | ghép tranh từ hình · chữ i, rồi lẫn cả o, n, k, i · flower, leaf, stem, root trên cây đã lớn · cây cần gì · số nào nhiều hơn · *"I feel proud"* |
+| 7 | ghép một bức tranh từ các hình và gọi tên hình đã dùng (SHAPE.06) | âm đầu và chữ **i** (insect, ink); tô chữ i | – | seed, sprout, plant · hai phần của 5 · *tròn, vuông, tam giác, chữ nhật* và góc (U2) (nền cho ghép hình) · chữ k (làm đáp án nhiễu của chữ i, cùng với **t**) |
+| 8 | tả một bức tranh bằng hai câu (LS.07) | tô cả tên mình (WR.07) | – | ghép tranh từ hình · chữ i, rồi lẫn cả o, n, k, i · flower, leaf, stem, root trên cây đã lớn · cây cần gì · số nào nhiều hơn |
 | 9 Ôn | – | – | – | 2 trạm chọn theo dữ liệu của bé trong 10 nhóm (chưa có dữ liệu: "cây cần gì" + "số còn thiếu"); luôn có: tả tranh bằng hai câu, hình và chữ đầu trong o, n, k, i, hai phần của 5, mẫu AB, *"I feel proud"*, tô cả tên mình; bài vè có động tác "I am a seed" |
 
 ## Kiểm luật
@@ -41,8 +41,8 @@ Chất keo chạy suốt chương, không tính là điều mới:
   - Tên mình: chữ đầu (Màn 0–4) → hai chữ đầu (Màn 5–7) → cả tên (Màn 8, 9).
 - **Mọi điều mới được ôn ngay màn sau.** Cột 🔁 của mỗi màn mở đầu bằng các điều mới của màn trước. Hai điều mới của Màn 8 có trạm luôn có ở Màn 9.
 - **Ôn theo độ khó.**
-  - Khó và là nền của bài mới: xếp số 1–10 và số liền trước/sau (Màn 4, ngay trước số còn thiếu); ghép số với nhóm và nhiều hơn/ít hơn (Màn 5, ngay trước so hai số); gộp đến 5 và chia đều (Màn 2, ngay trước tách); first, then, last (Màn 2 và 6); chữ đã học (mỗi chữ mới đi kèm một lượt hỏi lẫn chữ dễ nhầm: o với c, n với m, k với chữ có nét sổ, i với chữ t).
-  - Vừa, đặt ngay trước bài cần nó: xếp theo màu và "They are all ___" (Màn 1, trước mẫu AB); tên hình, cạnh và góc (Màn 7, trước ghép hình); "What is this?" (Màn 0, trước "This is a ___.").
+  - Khó và là nền của bài mới: xếp số 1–5 (Màn 4, ngay trước số còn thiếu); nhiều hơn/ít hơn với hai nhóm đồ vật (Màn 5, ngay trước so hai số); chia đều (Màn 2, ngay trước tách); first, then, last (Màn 2 và 6); chữ đã học (mỗi chữ mới đi kèm một lượt hỏi lẫn chữ dễ nhầm: o với c, n với m, k với chữ có nét sổ, i với chữ t).
+  - Vừa, đặt ngay trước bài cần nó: xếp theo màu và "They are all ___" (Màn 1, trước mẫu AB); tên hình và góc (Màn 7, trước ghép hình); "What is this?" (Màn 0, trước "This is a ___.").
   - Dễ: đếm ra (Màn 0, 1), con vật ăn gì (Màn 0, 6), dài/ngắn (Màn 5), cảm xúc. Màu và vỗ tay theo tiếng chỉ ôn trong Fun Mix, như các unit trước.
 - **Thứ tự cần có** (cột prereqs của giáo trình): bộ phận cây trước "cây cần gì" (PLANT.02 cần PLANT.01); "cây cần gì" trước "thiếu thì sao" và trước ghi nhật ký; ghi nhật ký trước thứ tự seed, sprout, plant (PLANT.05 cần PLANT.04: bé xếp chính ba trang nhật ký của mình); gộp trước tách, tách trước "hai phần của một số" (GRP.03 cần ADD.04); xếp số trước số còn thiếu (NUM.14 cần NUM.12); ghép số với nhóm và so nhóm trước so hai số (NUM.13 cần NUM.08, SORT.05); cạnh, góc trước ghép hình (SHAPE.06 cần SHAPE.03); nói cả câu và lượt lời trước tả tranh (LS.07 cần LS.03, LS.06); chữ đầu của tên trước cả tên (WR.07 cần WR.05, WR.06).
 - **Màn 0 nhẹ.** Mầm (bốn bộ phận của cây) + ba từ seed, soil, pot. Không có chữ, không có phép tính mới.
@@ -64,7 +64,7 @@ Chất keo chạy suốt chương, không tính là điều mới:
 
 | Kỹ năng Chương 5 | Dạy ở | Ôn ở |
 |---|---|---|
-| L2.W.PLANT.01 (Mầm) bộ phận của cây: flower, leaf, stem, root | Màn 0 | Màn 1, 3, 8, 9 |
+| L2.W.PLANT.01 (Mầm) bộ phận của cây: flower, leaf, stem, root | Màn 0 | Màn 1, 3, 8, 9 (trạm theo dữ liệu) |
 | L2.W.PLANT.02 cây cần water, sun, soil | Màn 2 (seed, soil, pot gặp từ Màn 0) | Màn 3, 4, 8, 9 |
 | L2.W.PLANT.03 thiếu nước, thiếu ánh sáng thì sao | Màn 4 | Màn 5, 9 |
 | L2.W.PLANT.04 gieo hạt, ghi lại thay đổi (vẽ) | Màn 3 (gieo ở Màn 2; mỗi màn thêm một trang nhật ký) | Màn 4, 6, 9 |
@@ -90,19 +90,31 @@ Chất keo chạy suốt chương, không tính là điều mới:
 | 4 | con vật ăn gì | 0, 6 |
 | 4 | first, then, last | 2, 6 |
 | 4 | gộp hai nhóm đến 5 | 2 |
-| 4 | xếp số 1–10 | 4 |
+| 4 | xếp số (1–5) | 4 |
 | 4 | chữ d, c, g, m | 1 (c, d), 4 (m), 9 (lẫn với chữ mới) |
 | 3 | "What is this?" | 0 |
 | 3 | "Can I have ___, please?" | 1 |
-| 3 | số liền trước, liền sau | 4 |
-| 3 | nhiều hơn/ít hơn/bằng nhau; ghép số với nhóm | 5 |
+| 3 | số liền sau | 4 (lời gợi ý) |
+| 3 | nhiều hơn/ít hơn | 5 |
 | 3 | chữ đầu của tên (WR.05), chữ t | 0–4 (ký tên), 7 (i khác t) |
 | 2 | chia đều | 2 |
 | 2 | dài/ngắn | 5 |
-| 2 | cạnh và góc | 7 |
+| 2 | góc | 7 |
 | 1 | xếp theo màu, "They are all ___" | 1 |
 | 1 | tròn, vuông, tam giác, chữ nhật | 7 |
-| 1 | cảm xúc, "I feel ___" | 4 (sad), 8 và 9 (proud) |
+| 1 | cảm xúc, "I feel ___" | 4 (buồn, trong truyện), 9 ("I feel proud") |
+
+## Bản dựng khác bảng lúc đầu ở đâu
+
+Bảng ở trên đã sửa theo bản dựng. Ghi lại để Brain biết chỗ nào đổi và vì sao:
+
+- **Khung 8 trang Làm buộc phải bớt ôn.** Mỗi màn có 3 trang Làm cho điều mới chính, 2 cho điều mới phụ, 1 trang ký tên, còn lại 2 trang cho ôn (Màn 0 và 8: 7 trang Làm). Vì vậy mỗi trang ôn thường gộp hai lượt hỏi (ví dụ Màn 8 trang 4: "cây cần gì" rồi "số nào nhiều hơn").
+- **Màn 3:** không có trang ôn đếm lùi. Chỉ còn tiếng đếm của các bạn trong trang Xem.
+- **Màn 4:** xếp số chỉ làm với 1–5 (thẻ số của năm cái chậu). Số liền sau không có trang riêng, chỉ là lời gợi ý khi bé chọn sai số còn thiếu ("Count on: six, seven…").
+- **Màn 4, cảm xúc:** Lam buồn khi thấy cây rũ, nhưng không có trang hỏi "How does Lam feel?". "I feel proud" chỉ có ở Màn 9.
+- **Màn 5:** phần nền chỉ còn "sáu que và bốn que, bên nào nhiều hơn" có kèm mặt số; không có trang ghép một–một riêng.
+- **Màn 9:** bộ phận của cây (PLANT.01) nằm trong 10 trạm theo dữ liệu, không phải trạm luôn có.
+- **Thứ tự trang cuối Màn 9:** trang ký tên đứng trước hai trang kết, để câu cuối cùng của Unit 5 là "How will we get there?".
 
 ## Unit 5 kết thúc ở đâu (để Unit 6 nối tiếp)
 

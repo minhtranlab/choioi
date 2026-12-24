@@ -1,0 +1,3884 @@
+[
+{
+"part": "u5-chung",
+"en": "Listen!",
+"vi": "Con nghe nhé!"
+},
+{
+"part": "u5-chung",
+"en": "Try again!",
+"vi": "Con thử lại nhé!"
+},
+{
+"part": "u5-chung",
+"en": "Turn the page!",
+"vi": "Con lật trang nhé!"
+},
+{
+"part": "u5-chung",
+"en": "Tap the microphone, and say it!",
+"vi": "Con chạm vào micro rồi nói nhé!"
+},
+{
+"part": "u5-chung",
+"en": "Let’s say it together!",
+"vi": "Mình cùng nói nhé!"
+},
+{
+"part": "u5-chung",
+"en": "Listen! That’s you!",
+"vi": "Nghe này, giọng của con đấy!"
+},
+{
+"part": "u5-chung",
+"en": "This is your name! Tap your name.",
+"vi": "Đây là tên của con! Con chạm vào tên mình nhé."
+},
+{
+"part": "u5-chung",
+"en": "Now tap your name!",
+"vi": "Giờ con chạm vào tên mình nhé!"
+},
+{
+"part": "u5-chung",
+"en": "That is a friend’s name.",
+"vi": "Đó là tên của một bạn khác."
+},
+{
+"part": "u5-chung",
+"en": "You found your name!",
+"vi": "Con tìm ra tên mình rồi!"
+},
+{
+"part": "u5-chung",
+"en": "You looked again, and found your name!",
+"vi": "Con nhìn lại và tìm ra tên mình rồi!"
+},
+{
+"part": "u5-chung",
+"en": "Hello! Hello!",
+"vi": "Xin chào! Xin chào!",
+"polly": true
+},
+{
+"part": "u5-chung",
+"en": "Hi! I’m Lam!",
+"vi": "Chào bạn! Mình là Lam!",
+"who": "Lam"
+},
+{
+"part": "u5-chung",
+"en": "Hi! I’m Na!",
+"vi": "Chào bạn! Mình là Na!",
+"who": "Na"
+},
+{
+"part": "u5-chung",
+"en": "Hi! I’m Ben!",
+"vi": "Chào bạn! Mình là Ben!",
+"who": "Ben"
+},
+{
+"part": "u5-chung",
+"en": "Keep your finger on it. Hold, hold, hold!",
+"vi": "Con giữ ngón tay thật lâu nhé. Giữ, giữ, giữ!"
+},
+{
+"part": "u5-chung",
+"en": "One.",
+"vi": "Một."
+},
+{
+"part": "u5-chung",
+"en": "Two.",
+"vi": "Hai."
+},
+{
+"part": "u5-chung",
+"en": "Three.",
+"vi": "Ba."
+},
+{
+"part": "u5-chung",
+"en": "Four.",
+"vi": "Bốn."
+},
+{
+"part": "u5-chung",
+"en": "Five.",
+"vi": "Năm."
+},
+{
+"part": "u5-chung",
+"en": "Six.",
+"vi": "Sáu."
+},
+{
+"part": "u5-chung",
+"en": "Seven.",
+"vi": "Bảy."
+},
+{
+"part": "u5-chung",
+"en": "Eight.",
+"vi": "Tám."
+},
+{
+"part": "u5-chung",
+"en": "Nine.",
+"vi": "Chín."
+},
+{
+"part": "u5-chung",
+"en": "Ten.",
+"vi": "Mười."
+},
+{
+"part": "u5-chung",
+"en": "Trace the first letter of your name, from the green dot!",
+"vi": "Con tô chữ đầu của tên mình nhé, bắt đầu từ chấm xanh!"
+},
+{
+"part": "u5-chung",
+"en": "Sign your diary page: trace your letter!",
+"vi": "Con ký lên trang nhật ký nhé: tô chữ của con!"
+},
+{
+"part": "u5-chung",
+"en": "You wrote the first letter of your name!",
+"vi": "Con viết được chữ đầu của tên mình rồi!"
+},
+{
+"part": "u5-chung",
+"en": "Sign your diary page: trace two letters of your name!",
+"vi": "Con ký lên trang nhật ký nhé: tô hai chữ đầu của tên con!"
+},
+{
+"part": "u5-chung",
+"en": "You wrote two letters of your name!",
+"vi": "Con viết được hai chữ của tên mình rồi!"
+},
+{
+"part": "u5-chung",
+"en": "Write your name: trace every letter!",
+"vi": "Con viết tên mình nhé: tô từng chữ một!"
+},
+{
+"part": "u5-chung",
+"en": "You wrote your name!",
+"vi": "Con viết được tên mình rồi!"
+},
+{
+"part": "u5-chung",
+"en": "One and three make four.",
+"vi": "Một với ba là bốn."
+},
+{
+"part": "u5-chung",
+"en": "Two and two make four.",
+"vi": "Hai với hai là bốn."
+},
+{
+"part": "u5-chung",
+"en": "Three and one make four.",
+"vi": "Ba với một là bốn."
+},
+{
+"part": "u5-chung",
+"en": "One and four make five.",
+"vi": "Một với bốn là năm."
+},
+{
+"part": "u5-chung",
+"en": "Two and three make five.",
+"vi": "Hai với ba là năm."
+},
+{
+"part": "u5-chung",
+"en": "Three and two make five.",
+"vi": "Ba với hai là năm."
+},
+{
+"part": "u5-chung",
+"en": "Four and one make five.",
+"vi": "Bốn với một là năm."
+},
+{
+"part": "u5-man0",
+"en": "The team is back at the Playground, with a present from Fern Cove.",
+"vi": "Cả đội đã về tới Sân chơi, mang theo một món quà từ Vịnh Dương Xỉ."
+},
+{
+"part": "u5-man0",
+"en": "The bag of seeds from Pip’s mum!",
+"vi": "Túi hạt giống mẹ Pip tặng đây!",
+"who": "Na"
+},
+{
+"part": "u5-man0",
+"en": "Na opens the bag: little seeds roll out, and one very big seed!",
+"vi": "Na mở túi: những hạt nhỏ lăn ra, và có một hạt thật to!"
+},
+{
+"part": "u5-man0",
+"en": "What will grow from them?",
+"vi": "Chúng sẽ mọc thành cây gì nhỉ?",
+"who": "Ben"
+},
+{
+"part": "u5-man0",
+"en": "Ben needs ten seeds to plant. Put ten in the bowl, then ring the bell!",
+"vi": "Ben cần mười hạt để gieo. Con bỏ mười hạt vào tô, xong thì rung chuông nhé!"
+},
+{
+"part": "u5-man0",
+"en": "You counted out ten seeds!",
+"vi": "Con đếm ra đúng mười hạt rồi!"
+},
+{
+"part": "u5-man0",
+"en": "You looked again, and counted out ten seeds!",
+"vi": "Con nhìn lại và đếm ra đúng mười hạt rồi!"
+},
+{
+"part": "u5-man0",
+"en": "Not ten yet! Count, and put in some more.",
+"vi": "Chưa đủ mười đâu! Con đếm rồi bỏ thêm nhé."
+},
+{
+"part": "u5-man0",
+"en": "Ten is enough! Now ring the bell.",
+"vi": "Mười hạt là đủ rồi! Giờ con rung chuông nhé."
+},
+{
+"part": "u5-man0",
+"en": "Yum! More seeds?",
+"vi": "Ngon quá! Còn hạt không?",
+"polly": true
+},
+{
+"part": "u5-man0",
+"en": "A bird eats seeds!",
+"vi": "Con chim ăn hạt!"
+},
+{
+"part": "u5-man0",
+"en": "Polly looks at the two seeds left. What does a bird eat?",
+"vi": "Polly nhìn hai hạt còn lại. Con chim ăn gì nhỉ?"
+},
+{
+"part": "u5-man0",
+"en": "That is a fish.",
+"vi": "Đó là con cá."
+},
+{
+"part": "u5-man0",
+"en": "That is a banana.",
+"vi": "Đó là quả chuối."
+},
+{
+"part": "u5-man0",
+"en": "Not the big one, Polly: that seed is for planting!",
+"vi": "Hạt to thì không được đâu Polly: hạt đó để gieo mà!",
+"who": "Lam"
+},
+{
+"part": "u5-man0",
+"en": "For planting!",
+"vi": "Để gieo!",
+"polly": true
+},
+{
+"part": "u5-man0",
+"en": "Nobody knows what the big seed will be.",
+"vi": "Không ai biết hạt to sẽ thành cây gì."
+},
+{
+"part": "u5-man0",
+"en": "We plant it, and then we will see!",
+"vi": "Mình gieo nó xuống, rồi sẽ biết thôi!",
+"who": "Ben"
+},
+{
+"part": "u5-man0",
+"en": "What is this?",
+"vi": "Cái gì đây nhỉ?",
+"who": "Na"
+},
+{
+"part": "u5-man0",
+"en": "This is a pot.",
+"vi": "Đây là “pot”, cái chậu.",
+"tiengAnhTrongCauViet": [
+"pot"
+]
+},
+{
+"part": "u5-man0",
+"en": "We plant in a pot. Tap the pot!",
+"vi": "Mình trồng cây trong “pot”, cái chậu. Con chạm vào cái chậu nhé!",
+"tiengAnhTrongCauViet": [
+"pot"
+]
+},
+{
+"part": "u5-chung",
+"en": "You found the pot!",
+"vi": "Con tìm ra cái chậu rồi!"
+},
+{
+"part": "u5-chung",
+"en": "You looked again, and found the pot!",
+"vi": "Con nhìn lại và tìm ra cái chậu rồi!"
+},
+{
+"part": "u5-man0",
+"en": "Soil is soft and brown. Tap the soil!",
+"vi": "“Soil” là đất, mềm và có màu nâu. Con chạm vào đất nhé!",
+"tiengAnhTrongCauViet": [
+"Soil"
+]
+},
+{
+"part": "u5-chung",
+"en": "You found the soil!",
+"vi": "Con tìm ra đất rồi!"
+},
+{
+"part": "u5-chung",
+"en": "You looked again, and found the soil!",
+"vi": "Con nhìn lại và tìm ra đất rồi!"
+},
+{
+"part": "u5-man0",
+"en": "And this little thing is a seed. Tap the seed!",
+"vi": "Còn cái nho nhỏ này là “seed”, hạt giống. Con chạm vào hạt nhé!",
+"tiengAnhTrongCauViet": [
+"seed"
+]
+},
+{
+"part": "u5-chung",
+"en": "You found the seed!",
+"vi": "Con tìm ra hạt rồi!"
+},
+{
+"part": "u5-chung",
+"en": "You looked again, and found the seed!",
+"vi": "Con nhìn lại và tìm ra hạt rồi!"
+},
+{
+"part": "u5-chung",
+"en": "That is the seed.",
+"vi": "Đó là hạt."
+},
+{
+"part": "u5-chung",
+"en": "That is the soil.",
+"vi": "Đó là đất."
+},
+{
+"part": "u5-chung",
+"en": "That is the pot.",
+"vi": "Đó là cái chậu."
+},
+{
+"part": "u5-man0",
+"en": "This is a seed.",
+"vi": "Đây là hạt giống.",
+"who": "Lam"
+},
+{
+"part": "u5-man0",
+"en": "A seed grows into a plant, like this one by the fence.",
+"vi": "Hạt sẽ lớn lên thành cây, như cái cây cạnh hàng rào này."
+},
+{
+"part": "u5-man0",
+"en": "Come and look at all its parts!",
+"vi": "Lại xem nó có những gì nào!",
+"who": "Lam"
+},
+{
+"part": "u5-man0",
+"en": "A plant has four parts. Tap each part!",
+"vi": "Cái cây có bốn bộ phận. Con chạm vào từng bộ phận nhé!"
+},
+{
+"part": "u5-man0",
+"en": "This is the flower.",
+"vi": "Đây là “flower”, bông hoa.",
+"tiengAnhTrongCauViet": [
+"flower"
+]
+},
+{
+"part": "u5-man0",
+"en": "This is a leaf.",
+"vi": "Đây là “leaf”, cái lá.",
+"tiengAnhTrongCauViet": [
+"leaf"
+]
+},
+{
+"part": "u5-man0",
+"en": "This is the stem.",
+"vi": "Đây là “stem”, cái thân.",
+"tiengAnhTrongCauViet": [
+"stem"
+]
+},
+{
+"part": "u5-man0",
+"en": "Down in the soil is the root.",
+"vi": "Nằm dưới đất là “root”, cái rễ.",
+"tiengAnhTrongCauViet": [
+"root"
+]
+},
+{
+"part": "u5-chung",
+"en": "Tap the leaf!",
+"vi": "Con chạm vào “leaf”, cái lá nhé!",
+"tiengAnhTrongCauViet": [
+"leaf"
+]
+},
+{
+"part": "u5-chung",
+"en": "You found the leaf!",
+"vi": "Con tìm ra cái lá rồi!"
+},
+{
+"part": "u5-chung",
+"en": "You looked again, and found the leaf!",
+"vi": "Con nhìn lại và tìm ra cái lá rồi!"
+},
+{
+"part": "u5-chung",
+"en": "Where is the root?",
+"vi": "“Root”, cái rễ, ở đâu?",
+"tiengAnhTrongCauViet": [
+"Root"
+]
+},
+{
+"part": "u5-chung",
+"en": "You found the root!",
+"vi": "Con tìm ra cái rễ rồi!"
+},
+{
+"part": "u5-chung",
+"en": "You looked again, and found the root!",
+"vi": "Con nhìn lại và tìm ra cái rễ rồi!"
+},
+{
+"part": "u5-man0",
+"en": "Tap the stem!",
+"vi": "Con chạm vào “stem”, cái thân nhé!",
+"tiengAnhTrongCauViet": [
+"stem"
+]
+},
+{
+"part": "u5-chung",
+"en": "You found the stem!",
+"vi": "Con tìm ra cái thân rồi!"
+},
+{
+"part": "u5-chung",
+"en": "You looked again, and found the stem!",
+"vi": "Con nhìn lại và tìm ra cái thân rồi!"
+},
+{
+"part": "u5-man0",
+"en": "And tap the flower!",
+"vi": "Con chạm vào “flower”, bông hoa nữa nhé!",
+"tiengAnhTrongCauViet": [
+"flower"
+]
+},
+{
+"part": "u5-chung",
+"en": "You found the flower!",
+"vi": "Con tìm ra bông hoa rồi!"
+},
+{
+"part": "u5-chung",
+"en": "You looked again, and found the flower!",
+"vi": "Con nhìn lại và tìm ra bông hoa rồi!"
+},
+{
+"part": "u5-chung",
+"en": "That is the flower.",
+"vi": "Đó là bông hoa."
+},
+{
+"part": "u5-chung",
+"en": "That is the leaf.",
+"vi": "Đó là cái lá."
+},
+{
+"part": "u5-chung",
+"en": "That is the stem.",
+"vi": "Đó là cái thân."
+},
+{
+"part": "u5-chung",
+"en": "That is the root.",
+"vi": "Đó là cái rễ."
+},
+{
+"part": "u5-man0",
+"en": "One day, our seeds will be plants, too!",
+"vi": "Rồi một ngày, hạt của tụi mình cũng thành cây như thế!",
+"who": "Na"
+},
+{
+"part": "u5-man0",
+"en": "But the Playground has only one pot, and no soil.",
+"vi": "Nhưng Sân chơi chỉ có một cái chậu, và không có đất."
+},
+{
+"part": "u5-man0",
+"en": "Let’s go to the flower market!",
+"vi": "Mình ra chợ hoa đi!",
+"who": "Lam"
+},
+{
+"part": "u5-man0",
+"en": "Ben starts a Plant Diary: page one is the bag of seeds.",
+"vi": "Ben mở một cuốn Nhật ký cây: trang đầu là túi hạt giống."
+},
+{
+"part": "u5-man0",
+"en": "A page for the Plant Diary: the bag of seeds!",
+"vi": "Một trang cho Nhật ký cây: túi hạt giống!"
+},
+{
+"part": "u5-man0",
+"en": "Play time! Catch six seeds for Polly!",
+"vi": "Giờ chơi rồi! Con bắt sáu hạt cho Polly nhé!"
+},
+{
+"part": "u5-man0",
+"en": "Crunch, crunch! Polly got six seeds.",
+"vi": "Rộp rộp! Polly được sáu hạt rồi."
+},
+{
+"part": "u5-man0",
+"en": "Next, we go to the flower market for pots and soil.",
+"vi": "Tiếp theo, mình ra chợ hoa mua chậu và đất nhé."
+},
+{
+"part": "u5-man1",
+"en": "The flower market is full of flowers, and Auntie Sau is here too.",
+"vi": "Chợ hoa đầy hoa là hoa, và dì Sáu cũng ở đây."
+},
+{
+"part": "u5-man1",
+"en": "Hello, children!",
+"vi": "Chào các con!",
+"who": "DiSau"
+},
+{
+"part": "u5-man1",
+"en": "We need soil for our seeds. Tap the bag of soil!",
+"vi": "Mình cần “soil”, đất, để gieo hạt. Con chạm vào bao đất nhé!",
+"tiengAnhTrongCauViet": [
+"soil"
+]
+},
+{
+"part": "u5-man1",
+"en": "You found the soil!",
+"vi": "Con tìm ra bao đất rồi!"
+},
+{
+"part": "u5-man1",
+"en": "You looked again, and found the soil!",
+"vi": "Con nhìn lại và tìm ra bao đất rồi!"
+},
+{
+"part": "u5-man1",
+"en": "We need an empty pot, too. Tap the empty pot!",
+"vi": "Mình cần cả một cái “pot”, chậu không nữa. Con chạm vào cái chậu không nhé!",
+"tiengAnhTrongCauViet": [
+"pot"
+]
+},
+{
+"part": "u5-man1",
+"en": "And where are the flowers?",
+"vi": "Còn “flowers”, những bông hoa, ở đâu?",
+"tiengAnhTrongCauViet": [
+"flowers"
+]
+},
+{
+"part": "u5-man1",
+"en": "You found the flowers!",
+"vi": "Con tìm ra hoa rồi!"
+},
+{
+"part": "u5-man1",
+"en": "You looked again, and found the flowers!",
+"vi": "Con nhìn lại và tìm ra hoa rồi!"
+},
+{
+"part": "u5-man1",
+"en": "That pot has flowers in it.",
+"vi": "Chậu đó đang có hoa."
+},
+{
+"part": "u5-man1",
+"en": "That is the bag of soil.",
+"vi": "Đó là bao đất."
+},
+{
+"part": "u5-man1",
+"en": "That is the empty pot.",
+"vi": "Đó là cái chậu không."
+},
+{
+"part": "u5-man1",
+"en": "Auntie Sau puts her pots in a row: yellow, pink, yellow, pink.",
+"vi": "Dì Sáu xếp chậu thành một hàng: vàng, hồng, vàng, hồng."
+},
+{
+"part": "u5-man1",
+"en": "It is a pattern!",
+"vi": "Đó là một “pattern”, một mẫu lặp lại!",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"pattern"
+]
+},
+{
+"part": "u5-man1",
+"en": "Some pots got mixed up. Put yellow with yellow, and pink with pink!",
+"vi": "Mấy cái chậu bị để lẫn rồi. Con xếp vàng với vàng, hồng với hồng nhé!"
+},
+{
+"part": "u5-man1",
+"en": "You sorted them by colour!",
+"vi": "Con xếp theo màu rồi!"
+},
+{
+"part": "u5-man1",
+"en": "You looked again, and sorted them by colour!",
+"vi": "Con nhìn lại và xếp theo màu rồi!"
+},
+{
+"part": "u5-man1",
+"en": "These are all yellow, and those are all pink.",
+"vi": "Bên này toàn màu vàng, bên kia toàn màu hồng."
+},
+{
+"part": "u5-man1",
+"en": "That one is pink.",
+"vi": "Chậu đó màu hồng."
+},
+{
+"part": "u5-man1",
+"en": "That one is yellow.",
+"vi": "Chậu đó màu vàng."
+},
+{
+"part": "u5-man1",
+"en": "Look at the top row: yellow, pink, yellow, pink. Make the same row on the shelf below!",
+"vi": "Con nhìn hàng trên: vàng, hồng, vàng, hồng. Con xếp một hàng y như thế lên kệ dưới nhé!"
+},
+{
+"part": "u5-man1",
+"en": "You made the same pattern!",
+"vi": "Con xếp được đúng mẫu đó rồi!"
+},
+{
+"part": "u5-man1",
+"en": "You looked again, and made the same pattern!",
+"vi": "Con nhìn lại và xếp được đúng mẫu đó rồi!"
+},
+{
+"part": "u5-man1",
+"en": "Look at the pot just above that place.",
+"vi": "Con nhìn cái chậu ngay phía trên chỗ đó nhé."
+},
+{
+"part": "u5-man1",
+"en": "Oh no: a puppy runs by, and two pots roll away!",
+"vi": "Ôi không: một chú chó con chạy qua, hai cái chậu lăn đi mất!"
+},
+{
+"part": "u5-man1",
+"en": "Yellow, pink, yellow, pink… What comes next?",
+"vi": "Vàng, hồng, vàng, hồng… Tiếp theo là màu gì?"
+},
+{
+"part": "u5-chung",
+"en": "Yellow comes next!",
+"vi": "Tiếp theo là màu vàng!"
+},
+{
+"part": "u5-chung",
+"en": "And then?",
+"vi": "Rồi tới màu gì nữa?"
+},
+{
+"part": "u5-man1",
+"en": "Pink: the pattern is back!",
+"vi": "Màu hồng: mẫu đã liền lại rồi!"
+},
+{
+"part": "u5-man1",
+"en": "That one is yellow. Say the row again!",
+"vi": "Chậu đó màu vàng. Con đọc lại cả hàng xem!"
+},
+{
+"part": "u5-man1",
+"en": "That one is pink. Say the row again!",
+"vi": "Chậu đó màu hồng. Con đọc lại cả hàng xem!"
+},
+{
+"part": "u5-man1",
+"en": "The row is a pattern again, and Auntie Sau is happy.",
+"vi": "Hàng chậu lại thành mẫu như cũ, dì Sáu vui lắm."
+},
+{
+"part": "u5-man1",
+"en": "Now we can buy our pots.",
+"vi": "Giờ tụi mình mua chậu được rồi.",
+"who": "Ben"
+},
+{
+"part": "u5-man1",
+"en": "Can I have six pots, please?",
+"vi": "Dì cho con xin sáu cái chậu ạ!",
+"who": "Ben"
+},
+{
+"part": "u5-man1",
+"en": "Put six pots in Ben’s basket, then ring the bell!",
+"vi": "Con bỏ sáu cái chậu vào giỏ của Ben, xong thì rung chuông nhé!"
+},
+{
+"part": "u5-man1",
+"en": "You counted out six pots!",
+"vi": "Con đếm ra đúng sáu cái chậu rồi!"
+},
+{
+"part": "u5-man1",
+"en": "You looked again, and counted out six pots!",
+"vi": "Con nhìn lại và đếm ra đúng sáu cái chậu rồi!"
+},
+{
+"part": "u5-man1",
+"en": "Not six yet! Count, and put in some more.",
+"vi": "Chưa đủ sáu đâu! Con đếm rồi bỏ thêm nhé."
+},
+{
+"part": "u5-man1",
+"en": "Six is enough! Now ring the bell.",
+"vi": "Sáu cái là đủ rồi! Giờ con rung chuông nhé."
+},
+{
+"part": "u5-man1",
+"en": "Left! Right! Left!",
+"vi": "Trái! Phải! Trái!",
+"polly": true
+},
+{
+"part": "u5-man1",
+"en": "Polly! I cannot see a thing!",
+"vi": "Polly ơi! Mình có nhìn thấy gì đâu!",
+"who": "Ben"
+},
+{
+"part": "u5-man1",
+"en": "Sorry! Sorry!",
+"vi": "Xin lỗi! Xin lỗi!",
+"polly": true
+},
+{
+"part": "u5-man1",
+"en": "Auntie Sau has an orange tree, but its sign has lost a letter.",
+"vi": "Dì Sáu có một cây cam, nhưng tấm biển của nó bị rơi mất chữ."
+},
+{
+"part": "u5-man1",
+"en": "What letter does orange start with?",
+"vi": "“Orange” bắt đầu bằng chữ gì nhỉ?",
+"who": "Lam",
+"tiengAnhTrongCauViet": [
+"Orange"
+]
+},
+{
+"part": "u5-man1",
+"en": "Orange, octopus: they start the same!",
+"vi": "“Orange”, “octopus”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Orange",
+"octopus"
+]
+},
+{
+"part": "u5-man1",
+"en": "Which one starts like orange: octopus, or apple?",
+"vi": "Từ nào bắt đầu giống “orange”: “octopus” hay “apple”?",
+"tiengAnhTrongCauViet": [
+"orange",
+"octopus",
+"apple"
+]
+},
+{
+"part": "u5-man1",
+"en": "Orange, apple: they do not start the same.",
+"vi": "“Orange”, “apple”: hai từ này bắt đầu không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Orange",
+"apple"
+]
+},
+{
+"part": "u5-man1",
+"en": "You found the letter o!",
+"vi": "Con tìm ra chữ “o” rồi!",
+"tiengAnhTrongCauViet": [
+"o"
+]
+},
+{
+"part": "u5-man1",
+"en": "You looked again, and found the letter o!",
+"vi": "Con nhìn lại và tìm ra chữ “o” rồi!",
+"tiengAnhTrongCauViet": [
+"o"
+]
+},
+{
+"part": "u5-man1",
+"en": "Orange and octopus start with o. Tap the letter o!",
+"vi": "“Orange” và “octopus” bắt đầu bằng chữ “o”. Con chạm vào chữ “o” nhé!",
+"tiengAnhTrongCauViet": [
+"Orange",
+"octopus",
+"o",
+"o"
+]
+},
+{
+"part": "u5-man1",
+"en": "That letter is for cat: it is open on one side.",
+"vi": "Chữ đó là chữ đầu của “cat”: nó hở một bên.",
+"tiengAnhTrongCauViet": [
+"cat"
+]
+},
+{
+"part": "u5-man1",
+"en": "That letter is for duck: it has a tall stick.",
+"vi": "Chữ đó là chữ đầu của “duck”: nó có một nét sổ cao.",
+"tiengAnhTrongCauViet": [
+"duck"
+]
+},
+{
+"part": "u5-man1",
+"en": "The sign needs its letter. Write o for orange!",
+"vi": "Tấm biển cần có chữ. Con viết chữ “o” cho cây cam nhé!",
+"tiengAnhTrongCauViet": [
+"o"
+]
+},
+{
+"part": "u5-man1",
+"en": "You wrote the letter o!",
+"vi": "Con viết được chữ “o” rồi!",
+"tiengAnhTrongCauViet": [
+"o"
+]
+},
+{
+"part": "u5-man1",
+"en": "You looked again, and wrote the letter o!",
+"vi": "Con nhìn lại và viết được chữ “o” rồi!",
+"tiengAnhTrongCauViet": [
+"o"
+]
+},
+{
+"part": "u5-man1",
+"en": "Auntie Sau gives the team a bag of soil, to say thank you.",
+"vi": "Dì Sáu tặng cả đội một bao đất để cảm ơn."
+},
+{
+"part": "u5-man1",
+"en": "Pots, soil, seeds: let’s go and plant!",
+"vi": "Chậu, đất, hạt: mình về gieo thôi!",
+"who": "Lam"
+},
+{
+"part": "u5-man1",
+"en": "Page two of the Plant Diary: the row of flower pots.",
+"vi": "Trang hai của Nhật ký cây: hàng chậu hoa."
+},
+{
+"part": "u5-man1",
+"en": "A page for the Plant Diary: the row of flower pots!",
+"vi": "Một trang cho Nhật ký cây: hàng chậu hoa!"
+},
+{
+"part": "u5-man1",
+"en": "Play time! Tap the flower pots, and make music!",
+"vi": "Giờ chơi rồi! Con chạm vào các chậu hoa để chơi nhạc nhé!"
+},
+{
+"part": "u5-man1",
+"en": "Yellow, pink, yellow, pink: what a happy song!",
+"vi": "Vàng, hồng, vàng, hồng: bài nhạc vui quá!"
+},
+{
+"part": "u5-man1",
+"en": "Next, we go back to the Playground and plant the seeds.",
+"vi": "Tiếp theo, mình về Sân chơi gieo hạt nhé."
+},
+{
+"part": "u5-man2",
+"en": "Back at the Playground, there is a sunny corner by the fence.",
+"vi": "Về tới Sân chơi, cạnh hàng rào có một góc đầy nắng."
+},
+{
+"part": "u5-man2",
+"en": "This is our garden!",
+"vi": "Đây là khu vườn của tụi mình!",
+"who": "Na"
+},
+{
+"part": "u5-man2",
+"en": "Lam lines up the pots: big, small, big, small… What comes next?",
+"vi": "Lam xếp chậu thành hàng: to, nhỏ, to, nhỏ… Tiếp theo là chậu gì?"
+},
+{
+"part": "u5-man2",
+"en": "A big pot comes next!",
+"vi": "Tiếp theo là chậu to!"
+},
+{
+"part": "u5-man2",
+"en": "And then?",
+"vi": "Rồi tới chậu gì nữa?"
+},
+{
+"part": "u5-man2",
+"en": "A small pot: big, small, big, small!",
+"vi": "Chậu nhỏ: to, nhỏ, to, nhỏ!"
+},
+{
+"part": "u5-man2",
+"en": "That is a big pot. Say the row again!",
+"vi": "Đó là chậu to. Con đọc lại cả hàng xem!"
+},
+{
+"part": "u5-man2",
+"en": "That is a small pot. Say the row again!",
+"vi": "Đó là chậu nhỏ. Con đọc lại cả hàng xem!"
+},
+{
+"part": "u5-man2",
+"en": "Time to plant! First tap the soil, then the seed, last the water.",
+"vi": "Tới giờ gieo hạt rồi! Trước tiên con chạm bao đất, sau đó hạt, cuối cùng bình nước."
+},
+{
+"part": "u5-man2",
+"en": "First, then, last: the seed is planted!",
+"vi": "Trước tiên, sau đó, cuối cùng: gieo xong hạt rồi!"
+},
+{
+"part": "u5-man2",
+"en": "Not yet! First the soil, then the seed, last the water.",
+"vi": "Chưa đúng! Trước tiên bao đất, sau đó hạt, cuối cùng bình nước."
+},
+{
+"part": "u5-man2",
+"en": "First, the soil.",
+"vi": "Trước tiên là đất."
+},
+{
+"part": "u5-man2",
+"en": "Then, the seed.",
+"vi": "Sau đó là hạt."
+},
+{
+"part": "u5-man2",
+"en": "Last, the water.",
+"vi": "Cuối cùng là nước."
+},
+{
+"part": "u5-man2",
+"en": "A plant needs soil, and a plant needs water.",
+"vi": "Cây cần “soil”, đất, và cây cần “water”, nước.",
+"tiengAnhTrongCauViet": [
+"soil",
+"water"
+]
+},
+{
+"part": "u5-man2",
+"en": "It needs one more thing!",
+"vi": "Nó còn cần một thứ nữa!",
+"who": "Ben"
+},
+{
+"part": "u5-man2",
+"en": "Lam put the pot under the slide, in the dark. A plant needs sun: move the pot into the sun!",
+"vi": "Lam để chậu dưới gầm cầu trượt, chỗ tối. Cây cần “sun”, nắng: con kéo chậu ra chỗ nắng nhé!",
+"tiengAnhTrongCauViet": [
+"sun"
+]
+},
+{
+"part": "u5-man2",
+"en": "Now the pot is in the sun!",
+"vi": "Chậu ra chỗ nắng rồi!"
+},
+{
+"part": "u5-man2",
+"en": "A plant needs sun.",
+"vi": "Cây cần nắng.",
+"who": "Ben"
+},
+{
+"part": "u5-chung",
+"en": "A plant needs water!",
+"vi": "Cây cần nước!"
+},
+{
+"part": "u5-man2",
+"en": "The seed is thirsty. What does a plant need?",
+"vi": "Hạt đang khát. Cây cần gì nhỉ?"
+},
+{
+"part": "u5-man2",
+"en": "That is a ball. A thirsty plant needs water.",
+"vi": "Đó là quả bóng. Cây khát thì cần nước."
+},
+{
+"part": "u5-man2",
+"en": "That is a hat. A thirsty plant needs water.",
+"vi": "Đó là cái mũ. Cây khát thì cần nước."
+},
+{
+"part": "u5-chung",
+"en": "A plant needs sun!",
+"vi": "Cây cần nắng!"
+},
+{
+"part": "u5-man2",
+"en": "The seed wants light, and a warm place. What does a plant need?",
+"vi": "Hạt muốn có ánh sáng và chỗ ấm. Cây cần gì nhỉ?"
+},
+{
+"part": "u5-chung",
+"en": "That is a fish. A plant needs sun.",
+"vi": "Đó là con cá. Cây cần nắng."
+},
+{
+"part": "u5-man2",
+"en": "That is a cake. A plant needs sun.",
+"vi": "Đó là cái bánh. Cây cần nắng."
+},
+{
+"part": "u5-man2",
+"en": "A plant needs soil!",
+"vi": "Cây cần đất!"
+},
+{
+"part": "u5-man2",
+"en": "The roots want a soft bed. What does a plant need?",
+"vi": "Rễ muốn có một cái giường mềm. Cây cần gì nhỉ?"
+},
+{
+"part": "u5-man2",
+"en": "That is a box. A plant needs soil.",
+"vi": "Đó là cái hộp. Cây cần đất."
+},
+{
+"part": "u5-man2",
+"en": "That is a banana. A plant needs soil.",
+"vi": "Đó là quả chuối. Cây cần đất."
+},
+{
+"part": "u5-man2",
+"en": "Water for everyone!",
+"vi": "Tưới cho tất cả nào!",
+"who": "Lam"
+},
+{
+"part": "u5-man2",
+"en": "More water! More!",
+"vi": "Nước nữa! Nữa đi!",
+"polly": true
+},
+{
+"part": "u5-man2",
+"en": "Oops, sorry!",
+"vi": "Ối, xin lỗi nhé!",
+"who": "Lam"
+},
+{
+"part": "u5-man2",
+"en": "Five little seeds, and two pots.",
+"vi": "Năm hạt nhỏ, và hai cái chậu."
+},
+{
+"part": "u5-man2",
+"en": "How many seeds go in each pot?",
+"vi": "Mỗi chậu mấy hạt đây?",
+"who": "Na"
+},
+{
+"part": "u5-man2",
+"en": "Start with four seeds. Give each pot the same!",
+"vi": "Mình thử với bốn hạt trước. Con chia cho hai chậu bằng nhau nhé!"
+},
+{
+"part": "u5-man2",
+"en": "Two and two make four!",
+"vi": "Hai với hai là bốn!"
+},
+{
+"part": "u5-man2",
+"en": "Pot one has more. That is not fair! Move one to Pot two.",
+"vi": "Chậu một có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Chậu hai nhé."
+},
+{
+"part": "u5-man2",
+"en": "Pot two has more. That is not fair! Move one to Pot one.",
+"vi": "Chậu hai có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Chậu một nhé."
+},
+{
+"part": "u5-man2",
+"en": "Now all five seeds! Put some in each pot, any way you like.",
+"vi": "Giờ là cả năm hạt! Con bỏ vào mỗi chậu vài hạt, chia thế nào cũng được."
+},
+{
+"part": "u5-chung",
+"en": "You split five in two ways!",
+"vi": "Con tách năm theo hai cách rồi!"
+},
+{
+"part": "u5-chung",
+"en": "You looked again, and split five in two ways!",
+"vi": "Con nhìn lại và tách năm theo hai cách rồi!"
+},
+{
+"part": "u5-man2",
+"en": "Can you split five another way?",
+"vi": "Con chia năm hạt theo một cách khác được không?"
+},
+{
+"part": "u5-chung",
+"en": "That is the same as before. Try another way!",
+"vi": "Cách này giống lúc nãy rồi. Con thử cách khác nhé!"
+},
+{
+"part": "u5-man2",
+"en": "One pot has no seeds! Put some in each pot.",
+"vi": "Có một chậu chưa có hạt nào! Chậu nào cũng phải có hạt nhé."
+},
+{
+"part": "u5-man2",
+"en": "The big seed gets the biggest pot, all to itself.",
+"vi": "Hạt to được riêng cái chậu to nhất."
+},
+{
+"part": "u5-man2",
+"en": "My seeds go in clear cups, so we can look inside.",
+"vi": "Hạt của mình gieo vào ly trong, để nhìn được bên trong.",
+"who": "Ben"
+},
+{
+"part": "u5-man2",
+"en": "Lam saved a seed from an orange, and it gets its own little pot.",
+"vi": "Lam để dành được một hạt cam, và hạt cam có riêng một cái chậu nhỏ."
+},
+{
+"part": "u5-chung",
+"en": "Orange starts with o!",
+"vi": "“Orange” bắt đầu bằng chữ “o”!",
+"tiengAnhTrongCauViet": [
+"Orange",
+"o"
+]
+},
+{
+"part": "u5-chung",
+"en": "Which letter does orange start with?",
+"vi": "“Orange” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Orange"
+]
+},
+{
+"part": "u5-man2",
+"en": "That letter is for duck.",
+"vi": "Chữ đó là chữ đầu của “duck”.",
+"tiengAnhTrongCauViet": [
+"duck"
+]
+},
+{
+"part": "u5-man2",
+"en": "That letter is for cat.",
+"vi": "Chữ đó là chữ đầu của “cat”.",
+"tiengAnhTrongCauViet": [
+"cat"
+]
+},
+{
+"part": "u5-man2",
+"en": "Grow! Grow! Grow!",
+"vi": "Lớn đi! Lớn đi!",
+"polly": true
+},
+{
+"part": "u5-man2",
+"en": "Seeds need time, Polly.",
+"vi": "Hạt cần thời gian mà, Polly.",
+"who": "Na"
+},
+{
+"part": "u5-man2",
+"en": "Time? Oh.",
+"vi": "Thời gian à? Ồ.",
+"polly": true
+},
+{
+"part": "u5-man2",
+"en": "Soil, water, sun: the seeds have all they need.",
+"vi": "Đất, nước, nắng: hạt có đủ những thứ nó cần rồi."
+},
+{
+"part": "u5-man2",
+"en": "Good night, little seeds!",
+"vi": "Chúc các hạt nhỏ ngủ ngon!",
+"who": "Lam"
+},
+{
+"part": "u5-man2",
+"en": "Page three of the Plant Diary: the day we planted.",
+"vi": "Trang ba của Nhật ký cây: ngày gieo hạt."
+},
+{
+"part": "u5-man2",
+"en": "A page for the Plant Diary: the day we planted!",
+"vi": "Một trang cho Nhật ký cây: ngày gieo hạt!"
+},
+{
+"part": "u5-man2",
+"en": "Play time! Tap the drops of water!",
+"vi": "Giờ chơi rồi! Con chạm vào những giọt nước nhé!"
+},
+{
+"part": "u5-man2",
+"en": "Drip, drop! Seven drops for the seeds.",
+"vi": "Tí tách! Bảy giọt nước cho hạt rồi."
+},
+{
+"part": "u5-man2",
+"en": "Next, we wait and watch: what will come out of the soil?",
+"vi": "Tiếp theo, mình chờ xem: cái gì sẽ chui lên khỏi mặt đất?"
+},
+{
+"part": "u5-man3",
+"en": "Every morning, Lam runs to look at the pots.",
+"vi": "Sáng nào Lam cũng chạy ra xem mấy cái chậu."
+},
+{
+"part": "u5-man3",
+"en": "Nothing yet!",
+"vi": "Vẫn chưa có gì!",
+"who": "Lam"
+},
+{
+"part": "u5-man3",
+"en": "The soil is dry this morning. What does a plant need?",
+"vi": "Sáng nay đất khô rồi. Cây cần gì nhỉ?"
+},
+{
+"part": "u5-man3",
+"en": "That is a cake. Dry soil needs water.",
+"vi": "Đó là cái bánh. Đất khô thì cần nước."
+},
+{
+"part": "u5-man3",
+"en": "That is a fish. Dry soil needs water.",
+"vi": "Đó là con cá. Đất khô thì cần nước."
+},
+{
+"part": "u5-chung",
+"en": "And what does it need from the sky?",
+"vi": "Còn trên trời, cây cần gì?"
+},
+{
+"part": "u5-man3",
+"en": "That is a bell. A plant needs sun.",
+"vi": "Đó là cái chuông. Cây cần nắng."
+},
+{
+"part": "u5-man3",
+"en": "That is a hat. A plant needs sun.",
+"vi": "Đó là cái mũ. Cây cần nắng."
+},
+{
+"part": "u5-man3",
+"en": "Look at my cup: something white is coming out of the seed!",
+"vi": "Nhìn ly của mình này: có cái gì trăng trắng chui ra khỏi hạt!",
+"who": "Ben"
+},
+{
+"part": "u5-man3",
+"en": "It is the root: the root comes first.",
+"vi": "Đó là “root”, cái rễ: rễ ra trước tiên.",
+"tiengAnhTrongCauViet": [
+"root"
+]
+},
+{
+"part": "u5-man3",
+"en": "This is what happens under the soil. Tap the root!",
+"vi": "Dưới mặt đất, mọi thứ trông như thế này. Con chạm vào “root”, cái rễ nhé!",
+"tiengAnhTrongCauViet": [
+"root"
+]
+},
+{
+"part": "u5-man3",
+"en": "The root comes first!",
+"vi": "Rễ ra trước tiên!"
+},
+{
+"part": "u5-man3",
+"en": "Then the stem pushes up. Tap the stem!",
+"vi": "Sau đó “stem”, cái thân, đội đất chui lên. Con chạm vào cái thân nhé!",
+"tiengAnhTrongCauViet": [
+"stem"
+]
+},
+{
+"part": "u5-man3",
+"en": "And last, the leaves open. Tap a leaf!",
+"vi": "Cuối cùng lá mở ra. Con chạm vào một “leaf”, cái lá nhé!",
+"tiengAnhTrongCauViet": [
+"leaf"
+]
+},
+{
+"part": "u5-man3",
+"en": "You found a leaf!",
+"vi": "Con tìm ra cái lá rồi!"
+},
+{
+"part": "u5-man3",
+"en": "You looked again, and found a leaf!",
+"vi": "Con nhìn lại và tìm ra cái lá rồi!"
+},
+{
+"part": "u5-man3",
+"en": "That is a leaf.",
+"vi": "Đó là cái lá."
+},
+{
+"part": "u5-man3",
+"en": "Five, four, three, two, one…",
+"vi": "Năm, bốn, ba, hai, một…",
+"who": "Na"
+},
+{
+"part": "u5-man3",
+"en": "Lam, wake up: the seeds are sprouts now!",
+"vi": "Lam ơi dậy đi: hạt thành mầm rồi kìa!",
+"who": "Na"
+},
+{
+"part": "u5-man3",
+"en": "The sprout is new today!",
+"vi": "Cái mầm là thứ mới của hôm nay!"
+},
+{
+"part": "u5-man3",
+"en": "Here is yesterday’s page, and here is the pot today. Tap the new thing!",
+"vi": "Đây là trang nhật ký hôm qua, còn đây là cái chậu hôm nay. Con chạm vào thứ mới có nhé!"
+},
+{
+"part": "u5-man3",
+"en": "The pot was there yesterday.",
+"vi": "Cái chậu thì hôm qua đã có rồi."
+},
+{
+"part": "u5-man3",
+"en": "The watering can was there yesterday.",
+"vi": "Bình tưới thì hôm qua đã có rồi."
+},
+{
+"part": "u5-man3",
+"en": "Draw the sprout in your Plant Diary! Tap the green tick when you finish.",
+"vi": "Con vẽ cái mầm vào Nhật ký cây nhé! Vẽ xong thì chạm vào dấu tích xanh."
+},
+{
+"part": "u5-man3",
+"en": "You drew the sprout in your diary!",
+"vi": "Con vẽ cái mầm vào nhật ký rồi!"
+},
+{
+"part": "u5-man3",
+"en": "You looked again, and drew the sprout in your diary!",
+"vi": "Con nhìn lại và vẽ cái mầm vào nhật ký rồi!"
+},
+{
+"part": "u5-chung",
+"en": "This is a sprout. It has two leaves.",
+"vi": "Đây là cái mầm. Nó có hai cái lá.",
+"who": "Na"
+},
+{
+"part": "u5-man3",
+"en": "Big seed, are you awake?",
+"vi": "Hạt to ơi, bạn dậy chưa?",
+"who": "Na"
+},
+{
+"part": "u5-man3",
+"en": "Knock, knock!",
+"vi": "Cốc, cốc!",
+"polly": true
+},
+{
+"part": "u5-man3",
+"en": "The sparrow is making a nest in the Playground tree.",
+"vi": "Chim sẻ đang làm tổ trên cái cây của Sân chơi."
+},
+{
+"part": "u5-man3",
+"en": "Let’s make a sign, so nobody shakes the tree!",
+"vi": "Mình làm một tấm biển để không ai rung cây nhé!",
+"who": "Ben"
+},
+{
+"part": "u5-man3",
+"en": "Nest, nose: they start the same!",
+"vi": "“Nest”, “nose”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Nest",
+"nose"
+]
+},
+{
+"part": "u5-man3",
+"en": "Which one starts like nest: nose, or leaf?",
+"vi": "Từ nào bắt đầu giống “nest”: “nose” hay “leaf”?",
+"tiengAnhTrongCauViet": [
+"nest",
+"nose",
+"leaf"
+]
+},
+{
+"part": "u5-man3",
+"en": "Nest, leaf: they do not start the same.",
+"vi": "“Nest”, “leaf”: hai từ này bắt đầu không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Nest",
+"leaf"
+]
+},
+{
+"part": "u5-man3",
+"en": "You found the letter n!",
+"vi": "Con tìm ra chữ “n” rồi!",
+"tiengAnhTrongCauViet": [
+"n"
+]
+},
+{
+"part": "u5-man3",
+"en": "You looked again, and found the letter n!",
+"vi": "Con nhìn lại và tìm ra chữ “n” rồi!",
+"tiengAnhTrongCauViet": [
+"n"
+]
+},
+{
+"part": "u5-man3",
+"en": "Nest and nose start with n. Tap the letter n!",
+"vi": "“Nest” và “nose” bắt đầu bằng chữ “n”. Con chạm vào chữ “n” nhé!",
+"tiengAnhTrongCauViet": [
+"Nest",
+"nose",
+"n",
+"n"
+]
+},
+{
+"part": "u5-man3",
+"en": "That letter is for monkey: it has two bumps.",
+"vi": "Chữ đó là chữ đầu của “monkey”: nó có hai cái bướu.",
+"tiengAnhTrongCauViet": [
+"monkey"
+]
+},
+{
+"part": "u5-chung",
+"en": "That letter is for orange.",
+"vi": "Chữ đó là chữ đầu của “orange”.",
+"tiengAnhTrongCauViet": [
+"orange"
+]
+},
+{
+"part": "u5-man3",
+"en": "The sign needs its letter. Write n for nest!",
+"vi": "Tấm biển cần có chữ. Con viết chữ “n” cho tổ chim nhé!",
+"tiengAnhTrongCauViet": [
+"n"
+]
+},
+{
+"part": "u5-man3",
+"en": "You wrote the letter n!",
+"vi": "Con viết được chữ “n” rồi!",
+"tiengAnhTrongCauViet": [
+"n"
+]
+},
+{
+"part": "u5-man3",
+"en": "You looked again, and wrote the letter n!",
+"vi": "Con nhìn lại và viết được chữ “n” rồi!",
+"tiengAnhTrongCauViet": [
+"n"
+]
+},
+{
+"part": "u5-man3",
+"en": "Five pretty stones for the two pots. Put some in each pot!",
+"vi": "Năm viên sỏi đẹp cho hai cái chậu. Con bỏ vào mỗi chậu vài viên nhé!"
+},
+{
+"part": "u5-man3",
+"en": "Now split the five stones another way!",
+"vi": "Giờ con chia năm viên sỏi theo một cách khác nhé!"
+},
+{
+"part": "u5-man3",
+"en": "One pot has no stones! Put some in each pot.",
+"vi": "Có một chậu chưa có viên nào! Chậu nào cũng phải có sỏi nhé."
+},
+{
+"part": "u5-man3",
+"en": "The sign stands by the tree: n for nest.",
+"vi": "Tấm biển đứng cạnh cái cây: chữ “n” của “nest”.",
+"tiengAnhTrongCauViet": [
+"n",
+"nest"
+]
+},
+{
+"part": "u5-man3",
+"en": "And the big seed is still sleeping!",
+"vi": "Còn hạt to thì vẫn đang ngủ!",
+"who": "Lam"
+},
+{
+"part": "u5-man3",
+"en": "Page four of the Plant Diary: the first sprout.",
+"vi": "Trang bốn của Nhật ký cây: cái mầm đầu tiên."
+},
+{
+"part": "u5-man3",
+"en": "A page for the Plant Diary: the first sprout!",
+"vi": "Một trang cho Nhật ký cây: cái mầm đầu tiên!"
+},
+{
+"part": "u5-man3",
+"en": "Who is hiding? Tap the big pots!",
+"vi": "Ai đang trốn thế? Con chạm vào các chậu to nhé!"
+},
+{
+"part": "u5-man3",
+"en": "Peekaboo! You found everyone!",
+"vi": "Ú oà! Con tìm ra hết các bạn rồi!"
+},
+{
+"part": "u5-man3",
+"en": "Next, the pots get numbers, and one plant needs our help.",
+"vi": "Tiếp theo, các chậu được đánh số, và có một cái cây cần mình giúp."
+},
+{
+"part": "u5-man4",
+"en": "Ben makes number tags, so the diary knows which pot is which.",
+"vi": "Ben làm thẻ số, để nhật ký biết chậu nào là chậu nào."
+},
+{
+"part": "u5-man4",
+"en": "One, two, three, four, five!",
+"vi": "Một, hai, ba, bốn, năm!",
+"who": "Ben"
+},
+{
+"part": "u5-man4",
+"en": "The tags are all mixed up. Tap them in order, from one to five!",
+"vi": "Mấy tấm thẻ bị lộn xộn rồi. Con chạm theo thứ tự, từ một tới năm nhé!"
+},
+{
+"part": "u5-man4",
+"en": "From one to five: in order!",
+"vi": "Từ một tới năm: đúng thứ tự rồi!"
+},
+{
+"part": "u5-man4",
+"en": "Look for the next number.",
+"vi": "Con tìm số tiếp theo nhé."
+},
+{
+"part": "u5-man4",
+"en": "The sparrow borrows a tag for its nest, like a little door number!",
+"vi": "Chim sẻ mượn một tấm thẻ về treo trước tổ, như một cái số nhà tí hon!"
+},
+{
+"part": "u5-chung",
+"en": "Four is missing!",
+"vi": "Thiếu số bốn!"
+},
+{
+"part": "u5-man4",
+"en": "Look at the tags: one, two, three, then five. Which number is missing?",
+"vi": "Con nhìn các tấm thẻ: một, hai, ba, rồi tới năm. Thiếu số nào nhỉ?"
+},
+{
+"part": "u5-man4",
+"en": "Two is there already. Count on: one, two, three…",
+"vi": "Số hai có rồi. Con đếm tiếp nhé: một, hai, ba…"
+},
+{
+"part": "u5-man4",
+"en": "Six comes after five. Count on: one, two, three…",
+"vi": "Số sáu đứng sau số năm. Con đếm tiếp nhé: một, hai, ba…"
+},
+{
+"part": "u5-chung",
+"en": "Eight is missing!",
+"vi": "Thiếu số tám!"
+},
+{
+"part": "u5-man4",
+"en": "Ben’s cups have tags, too: six, seven, then nine, ten. Which number is missing?",
+"vi": "Ly của Ben cũng có thẻ: sáu, bảy, rồi tới chín, mười. Thiếu số nào nhỉ?"
+},
+{
+"part": "u5-chung",
+"en": "Five comes before six. Count on: six, seven…",
+"vi": "Số năm đứng trước số sáu. Con đếm tiếp nhé: sáu, bảy…"
+},
+{
+"part": "u5-man4",
+"en": "Ten is there already. Count on: six, seven…",
+"vi": "Số mười có rồi. Con đếm tiếp nhé: sáu, bảy…"
+},
+{
+"part": "u5-man4",
+"en": "Pot number four does not look well: it hangs its head.",
+"vi": "Chậu số bốn trông không khoẻ: nó gục đầu xuống."
+},
+{
+"part": "u5-man4",
+"en": "Oh no, I feel sad.",
+"vi": "Ôi không, mình thấy buồn quá.",
+"who": "Lam"
+},
+{
+"part": "u5-man4",
+"en": "That plant is drooping today!",
+"vi": "Hôm nay cây đó rũ xuống rồi!"
+},
+{
+"part": "u5-man4",
+"en": "Yesterday, every plant stood up straight. Which one looks different today?",
+"vi": "Hôm qua cây nào cũng đứng thẳng. Hôm nay cây nào trông khác đi?"
+},
+{
+"part": "u5-man4",
+"en": "That plant looks the same as yesterday.",
+"vi": "Cây đó vẫn giống hôm qua."
+},
+{
+"part": "u5-man4",
+"en": "It needs water!",
+"vi": "Nó cần nước!"
+},
+{
+"part": "u5-man4",
+"en": "With no water, a plant droops. With water, it stands up again!",
+"vi": "Thiếu nước thì cây rũ xuống. Có nước, cây lại đứng dậy!"
+},
+{
+"part": "u5-man4",
+"en": "The soil is dry and hard: Lam forgot the water! What does this plant need?",
+"vi": "Đất khô và cứng: Lam quên tưới rồi! Cái cây này cần gì?"
+},
+{
+"part": "u5-man4",
+"en": "It has sun already. Look at the dry soil!",
+"vi": "Nắng thì có rồi. Con nhìn chỗ đất khô xem!"
+},
+{
+"part": "u5-man4",
+"en": "That is a cake. Look at the dry soil!",
+"vi": "Đó là cái bánh. Con nhìn chỗ đất khô xem!"
+},
+{
+"part": "u5-man4",
+"en": "And where is cup number two? Polly hid it under the slide, to keep it safe.",
+"vi": "Còn ly số hai đâu rồi? Polly giấu nó dưới gầm cầu trượt cho an toàn."
+},
+{
+"part": "u5-man4",
+"en": "Safe! Very safe!",
+"vi": "An toàn! Rất an toàn!",
+"polly": true
+},
+{
+"part": "u5-man4",
+"en": "In the dark, the plant is pale and thin. Move it into the sun!",
+"vi": "Ở chỗ tối, cái cây vàng và gầy. Con kéo nó ra chỗ nắng nhé!"
+},
+{
+"part": "u5-man4",
+"en": "After some days in the sun, it is green again!",
+"vi": "Sau mấy hôm phơi nắng, nó xanh trở lại rồi!"
+},
+{
+"part": "u5-man4",
+"en": "Ben draws three plants. Which plant had no water?",
+"vi": "Ben vẽ ba cái cây. Cây nào thiếu nước?"
+},
+{
+"part": "u5-chung",
+"en": "No water: the plant droops!",
+"vi": "Thiếu nước thì cây rũ xuống!"
+},
+{
+"part": "u5-man4",
+"en": "Which plant had no sun?",
+"vi": "Cây nào thiếu nắng?"
+},
+{
+"part": "u5-chung",
+"en": "No sun: the plant is pale and thin!",
+"vi": "Thiếu nắng thì cây vàng và gầy!"
+},
+{
+"part": "u5-man4",
+"en": "And which plant had water and sun?",
+"vi": "Còn cây nào có đủ nước và nắng?"
+},
+{
+"part": "u5-man4",
+"en": "Water and sun: the plant is green!",
+"vi": "Đủ nước, đủ nắng: cây xanh tốt!"
+},
+{
+"part": "u5-chung",
+"en": "That plant is green and strong.",
+"vi": "Cây đó xanh và khoẻ."
+},
+{
+"part": "u5-chung",
+"en": "That plant droops.",
+"vi": "Cây đó rũ xuống."
+},
+{
+"part": "u5-chung",
+"en": "That plant is pale and thin.",
+"vi": "Cây đó vàng và gầy."
+},
+{
+"part": "u5-man4",
+"en": "The plant is green.",
+"vi": "Cái cây xanh tốt.",
+"who": "Na"
+},
+{
+"part": "u5-man4",
+"en": "Lots and lots of water!",
+"vi": "Thật là nhiều nước đây!",
+"who": "Lam"
+},
+{
+"part": "u5-man4",
+"en": "Not too much, Lam!",
+"vi": "Đừng tưới nhiều quá, Lam ơi!",
+"who": "Ben"
+},
+{
+"part": "u5-man4",
+"en": "I’m not a plant!",
+"vi": "Tớ có phải cây đâu!",
+"polly": true
+},
+{
+"part": "u5-man4",
+"en": "Ben makes letter tags for the diary. Which letter does nest start with?",
+"vi": "Ben làm thẻ chữ cho cuốn nhật ký. “Nest” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Nest"
+]
+},
+{
+"part": "u5-chung",
+"en": "Nest starts with n!",
+"vi": "“Nest” bắt đầu bằng chữ “n”!",
+"tiengAnhTrongCauViet": [
+"Nest",
+"n"
+]
+},
+{
+"part": "u5-man4",
+"en": "And which letter does nose start with?",
+"vi": "Còn “nose” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"nose"
+]
+},
+{
+"part": "u5-chung",
+"en": "Nose starts with n!",
+"vi": "“Nose” bắt đầu bằng chữ “n”!",
+"tiengAnhTrongCauViet": [
+"Nose",
+"n"
+]
+},
+{
+"part": "u5-man4",
+"en": "That letter is for monkey.",
+"vi": "Chữ đó là chữ đầu của “monkey”.",
+"tiengAnhTrongCauViet": [
+"monkey"
+]
+},
+{
+"part": "u5-chung",
+"en": "That letter is for nest.",
+"vi": "Chữ đó là chữ đầu của “nest”.",
+"tiengAnhTrongCauViet": [
+"nest"
+]
+},
+{
+"part": "u5-man4",
+"en": "This is a plant. It is green again.",
+"vi": "Đây là cái cây. Nó xanh trở lại rồi.",
+"who": "Na"
+},
+{
+"part": "u5-man4",
+"en": "And look at the big pot: the soil has a little crack!",
+"vi": "Nhìn chậu to kìa: mặt đất có một vết nứt nhỏ!"
+},
+{
+"part": "u5-man4",
+"en": "Something is coming…",
+"vi": "Sắp có gì đó chui lên rồi…",
+"who": "Ben"
+},
+{
+"part": "u5-man4",
+"en": "Page five of the Plant Diary: the plant is green again.",
+"vi": "Trang năm của Nhật ký cây: cái cây xanh trở lại."
+},
+{
+"part": "u5-man4",
+"en": "A page for the Plant Diary: the plant is green again!",
+"vi": "Một trang cho Nhật ký cây: cái cây xanh trở lại!"
+},
+{
+"part": "u5-man4",
+"en": "Play time! Tap the number tags, and make music!",
+"vi": "Giờ chơi rồi! Con chạm vào các thẻ số để chơi nhạc nhé!"
+},
+{
+"part": "u5-man4",
+"en": "One, two, three, four, five: every tag sings!",
+"vi": "Một, hai, ba, bốn, năm: thẻ nào cũng hát!"
+},
+{
+"part": "u5-man4",
+"en": "Next, the big seed wakes up, and we go to the park.",
+"vi": "Tiếp theo, hạt to thức dậy, và mình ra công viên nhé."
+},
+{
+"part": "u5-man5",
+"en": "The big seed is up at last, and it grows so fast that it leans over!",
+"vi": "Cuối cùng hạt to cũng mọc, và nó lớn nhanh tới mức nghiêng hẳn sang một bên!"
+},
+{
+"part": "u5-man5",
+"en": "It needs a stick to hold on to.",
+"vi": "Nó cần một cây que để tựa vào.",
+"who": "Ben"
+},
+{
+"part": "u5-man5",
+"en": "The park has very tall trees, and sticks on the ground below.",
+"vi": "Công viên có những cái cây thật cao, và dưới gốc cây có nhiều cành khô."
+},
+{
+"part": "u5-man5",
+"en": "A tree is a very big plant!",
+"vi": "Cái cây to cũng là một cái cây, nhưng thật là lớn!",
+"who": "Na"
+},
+{
+"part": "u5-man5",
+"en": "By the park gate, one plant droops, and its soil is dry. What does it need?",
+"vi": "Cạnh cổng công viên có một cái cây rũ xuống, đất thì khô. Nó cần gì?"
+},
+{
+"part": "u5-man5",
+"en": "A drooping plant needs water!",
+"vi": "Cây rũ thì cần nước!"
+},
+{
+"part": "u5-man5",
+"en": "This one stood in the dark: it is pale and thin. What does it need?",
+"vi": "Còn cây này đứng trong chỗ tối: nó vàng và gầy. Nó cần gì?"
+},
+{
+"part": "u5-man5",
+"en": "A pale plant needs sun!",
+"vi": "Cây vàng thì cần nắng!"
+},
+{
+"part": "u5-man5",
+"en": "That is water.",
+"vi": "Đó là nước."
+},
+{
+"part": "u5-man5",
+"en": "That is the sun.",
+"vi": "Đó là mặt trời."
+},
+{
+"part": "u5-man5",
+"en": "That is a fish. A plant does not need a fish!",
+"vi": "Đó là con cá. Cây đâu có cần cá!"
+},
+{
+"part": "u5-man5",
+"en": "Every tree in the park has a number: six, seven, then nine. Which number is missing?",
+"vi": "Cây nào trong công viên cũng có số: sáu, bảy, rồi tới chín. Thiếu số nào nhỉ?"
+},
+{
+"part": "u5-man5",
+"en": "Ten comes after nine. Count on: six, seven…",
+"vi": "Số mười đứng sau số chín. Con đếm tiếp nhé: sáu, bảy…"
+},
+{
+"part": "u5-man5",
+"en": "Here are four more trees: three, then five, six. Which number is missing?",
+"vi": "Đây là bốn cái cây nữa: ba, rồi tới năm, sáu. Thiếu số nào nhỉ?"
+},
+{
+"part": "u5-man5",
+"en": "Two comes before three. Count on: three…",
+"vi": "Số hai đứng trước số ba. Con đếm tiếp nhé: ba…"
+},
+{
+"part": "u5-man5",
+"en": "Seven comes after six. Count on: three…",
+"vi": "Số bảy đứng sau số sáu. Con đếm tiếp nhé: ba…"
+},
+{
+"part": "u5-man5",
+"en": "The big plant is tall: it needs a long stick. Tap the long stick!",
+"vi": "Cái cây to rất cao: nó cần một cây que dài. Con chạm vào cây que dài nhé!"
+},
+{
+"part": "u5-man5",
+"en": "You found the long stick!",
+"vi": "Con tìm ra cây que dài rồi!"
+},
+{
+"part": "u5-man5",
+"en": "You looked again, and found the long stick!",
+"vi": "Con nhìn lại và tìm ra cây que dài rồi!"
+},
+{
+"part": "u5-man5",
+"en": "The bean plants are small. Tap the short stick!",
+"vi": "Mấy cây đậu thì thấp. Con chạm vào cây que ngắn nhé!"
+},
+{
+"part": "u5-man5",
+"en": "You found the short stick!",
+"vi": "Con tìm ra cây que ngắn rồi!"
+},
+{
+"part": "u5-man5",
+"en": "You looked again, and found the short stick!",
+"vi": "Con nhìn lại và tìm ra cây que ngắn rồi!"
+},
+{
+"part": "u5-man5",
+"en": "That is the long stick.",
+"vi": "Đó là cây que dài."
+},
+{
+"part": "u5-man5",
+"en": "That is the short stick.",
+"vi": "Đó là cây que ngắn."
+},
+{
+"part": "u5-man5",
+"en": "Lam has six sticks, and Na has four. Tap the group with more!",
+"vi": "Lam có sáu que, Na có bốn que. Con chạm vào nhóm có nhiều que hơn nhé!"
+},
+{
+"part": "u5-man5",
+"en": "Six is more than four!",
+"vi": "Sáu thì nhiều hơn bốn!"
+},
+{
+"part": "u5-man5",
+"en": "And which group has less?",
+"vi": "Còn nhóm nào ít hơn?"
+},
+{
+"part": "u5-man5",
+"en": "Four is less than six!",
+"vi": "Bốn thì ít hơn sáu!"
+},
+{
+"part": "u5-man5",
+"en": "That group has six sticks.",
+"vi": "Nhóm đó có sáu que."
+},
+{
+"part": "u5-man5",
+"en": "That group has four sticks.",
+"vi": "Nhóm đó có bốn que."
+},
+{
+"part": "u5-man5",
+"en": "Seven is more than five!",
+"vi": "Bảy thì nhiều hơn năm!"
+},
+{
+"part": "u5-man5",
+"en": "Ben writes two numbers in the diary. Which number is more: five, or seven?",
+"vi": "Ben viết hai số vào nhật ký. Số nào nhiều hơn: năm hay bảy?"
+},
+{
+"part": "u5-man5",
+"en": "Five is less. Think of five sticks, and seven sticks.",
+"vi": "Năm thì ít hơn. Con nghĩ tới năm que và bảy que xem."
+},
+{
+"part": "u5-man5",
+"en": "Three is less than eight!",
+"vi": "Ba thì ít hơn tám!"
+},
+{
+"part": "u5-man5",
+"en": "Which number is less: eight, or three?",
+"vi": "Số nào ít hơn: tám hay ba?"
+},
+{
+"part": "u5-man5",
+"en": "Eight is more. Think of eight sticks, and three sticks.",
+"vi": "Tám thì nhiều hơn. Con nghĩ tới tám que và ba que xem."
+},
+{
+"part": "u5-man5",
+"en": "Ten is more than nine!",
+"vi": "Mười thì nhiều hơn chín!"
+},
+{
+"part": "u5-man5",
+"en": "And which is more: ten, or nine?",
+"vi": "Còn số nào nhiều hơn: mười hay chín?"
+},
+{
+"part": "u5-man5",
+"en": "Nine is less. Ten comes after nine.",
+"vi": "Chín thì ít hơn. Mười đứng sau chín mà."
+},
+{
+"part": "u5-man5",
+"en": "I found the longest stick in the park!",
+"vi": "Mình tìm được cây que dài nhất công viên!",
+"who": "Ben"
+},
+{
+"part": "u5-man5",
+"en": "Wheee!",
+"vi": "Uyyy!",
+"polly": true
+},
+{
+"part": "u5-man5",
+"en": "Sorry, this stick is very long!",
+"vi": "Xin lỗi nhé, cây que này dài quá!",
+"who": "Ben"
+},
+{
+"part": "u5-man5",
+"en": "Up in a tree, a kite is stuck!",
+"vi": "Trên cây có một con diều bị mắc!"
+},
+{
+"part": "u5-man5",
+"en": "I will draw the kite in the diary.",
+"vi": "Mình sẽ vẽ con diều vào nhật ký.",
+"who": "Ben"
+},
+{
+"part": "u5-man5",
+"en": "Kite, key: they start the same!",
+"vi": "“Kite”, “key”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Kite",
+"key"
+]
+},
+{
+"part": "u5-man5",
+"en": "Which one starts like kite: key, or sun?",
+"vi": "Từ nào bắt đầu giống “kite”: “key” hay “sun”?",
+"tiengAnhTrongCauViet": [
+"kite",
+"key",
+"sun"
+]
+},
+{
+"part": "u5-man5",
+"en": "Kite, sun: they do not start the same.",
+"vi": "“Kite”, “sun”: hai từ này bắt đầu không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Kite",
+"sun"
+]
+},
+{
+"part": "u5-man5",
+"en": "You found the letter k!",
+"vi": "Con tìm ra chữ “k” rồi!",
+"tiengAnhTrongCauViet": [
+"k"
+]
+},
+{
+"part": "u5-man5",
+"en": "You looked again, and found the letter k!",
+"vi": "Con nhìn lại và tìm ra chữ “k” rồi!",
+"tiengAnhTrongCauViet": [
+"k"
+]
+},
+{
+"part": "u5-man5",
+"en": "Kite and key start with k. Tap the letter k!",
+"vi": "“Kite” và “key” bắt đầu bằng chữ “k”. Con chạm vào chữ “k” nhé!",
+"tiengAnhTrongCauViet": [
+"Kite",
+"key",
+"k",
+"k"
+]
+},
+{
+"part": "u5-man5",
+"en": "Ben wants the kite’s letter next to his drawing. Write k for kite!",
+"vi": "Ben muốn viết chữ của con diều cạnh hình vẽ. Con viết chữ “k” cho con diều nhé!",
+"tiengAnhTrongCauViet": [
+"k"
+]
+},
+{
+"part": "u5-chung",
+"en": "You wrote the letter k!",
+"vi": "Con viết được chữ “k” rồi!",
+"tiengAnhTrongCauViet": [
+"k"
+]
+},
+{
+"part": "u5-chung",
+"en": "You looked again, and wrote the letter k!",
+"vi": "Con nhìn lại và viết được chữ “k” rồi!",
+"tiengAnhTrongCauViet": [
+"k"
+]
+},
+{
+"part": "u5-man5",
+"en": "I have got it!",
+"vi": "Tớ giữ được rồi!",
+"polly": true
+},
+{
+"part": "u5-man5",
+"en": "Help! Hello! Help!",
+"vi": "Cứu với! Xin chào! Cứu với!",
+"polly": true
+},
+{
+"part": "u5-man5",
+"en": "Hold on, Polly!",
+"vi": "Bám chắc vào, Polly!",
+"who": "Na"
+},
+{
+"part": "u5-man5",
+"en": "Back in the garden, Lam ties the big plant to the long stick.",
+"vi": "Về tới vườn, Lam buộc cái cây to vào cây que dài."
+},
+{
+"part": "u5-man5",
+"en": "Now it stands up straight!",
+"vi": "Giờ thì nó đứng thẳng rồi!",
+"who": "Lam"
+},
+{
+"part": "u5-man5",
+"en": "Thump, thump: someone is at the gate!",
+"vi": "Thịch, thịch: có ai đang ở ngoài cổng!"
+},
+{
+"part": "u5-man5",
+"en": "Who can it be?",
+"vi": "Ai thế nhỉ?",
+"who": "Na"
+},
+{
+"part": "u5-man5",
+"en": "Page six of the Plant Diary: the big plant and its stick.",
+"vi": "Trang sáu của Nhật ký cây: cái cây to và cây que chống."
+},
+{
+"part": "u5-man5",
+"en": "A page for the Plant Diary: the big plant and its stick!",
+"vi": "Một trang cho Nhật ký cây: cái cây to và cây que chống!"
+},
+{
+"part": "u5-man5",
+"en": "Play time! Catch the falling leaves!",
+"vi": "Giờ chơi rồi! Con bắt những chiếc lá đang bay nhé!"
+},
+{
+"part": "u5-man5",
+"en": "So many leaves! You caught eight.",
+"vi": "Nhiều lá quá! Con bắt được tám chiếc."
+},
+{
+"part": "u5-man5",
+"en": "Next: who is knocking at the gate?",
+"vi": "Tiếp theo: ai đang gõ cổng thế nhỉ?"
+},
+{
+"part": "u5-man6",
+"en": "Pip, you came to play!",
+"vi": "Pip, bạn lên chơi với tụi mình!",
+"who": "Na"
+},
+{
+"part": "u5-man6",
+"en": "Pip’s mum walked with Pip all the way up the river.",
+"vi": "Mẹ Pip đã dắt Pip đi ngược dòng sông suốt cả quãng đường."
+},
+{
+"part": "u5-man6",
+"en": "Pip looks at the pots: the seeds from mum are plants now!",
+"vi": "Pip nhìn mấy cái chậu: hạt của mẹ thành cây cả rồi!"
+},
+{
+"part": "u5-man6",
+"en": "And the big one is taller than you, Pip!",
+"vi": "Cây to còn cao hơn cả Pip đấy!",
+"who": "Lam"
+},
+{
+"part": "u5-man6",
+"en": "Eight is more than six!",
+"vi": "Tám thì nhiều hơn sáu!"
+},
+{
+"part": "u5-man6",
+"en": "Pip counts the leaves: one plant has six, and one has eight. Which number is more?",
+"vi": "Pip đếm lá: một cây có sáu lá, một cây có tám lá. Số nào nhiều hơn?"
+},
+{
+"part": "u5-man6",
+"en": "Six is less than eight.",
+"vi": "Sáu thì ít hơn tám."
+},
+{
+"part": "u5-man6",
+"en": "Four is less than nine!",
+"vi": "Bốn thì ít hơn chín!"
+},
+{
+"part": "u5-man6",
+"en": "And which number is less: four, or nine?",
+"vi": "Còn số nào ít hơn: bốn hay chín?"
+},
+{
+"part": "u5-man6",
+"en": "Nine is more than four.",
+"vi": "Chín thì nhiều hơn bốn."
+},
+{
+"part": "u5-man6",
+"en": "Ben opens the diary to show Pip, and the pages fall out!",
+"vi": "Ben giở nhật ký ra cho Pip xem thì các trang rơi hết xuống đất!"
+},
+{
+"part": "u5-man6",
+"en": "Oh no: which one comes first?",
+"vi": "Ôi không: trang nào trước nhỉ?",
+"who": "Ben"
+},
+{
+"part": "u5-man6",
+"en": "How does a plant grow? Tap the pages in order: first, then, last.",
+"vi": "Cái cây lớn lên thế nào? Con chạm các trang theo thứ tự: trước tiên, sau đó, cuối cùng."
+},
+{
+"part": "u5-man6",
+"en": "Seed, sprout, plant: that is how it grows!",
+"vi": "Hạt, mầm, cây: cái cây lớn lên như thế đấy!"
+},
+{
+"part": "u5-chung",
+"en": "Think: what was there at the very start?",
+"vi": "Con nghĩ xem: lúc đầu tiên thì có gì?"
+},
+{
+"part": "u5-man6",
+"en": "First, a seed.",
+"vi": "Trước tiên là “seed”, hạt.",
+"tiengAnhTrongCauViet": [
+"seed"
+]
+},
+{
+"part": "u5-man6",
+"en": "Then, a sprout.",
+"vi": "Sau đó là “sprout”, mầm.",
+"tiengAnhTrongCauViet": [
+"sprout"
+]
+},
+{
+"part": "u5-man6",
+"en": "Last, a plant.",
+"vi": "Cuối cùng là “plant”, cây.",
+"tiengAnhTrongCauViet": [
+"plant"
+]
+},
+{
+"part": "u5-man6",
+"en": "Pip wants to see them all again. Tap the sprout!",
+"vi": "Pip muốn xem lại hết. Con chạm vào “sprout”, cái mầm nhé!",
+"tiengAnhTrongCauViet": [
+"sprout"
+]
+},
+{
+"part": "u5-man6",
+"en": "You found the sprout!",
+"vi": "Con tìm ra cái mầm rồi!"
+},
+{
+"part": "u5-man6",
+"en": "You looked again, and found the sprout!",
+"vi": "Con nhìn lại và tìm ra cái mầm rồi!"
+},
+{
+"part": "u5-man6",
+"en": "What comes after the sprout?",
+"vi": "Sau cái mầm là gì?"
+},
+{
+"part": "u5-man6",
+"en": "After the sprout comes the plant!",
+"vi": "Sau mầm là cây!"
+},
+{
+"part": "u5-man6",
+"en": "And what was there first of all?",
+"vi": "Còn đầu tiên thì có gì?"
+},
+{
+"part": "u5-man6",
+"en": "First of all, a seed!",
+"vi": "Đầu tiên là hạt!"
+},
+{
+"part": "u5-chung",
+"en": "That is the sprout.",
+"vi": "Đó là mầm."
+},
+{
+"part": "u5-chung",
+"en": "That is the plant.",
+"vi": "Đó là cây."
+},
+{
+"part": "u5-man6",
+"en": "First a seed, then a sprout.",
+"vi": "Trước tiên là hạt, sau đó là mầm.",
+"who": "Ben"
+},
+{
+"part": "u5-man6",
+"en": "Pip plays the seed, then the sprout…",
+"vi": "Pip làm cái hạt, rồi làm cái mầm…"
+},
+{
+"part": "u5-man6",
+"en": "…and now the plant!",
+"vi": "…và giờ thì làm cái cây!"
+},
+{
+"part": "u5-man6",
+"en": "All that growing makes Pip hungry, and Pip sniffs the little plants.",
+"vi": "Diễn cái cây xong thì Pip đói bụng, và Pip hít hít mấy cái cây nhỏ."
+},
+{
+"part": "u5-man6",
+"en": "No, Pip: not our plants!",
+"vi": "Đừng mà Pip: cây của tụi mình đấy!",
+"who": "Na"
+},
+{
+"part": "u5-man6",
+"en": "Pip’s mum eats leaves!",
+"vi": "Mẹ Pip ăn lá!"
+},
+{
+"part": "u5-man6",
+"en": "Pip’s mum is hungry, too. What does she eat?",
+"vi": "Mẹ Pip cũng đói rồi. Mẹ Pip ăn gì nhỉ?"
+},
+{
+"part": "u5-man6",
+"en": "That is a fish. Pip’s mum eats leaves.",
+"vi": "Đó là con cá. Mẹ Pip ăn lá cơ."
+},
+{
+"part": "u5-man6",
+"en": "That is a cake. Pip’s mum eats leaves.",
+"vi": "Đó là cái bánh. Mẹ Pip ăn lá cơ."
+},
+{
+"part": "u5-man6",
+"en": "Pip loves bananas!",
+"vi": "Pip thích chuối nhất!"
+},
+{
+"part": "u5-man6",
+"en": "And what does Pip love to eat?",
+"vi": "Còn Pip thì thích ăn gì nhất?"
+},
+{
+"part": "u5-man6",
+"en": "That is a stone!",
+"vi": "Đó là viên sỏi mà!"
+},
+{
+"part": "u5-man6",
+"en": "That is a bell!",
+"vi": "Đó là cái chuông mà!"
+},
+{
+"part": "u5-man6",
+"en": "Five leaves for lunch: a small plate for Pip, a big plate for mum. Put some on each plate!",
+"vi": "Năm chiếc lá cho bữa trưa: đĩa nhỏ của Pip, đĩa to của mẹ. Con bỏ vào mỗi đĩa vài chiếc nhé!"
+},
+{
+"part": "u5-man6",
+"en": "Five leaves, in two parts!",
+"vi": "Năm chiếc lá, chia làm hai phần!"
+},
+{
+"part": "u5-man6",
+"en": "One plate is empty! Put some on each plate.",
+"vi": "Có một cái đĩa chưa có gì! Đĩa nào cũng phải có lá nhé."
+},
+{
+"part": "u5-man6",
+"en": "Five bean plants live in two long pots.",
+"vi": "Năm cây đậu sống trong hai cái chậu dài."
+},
+{
+"part": "u5-man6",
+"en": "Two here, and three there.",
+"vi": "Bên này hai cây, bên kia ba cây.",
+"who": "Ben"
+},
+{
+"part": "u5-chung",
+"en": "Two and three are parts of five!",
+"vi": "Hai và ba là hai phần của năm!"
+},
+{
+"part": "u5-man6",
+"en": "Two plants here, and three plants there. Two and three are parts of which number?",
+"vi": "Bên này hai cây, bên kia ba cây. Hai và ba là hai phần của số mấy?"
+},
+{
+"part": "u5-man6",
+"en": "That is four. Count all the plants!",
+"vi": "Đó là số bốn. Con đếm hết các cây xem!"
+},
+{
+"part": "u5-man6",
+"en": "That is six. Count all the plants!",
+"vi": "Đó là số sáu. Con đếm hết các cây xem!"
+},
+{
+"part": "u5-man6",
+"en": "Three and two are parts of five, too!",
+"vi": "Ba và hai cũng là hai phần của năm!"
+},
+{
+"part": "u5-man6",
+"en": "Ben moves one plant across. Which card shows the two parts now?",
+"vi": "Ben chuyển một cây sang chậu bên kia. Thẻ nào vẽ đúng hai phần lúc này?"
+},
+{
+"part": "u5-man6",
+"en": "That card shows one and four. Count each pot!",
+"vi": "Thẻ đó là một và bốn. Con đếm từng chậu xem!"
+},
+{
+"part": "u5-man6",
+"en": "That card shows two and two. Count each pot!",
+"vi": "Thẻ đó là hai và hai. Con đếm từng chậu xem!"
+},
+{
+"part": "u5-man6",
+"en": "Pip finds the letter tags. Which letter does kite start with?",
+"vi": "Pip thấy mấy tấm thẻ chữ. “Kite” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Kite"
+]
+},
+{
+"part": "u5-chung",
+"en": "Kite starts with k!",
+"vi": "“Kite” bắt đầu bằng chữ “k”!",
+"tiengAnhTrongCauViet": [
+"Kite",
+"k"
+]
+},
+{
+"part": "u5-man6",
+"en": "Which letter does nest start with?",
+"vi": "“Nest” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Nest"
+]
+},
+{
+"part": "u5-man6",
+"en": "And which letter does key start with?",
+"vi": "Còn “key” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"key"
+]
+},
+{
+"part": "u5-chung",
+"en": "Key starts with k!",
+"vi": "“Key” bắt đầu bằng chữ “k”!",
+"tiengAnhTrongCauViet": [
+"Key",
+"k"
+]
+},
+{
+"part": "u5-chung",
+"en": "That letter is for kite.",
+"vi": "Chữ đó là chữ đầu của “kite”.",
+"tiengAnhTrongCauViet": [
+"kite"
+]
+},
+{
+"part": "u5-man6",
+"en": "Mum walks home to Fern Cove, and Pip stays to play.",
+"vi": "Mẹ Pip đi bộ về Vịnh Dương Xỉ, còn Pip ở lại chơi."
+},
+{
+"part": "u5-man6",
+"en": "Look up, Pip: the big plant has a bud!",
+"vi": "Nhìn lên kìa Pip: cái cây to có nụ rồi!",
+"who": "Lam"
+},
+{
+"part": "u5-man6",
+"en": "Page seven of the Plant Diary: seed, sprout, plant.",
+"vi": "Trang bảy của Nhật ký cây: hạt, mầm, cây."
+},
+{
+"part": "u5-man6",
+"en": "A page for the Plant Diary: seed, sprout, plant!",
+"vi": "Một trang cho Nhật ký cây: hạt, mầm, cây!"
+},
+{
+"part": "u5-man6",
+"en": "Pip is hiding! Tap the bushes.",
+"vi": "Pip đang trốn đấy! Con chạm vào các bụi cây nhé."
+},
+{
+"part": "u5-man6",
+"en": "Peekaboo! You found Pip!",
+"vi": "Ú oà! Con tìm ra Pip rồi!"
+},
+{
+"part": "u5-man6",
+"en": "Next, some hungry birds come, and we build a friend for the garden.",
+"vi": "Tiếp theo, có mấy chú chim đói bụng ghé qua, và mình dựng một người bạn cho khu vườn."
+},
+{
+"part": "u5-man7",
+"en": "This morning, the bean leaves are full of little holes.",
+"vi": "Sáng nay lá đậu thủng lỗ chỗ."
+},
+{
+"part": "u5-man7",
+"en": "Some hungry sparrows had breakfast here!",
+"vi": "Có mấy chú chim sẻ đói bụng vừa ăn sáng ở đây!",
+"who": "Ben"
+},
+{
+"part": "u5-man7",
+"en": "Ben plants one more seed. Which pot has only a seed?",
+"vi": "Ben gieo thêm một hạt nữa. Chậu nào mới chỉ có “seed”, hạt?",
+"tiengAnhTrongCauViet": [
+"seed"
+]
+},
+{
+"part": "u5-man7",
+"en": "What comes after the seed?",
+"vi": "Sau hạt là gì?"
+},
+{
+"part": "u5-man7",
+"en": "After the seed comes the sprout!",
+"vi": "Sau hạt là mầm!"
+},
+{
+"part": "u5-man7",
+"en": "And after the sprout?",
+"vi": "Còn sau mầm?"
+},
+{
+"part": "u5-chung",
+"en": "Seed, sprout, plant!",
+"vi": "Hạt, mầm, cây!"
+},
+{
+"part": "u5-man7",
+"en": "Let’s make a scarecrow: a friendly one!",
+"vi": "Mình làm một bạn bù nhìn đi: một bạn bù nhìn thân thiện!",
+"who": "Na"
+},
+{
+"part": "u5-man7",
+"en": "In the shed are the old shape boards.",
+"vi": "Trong kho còn mấy tấm ván hình ngày trước."
+},
+{
+"part": "u5-man7",
+"en": "Four boards for the scarecrow. Tap the triangle!",
+"vi": "Bốn tấm ván để làm bù nhìn. Con chạm vào hình tam giác nhé!"
+},
+{
+"part": "u5-man7",
+"en": "You found the triangle!",
+"vi": "Con tìm ra hình tam giác rồi!"
+},
+{
+"part": "u5-man7",
+"en": "You looked again, and found the triangle!",
+"vi": "Con nhìn lại và tìm ra hình tam giác rồi!"
+},
+{
+"part": "u5-man7",
+"en": "Which one is the rectangle?",
+"vi": "Hình nào là hình chữ nhật?"
+},
+{
+"part": "u5-man7",
+"en": "You found the rectangle!",
+"vi": "Con tìm ra hình chữ nhật rồi!"
+},
+{
+"part": "u5-man7",
+"en": "You looked again, and found the rectangle!",
+"vi": "Con nhìn lại và tìm ra hình chữ nhật rồi!"
+},
+{
+"part": "u5-man7",
+"en": "Which shape has no corners?",
+"vi": "Hình nào không có góc?"
+},
+{
+"part": "u5-man7",
+"en": "The circle has no corners!",
+"vi": "Hình tròn không có góc!"
+},
+{
+"part": "u5-man7",
+"en": "And tap the square!",
+"vi": "Con chạm vào hình vuông nữa nhé!"
+},
+{
+"part": "u5-man7",
+"en": "You found the square!",
+"vi": "Con tìm ra hình vuông rồi!"
+},
+{
+"part": "u5-man7",
+"en": "You looked again, and found the square!",
+"vi": "Con nhìn lại và tìm ra hình vuông rồi!"
+},
+{
+"part": "u5-chung",
+"en": "That is a circle.",
+"vi": "Đó là hình tròn."
+},
+{
+"part": "u5-chung",
+"en": "That is a square.",
+"vi": "Đó là hình vuông."
+},
+{
+"part": "u5-chung",
+"en": "That is a triangle.",
+"vi": "Đó là hình tam giác."
+},
+{
+"part": "u5-man7",
+"en": "That is a rectangle.",
+"vi": "Đó là hình chữ nhật."
+},
+{
+"part": "u5-man7",
+"en": "Build the scarecrow from four shapes! Put each shape in its place.",
+"vi": "Con ghép bù nhìn từ bốn tấm hình nhé! Hình nào đặt vào chỗ của hình đó."
+},
+{
+"part": "u5-man7",
+"en": "You made a scarecrow from four shapes!",
+"vi": "Con ghép được bù nhìn từ bốn hình rồi!"
+},
+{
+"part": "u5-man7",
+"en": "You looked again, and made a scarecrow from four shapes!",
+"vi": "Con nhìn lại và ghép được bù nhìn từ bốn hình rồi!"
+},
+{
+"part": "u5-man7",
+"en": "The triangle is the pointed hat, at the very top.",
+"vi": "Hình tam giác là cái mũ nhọn, ở trên cùng."
+},
+{
+"part": "u5-man7",
+"en": "The circle is the head.",
+"vi": "Hình tròn là cái đầu."
+},
+{
+"part": "u5-man7",
+"en": "The square is the body.",
+"vi": "Hình vuông là cái thân."
+},
+{
+"part": "u5-man7",
+"en": "The long rectangle makes the two arms.",
+"vi": "Hình chữ nhật dài làm hai cánh tay."
+},
+{
+"part": "u5-man7",
+"en": "A triangle for the hat.",
+"vi": "Hình tam giác làm mũ."
+},
+{
+"part": "u5-man7",
+"en": "A circle for the head.",
+"vi": "Hình tròn làm đầu."
+},
+{
+"part": "u5-man7",
+"en": "A square for the body.",
+"vi": "Hình vuông làm thân."
+},
+{
+"part": "u5-man7",
+"en": "A rectangle for the arms.",
+"vi": "Hình chữ nhật làm tay."
+},
+{
+"part": "u5-man7",
+"en": "Aaah! Who is that?",
+"vi": "Áaa! Ai thế kia?",
+"polly": true
+},
+{
+"part": "u5-man7",
+"en": "The sparrow is not scared at all: it likes the hat!",
+"vi": "Chim sẻ chẳng sợ chút nào: nó còn thích cái mũ nữa!"
+},
+{
+"part": "u5-man7",
+"en": "Look at our scarecrow. What shape is the hat?",
+"vi": "Con nhìn bạn bù nhìn xem. Cái mũ là hình gì?"
+},
+{
+"part": "u5-chung",
+"en": "The hat is a triangle!",
+"vi": "Cái mũ là hình tam giác!"
+},
+{
+"part": "u5-man7",
+"en": "What shape is the head?",
+"vi": "Cái đầu là hình gì?"
+},
+{
+"part": "u5-chung",
+"en": "The head is a circle!",
+"vi": "Cái đầu là hình tròn!"
+},
+{
+"part": "u5-man7",
+"en": "What shape are the arms?",
+"vi": "Hai cánh tay là hình gì?"
+},
+{
+"part": "u5-man7",
+"en": "The arms are a rectangle!",
+"vi": "Hai cánh tay là một hình chữ nhật!"
+},
+{
+"part": "u5-man7",
+"en": "And the body?",
+"vi": "Còn cái thân?"
+},
+{
+"part": "u5-chung",
+"en": "The body is a square!",
+"vi": "Cái thân là hình vuông!"
+},
+{
+"part": "u5-man7",
+"en": "Now the sparrows sit on the scarecrow, and the leaves are safe.",
+"vi": "Giờ chim sẻ đậu trên bạn bù nhìn, lá đậu được yên."
+},
+{
+"part": "u5-man7",
+"en": "Look: little insects have come to the bud!",
+"vi": "Nhìn kìa: có mấy bạn côn trùng nhỏ tới thăm cái nụ!",
+"who": "Ben"
+},
+{
+"part": "u5-man7",
+"en": "Two ladybirds on this leaf, and three on that leaf. Two and three are parts of which number?",
+"vi": "Lá này có hai bạn bọ rùa, lá kia có ba bạn. Hai và ba là hai phần của số mấy?"
+},
+{
+"part": "u5-man7",
+"en": "That is six. Count all the ladybirds!",
+"vi": "Đó là số sáu. Con đếm hết các bạn bọ rùa xem!"
+},
+{
+"part": "u5-man7",
+"en": "That is four. Count all the ladybirds!",
+"vi": "Đó là số bốn. Con đếm hết các bạn bọ rùa xem!"
+},
+{
+"part": "u5-man7",
+"en": "One and four are parts of five, too!",
+"vi": "Một và bốn cũng là hai phần của năm!"
+},
+{
+"part": "u5-man7",
+"en": "One ladybird flies across! Which card shows the two parts now?",
+"vi": "Một bạn bọ rùa bay sang lá bên kia! Thẻ nào vẽ đúng hai phần lúc này?"
+},
+{
+"part": "u5-man7",
+"en": "That card shows two and three. Count each leaf!",
+"vi": "Thẻ đó là hai và ba. Con đếm từng chiếc lá xem!"
+},
+{
+"part": "u5-man7",
+"en": "That card shows three and two. Count each leaf!",
+"vi": "Thẻ đó là ba và hai. Con đếm từng chiếc lá xem!"
+},
+{
+"part": "u5-man7",
+"en": "Insect, ink: they start the same!",
+"vi": "“Insect”, “ink”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Insect",
+"ink"
+]
+},
+{
+"part": "u5-man7",
+"en": "A ladybird is an insect. Which one starts like insect: apple, or ink?",
+"vi": "Bọ rùa là một loài “insect”, côn trùng. Từ nào bắt đầu giống “insect”: “apple” hay “ink”?",
+"tiengAnhTrongCauViet": [
+"insect",
+"insect",
+"apple",
+"ink"
+]
+},
+{
+"part": "u5-man7",
+"en": "Insect, apple: they do not start the same.",
+"vi": "“Insect”, “apple”: hai từ này bắt đầu không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Insect",
+"apple"
+]
+},
+{
+"part": "u5-man7",
+"en": "You found the letter i!",
+"vi": "Con tìm ra chữ “i” rồi!",
+"tiengAnhTrongCauViet": [
+"i"
+]
+},
+{
+"part": "u5-man7",
+"en": "You looked again, and found the letter i!",
+"vi": "Con nhìn lại và tìm ra chữ “i” rồi!",
+"tiengAnhTrongCauViet": [
+"i"
+]
+},
+{
+"part": "u5-man7",
+"en": "Insect and ink start with i. Tap the letter i!",
+"vi": "“Insect” và “ink” bắt đầu bằng chữ “i”. Con chạm vào chữ “i” nhé!",
+"tiengAnhTrongCauViet": [
+"Insect",
+"ink",
+"i",
+"i"
+]
+},
+{
+"part": "u5-man7",
+"en": "That letter is for table: it has a little bar.",
+"vi": "Chữ đó là chữ đầu của “table”: nó có một nét ngang nhỏ.",
+"tiengAnhTrongCauViet": [
+"table"
+]
+},
+{
+"part": "u5-man7",
+"en": "Ben makes a sign: insects are welcome! Write i: the line first, then the dot.",
+"vi": "Ben làm một tấm biển: mời các bạn côn trùng! Con viết chữ “i”: nét sổ trước, rồi tới dấu chấm.",
+"tiengAnhTrongCauViet": [
+"i"
+]
+},
+{
+"part": "u5-man7",
+"en": "You wrote the letter i!",
+"vi": "Con viết được chữ “i” rồi!",
+"tiengAnhTrongCauViet": [
+"i"
+]
+},
+{
+"part": "u5-man7",
+"en": "You looked again, and wrote the letter i!",
+"vi": "Con nhìn lại và viết được chữ “i” rồi!",
+"tiengAnhTrongCauViet": [
+"i"
+]
+},
+{
+"part": "u5-man7",
+"en": "The sign stands by the bud: i for insect.",
+"vi": "Tấm biển cắm cạnh cái nụ: chữ “i” của “insect”.",
+"tiengAnhTrongCauViet": [
+"i",
+"insect"
+]
+},
+{
+"part": "u5-man7",
+"en": "Welcome, little insects!",
+"vi": "Chào mừng các bạn côn trùng nhỏ!",
+"who": "Lam"
+},
+{
+"part": "u5-man7",
+"en": "Polly! Your feet are full of ink!",
+"vi": "Polly ơi! Chân bạn dính đầy mực kìa!",
+"who": "Ben"
+},
+{
+"part": "u5-man7",
+"en": "Ink! Ink! Ink!",
+"vi": "Mực! Mực! Mực!",
+"polly": true
+},
+{
+"part": "u5-man7",
+"en": "This is a bud. It is big and green.",
+"vi": "Đây là cái nụ. Nó to và xanh.",
+"who": "Na"
+},
+{
+"part": "u5-man7",
+"en": "Page eight of the Plant Diary: our scarecrow.",
+"vi": "Trang tám của Nhật ký cây: bạn bù nhìn."
+},
+{
+"part": "u5-man7",
+"en": "A page for the Plant Diary: our scarecrow!",
+"vi": "Một trang cho Nhật ký cây: bạn bù nhìn!"
+},
+{
+"part": "u5-man7",
+"en": "Play time! Tap the little insects!",
+"vi": "Giờ chơi rồi! Con chạm vào các bạn côn trùng nhé!"
+},
+{
+"part": "u5-man7",
+"en": "Buzz, buzz! You met eight insects.",
+"vi": "Vo ve! Con gặp được tám bạn côn trùng."
+},
+{
+"part": "u5-man7",
+"en": "Next: the big bud is ready to open!",
+"vi": "Tiếp theo: cái nụ to sắp nở rồi!"
+},
+{
+"part": "u5-man8",
+"en": "Early in the morning, the big bud begins to open.",
+"vi": "Sáng sớm, cái nụ to bắt đầu mở ra."
+},
+{
+"part": "u5-man8",
+"en": "Everybody, come quick!",
+"vi": "Mọi người ơi, ra đây nhanh lên!",
+"who": "Lam"
+},
+{
+"part": "u5-man8",
+"en": "It is a sunflower: a great big sunflower, taller than Lam!",
+"vi": "Đó là một bông hướng dương: một bông hướng dương thật to, cao hơn cả Lam!"
+},
+{
+"part": "u5-man8",
+"en": "Our sunflower has all four parts. Tap the tall stem!",
+"vi": "Cây hướng dương của mình có đủ bốn bộ phận. Con chạm vào “stem”, cái thân cao nhé!",
+"tiengAnhTrongCauViet": [
+"stem"
+]
+},
+{
+"part": "u5-man8",
+"en": "Tap the flower!",
+"vi": "Con chạm vào “flower”, bông hoa nhé!",
+"tiengAnhTrongCauViet": [
+"flower"
+]
+},
+{
+"part": "u5-man8",
+"en": "And tap the leaf!",
+"vi": "Con chạm vào “leaf”, cái lá nữa nhé!",
+"tiengAnhTrongCauViet": [
+"leaf"
+]
+},
+{
+"part": "u5-man8",
+"en": "It turns to the sun: a plant needs sun!",
+"vi": "Nó quay về phía mặt trời: cây cần nắng mà!"
+},
+{
+"part": "u5-man8",
+"en": "All day long, the sunflower turns its face. What does it turn to?",
+"vi": "Suốt cả ngày, bông hướng dương cứ quay mặt đi. Nó quay về phía cái gì?"
+},
+{
+"part": "u5-man8",
+"en": "That is a bell. Think: what does a plant need?",
+"vi": "Đó là cái chuông. Con nghĩ xem: cây cần gì?"
+},
+{
+"part": "u5-man8",
+"en": "That is a fish. Think: what does a plant need?",
+"vi": "Đó là con cá. Con nghĩ xem: cây cần gì?"
+},
+{
+"part": "u5-man8",
+"en": "Ten is more than six!",
+"vi": "Mười thì nhiều hơn sáu!"
+},
+{
+"part": "u5-man8",
+"en": "The sunflower has ten leaves, and the bean plant has six. Which number is more?",
+"vi": "Cây hướng dương có mười lá, cây đậu có sáu lá. Số nào nhiều hơn?"
+},
+{
+"part": "u5-man8",
+"en": "Six is less than ten.",
+"vi": "Sáu thì ít hơn mười."
+},
+{
+"part": "u5-man8",
+"en": "Pip wants to tell mum everything about the garden.",
+"vi": "Pip muốn kể cho mẹ nghe mọi chuyện về khu vườn."
+},
+{
+"part": "u5-man8",
+"en": "Take the diary pictures, Pip, and say two things about each one!",
+"vi": "Pip cầm tranh trong nhật ký đi, mỗi tranh nói hai điều nhé!",
+"who": "Ben"
+},
+{
+"part": "u5-man8",
+"en": "Na tells about her pictures. Tap Na, then tap the picture she tells about!",
+"vi": "Na sẽ tả các bức tranh. Con chạm vào Na, rồi chạm vào bức tranh mà Na tả nhé!"
+},
+{
+"part": "u5-man8",
+"en": "This is a flower. It is yellow.",
+"vi": "Đây là bông hoa. Nó màu vàng.",
+"who": "Na"
+},
+{
+"part": "u5-man8",
+"en": "Na told about the flower!",
+"vi": "Na tả bông hoa đấy!"
+},
+{
+"part": "u5-man8",
+"en": "This is a seed. It is small.",
+"vi": "Đây là cái hạt. Nó nhỏ xíu.",
+"who": "Na"
+},
+{
+"part": "u5-man8",
+"en": "Na told about the seed!",
+"vi": "Na tả cái hạt đấy!"
+},
+{
+"part": "u5-man8",
+"en": "Na told about the sprout!",
+"vi": "Na tả cái mầm đấy!"
+},
+{
+"part": "u5-man8",
+"en": "That picture shows the seeds.",
+"vi": "Bức đó vẽ mấy cái hạt."
+},
+{
+"part": "u5-man8",
+"en": "That picture shows the sprout.",
+"vi": "Bức đó vẽ cái mầm."
+},
+{
+"part": "u5-man8",
+"en": "That picture shows the flower.",
+"vi": "Bức đó vẽ bông hoa."
+},
+{
+"part": "u5-man8",
+"en": "This is a sunflower.",
+"vi": "Đây là bông hướng dương.",
+"who": "Lam"
+},
+{
+"part": "u5-man8",
+"en": "Now say: it is tall.",
+"vi": "Giờ con nói: nó cao lắm."
+},
+{
+"part": "u5-man8",
+"en": "It is tall.",
+"vi": "Nó cao lắm.",
+"who": "Lam"
+},
+{
+"part": "u5-man8",
+"en": "Now say the two together!",
+"vi": "Giờ con nói liền cả hai câu nhé!"
+},
+{
+"part": "u5-man8",
+"en": "This is a sunflower. It is tall.",
+"vi": "Đây là bông hướng dương. Nó cao lắm.",
+"who": "Lam"
+},
+{
+"part": "u5-man8",
+"en": "Am I as tall as the sunflower?",
+"vi": "Mình có cao bằng bông hướng dương không?",
+"who": "Lam"
+},
+{
+"part": "u5-man8",
+"en": "Not even with Pip on top!",
+"vi": "Cả khi có Pip đứng lên trên cũng chưa bằng!"
+},
+{
+"part": "u5-man8",
+"en": "I am tall!",
+"vi": "Tớ cao này!",
+"polly": true
+},
+{
+"part": "u5-man8",
+"en": "Make a sunflower for the cover of the diary! Put each shape in its place.",
+"vi": "Con ghép một bông hướng dương cho bìa nhật ký nhé! Hình nào đặt vào chỗ của hình đó."
+},
+{
+"part": "u5-man8",
+"en": "You made a flower from a circle, a rectangle and three triangles!",
+"vi": "Con ghép được bông hoa từ một hình tròn, một hình chữ nhật và ba hình tam giác!"
+},
+{
+"part": "u5-man8",
+"en": "You looked again, and made a flower from a circle, a rectangle and three triangles!",
+"vi": "Con nhìn lại và ghép được bông hoa từ một hình tròn, một hình chữ nhật và ba hình tam giác!"
+},
+{
+"part": "u5-man8",
+"en": "The long rectangle is the stem.",
+"vi": "Hình chữ nhật dài là cái thân."
+},
+{
+"part": "u5-man8",
+"en": "The circle is the middle of the flower.",
+"vi": "Hình tròn là giữa bông hoa."
+},
+{
+"part": "u5-man8",
+"en": "The triangles are the petals, at the top.",
+"vi": "Mấy hình tam giác là cánh hoa, ở trên cùng."
+},
+{
+"part": "u5-man8",
+"en": "Every page of the diary gets a letter. Which letter does insect start with?",
+"vi": "Trang nhật ký nào cũng có một chữ. “Insect” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Insect"
+]
+},
+{
+"part": "u5-man8",
+"en": "Insect starts with i!",
+"vi": "“Insect” bắt đầu bằng chữ “i”!",
+"tiengAnhTrongCauViet": [
+"Insect",
+"i"
+]
+},
+{
+"part": "u5-man8",
+"en": "Which letter does kite start with?",
+"vi": "“Kite” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Kite"
+]
+},
+{
+"part": "u5-man8",
+"en": "And which letter does nest start with?",
+"vi": "Còn “nest” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"nest"
+]
+},
+{
+"part": "u5-chung",
+"en": "That letter is for insect.",
+"vi": "Chữ đó là chữ đầu của “insect”.",
+"tiengAnhTrongCauViet": [
+"insect"
+]
+},
+{
+"part": "u5-man8",
+"en": "The diary is nearly full: now it needs a cover, with the gardener’s name.",
+"vi": "Cuốn nhật ký sắp đầy rồi: giờ nó cần một cái bìa có tên người làm vườn."
+},
+{
+"part": "u5-man8",
+"en": "That is you!",
+"vi": "Là con đấy!",
+"who": "Na"
+},
+{
+"part": "u5-man8",
+"en": "This Plant Diary belongs to its gardener.",
+"vi": "Cuốn Nhật ký cây này là của người làm vườn."
+},
+{
+"part": "u5-man8",
+"en": "The sunflower’s face is full of new seeds: some to plant, and some for Polly.",
+"vi": "Mặt bông hướng dương đầy hạt mới: một ít để gieo, một ít cho Polly."
+},
+{
+"part": "u5-man8",
+"en": "Seeds! At last!",
+"vi": "Hạt! Cuối cùng cũng có!",
+"polly": true
+},
+{
+"part": "u5-man8",
+"en": "The team plants six seeds in six little pots: a present for Pip’s mum.",
+"vi": "Cả đội gieo sáu hạt vào sáu cái chậu nhỏ: quà tặng mẹ Pip."
+},
+{
+"part": "u5-man8",
+"en": "And now, a garden party!",
+"vi": "Còn bây giờ, mở tiệc vườn thôi!",
+"who": "Lam"
+},
+{
+"part": "u5-man8",
+"en": "A page for the Plant Diary: the sunflower!",
+"vi": "Một trang cho Nhật ký cây: bông hướng dương!"
+},
+{
+"part": "u5-man8",
+"en": "Play time! Tap the sunflowers, and make music!",
+"vi": "Giờ chơi rồi! Con chạm vào các bông hướng dương để chơi nhạc nhé!"
+},
+{
+"part": "u5-man8",
+"en": "Every sunflower sings its own note!",
+"vi": "Mỗi bông hướng dương hát một nốt riêng!"
+},
+{
+"part": "u5-man8",
+"en": "Next: a garden party for the sunflower!",
+"vi": "Tiếp theo: tiệc vườn mừng bông hướng dương!"
+},
+{
+"part": "u5-man9",
+"en": "Afternoon in the garden: a party for the sunflower, before Pip goes home!",
+"vi": "Buổi chiều ở khu vườn: mở tiệc mừng bông hướng dương, trước khi Pip về nhà!"
+},
+{
+"part": "u5-man9",
+"en": "Every game is a garden game.",
+"vi": "Trò nào cũng là trò làm vườn.",
+"who": "Lam"
+},
+{
+"part": "u5-man9",
+"en": "First game: Na tells about a picture. Tap Na, then tap the picture she tells about!",
+"vi": "Trò đầu tiên: Na tả một bức tranh. Con chạm vào Na, rồi chạm vào bức tranh mà Na tả nhé!"
+},
+{
+"part": "u5-man9",
+"en": "This is a scarecrow. It has a hat.",
+"vi": "Đây là bạn bù nhìn. Bạn ấy có một cái mũ.",
+"who": "Na"
+},
+{
+"part": "u5-man9",
+"en": "Na told about the scarecrow!",
+"vi": "Na tả bạn bù nhìn đấy!"
+},
+{
+"part": "u5-man9",
+"en": "This is a plant. It is green.",
+"vi": "Đây là cái cây. Nó màu xanh.",
+"who": "Na"
+},
+{
+"part": "u5-man9",
+"en": "Na told about the plant!",
+"vi": "Na tả cái cây đấy!"
+},
+{
+"part": "u5-man9",
+"en": "That picture shows the bean plant.",
+"vi": "Bức đó vẽ cây đậu."
+},
+{
+"part": "u5-man9",
+"en": "That picture shows the sunflower.",
+"vi": "Bức đó vẽ bông hướng dương."
+},
+{
+"part": "u5-man9",
+"en": "That picture shows the scarecrow.",
+"vi": "Bức đó vẽ bạn bù nhìn."
+},
+{
+"part": "u5-man9",
+"en": "Your turn: tell about the sunflower! Tap the microphone.",
+"vi": "Tới lượt con: con tả bông hướng dương nhé! Con chạm vào micro."
+},
+{
+"part": "u5-man9",
+"en": "This is a sunflower. It is yellow.",
+"vi": "Đây là bông hướng dương. Nó màu vàng.",
+"who": "Na"
+},
+{
+"part": "u5-man9",
+"en": "Every guest gets a letter card. Which letter does key start with?",
+"vi": "Khách nào cũng có một thẻ chữ. “Key” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Key"
+]
+},
+{
+"part": "u5-man9",
+"en": "Which letter does ink start with?",
+"vi": "“Ink” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Ink"
+]
+},
+{
+"part": "u5-man9",
+"en": "Ink starts with i!",
+"vi": "“Ink” bắt đầu bằng chữ “i”!",
+"tiengAnhTrongCauViet": [
+"Ink",
+"i"
+]
+},
+{
+"part": "u5-man9",
+"en": "Which letter does nose start with?",
+"vi": "“Nose” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Nose"
+]
+},
+{
+"part": "u5-man9",
+"en": "And which letter does octopus start with?",
+"vi": "Còn “octopus” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"octopus"
+]
+},
+{
+"part": "u5-man9",
+"en": "Octopus starts with o!",
+"vi": "“Octopus” bắt đầu bằng chữ “o”!",
+"tiengAnhTrongCauViet": [
+"Octopus",
+"o"
+]
+},
+{
+"part": "u5-man9",
+"en": "Write the first letter of key on its card!",
+"vi": "Con viết chữ đầu của “key” lên tấm thẻ nhé!",
+"tiengAnhTrongCauViet": [
+"key"
+]
+},
+{
+"part": "u5-man9",
+"en": "One and four are parts of five!",
+"vi": "Một và bốn là hai phần của năm!"
+},
+{
+"part": "u5-man9",
+"en": "One seed for Polly, and four seeds for Pip to take home. One and four are parts of which number?",
+"vi": "Polly một hạt, còn bốn hạt để Pip mang về. Một và bốn là hai phần của số mấy?"
+},
+{
+"part": "u5-man9",
+"en": "That is three. Count all the seeds!",
+"vi": "Đó là số ba. Con đếm hết các hạt xem!"
+},
+{
+"part": "u5-man9",
+"en": "That is four. Count all the seeds!",
+"vi": "Đó là số bốn. Con đếm hết các hạt xem!"
+},
+{
+"part": "u5-man9",
+"en": "Two and three are parts of five, too!",
+"vi": "Hai và ba cũng là hai phần của năm!"
+},
+{
+"part": "u5-man9",
+"en": "Polly takes one more! Which card shows the two parts now?",
+"vi": "Polly lấy thêm một hạt nữa! Thẻ nào vẽ đúng hai phần lúc này?"
+},
+{
+"part": "u5-man9",
+"en": "That card shows three and two. Count each plate!",
+"vi": "Thẻ đó là ba và hai. Con đếm từng đĩa xem!"
+},
+{
+"part": "u5-man9",
+"en": "That card shows one and four. Count each plate!",
+"vi": "Thẻ đó là một và bốn. Con đếm từng đĩa xem!"
+},
+{
+"part": "u5-man9",
+"en": "Flags for the party: yellow, green, yellow, green… What comes next?",
+"vi": "Cờ cho bữa tiệc: vàng, xanh, vàng, xanh… Tiếp theo là màu gì?"
+},
+{
+"part": "u5-man9",
+"en": "Green: the pattern goes on!",
+"vi": "Màu xanh: mẫu cứ thế nối dài!"
+},
+{
+"part": "u5-man9",
+"en": "That flag is yellow. Say the row again!",
+"vi": "Lá cờ đó màu vàng. Con đọc lại cả hàng xem!"
+},
+{
+"part": "u5-man9",
+"en": "That flag is green. Say the row again!",
+"vi": "Lá cờ đó màu xanh. Con đọc lại cả hàng xem!"
+},
+{
+"part": "u5-man9",
+"en": "Party game: what does a thirsty plant need?",
+"vi": "Trò của bữa tiệc: cây đang khát thì cần gì?"
+},
+{
+"part": "u5-man9",
+"en": "That is a cake. A thirsty plant needs water.",
+"vi": "Đó là cái bánh. Cây khát thì cần nước."
+},
+{
+"part": "u5-man9",
+"en": "That is a bell. A thirsty plant needs water.",
+"vi": "Đó là cái chuông. Cây khát thì cần nước."
+},
+{
+"part": "u5-man9",
+"en": "That is soil: a plant needs it too, but it is not in the sky.",
+"vi": "Đó là đất: cây cũng cần đất, nhưng đất đâu có ở trên trời."
+},
+{
+"part": "u5-man9",
+"en": "Six is missing!",
+"vi": "Thiếu số sáu!"
+},
+{
+"part": "u5-man9",
+"en": "The baby pots get tags: four, five, then seven, eight. Which number is missing?",
+"vi": "Mấy chậu cây con được gắn thẻ: bốn, năm, rồi tới bảy, tám. Thiếu số nào nhỉ?"
+},
+{
+"part": "u5-man9",
+"en": "Nine comes after eight. Count on: four, five…",
+"vi": "Số chín đứng sau số tám. Con đếm tiếp nhé: bốn, năm…"
+},
+{
+"part": "u5-man9",
+"en": "Three comes before four. Count on: four, five…",
+"vi": "Số ba đứng trước số bốn. Con đếm tiếp nhé: bốn, năm…"
+},
+{
+"part": "u5-man9",
+"en": "Nine is missing!",
+"vi": "Thiếu số chín!"
+},
+{
+"part": "u5-man9",
+"en": "New tags: six, seven, eight, then ten. Which number is missing?",
+"vi": "Thẻ mới đây: sáu, bảy, tám, rồi tới mười. Thiếu số nào nhỉ?"
+},
+{
+"part": "u5-man9",
+"en": "Five comes before six. Count on: six, seven, eight…",
+"vi": "Số năm đứng trước số sáu. Con đếm tiếp nhé: sáu, bảy, tám…"
+},
+{
+"part": "u5-man9",
+"en": "Seven is there already. Count on: six, seven, eight…",
+"vi": "Số bảy có rồi. Con đếm tiếp nhé: sáu, bảy, tám…"
+},
+{
+"part": "u5-man9",
+"en": "Party game: tap the seed!",
+"vi": "Trò của bữa tiệc: con chạm vào “seed”, hạt nhé!",
+"tiengAnhTrongCauViet": [
+"seed"
+]
+},
+{
+"part": "u5-man9",
+"en": "Tap the soil!",
+"vi": "Con chạm vào “soil”, đất nhé!",
+"tiengAnhTrongCauViet": [
+"soil"
+]
+},
+{
+"part": "u5-man9",
+"en": "And tap the pot!",
+"vi": "Con chạm vào “pot”, cái chậu nữa nhé!",
+"tiengAnhTrongCauViet": [
+"pot"
+]
+},
+{
+"part": "u5-man9",
+"en": "Party game: where is the root?",
+"vi": "Trò của bữa tiệc: “root”, cái rễ, ở đâu?",
+"tiengAnhTrongCauViet": [
+"root"
+]
+},
+{
+"part": "u5-man9",
+"en": "And tap the stem!",
+"vi": "Con chạm vào “stem”, cái thân nữa nhé!",
+"tiengAnhTrongCauViet": [
+"stem"
+]
+},
+{
+"part": "u5-man9",
+"en": "Party game: which plant had no water?",
+"vi": "Trò của bữa tiệc: cây nào thiếu nước?"
+},
+{
+"part": "u5-man9",
+"en": "And which plant had no sun?",
+"vi": "Còn cây nào thiếu nắng?"
+},
+{
+"part": "u5-man9",
+"en": "Party game: how does a plant grow? Tap the pages in order.",
+"vi": "Trò của bữa tiệc: cái cây lớn lên thế nào? Con chạm các trang theo thứ tự nhé."
+},
+{
+"part": "u5-man9",
+"en": "First, a seed.",
+"vi": "Trước tiên là hạt."
+},
+{
+"part": "u5-man9",
+"en": "Then, a sprout.",
+"vi": "Sau đó là mầm."
+},
+{
+"part": "u5-man9",
+"en": "Last, a plant.",
+"vi": "Cuối cùng là cây."
+},
+{
+"part": "u5-man9",
+"en": "The flower is new!",
+"vi": "Bông hoa là thứ mới!"
+},
+{
+"part": "u5-man9",
+"en": "Here is the page with the bud, and here is the plant today. Tap the new thing!",
+"vi": "Đây là trang nhật ký có cái nụ, còn đây là cái cây hôm nay. Con chạm vào thứ mới có nhé!"
+},
+{
+"part": "u5-man9",
+"en": "The pot was there before.",
+"vi": "Cái chậu thì trước đó đã có rồi."
+},
+{
+"part": "u5-man9",
+"en": "The watering can was there before.",
+"vi": "Bình tưới thì trước đó đã có rồi."
+},
+{
+"part": "u5-man9",
+"en": "Nine is more than seven!",
+"vi": "Chín thì nhiều hơn bảy!"
+},
+{
+"part": "u5-man9",
+"en": "Party game: which number is more, seven or nine?",
+"vi": "Trò của bữa tiệc: số nào nhiều hơn, bảy hay chín?"
+},
+{
+"part": "u5-man9",
+"en": "Seven is less than nine.",
+"vi": "Bảy thì ít hơn chín."
+},
+{
+"part": "u5-man9",
+"en": "Two is less than five!",
+"vi": "Hai thì ít hơn năm!"
+},
+{
+"part": "u5-man9",
+"en": "And which is less: two, or five?",
+"vi": "Còn số nào ít hơn: hai hay năm?"
+},
+{
+"part": "u5-man9",
+"en": "Five is more than two.",
+"vi": "Năm thì nhiều hơn hai."
+},
+{
+"part": "u5-man9",
+"en": "Party game: four sunflower seeds, two plates. Put some on each plate!",
+"vi": "Trò của bữa tiệc: bốn hạt hướng dương, hai cái đĩa. Con bỏ vào mỗi đĩa vài hạt nhé!"
+},
+{
+"part": "u5-man9",
+"en": "You split four in two ways!",
+"vi": "Con tách bốn theo hai cách rồi!"
+},
+{
+"part": "u5-man9",
+"en": "You looked again, and split four in two ways!",
+"vi": "Con nhìn lại và tách bốn theo hai cách rồi!"
+},
+{
+"part": "u5-man9",
+"en": "Now split the four seeds another way!",
+"vi": "Giờ con chia bốn hạt theo một cách khác nhé!"
+},
+{
+"part": "u5-man9",
+"en": "One plate is empty! Put some on each plate.",
+"vi": "Có một cái đĩa chưa có gì! Đĩa nào cũng phải có hạt nhé."
+},
+{
+"part": "u5-man9",
+"en": "The scarecrow came to the party! What shape is its hat?",
+"vi": "Bạn bù nhìn cũng tới dự tiệc! Cái mũ của bạn ấy là hình gì?"
+},
+{
+"part": "u5-man9",
+"en": "What shape is its head?",
+"vi": "Cái đầu là hình gì?"
+},
+{
+"part": "u5-man9",
+"en": "And its body?",
+"vi": "Còn cái thân?"
+},
+{
+"part": "u5-man9",
+"en": "Stand up, and do the seed rhyme with us!",
+"vi": "Con đứng dậy, cùng cả đội đọc bài vè hạt giống nhé!"
+},
+{
+"part": "u5-man9",
+"en": "You grew like a real plant!",
+"vi": "Con lớn lên y như một cái cây thật!"
+},
+{
+"part": "u5-man9",
+"en": "You looked again, and grew like a real plant!",
+"vi": "Con nhìn lại và lớn lên y như một cái cây thật!"
+},
+{
+"part": "u5-man9",
+"en": "I am a seed, small and round.",
+"vi": "“I am a seed, small and round.”",
+"tiengAnhTrongCauViet": [
+"I am a seed, small and round."
+]
+},
+{
+"part": "u5-man9",
+"en": "I grow up, up, up to the sun!",
+"vi": "“I grow up, up, up to the sun!”",
+"tiengAnhTrongCauViet": [
+"I grow up, up, up to the sun!"
+]
+},
+{
+"part": "u5-man9",
+"en": "We grew a garden, and I feel proud.",
+"vi": "Tụi mình trồng được cả một khu vườn, mình thấy tự hào.",
+"who": "Lam"
+},
+{
+"part": "u5-man9",
+"en": "I feel proud.",
+"vi": "Mình thấy tự hào.",
+"who": "Lam"
+},
+{
+"part": "u5-man9",
+"en": "The last page of the Plant Diary: everyone by the sunflower.",
+"vi": "Trang cuối của Nhật ký cây: cả đội bên bông hướng dương."
+},
+{
+"part": "u5-man9",
+"en": "The six little pots have sprouts already: a present for Pip’s mum.",
+"vi": "Sáu cái chậu nhỏ đã lên mầm: quà tặng mẹ Pip."
+},
+{
+"part": "u5-man9",
+"en": "Pip can take them home!",
+"vi": "Pip mang về nhà được rồi!",
+"who": "Ben"
+},
+{
+"part": "u5-man9",
+"en": "Fern Cove is far away, and the pots are heavy.",
+"vi": "Vịnh Dương Xỉ ở xa lắm, mà mấy cái chậu thì nặng.",
+"who": "Na"
+},
+{
+"part": "u5-man9",
+"en": "How will we get there?",
+"vi": "Mình tới đó bằng cách nào đây?"
+},
+{
+"part": "u5-man9",
+"en": "The Plant Diary is full: here is its cover!",
+"vi": "Cuốn Nhật ký cây đã đầy: đây là bìa của nó!"
+},
+{
+"part": "u5-man9",
+"en": "Play time! Catch the sunflower seeds for Polly!",
+"vi": "Giờ chơi rồi! Con bắt hạt hướng dương cho Polly nhé!"
+},
+{
+"part": "u5-man9",
+"en": "At last, Polly has all the seeds she wants!",
+"vi": "Cuối cùng Polly cũng được ăn hạt thoả thích!"
+},
+{
+"part": "u5-man9",
+"en": "See you on the way to Fern Cove!",
+"vi": "Hẹn gặp con trên đường tới Vịnh Dương Xỉ nhé!"
+}
+]

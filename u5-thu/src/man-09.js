@@ -19,7 +19,7 @@
     {ok:'hat',c:'word:seed',ask:['Party game: tap the *seed*!','Trò của bữa tiệc: con chạm vào “seed”, hạt nhé!'],pr:['You found the seed!','Con tìm ra hạt rồi!']},
     {ok:'dat',c:'word:soil',ask:['Tap the *soil*!','Con chạm vào “soil”, đất nhé!'],pr:['You found the soil!','Con tìm ra đất rồi!']},
     {ok:'chau',c:'word:pot',ask:['And tap the *pot*!','Con chạm vào “pot”, cái chậu nữa nhé!'],pr:['You found the pot!','Con tìm ra cái chậu rồi!']}]}})},
-  parts:{keys:['part:'],page:()=>({t:'lam',n:'Trạm theo dữ liệu: flower, leaf, stem, root',bg:T,de:'cây hướng dương gồm bốn bộ phận nối liền nhau',cast:[],props:[['re','do/bp-re',50,3,30,{z:1}],['than','do/bp-than',50,22,4.6,{z:2,on:'re'}],['la','do/bp-la',60,36,16,{z:3,on:'than'}],['hoa','do/dau-hoa',50,52,24,{z:4,on:'than'}]],
+  parts:{keys:['part:'],page:()=>({t:'lam',n:'Trạm theo dữ liệu: flower, leaf, stem, root',bg:T,de:'cây hướng dương gồm bốn bộ phận nối liền nhau',cast:[],props:[['re','do/bp-re',50,1,30,{z:1}],['than','do/bp-than',50,26.5,4.6,{z:3,on:'re'}],['la','do/bp-la',62,40.5,16,{z:2,on:'than'}],['hoa','do/dau-hoa',50,64,20,{z:4,on:'than'}]],
    do:{k:'pick',opts:['hoa','la','than','re'],sk:SK.pl1,lab:[['That is the flower.','Đó là bông hoa.'],['That is the leaf.','Đó là cái lá.'],['That is the stem.','Đó là cái thân.'],['That is the root.','Đó là cái rễ.']],rounds:[
     {ok:'re',c:'part:root',ask:['Party game: where is the *root*?','Trò của bữa tiệc: “root”, cái rễ, ở đâu?'],pr:['You found the root!','Con tìm ra cái rễ rồi!']},
     {ok:'la',c:'part:leaf',ask:['Tap the *leaf*!','Con chạm vào “leaf”, cái lá nhé!'],pr:['You found the leaf!','Con tìm ra cái lá rồi!']},
@@ -82,12 +82,12 @@
  {t:'lam',n:'Nói: I feel proud.',bg:N,cast:[['Lam',12,4,{w:15,f:'proud'}],['Na',28,4,{w:15}]],props:[pip(46,'pip-vui',{w:12}),HD(82)],
   say:[['Lam','We grew a garden, and I feel proud.','Tụi mình trồng được cả một khu vườn, mình thấy tự hào.']],
   do:{k:'mic',who:'Lam',model:['I feel proud.','Mình thấy tự hào.'],kws:['feel','proud'],x:56,b:88,sk:SK.ls3}},
+ sign(N,['C','The last page of the Plant Diary: everyone by the sunflower.','Trang cuối của Nhật ký cây: cả đội bên bông hướng dương.'],'all'),
  {t:'xem',n:'Sáu chậu hướng dương con đã lên mầm',bg:N,cast:[...KIDS],props:[pip(48,'pip-o',{w:11}),...[57.5,65,72.5,80,87.5,95].map((x,i)=>A('c'+(i+1),'chau-hat',x,4,{w:6.6}))],
   anim:[...[1,2,3,4,5,6].flatMap(i=>[['par',[['art','c'+i,'do/chau-mam'],['sfx','pop']]],['wait',180]]),['par',[['art','pip','do/pip-vui'],['sfx','pip'],['cls','pip','u5hop',900]]],
    ['say','C','The six little pots have sprouts already: a present for Pip’s mum.','Sáu cái chậu nhỏ đã lên mầm: quà tặng mẹ Pip.'],['say','Ben','Pip can take them home!','Pip mang về nhà được rồi!']]},
  {t:'doc',n:'Vịnh thì xa, chậu thì nặng: đi bằng gì?',bg:N,cast:[...KIDS],props:[pip(48,'pip',{w:11}),...[57.5,65,72.5,80,87.5,95].map((x,i)=>A('c'+(i+1),'chau-mam',x,4,{w:6.6}))],
   say:[['Na','Fern Cove is far away, and the pots are heavy.','Vịnh Dương Xỉ ở xa lắm, mà mấy cái chậu thì nặng.'],['C','How will we get there?','Mình tới đó bằng cách nào đây?']]},
- sign(N,['C','The last page of the Plant Diary: everyone by the sunflower.','Trang cuối của Nhật ký cây: cả đội bên bông hướng dương.'],'all'),
  ];
 U5.L[9]={key:'tiec-vuon',en:'The Garden Party',vi:'Tiệc vườn',bg0:'goc-vuon-chieu',
  clue:['do/nk-9','The Plant Diary is full: here is its cover!','Cuốn Nhật ký cây đã đầy: đây là bìa của nó!'],
@@ -96,5 +96,5 @@ U5.L[9]={key:'tiec-vuon',en:'The Garden Party',vi:'Tiệc vườn',bg0:'goc-vuon
  /** the two more stations: what this child got wrong most often (all=true: every station, for the lists of lines) */
  build(L,all){ if(U5.q&&U5.q.get('tram')==='all') all=true; const miss={}; try{ for(const a of (u5S().att||[]).slice(-500)) if(!a.ok){ const g=group(a.c); if(g) miss[g]=(miss[g]||0)+1 } }catch(e){}
   const by=ORDER.slice().sort((a,b)=>(miss[b]||0)-(miss[a]||0)||ORDER.indexOf(a)-ORDER.indexOf(b)), pick=all?ORDER:by.slice(0,2);
-  L.chosen=pick; L.miss=miss; L.pages=[...HEAD,...pick.map((g,i)=>{ const P=POOL[g].page(); P.n=(all?'':'Trạm '+(5+i)+' · ')+P.n; P.station=g; return P }),...TAIL] },
+  L.chosen=pick; L.miss=miss; L.pages=[...HEAD,...pick.map((g,i)=>{ const P=POOL[g].page(); P.n=all?P.n:'Trạm '+(5+i)+' · theo dữ liệu của bé: '+P.n.replace('Trạm theo dữ liệu: ',''); P.station=g; return P }),...TAIL] },
  pages:[] }; U5.L[9].build(U5.L[9]); })();

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hình phác cho hai video truyện tranh động của Hướng B (Hội diễn Thú Tài Năng) và Hướng C (Đêm cắm trại): art/u5/phac/*.svg.
+"""Hình phác cho hai video truyện tranh động của Hướng B (Đường hoa Sân chơi) và Hướng C (Đội bác sĩ cây): art/u5/phac/*.svg.
 Chỉ dùng trong video B và C (tools/u5/video/phim_bc.py), không nằm trong bản thử. File tên nen-* là nền, còn lại là đồ vật.
 Con vật và đồ vật khác dùng lại hình của bản thử (art/u5), lúc quay được phủ lớp "phác" (nhạt màu, có nét gạch). Chạy: python3 tools/u5/video/ve_phac.py"""
 import os, sys, math
@@ -13,19 +13,15 @@ def do(name, w, h, body): put(name, f'0 0 {w} {h}', body)
 def star(x, y, r, c='#FFD21F', w=1.6):
     pts = ' '.join(f'{x+math.cos(-math.pi/2+k*math.pi/5)*(r if k%2==0 else r*.45):.1f},{y+math.sin(-math.pi/2+k*math.pi/5)*(r if k%2==0 else r*.45):.1f}' for k in range(10))
     return f'<polygon points="{pts}" fill="{c}" {S(w)}/>'
-# Hướng B: sân khấu trong kho (rèm đỏ, sàn gỗ, dây đèn)
-cur = lambda x, f: f'<g transform="translate({x} 0) scale({f} 1)"><path d="M0 -300 H46 Q40 40 30 88 H0Z" fill="#E8484F" {S()}/><path d="M12 -300 Q16 30 10 88 M28 -300 Q30 30 22 88" stroke="#B92F3D" stroke-width="1.4" fill="none"/><path d="M22 58 q10 4 12 -6" stroke="#FFD21F" stroke-width="3" fill="none" stroke-linecap="round"/></g>'
-nen('san-khau', f'<rect x="-400" y="-300" width="1000" height="700" fill="#F7E3B8"/><path d="M-400 14 Q100 30 600 14" stroke="{PL}" stroke-width="1.2" fill="none"/>' + ''.join(f'<circle cx="{x}" cy="{19+ (1-((x-100)/300)**2)*6:.1f}" r="3" fill="{c}" {S(1)}/>' for x, c in zip(range(-80, 300, 26), ['#FFD21F', '#FF8FB1', '#7FD0F5', '#8FE0A6'] * 4)) + cur(-40, 1) + cur(240, -1) + ground(88, '#D9A76B', '#C99558') + ''.join(f'<path d="M{x} 88 L{x-30+ (x-100)*.4:.0f} 140" stroke="#B5804A" stroke-width="1"/>' for x in range(-60, 280, 34)))
-# Hướng C: bãi cắm trại ban đêm
-stars = ''.join(star(x, y, 2.2, '#FFF3B0', .6) for x, y in [(-60, 20), (-10, 38), (30, 12), (72, 30), (118, 10), (150, 36), (190, 18), (236, 30), (260, 8)])
-nen('dem', f'<rect x="-400" y="-300" width="1000" height="700" fill="#2B2F6B"/>{stars}<circle cx="16" cy="18" r="11" fill="#FFF3B0" {S()}/><circle cx="21" cy="15" r="9" fill="#2B2F6B"/><g class="bg-far"><path d="M-400 88 Q-200 60 -60 80 Q40 56 140 78 Q240 58 600 84 V300 H-400Z" fill="#3B4A8A" stroke="#5560A0" stroke-width="1"/></g>' + ground(88, '#3F7E63', '#377258'))
-do('leu', 80, 60, f'<path d="M6 58 L40 6 L74 58Z" fill="#FF9F3D" {S(2.2)}/><path d="M40 6 L30 58 H50Z" fill="#5A3A28" {S(2)}/><path d="M40 6 V0" {S(2.2)}/><path d="M40 0 l8 3 l-8 3z" fill="#E8484F" {S(1.4)}/>')
-do('lo-den', 40, 54, f'<rect x="10" y="2" width="20" height="8" rx="2" fill="#B9B4C6" {S(2)}/><path d="M6 12 H34 Q38 30 34 50 H6 Q2 30 6 12Z" fill="#DDF1F8" opacity=".85" {S(2.2)}/><path d="M11 18 q-2 12 0 24" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>')
-do('dom-dom', 24, 24, f'<circle cx="12" cy="12" r="11" fill="#FFF3B0" opacity=".45"/><circle cx="12" cy="12" r="5.4" fill="#FFE45C" {S(1.4)}/>')
-do('sao', 30, 30, star(15, 16, 13, '#FFD21F', 2))
-do('ap-phich', 70, 90, f'<rect x="3" y="3" width="64" height="84" rx="5" fill="#FFF6E0" {S(2.4)}/><path d="M14 16 H56 M20 24 H50" stroke="{PL}" stroke-width="3" stroke-linecap="round"/>' + ''.join(f'<circle cx="{14+ (k%5)*10.5:.1f}" cy="{48+(k//5)*18}" r="4" fill="none" stroke="#C9B58A" stroke-width="1.4" stroke-dasharray="2 2"/>' for k in range(10)))
-do('ve', 34, 20, f'<path d="M2 2 H32 V7 a3 3 0 0 0 0 6 V18 H2 V13 a3 3 0 0 0 0 -6Z" fill="#FF8FB1" {S(1.8)}/><path d="M12 4 V16" stroke="{PL}" stroke-width="1.2" stroke-dasharray="2 2"/>' + star(22, 10.5, 4.4, '#FFD21F', 1))
-do('den-pin', 60, 30, f'<path d="M22 12 L58 2 V28 L22 18Z" fill="#FFF3B0" opacity=".6"/><rect x="2" y="10" width="16" height="10" rx="3" fill="#4A9BDB" {S(2)}/><path d="M18 8 h6 v14 h-6z" fill="#B9B4C6" {S(2)}/>')
+# Hướng B · Đường hoa Sân chơi: lối đi buổi tối có dây đèn; cổng chào; đèn lồng
+lamps = ''.join(f'<circle cx="{x}" cy="{26+(1-((x-100)/260)**2)*7:.1f}" r="3.4" fill="{c}" {S(1)}/>' for x, c in zip(range(-140, 360, 24), ['#FFD21F', '#FF8FB1', '#FFF3B0', '#FF9F3D'] * 6))
+nen('duong-hoa', f'<rect x="-400" y="-300" width="1000" height="700" fill="#3A3F7A"/><path d="M-400 20 Q100 38 600 20" stroke="#FFF3B0" stroke-width="1.2" fill="none"/>{lamps}<g class="bg-far"><path d="M-400 88 Q-200 66 -40 82 Q80 60 200 80 Q320 64 600 84 V300 H-400Z" fill="#4B5596" stroke="#5F69A8" stroke-width="1"/></g>' + ground(88, '#4F8F6D', '#447F60') + f'<path d="M-400 108 H600 V128 H-400Z" fill="#E9D9B4" opacity=".55"/>')
+do('cong-chao', 90, 80, f'<rect x="6" y="26" width="9" height="54" fill="#5BA7E0" {S(2)}/><rect x="75" y="26" width="9" height="54" fill="#5BA7E0" {S(2)}/><rect x="2" y="16" width="86" height="12" fill="#E58A5B" {S(2)}/><path d="M45 0 L62 16 H28Z" fill="#F4C95D" {S(2)}/>' + ''.join(f'<circle cx="{x}" cy="22" r="3.2" fill="{c}" {S(1)}/>' for x, c in zip(range(12, 82, 11), ['#FFD21F', '#FF8FB1'] * 4)))
+do('den-long', 24, 34, f'<path d="M12 0 V5" {S(1.6)}/><path d="M5 6 H19 Q24 17 19 28 H5 Q0 17 5 6Z" fill="#FF6B5A" {S(1.8)}/><path d="M9 6 V28 M15 6 V28" stroke="#FFD21F" stroke-width="1.4"/><path d="M12 28 v5" stroke="#FFD21F" stroke-width="2" stroke-linecap="round"/>')
+# Hướng C · Đội bác sĩ cây: ban công, huy hiệu chiếc lá, ba lô có bình tưới
+nen('ban-cong', f'<rect x="-400" y="-300" width="1000" height="700" fill="#F5E6CC"/><rect x="118" y="20" width="46" height="50" rx="3" fill="#BFE8F7" {FAR}/><path d="M141 20 V70 M118 45 H164" {FAR}/><rect x="-400" y="70" width="1000" height="4" fill="#C98A52" {FAR}/>' + ''.join(f'<rect x="{x}" y="74" width="3" height="14" fill="#C98A52" {FAR}/>' for x in range(-396, 600, 12)) + ground(88, '#D9C3A0', '#CFB68F'))
+do('huy-hieu', 34, 40, f'<path d="M10 24 L4 38 L13 34 L17 40 L20 26Z M24 24 L30 38 L21 34 L17 40 L14 26Z" fill="#E8484F" {S(1.6)}/><circle cx="17" cy="15" r="13" fill="#FFD21F" {S(2)}/><path d="M9 20 Q10 8 25 8 Q24 21 9 20Z" fill="#4CB86B" {S(1.5)}/><path d="M10 19 L22 10" stroke="{PL}" stroke-width="1"/>')
+do('ba-lo', 40, 46, f'<path d="M8 12 Q8 2 20 2 Q32 2 32 12 V40 Q32 44 28 44 H12 Q8 44 8 40Z" fill="#4A9BDB" {S(2.2)}/><rect x="12" y="24" width="16" height="12" rx="3" fill="#86C2EE" {S(1.6)}/><path d="M16 6 Q20 0 24 6" fill="none" {S(1.8)}/><path d="M32 16 l7 -6" stroke="{PL}" stroke-width="5" stroke-linecap="round"/><path d="M32 16 l7 -6" stroke="#5BA7E0" stroke-width="2.4" stroke-linecap="round"/>' + '<path d="M20 34 v-6 m0 0 q-4 -2 -5 1 m5 -1 q4 -2 5 1" stroke="#2F9E57" stroke-width="1.6" fill="none" stroke-linecap="round"/>')
 os.makedirs(OUT, exist_ok=True)
 for f in os.listdir(OUT):
     if f.endswith('.svg'): os.remove(os.path.join(OUT, f))

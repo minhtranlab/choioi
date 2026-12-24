@@ -137,8 +137,8 @@ do('dau-hoa', 60, 60, head(30, 30, 15)); do('dau-hoa-hat', 60, 60, head(30, 30, 
 do('hat-hd', 10, 14, seed_big(5, 7, .5))
 # ================================================================== cây hoa có đủ bốn bộ phận (mỗi bộ phận là một hình riêng để bé chạm)
 do('bp-hoa', 44, 44, ''.join(f'<ellipse cx="22" cy="9" rx="6" ry="9" fill="#FF8FB1" {S(1.5)} transform="rotate({i*45} 22 22)"/>' for i in range(8)) + f'<circle cx="22" cy="22" r="7" fill="#FFD21F" {S(1.6)}/>')
-do('bp-than', 10, 60, stem('M5 59 V1', 3.2))
-do('bp-la', 30, 18, leaf(1, 16, 27, -13, GR, .36, 1.6))
+do('bp-than', 10, 60, stem('M5 70 V1', 3.2))   # the stem goes on below its box, into the soil: the box (touch area) of the stem and the box of the root do not overlap
+do('bp-la', 30, 18, f'<path d="M2 16 L-7 17.6" stroke="{PL}" stroke-width="3.4" stroke-linecap="round"/><path d="M2 16 L-7 17.6" stroke="{GR}" stroke-width="1.7" stroke-linecap="round"/>' + leaf(1, 16, 27, -13, GR, .36, 1.6))   # the stalk reaches out of the box to the stem
 do('bp-re', 60, 34, f'<rect x="1" y="1" width="58" height="32" rx="7" fill="{SOIL}" {S(1.8)}/><path d="M30 1 V14 M30 6 Q20 10 14 22 M30 8 Q40 12 46 24 M30 14 Q26 22 28 30 M30 14 Q35 20 36 28 M20 13 q-5 1 -8 4 M41 15 q5 1 7 5" stroke="#F6E7C8" stroke-width="2.2" fill="none" stroke-linecap="round"/>')
 # ================================================================== chợ hoa
 def blossom_pot(c, c2):
@@ -173,9 +173,9 @@ do('cau-truot', 80, 56, f'<path d="M30 12 H46 V54 H30Z" fill="#5A4B6B" opacity="
 do('h-tam-giac', 40, 30, f'<path d="M20 2 L38 28 H2Z" fill="#F4C95D" {S(2)}/><path d="M8.5 20 H31.5" stroke="#C2315A" stroke-width="3"/>')
 do('h-tron', 34, 34, f'<circle cx="17" cy="17" r="15" fill="#FFE8C9" {S(2)}/>' + eye(11.5, 14, 2.2) + eye(22.5, 14, 2.2) + f'<path d="M10 21 q7 6 14 0" stroke="{PL}" stroke-width="1.7" fill="none" stroke-linecap="round"/><circle cx="8" cy="20" r="2.4" fill="#FF9DB5" opacity=".7"/><circle cx="26" cy="20" r="2.4" fill="#FF9DB5" opacity=".7"/>')
 do('h-vuong', 36, 36, f'<rect x="2" y="2" width="32" height="32" fill="#5BA7E0" {S(2)}/><rect x="19" y="18" width="10" height="10" fill="#FFD21F" {S(1.3)}/><circle cx="18" cy="9" r="1.7" fill="#fff" {S(.9)}/>')
-do('h-chu-nhat', 70, 14, f'<rect x="2" y="2" width="66" height="10" fill="#E58A5B" {S(2)}/><path d="M12 2 v10 M58 2 v10" {S(1.1)}/>')
+do('h-chu-nhat', 70, 34, f'<rect x="2" y="2" width="66" height="30" fill="#E58A5B" {S(2)}/><path d="M12 2 v30 M58 2 v30" {S(1.1)}/>')   # 64 px high on an iPad mini: its place on the scarecrow is a full touch area
 do('coc', 8, 60, f'<rect x="1.6" y="1" width="4.8" height="58" rx="1.6" fill="#C98A52" {S(1.6)}/>')
-do('bu-nhin', 72, 118, f'<rect x="33.6" y="62" width="4.8" height="55" rx="1.6" fill="#C98A52" {S(1.6)}/><g transform="translate(1 58)">{BODY["h-chu-nhat"][2]}</g><g transform="translate(18 70)">{BODY["h-vuong"][2]}</g><g transform="translate(19 26)">{BODY["h-tron"][2]}</g><g transform="translate(16 -2)">{BODY["h-tam-giac"][2]}</g>')
+do('bu-nhin', 72, 146, f'<rect x="33.6" y="100" width="4.8" height="45" rx="1.6" fill="#C98A52" {S(1.6)}/><g transform="translate(1 64)">{BODY["h-chu-nhat"][2]}</g><g transform="translate(18 98)">{BODY["h-vuong"][2]}</g><g transform="translate(19 30)">{BODY["h-tron"][2]}</g><g transform="translate(16 0)">{BODY["h-tam-giac"][2]}</g>')
 do('h-tron-nau', 30, 30, f'<circle cx="15" cy="15" r="13" fill="#8A5A3C" {S(2)}/>')
 do('h-tg-vang', 22, 24, f'<path d="M11 2 L20 22 H2Z" fill="#FFD21F" {S(1.9)}/>')
 do('h-cn-xanh', 10, 46, f'<rect x="2" y="2" width="6" height="42" fill="{GR}" {S(1.9)}/>')

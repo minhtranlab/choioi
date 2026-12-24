@@ -10,7 +10,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE))); sys.path.insert(0, HERE)
 from giong import en_clip
 import am
-ap = argparse.ArgumentParser(); ap.add_argument('--levels', default='0,1,2,3,4,5,6,7,8,9,10'); ap.add_argument('--tmp', default='/tmp/va'); ap.add_argument('--out', default=os.path.join(ROOT, 'u5-thu', 'video', 'video-a.mp4'))
+ap = argparse.ArgumentParser(); ap.add_argument('--levels', default='0,1,2,3,4,5,6,7,8,9'); ap.add_argument('--tmp', default='/tmp/va'); ap.add_argument('--out', default=os.path.join(ROOT, 'u5-thu', 'video', 'video-a.mp4'))
 ap.add_argument('--w', type=int, default=960); ap.add_argument('--crf', type=int, default=29); ap.add_argument('--maxrate', default='230k'); A = ap.parse_args()
 SEL = json.load(open(os.path.join(HERE, 'chon_trang.json'), encoding='utf-8')); W, H = 1180, 740; OH = int(round(A.w * H / W / 2)) * 2
 UA = 'Mozilla/5.0 (iPad; CPU OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1'
