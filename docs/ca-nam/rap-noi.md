@@ -25,14 +25,15 @@ Chat 🔗 Chồi Ơi · Ráp nối. Tớ chỉ đọc và lập danh sách; khô
 4. **Bìa "My Book" chỉ tô chữ đầu của tên** và ghi mã tô cả tên (WR.07). Unit 5 đã dạy tô cả tên, Unit 6 ký cả tên: Unit 7 đi lùi. (U7-2)
 5. **Hạt gieo buổi sáng, buổi chiều đã lên mầm** ở cuối Unit 5, trái chính bài học "Seeds need time" của unit. (U5-1)
 6. **Máy Unit 2 thiếu ba sửa** mà các unit sau đã có: tự nạp giọng thật, chặn chạm sai dồn dập, phần mở đầu câu hỏi chạy hai lần. (U2-4)
-7. **Danh sách câu chờ thu của Unit 4 và Unit 7 không đánh dấu người nói đúng chuẩn**, nên câu của mẹ Pip và tiếng đầu tiên của Pip sẽ được thu bằng giọng Chồi. (G-1, G-2)
+7. **Danh sách câu chờ thu của Unit 4 và Unit 7 không đánh dấu người nói đúng chuẩn**, nên câu của mẹ Pip và tiếng đầu tiên của Pip có thể bị thu bằng giọng Chồi. (G-1, G-2)
 8. **Unit 2 dạy thiếu giác quan thứ năm** (sờ) và từ "skin". (U2-2)
 9. **Vịnh Dương Xỉ xa hay gần?** Unit 4 đi bộ từ sáng sớm tới chiều là tới; Unit 5 "sáng hôm sau" cả đội đã ở Sân chơi; Unit 6 nói "We cannot walk so far in one day". (U5-2, U6-1)
 10. **Mẹ Pip lúc nói thẳng, lúc nhờ Polly dịch**, và Polly từ Unit 4 bỗng dịch được lời mọi con vật. (U4-2, U4-3, U6-5, U7-9)
 
 ## Tớ đã đọc gì, chưa làm gì
 
-- Đã đọc: giáo trình (hand-off và grand scheme), thiết kế app, bảng 8 màn Unit 1; toàn bộ truyện chia trang Unit 2–7 (63 file màn, bản rút gọn giữ đủ trang Đọc, Xem và tên trang Làm; trang nào nghi thì đọc nguyên văn); bảng màn của từng unit; phần "Máy và công cụ", "Đã tránh lỗi cũ nào" của các báo cáo #6, #7, #8b, #9, #13, #14, #15; README của `tools/u3` … `tools/u7`; mã nguồn `uN-thu/src/uN-may.js`.
+- Đã đọc trọn: giáo trình (hand-off và grand scheme), thiết kế app, bảng 8 màn Unit 1; truyện chia trang Unit 2–7 (63 file màn) ở bản rút gọn giữ đủ lời trang Đọc, Xem, tên mọi trang Làm và dòng "học gì" đầu mỗi màn (dòng này lặp lại bảng màn); trang nào nghi thì đọc nguyên văn cả hai thứ tiếng.
+- Đã đọc một phần: bảng màn Unit 3 và bảng ôn Unit 7 (phần đầu); các mục "Máy và công cụ", "Đã tránh lỗi cũ nào" của báo cáo #9, #13, #14; mục "Khác với máy trước" trong README của `tools/u3` … `tools/u7`. Các báo cáo còn lại và các file `tu-duyet.md` tớ chỉ tìm theo từ khoá (giọng, dồn dập, hai lần, phút, bản quyền), không đọc hết. Mã nguồn `uN-thu/src/uN-may.js` tớ so bằng máy (tên việc, tuỳ chọn, số dòng khác nhau), không đọc từng dòng.
 - Chưa làm: tớ **không chạy bản thử nào**. Phần máy chơi là so mã nguồn và tài liệu. Unit 1 tớ đọc qua tài liệu thiết kế và danh sách kỹ năng trong `index.html`, không đọc lại lời từng màn.
 - Con số trong báo cáo (số lần xuất hiện, số trang, phần trăm) đều đếm bằng máy trên các file trong repo ở commit `e31be6d`.
 
@@ -59,7 +60,7 @@ Cột Số để các khối tin nhắn cuối file trỏ tới. Trang ghi theo 
 | U2-1 | 2 | 3 | 9, 10, 13, thẻ | Vỏ trứng và thẻ "Clue four: it came out of a smooth egg!" nói Pip nở trên Đồi Thông. Unit 4 kể Pip lạc từ vịnh và nhớ nhà. | sai hẳn | Chờ Brain chọn. Cách A: đổi "eggshell" thành vật trơn khác ở 7 câu tiếng Anh (và 7 câu Việt), thẻ manh mối 4, hình vỏ trứng, trang Sổ Manh Mối. |
 | U2-2 | 2 | 3, 9 | Màn 9 trang 8 | Giác quan thứ năm chưa có trang Mới. Bé gặp "What does Na touch with?" lần đầu ở một trang Khoe. Từ "skin" không có trong cả unit. | nên sửa | Thêm một trang "Mới: sờ bằng tay (touch, skin)" ở Màn 3, ngay trước trang sần/trơn (trang đó đã có câu "Touch the old wood"). |
 | U2-3 | 2 | 0–9 | trang Mới, Mầm | Chế độ tiếng Việt: 12 trong 188 câu Việt ở trang dạy có từ tiếng Anh (6%); Unit 3–6 là 19–35%. Ví dụ Màn 0 trang 5: "Đây là vai của Lam", Polly "Vai! Vai!". Bé chơi tiếng Việt không nghe "shoulder" lần nào. | nên sửa | Ở lúc dạy từ mới, câu Việt giữ từ Anh trong ngoặc kép cong để giọng Anh đọc, theo khuôn Brain chốt (G-4). |
-| U2-4 | 2 | máy | `u2-may.js` | Chưa tự nạp chỉ mục giọng (bản vá `8-u2-nap-giong.patch` chưa áp, nên bản thử không tự phát giọng thật). Chưa có luật chạm sai dồn dập 1,5 giây. Còn lỗi phần mở đầu (`pre`) của câu hỏi đơn chạy hai lần (ghi chú của Unit 4). | sai hẳn | Chuyển sang máy chung (mục "Máy chơi"). Nếu phải chạy sớm thì áp riêng ba sửa này. |
+| U2-4 | 2 | máy | `u2-may.js` | Chưa tự nạp chỉ mục giọng: bản vá `8-u2-nap-giong.patch` chưa áp (`u2-may.js` không gọi `voiceInit`); theo báo cáo #8b, thiếu bản vá thì bản thử không tự phát giọng thật. Chưa có luật chạm sai dồn dập 1,5 giây. Còn lỗi phần mở đầu (`pre`) của câu hỏi đơn chạy hai lần (ghi chú của Unit 4). | sai hẳn | Chuyển sang máy chung (mục "Máy chơi"). Nếu phải chạy sớm thì áp riêng ba sửa này. |
 | U2-5 | 2 | 6 | 3 | Mẫu câu của chương 2 "This is my ___." không có lượt bé nói; cả unit chỉ có "This is Lam’s …" do Chồi nói. | tuỳ chọn | Thêm một lượt micro "This is my nose." vào trang sờ mũi. |
 | U2-6 | 2 | 2, 4, 5 | 9, 3, 2 | Đếm 8, 9, 10 đồ vật là bậc mới nhưng tên trang ghi "Ôn". Unit 3 gọi kiểu trang này là "Bước tiếp". | tuỳ chọn | Đổi tên trang thành "Bước tiếp". |
 
@@ -136,7 +137,7 @@ Cột Số để các khối tin nhắn cuối file trỏ tới. Trang ghi theo 
 
 | Số | Unit | Màn | Trang | Lỗi | Mức | Đề xuất sửa |
 |---|---|---|---|---|---|---|
-| G-1 | 7 | 0, 1, 8 | `voice/pending-unit7.json` | Người nói ghi ở trường `nguoiNoi` bằng chữ tự do ("mẹ Pip", "Pip (tiếng đầu tiên Pip nói được)"). Unit 3, 5 dùng `who` với mã (CoBa, DiSau). Công cụ thu sẽ coi các câu này là của Chồi. | sai hẳn | Chat 📕 đổi sang `who: Mum`, `who: Pip`. Chat 🔊 thêm hai giọng này vào `voice/tools/config.json`. |
+| G-1 | 7 | 0, 1, 8 | `voice/pending-unit7.json` | Người nói ghi ở trường `nguoiNoi` bằng chữ tự do ("mẹ Pip", "Pip (tiếng đầu tiên Pip nói được)"). Unit 3, 5 dùng `who` với mã (CoBa, DiSau). Tớ chưa đọc `tao_giong.py`; nếu công cụ chỉ nhận `who` thì các câu này bị thu bằng giọng Chồi. | sai hẳn | Chat 📕 đổi sang `who: Mum`, `who: Pip`. Chat 🔊 thêm hai giọng này vào `voice/tools/config.json`. |
 | G-2 | 4 | 9 | `voice/pending-unit4.json` | "Pip, my little Pip!" không có `who`. | sai hẳn | Chat 🦕 thêm `who: Mum`. |
 | G-3 | 3–7 | các màn dạy chữ | câu có chữ đứng riêng | Giọng đọc tên chữ thay cho âm của chữ. Unit 4, Unit 5 tự ghi là việc còn mở. Kỹ năng PH.07–PH.11 là âm. | nên sửa | Thu một lần 12 âm (s a t p d g c m i n o k), để ở gói chung, ghép vào mọi câu có chữ đứng riêng ở cả hai thứ tiếng. |
 | G-4 | 2–6 | trang dạy | câu Việt | Ba khuôn cho từ Anh trong câu Việt: Unit 2 gần như không có từ Anh; Unit 3 "Quả táo: “apple”."; Unit 5 "“Soil” là đất"; Unit 6 "“fast”, đi nhanh". | nên sửa | Brain chốt một khuôn. Tớ đề xuất khuôn Unit 3 (Việt trước, Anh sau), gần với câu "Tiếng Anh là banana" của Unit 1. |
