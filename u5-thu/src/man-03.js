@@ -1,0 +1,57 @@
+/* MÀN 3 · Cái mầm đầu tiên (The First Sprout)
+   ⭐ ghi nhật ký cây: nhìn xem cái gì đổi khác, rồi vẽ lại (PLANT.04) · ➕ âm đầu và chữ n (nest, nose), tô chữ n
+   🔁 cây cần gì · tách 5 theo cách khác · root, stem, leaf (rễ ra trước) · chữ o (lẫn với n, m)
+   Từ trang 8, mỗi trang nhật ký được một bạn tả bằng hai câu (bé chỉ nghe; bé tự tả ở Màn 8). */
+(()=>{ const {A,KIDS,PL,SK,sign}=U5.H, G='goc-vuon', T='goc-vuon-tron', X5=[29.6,39.8,50,60.2,70.4];
+ const POTS=(a,b)=>[A('c1',a||'chau-dat',56,4,{w:10}),A('c2',a||'chau-dat',68,4,{w:10}),A('to',b||'chau-to',85,4,{w:15})];
+ const TREE=[A('cay','cay-cao',86,4,{w:20,z:1}),A('to','to-chim',86,36,{w:9,z:2,on:'cay'})];
+U5.L[3]={key:'mam',en:'The First Sprout',vi:'Cái mầm đầu tiên',bg0:'goc-vuon',
+ clue:['do/nk-3','A page for the Plant Diary: the first sprout!','Một trang cho Nhật ký cây: cái mầm đầu tiên!'],
+ bye:[['C','Next, the pots get numbers, and one plant needs our help.','Tiếp theo, các chậu được đánh số, và có một cái cây cần mình giúp.']],
+ pages:[
+ {t:'doc',n:'Sáng nào Lam cũng ra xem',bg:G,go:1,cast:[['Lam',22,4,{w:15,f:'sad'}]],props:POTS(),
+  say:[['C','Every morning, Lam runs to look at the pots.','Sáng nào Lam cũng chạy ra xem mấy cái chậu.'],['Lam','Nothing yet!','Vẫn chưa có gì!']]},
+ {t:'lam',n:'Ôn: cây cần gì (nước, nắng)',bg:T,cast:[],props:[A('chau','chau-dat',50,5,{w:16}),A('binh','binh-tuoi',76,5,{w:14,hide:1}),A('nuoc','nuoc',55,24,{w:6,hide:1,z:5,on:'*'})],
+  do:[{k:'pick',cards:[['do/banh'],['do/binh-tuoi'],['do/ca']],rowAt:'top',ok:1,sk:SK.pl2,c:'need:water',ask:['The soil is dry this morning. What does a plant need?','Sáng nay đất khô rồi. Cây cần gì nhỉ?'],
+    lab:[['That is a cake. Dry soil needs water.','Đó là cái bánh. Đất khô thì cần nước.'],null,['That is a fish. Dry soil needs water.','Đó là con cá. Đất khô thì cần nước.']],pr:['A plant needs water!','Cây cần nước!'],
+    then:[['show','binh'],['mv','binh',62,28,500],['rot','binh',28,200],['show','nuoc'],['sfx','drip'],['wait',500],['hide','nuoc'],['rot','binh',0,200],['mv','binh',76,5,400]]},
+   {k:'pick',cards:[['do/mat-troi'],['do/chuong'],['do/mu']],rowAt:'top',ok:0,sk:SK.pl2,c:'need:sun',ask:['And what does it need from the sky?','Còn trên trời, cây cần gì?'],
+    lab:[null,['That is a bell. A plant needs sun.','Đó là cái chuông. Cây cần nắng.'],['That is a hat. A plant needs sun.','Đó là cái mũ. Cây cần nắng.']],pr:['A plant needs sun!','Cây cần nắng!']}]},
+ {t:'doc',n:'Trong ly của Ben: cái rễ ra trước',bg:T,cast:[['Ben',18,4,{w:15,pose:'chi-tay'}]],props:[A('ly','ly-re',58,4,{w:22})],
+  say:[['Ben','Look at my cup: something white is coming out of the seed!','Nhìn ly của mình này: có cái gì trăng trắng chui ra khỏi hạt!'],['C','It is the *root*: the root comes first.','Đó là “root”, cái rễ: rễ ra trước tiên.']]},
+ {t:'lam',n:'Ôn: root, stem, leaf (rễ ra trước, rồi thân, rồi lá)',bg:T,de:'cây con gồm rễ, thân và lá nối liền nhau',cast:[],props:[['re','do/bp-re',50,3,30,{z:1}],['than','do/bp-than',50,22,3.4,{z:2,on:'re'}],['la','do/bp-la',59,38,14,{z:3,on:'than'}],['la2','do/bp-la',41,38,14,{z:3,on:'than',flip:1}]],
+  do:{k:'pick',opts:['re','than','la','la2'],sk:SK.pl1,lab:[['That is the root.','Đó là cái rễ.'],['That is the stem.','Đó là cái thân.'],['That is a leaf.','Đó là cái lá.'],['That is a leaf.','Đó là cái lá.']],rounds:[
+   {ok:'re',c:'part:root',ask:['This is what happens under the soil. Tap the *root*!','Dưới mặt đất, mọi thứ trông như thế này. Con chạm vào “root”, cái rễ nhé!'],pr:['The root comes first!','Rễ ra trước tiên!']},
+   {ok:'than',c:'part:stem',ask:['Then the *stem* pushes up. Tap the stem!','Sau đó “stem”, cái thân, đội đất chui lên. Con chạm vào cái thân nhé!'],pr:['You found the stem!','Con tìm ra cái thân rồi!']},
+   {ok:'la',oks:['la','la2'],c:'part:leaf',ask:['And last, the leaves open. Tap a *leaf*!','Cuối cùng lá mở ra. Con chạm vào một “leaf”, cái lá nhé!'],pr:['You found a leaf!','Con tìm ra cái lá rồi!']}]}},
+ {t:'xem',n:'Đất nứt ra, mầm chui lên; Lam ngủ gật',funny:1,bg:T,cast:[['Lam',16,4,{w:15,pose:'ngoi',f:'tired'}],['Na',92,4,{w:15,dir:'trai'}]],props:[A('c1','chau-dat',40,4,{w:12}),A('c2','chau-dat',58,4,{w:12})],
+  anim:[['sfx','snore'],['wait',500],['say','Na','Five, four, three, two, one…','Năm, bốn, ba, hai, một…'],['par',[['art','c1','do/chau-mam'],['sfx','pop']]],['wait',350],['par',[['art','c2','do/chau-mam'],['sfx','pop']]],['wait',300],['sfx','snore'],
+   ['say','Na','Lam, wake up: the seeds are sprouts now!','Lam ơi dậy đi: hạt thành mầm rồi kìa!'],['par',[['face','lam','surprised'],['pose','lam','nhay'],['sfx','magic']]],['sfx','giggle']]},
+ {t:'lam',n:'Mới: hôm nay có gì mới? Chạm vào cái mới',bg:T,de:'vùng chạm nằm trên cái mầm và cái chậu',cast:[],props:[A('trang','tr-gieo',18,4,{w:22,rot:-4}),A('chau','chau-mam',58,4,{w:17}),['zm','@',58,26,11,{ar:1}],['zc','@',58,5,13,{ar:1.1}],A('binh','binh-tuoi',86,5,{w:14})],
+  do:{k:'pick',opts:['zm','zc','binh'],ok:'zm',sk:SK.pl4,c:'new:sprout',ask:['Here is yesterday’s page, and here is the pot today. Tap the new thing!','Đây là trang nhật ký hôm qua, còn đây là cái chậu hôm nay. Con chạm vào thứ mới có nhé!'],
+   lab:[null,['The pot was there yesterday.','Cái chậu thì hôm qua đã có rồi.'],['The watering can was there yesterday.','Bình tưới thì hôm qua đã có rồi.']],pr:['The sprout is new today!','Cái mầm là thứ mới của hôm nay!']}},
+ {t:'lam',n:'Mới: vẽ cái mầm vào nhật ký',bg:'co-tron',cast:[],props:[A('chau','chau-mam',18,4,{w:13})],
+  do:{k:'draw',area:[54,7,52,66],sk:SK.pl4,c:'draw:sprout',cmd:['Draw the sprout in your Plant Diary! Tap the green tick when you finish.','Con vẽ cái mầm vào Nhật ký cây nhé! Vẽ xong thì chạm vào dấu tích xanh.'],pr:['You drew the sprout in your diary!','Con vẽ cái mầm vào nhật ký rồi!']}},
+ {t:'doc',n:'Na tả trang nhật ký bằng hai câu',bg:G,cast:[['Ben',10,4,{w:15,pose:'cam-do'}],['Na',26,4,{w:15,pose:'chi-tay',dir:'trai'}]],props:[['so','do/nhat-ky',10,9.5,5.6,{z:4,on:'ben'}],A('trang','tr-mam',60,4,{w:22,rot:3})],
+  say:[['Na','This is a sprout. It has two leaves.','Đây là cái mầm. Nó có hai cái lá.']]},
+ {t:'xem',n:'Cảnh hài: Na hỏi chậu hạt to, Polly gõ cốc cốc',funny:1,bg:T,cast:[['Na',40,4,{w:15}],PL(86,{w:9,dir:'trai'})],props:[A('to','chau-to',64,4,{w:18,z:2})],
+  anim:[['walk','na',50,4,500],['say','Na','Big seed, are you awake?','Hạt to ơi, bạn dậy chưa?'],['wait',500],['mv','polly',76,4,500],['par',[['sfx','tap'],['cls','to','u5shake',400]]],['wait',200],['par',[['sfx','tap'],['cls','to','u5shake',400]]],
+   ['par',[['face','na','surprised'],['pose','na','nhay'],['sfx','pop']]],['say','P','Knock, knock!','Cốc, cốc!'],['par',[['face','na','happy'],['sfx','giggle']]]]},
+ {t:'doc',n:'Chim sẻ làm tổ trên cây của Sân chơi',bg:G,cast:[...KIDS],props:[...TREE,A('chim','chim',70,30,{w:7,z:3,on:'*'})],pre:[['sfx','tweet']],
+  say:[['C','The sparrow is making a nest in the Playground tree.','Chim sẻ đang làm tổ trên cái cây của Sân chơi.'],['Ben','Let’s make a sign, so nobody shakes the tree!','Mình làm một tấm biển để không ai rung cây nhé!']]},
+ {t:'lam',n:'Mới phụ: âm đầu của nest và nose; chữ n',bg:T,cast:[],props:[...TREE,['bien','bien:',56,4,14]],
+  do:[{k:'pick',cards:[['do/mui'],['do/la']],rowAt:'top',ok:0,sk:SK.ph10,c:'ltr:n',ask:['Which one starts like *nest*: *nose*, or *leaf*?','Từ nào bắt đầu giống “nest”: “nose” hay “leaf”?'],
+    lab:[null,['Nest, leaf: they do not start the same.','“Nest”, “leaf”: hai từ này bắt đầu không giống nhau.']],pr:['Nest, nose: they start the same!','“Nest”, “nose”: hai từ bắt đầu giống nhau!']},
+   {k:'pick',cards:[['ltr:m'],['ltr:o'],['ltr:n']],rowAt:'top',ok:2,sk:SK.ph10,c:'ltr:n',ask:['Nest and nose start with *n*. Tap the letter *n*!','“Nest” và “nose” bắt đầu bằng chữ “n”. Con chạm vào chữ “n” nhé!'],
+    lab:[['That letter is for monkey: it has two bumps.','Chữ đó là chữ đầu của “monkey”: nó có hai cái bướu.'],['That letter is for orange.','Chữ đó là chữ đầu của “orange”.'],null],pr:['You found the letter n!','Con tìm ra chữ “n” rồi!'],then:[['art','bien','bien:n'],['sfx','magic']]}]},
+ {t:'lam',n:'Mới phụ: tô chữ n cho tấm biển giữ tổ chim',bg:'bang-go',cast:[],props:[['bc','do/but-chi',66,66,5,{z:7,rot:20,on:'*'}]],
+  do:{k:'write',ch:'n',mover:'bc',dx:1.5,sk:SK.wr10,c:'write:n',cmd:['The sign needs its letter. Write *n* for nest!','Tấm biển cần có chữ. Con viết chữ “n” cho tổ chim nhé!'],pr:['You wrote the letter n!','Con viết được chữ “n” rồi!']}},
+ {t:'lam',n:'Ôn: tách 5 viên sỏi vào hai chậu, hai cách khác nhau',bg:T,cast:[],props:[A('c1','chau-mam',10,4,{w:14,z:1}),A('c2','chau-mam',90,4,{w:14,z:1}),...X5.map((x,i)=>A('d'+(i+1),'da-cuoi',x,5,{w:7,z:3,on:'*'}))],
+  do:{k:'split',items:['d1','d2','d3','d4','d5'],zones:['c1','c2'],ways:2,lift:3,spread:3.6,numUp:26,sk:SK.add4,c:'split:5',
+   cmd:['Five pretty stones for the two pots. Put some in each pot!','Năm viên sỏi đẹp cho hai cái chậu. Con bỏ vào mỗi chậu vài viên nhé!'],
+   more:['Now split the five stones another way!','Giờ con chia năm viên sỏi theo một cách khác nhé!'],same:['That is the same as before. Try another way!','Cách này giống lúc nãy rồi. Con thử cách khác nhé!'],empty:['One pot has no stones! Put some in each pot.','Có một chậu chưa có viên nào! Chậu nào cũng phải có sỏi nhé.'],
+   pr:['You split five in two ways!','Con tách năm theo hai cách rồi!']}},
+ {t:'doc',n:'Tấm biển treo trên cây; chậu to vẫn im',bg:G,cast:[...KIDS],props:[...TREE,['bien','bien:n',70,4,10],A('toc','chau-to',54,4,{w:13})],
+  say:[['C','The sign stands by the tree: n for nest.','Tấm biển đứng cạnh cái cây: chữ “n” của “nest”.'],['Lam','And the big seed? Still sleeping!','Còn hạt to thì sao? Vẫn đang ngủ!']]},
+ sign(G,['C','Page four of the Plant Diary: the first sprout.','Trang bốn của Nhật ký cây: cái mầm đầu tiên.']),
+]}; })();
