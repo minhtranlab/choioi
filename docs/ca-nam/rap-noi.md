@@ -28,7 +28,7 @@ Chat 🔗 Chồi Ơi · Ráp nối. Tớ chỉ đọc và lập danh sách; khô
 7. **Danh sách câu chờ thu của Unit 4 và Unit 7 không đánh dấu người nói đúng chuẩn**, nên câu của mẹ Pip và tiếng đầu tiên của Pip sẽ được thu bằng giọng Chồi. (G-1, G-2)
 8. **Unit 2 dạy thiếu giác quan thứ năm** (sờ) và từ "skin". (U2-2)
 9. **Vịnh Dương Xỉ xa hay gần?** Unit 4 đi bộ từ sáng sớm tới chiều là tới; Unit 5 "sáng hôm sau" cả đội đã ở Sân chơi; Unit 6 nói "We cannot walk so far in one day". (U5-2, U6-1)
-10. **Mẹ Pip lúc nói thẳng, lúc nhờ Polly dịch**, và Polly từ Unit 4 bỗng dịch được lời mọi con vật. (U4-2, U4-3, U6-6, U7-9)
+10. **Mẹ Pip lúc nói thẳng, lúc nhờ Polly dịch**, và Polly từ Unit 4 bỗng dịch được lời mọi con vật. (U4-2, U4-3, U6-5, U7-9)
 
 ## Tớ đã đọc gì, chưa làm gì
 
