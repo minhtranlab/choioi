@@ -1,6 +1,6 @@
 /* MÀN 10 · Đêm Đom Đóm (The Firefly Night) — màn ôn: 5 trạm; 3 trạm luôn có (thứ tự chuyến đi và "I go home by ___" · đường, nước, trời và 12 chữ ·
    đếm tiếp tới 20 và "I feel proud"), 2 trạm chọn theo dữ liệu của bé (những điều bé chọn sai nhiều nhất trong Màn 0–9; chưa có dữ liệu:
-   gộp đến 10 + phần còn thiếu). Cuối: hát "The Wheels on the Bus", tấm vé cuối cùng, Sổ Vé còn trang trắng (để ngỏ cho "My Book" của Unit 7). */
+   gộp đến 10 + phần còn thiếu). Cuối: hát bài "Off We Go" (lời tự viết cho chuyến đi này), tấm vé cuối cùng, Sổ Vé còn trang trắng (để ngỏ cho "My Book" của Unit 7). */
 (()=>{ const {A,pip,SK}=U6.H, N='vinh-dem', T='vinh-dem-tron', KIDS=[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',36,4,{w:15}]], PG=['Polly',48,4,{w:8}], TEAM=[...KIDS,PG], MUM=['me','do/me-pip-vui',84,4,30,{z:2}], PIP=pip(64,'pip-vui',{w:12});
  const ff=(id,x,b,o)=>A(id,'dom-dom',x,b,{w:7,...(o||{})}), X5=[14,32,50,68,86];
  const wg=(id,c,x,o)=>A(id,'toa-nho-'+c,x,10.5,{w:10.6,on:'nen',...(o||{})});
@@ -73,9 +73,9 @@
   pre:[['par',[...Array(10).keys()].map(i=>['seq',[['wait',i*90],['show','l'+(i+1)]]])]],
   do:[{k:'count',from:10,ids:[...Array(10).keys()].map(i=>'l'+(i+1)),sk:SK.n15,c:'count:11-20',cmd:['Ten fireflies are in the jar already. Tap each new one, and count on from eleven!','Trong lọ đã có mười con đom đóm rồi. Con chạm vào từng con mới và đếm tiếp từ mười một nhé!'],pr:['You counted all the way to twenty!','Con đếm được tới tận hai mươi!']},
    {k:'mic',who:'Lam',pre:[['say','Lam','We got Pip home before sunset.','Tụi mình đưa được Pip về nhà trước khi mặt trời lặn.']],model:['I feel proud.','Mình thấy tự hào.'],kws:['proud','feel'],x:50,b:88,sk:'L2.E.LS.03'}]},
- {t:'lam',n:'Hát: The Wheels on the Bus',bg:N,cast:TEAM,props:[PIP,MUM],
+ {t:'lam',n:'Hát: Off We Go (bài hát của chuyến đi)',bg:N,cast:TEAM,props:[PIP,MUM],
   do:{k:'body',ms:12500,cmd:['Sing with us, and roll your arms like wheels!','Con hát cùng cả đội và quay hai tay như bánh xe nhé!'],
-   anim:[['par',[['seq',[['say','C','The wheels on the bus go round and round, round and round, round and round.','“The wheels on the bus go round and round, round and round, round and round.”',{gap:0}],['say','C','The wheels on the bus go round and round, all through the town!','“The wheels on the bus go round and round, all through the town!”',{gap:0}]]],
+   anim:[['par',[['seq',[['say','C','By bus, by train, by boat, by truck: off we go, off we go!','“By bus, by train, by boat, by truck: off we go, off we go!”',{gap:0}],['say','C','From the playground to the cove: home before the sun is low!','“From the playground to the cove: home before the sun is low!”',{gap:0}]]],
      ['seq',[1,2,3,4,5,6].map(i=>['seq',[['par',[['cls','lam','u6hop',500],['cls','na','u6hop',500],['cls','ben','u6hop',500],['cls','pip','u6hop',500]]],['wait',900],...(i===5?[['sfx','beep']]:[])]])]]]],
    pr:['You sang and rolled with everyone!','Con hát và quay tay cùng mọi người rồi!']}},
  {t:'doc',n:'Sổ Vé còn những trang trắng',bg:N,cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',36,4,{w:15,pose:'cam-do'}],PG],props:[PIP,MUM,['so','do/so-ve',36,10.5,5.6,{z:4,on:'ben'}]],

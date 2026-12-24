@@ -120,7 +120,7 @@ Kỹ năng: `L2.W.TRANS.01`
 Kỹ năng: `L2.M.POS.06`
 
 - **Chồi:** This is our trip, from the playground to Fern Cove. Tap what comes first!  
-  *Đây là chuyến đi của mình, từ sân chơi tới Vịnh Dương Xỉ. Con chạm vào chặng đầu tiên nhé!*
+  *Đây là chuyến đi của mình, từ sân chơi tới Vịnh Dương Xỉ. Con chạm vào chặng “first”, đầu tiên, nhé!*
 - Nếu chọn sai · **Chồi:** That one comes first.  
   *Chặng đó ở đầu tiên.*
 - Nếu chọn sai · **Chồi:** That one is in the middle: it comes next.  
@@ -131,7 +131,7 @@ Kỹ năng: `L2.M.POS.06`
 - Khen · **Chồi:** First, the bus!  
   *Đầu tiên là xe buýt!*
 - **Chồi:** Now tap what comes last!  
-  *Giờ con chạm vào chặng cuối cùng nhé!*
+  *Giờ con chạm vào chặng “last”, cuối cùng, nhé!*
 - Nếu chọn sai · **Chồi:** That one comes first.  
   *Chặng đó ở đầu tiên.*
 - Nếu chọn sai · **Chồi:** That one is in the middle: it comes next.  
@@ -142,7 +142,7 @@ Kỹ năng: `L2.M.POS.06`
 - Khen · **Chồi:** Last, the boat!  
   *Cuối cùng là thuyền!*
 - **Chồi:** After the bus, what comes next?  
-  *Sau xe buýt, chặng tiếp theo là gì?*
+  *Sau xe buýt, chặng “next”, tiếp theo, là gì?*
 - Nếu chọn sai · **Chồi:** That one comes first.  
   *Chặng đó ở đầu tiên.*
 - Nếu chọn sai · **Chồi:** That one is in the middle: it comes next.  

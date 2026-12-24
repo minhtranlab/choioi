@@ -120,7 +120,6 @@ const u6arc=(cx,cy,r,a0,a1,n=10)=>[...Array(n+1).keys()].map(i=>{ const a=(a0+(a
 U6.GLY={ c:[u6arc(31,34,10,-45,-315,12)], d:[[...u6arc(28,34,10,-35,-325,12),[38,10],[38,44]]], g:[[...u6arc(28,32,10,-35,-325,12),[38,22],[38,50],[35,56],[29,58],[22,55]]],
   m:[[[12,24],[12,44],[12,30],...u6arc(21,32,9,-170,-10,6),[30,44],[30,30],...u6arc(39,32,9,-170,-10,6),[48,44]]], s:[[[39,27],[34,24],[28,24],[23,27],[24,32],[30,34],[36,37],[38,42],[33,45],[27,45],[21,42]]],
   a:[[...u6arc(28,34,10,-35,-325,12),[38,24],[38,44]]], t:[[[30,10],[30,40],[33,44],[38,43]],[[22,24],[39,24]]], p:[[[22,24],[22,58]],[[22,30],...u6arc(31,34,10,-155,155,12),[22,38]]] };
-Object.assign(U6.GLY,{ i:[[[30,24],[30,44]],[[30,14.5],[30,16.5]]], n:[[[20,24],[20,44],[20,31],...u6arc(29,33,9,-170,-10,6),[38,44]]], o:[u6arc(30,34,10,-90,-450,16)], k:[[[22,10],[22,44]],[[37,24],[23,35]],[[27,31.5],[38,44]]] });
 /* numerals to trace (NUM.16): strokes on the letter grid of chu.js (100 × 140: top 15, line 100), in writing order, each from its right starting point; s: 1 = round, 0 = straight */
 U6.DIG=(()=>{ const D={ '0':[[1,[[50,15],[36,21],[28,42],[28,73],[36,94],[50,100],[64,94],[72,73],[72,42],[64,21],[50,15]]]], '1':[[0,[[36,32],[52,15],[52,100]]]],
   '2':[[1,[[30,34],[38,20],[52,15],[66,22],[69,38],[60,56],[30,100]]],[0,[[30,100],[72,100]]]], '3':[[1,[[30,26],[42,16],[58,17],[67,30],[60,48],[46,55]]],[1,[[46,55],[62,60],[70,76],[62,94],[46,100],[30,90]]]],
@@ -129,7 +128,7 @@ U6.DIG=(()=>{ const D={ '0':[[1,[[50,15],[36,21],[28,42],[28,73],[36,94],[50,100
   '8':[[1,[[66,30],[52,16],[38,22],[34,36],[50,54],[66,72],[62,94],[48,100],[34,92],[34,74],[50,54],[64,40],[66,30]]]], '9':[[1,[[68,36],[58,19],[42,16],[30,30],[34,50],[50,56],[66,46],[69,30]]],[1,[[69,30],[69,60],[62,88],[44,100]]]] };
   const o={}; for(const k in D) o[k]=D[k].map(([s,p])=>({s,p:p.map(([x,y])=>[+(30+(x-50)*.4).toFixed(1),+(10+(y-15)*.4).toFixed(1)])})); return o })();
 /** the strokes of a numeral or a letter, on the 60 × 64 grid */
-U6.strokes=ch=>U6.DIG[ch]||(U6.GLY[ch]||[]).map(p=>({s:p.length>2?1:0,p}));
+U6.strokes=ch=>U6.DIG[ch]||(U6.GLY[ch]||[]).map(p=>({s:0,p}));
 U6.glyPath=(ch,cx,cy,size)=>U6.GLY[ch][0].map(([x,y])=>[+(cx+(x-30)/60*size).toFixed(1),+(cy+(y-32)/60*size*200/140).toFixed(1)]);
 function u6art(k){ if(!k) return '';
   if(k.startsWith('ltr:')){ const g=U6.GLY[k.slice(4)]||[]; return `<svg viewBox="0 0 60 64">${g.map(st=>`<polyline points="${st.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#3A1B49" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}</svg>` }
@@ -398,12 +397,13 @@ const U6DO={
     await say(en,vi,{who:D.who||'C',q:false}); if(D.mic!==0) await U6.micRaw.call(U6DO,sc,{who:D.who&&D.who!=='C'?D.who:null,model:[en,vi],kws:[...(D.kw||[]),it[1].split(' ').pop()],x:D.x,b:D.b,sk:D.sk}); e.classList.remove('right') },
   /* sign: the child's whole name, letter by letter (WR.07: Unit 5 grew the signature from the first letter to the whole name; Unit 6 keeps it whole),
      on a ticket card. Capitals, no marks (Ánh → ANH, Đ stays Đ), at most 6 letters. Chồi never reads the name. {at} */
-  async sign(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), L=u6letters(me), N=L.length, n=u6S().signs||0, k=N<=2?.5:N<=4?.4:.3, gap=k*31, [cx,cy]=D.at||[50,34], cw=Math.max(34,N*gap+10);
-    const card=el(`<div class="u6signcard" style="left:${cx}%;top:${cy}%;width:${cw}%"><b>${esc(me)}</b></div>`); card.dataset.on='*'; sc.box.append(card);
+  async sign(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), LT=u6nameLetters(me).slice(0,6), N=LT.length, n=u6S().signs||0;
+    const k=Math.min(D.size||.56,150/(62*N)), adv=62*k/2, [cx,cy]=D.at||[50,34], x0=cx-adv*(N-1)/2, cut=LT[N-1].i+1;
+    const card=el(`<div class="u6signcard" style="left:${cx}%;top:${cy}%;width:${Math.max(34,adv*N+14).toFixed(1)}%"><b><span>${esc(me.slice(0,cut))}</span>${esc(me.slice(cut))}</b></div>`); card.dataset.on='*'; sc.box.append(card);
     const ask=n===0?U6.SIGN[0]:U6.SIGN[1]; RUN.qfn=()=>say(ask[0],ask[1],{replay:true}); await say(ask[0],ask[1],{q:true});
-    for(const [j,ch] of L.entries()){ const G=u6chu(ch)||u6chu('B'), ox=cx+(j-(N-1)/2)*gap, M=p=>[ox+(p[0]-50)*k/2,cy+(p[1]-58)*k/1.4];
-      for(const st of G){ chk(); await U6.traceRaw.call(U6DO,sc,{path:st.p.map(M),smooth:!!st.s,col:'#C2315A',keepLine:1}); await sleep(120) } }
-    u6rec('L2.E.WR.07','sign:name',true); u6S().signs=n+1; save() ; await u6praise(U6.SIGN[2],true) },
+    for(const [j,L] of LT.entries()){ const G=u6chu(L.ch)||u6chu('B'), M=p=>[x0+adv*j+(p[0]-50)*k/2,cy+(p[1]-58)*k/1.4];
+      for(const st of G){ chk(); await U6.traceRaw.call(U6DO,sc,{path:st.p.map(M),smooth:!!st.s,col:'#C2315A',keepLine:1}); await sleep(160) } }
+    u6rec('L2.E.WR.07','name:all',true); u6S().signs=n+1; save() ; await u6praise(U6.SIGN[2],true) },
   /* name: find your own name in print (PH.04). Chồi never reads the name. {others:[names]} */
   async name(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), first=!u6S().names, pool=(D.others||['Lam','Polly','Ben','Na']).filter(n=>n.toLowerCase()!==me.toLowerCase()), names=first?[me]:shuffle([me,...shuffle(pool).slice(0,2)]);
     const row=el('<div class="u6row top"></div>'); const opts=names.map(n=>{ const b=el(`<button class="u6opt wide u6name">${esc(n)}</button>`); row.append(b); return b }); sc.pg.append(row);
@@ -413,7 +413,6 @@ const U6DO={
     u6S().names=(u6S().names||0)+1; save(); row.remove() },
 };
 /** the letters of a name as capitals that can be traced: marks are taken off, Đ stays Đ, at most 6 */
-function u6letters(name){ const out=[]; for(const c of String(name||'').trim()){ if(c==='Đ'||c==='đ'){ out.push('Đ'); continue } const b=c.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase(); if(/^[A-Z]$/.test(b)) out.push(b) } return out.length?out.slice(0,6):['B'] }
 U6.traceRaw=U6DO.trace; U6.micRaw=U6DO.mic;   // the plain ones, for tasks made of several strokes (the page-capture tool wraps U6DO.*)
 /** points of a path: a few given points, made round (smooth) and cut into small steps */
 function u6path(P,smooth){ let pts=P.map(p=>p.slice());

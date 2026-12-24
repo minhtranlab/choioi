@@ -18,7 +18,7 @@ U6.L[3]={key:'nha-ga',en:'The Station',vi:'Nhà ga',bg0:'nha-ga',
    lab:[['Six comes after five. Count: one, two…','Sáu đứng sau năm rồi. Con đếm nhé: một, hai…'],null,['Eight is too far. Count: one, two…','Tám xa quá rồi. Con đếm nhé: một, hai…']],pr:['Three is the missing number!','Số còn thiếu là số ba!'],then:[['show','c3'],['sfx','pop']]}},
  {t:'doc',n:'Đoàn tàu vào ga',bg:G,cast:[...KIDS],props:[pip(52,'pip-o'),...train(-40)],
   pre:[['par',[['sfx','toot'],['mv','dau',84,TB,1600,{ease:'ease-out'}],['mv','t1',56,TB,1600,{ease:'ease-out'}],['mv','t2',30.6,TB,1600,{ease:'ease-out'}]]],['sfx','brake']],
-  say:[['C','Toot, toot: here comes the *train*!','Tu tu: đoàn tàu hoả tới rồi!'],['C','It is long, and it goes on the track.','Nó thật dài, và nó chạy trên đường ray.']]},
+  say:[['C','Toot, toot: here comes the *train*!','Tu tu: đoàn tàu hoả tới rồi!'],['C','It is long, and it goes on the track.','Nó thật dài, và nó chạy trên “track”, đường ray.']]},
  {t:'lam',n:'Mới: train; xe nào đi trên đường; xe nào chậm; "It goes on the track."',bg:G,cast:[],props:[...train(84)],
   do:[{k:'pick',cards:[['do/xe-buyt'],['do/dau-tau'],['do/xe-dap']],rowAt:'top',optCls:'wide',rounds:[
     {ok:1,sk:SK.t2,c:'name:train',ask:['Tap the picture of the *train*!','Con chạm vào tấm hình “train”, tàu hoả, nhé!'],lab:[['That is a bus.','Đó là xe buýt.'],null,['That is a bike.','Đó là xe đạp.']],pr:['You found the train!','Con tìm ra tàu hoả rồi!']},

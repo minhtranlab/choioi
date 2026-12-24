@@ -44,7 +44,7 @@ Kỹ năng: `L2.M.NUM.14`
 - **Chồi:** Toot, toot: here comes the train!  
   *Tu tu: đoàn tàu hoả tới rồi!*
 - **Chồi:** It is long, and it goes on the track.  
-  *Nó thật dài, và nó chạy trên đường ray.*
+  *Nó thật dài, và nó chạy trên “track”, đường ray.*
 - → **Bé lật trang.**
 
 ## Trang 5 · Làm · Mới: train; xe nào đi trên đường; xe nào chậm; "It goes on the track."

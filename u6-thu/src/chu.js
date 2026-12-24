@@ -1,4 +1,4 @@
-/* CHỮ ĐỂ TÔ (Unit 6 (chép sang Unit 6)) · bốn chữ in thường s, a, t, p của giáo trình (WR.06) và 26 chữ hoa cho chữ đầu của tên bé (WR.05).
+/* CHỮ ĐỂ TÔ (Unit 6, chép từ u5-thu/src/chu.js để nét chữ giống hệt Unit 5) · 26 chữ in thường (s, a, t, p của Unit 3; i, n, o, k của Chương 5; các chữ còn lại để bé tô cả tên mình, WR.07) và 26 chữ hoa cho chữ đầu của tên bé (WR.05).
    Mỗi chữ là một dãy nét; mỗi nét là các điểm trên lưới 100 × 140 (dòng kẻ dưới y = 100, đỉnh chữ thường y = 50, đỉnh chữ hoa y = 15,
    đuôi chữ y = 136), viết đúng thứ tự và đúng chiều dạy ở lớp. s: 1 = nét lượn (được làm tròn), 0 = nét thẳng (giữ góc).
    Thẻ chữ (u6art('chu:s')) vẽ từ chính các nét này, nên chữ trên thẻ và chữ bé tô luôn là một. */
@@ -7,6 +7,28 @@ const U6CHU={
  a:[{s:1,p:[[69,61],[56,51],[40,52],[30,64],[29,83],[38,97],[52,100],[64,92],[69,78],[69,52],[69,74],[69,100]]}],
  t:[{s:1,p:[[48,18],[48,60],[48,84],[52,96],[62,100],[72,96]]},{s:0,p:[[28,50],[70,50]]}],
  p:[{s:1,p:[[32,52],[32,100],[32,136],[32,100],[32,64],[42,53],[56,51],[68,60],[71,76],[66,92],[54,100],[42,98],[32,88]]}],
+ b:[{s:1,p:[[32,15],[32,60],[32,100],[32,64],[42,53],[56,51],[68,60],[71,76],[66,92],[54,100],[42,98],[32,88]]}],
+ c:[{s:1,p:[[68,61],[56,51],[42,52],[32,62],[29,76],[32,90],[42,99],[56,100],[68,91]]}],
+ d:[{s:1,p:[[69,61],[56,51],[40,52],[30,64],[29,83],[38,97],[52,100],[64,92],[69,78],[69,40],[69,15],[69,60],[69,100]]}],
+ e:[{s:1,p:[[31,76],[50,76],[69,74],[66,60],[54,51],[40,53],[31,64],[30,80],[36,94],[50,100],[64,96],[70,88]]}],
+ f:[{s:1,p:[[70,22],[62,15],[52,17],[47,28],[47,60],[47,100]]},{s:0,p:[[30,52],[66,52]]}],
+ g:[{s:1,p:[[69,61],[56,51],[40,52],[30,64],[29,83],[38,97],[52,100],[64,92],[69,78],[69,52],[69,100],[69,120],[62,133],[48,136],[36,130]]}],
+ h:[{s:1,p:[[32,15],[32,60],[32,100],[32,68],[42,55],[55,51],[66,58],[69,72],[69,100]]}],
+ i:[{s:0,p:[[50,52],[50,100]]},{s:0,p:[[50,31],[50,32]]}],
+ j:[{s:1,p:[[56,52],[56,100],[56,120],[50,132],[38,136],[28,130]]},{s:0,p:[[56,31],[56,32]]}],
+ k:[{s:0,p:[[32,15],[32,100]]},{s:0,p:[[66,52],[32,78],[68,100]]}],
+ l:[{s:0,p:[[50,15],[50,100]]}],
+ m:[{s:1,p:[[18,52],[18,100],[18,66],[26,55],[37,51],[47,58],[50,70],[50,100],[50,66],[58,55],[69,51],[79,58],[82,70],[82,100]]}],
+ n:[{s:1,p:[[32,52],[32,100],[32,68],[42,55],[55,51],[66,58],[69,72],[69,100]]}],
+ o:[{s:1,p:[[50,51],[37,55],[30,68],[30,84],[37,96],[50,100],[63,96],[70,84],[70,68],[63,55],[50,51]]}],
+ q:[{s:1,p:[[69,61],[56,51],[40,52],[30,64],[29,83],[38,97],[52,100],[64,92],[69,78],[69,52],[69,100],[69,136]]}],
+ r:[{s:1,p:[[34,52],[34,100],[34,70],[42,57],[54,51],[66,55]]}],
+ u:[{s:1,p:[[31,52],[31,80],[35,94],[47,100],[60,95],[69,82],[69,52],[69,80],[69,100]]}],
+ v:[{s:0,p:[[28,52],[50,100],[72,52]]}],
+ w:[{s:0,p:[[18,52],[34,100],[50,62],[66,100],[82,52]]}],
+ x:[{s:0,p:[[30,52],[70,100]]},{s:0,p:[[70,52],[30,100]]}],
+ y:[{s:0,p:[[30,52],[50,98]]},{s:0,p:[[70,52],[50,98],[38,128],[30,136]]}],
+ z:[{s:0,p:[[30,52],[70,52],[30,100],[70,100]]}],
  A:[{s:0,p:[[50,15],[22,100]]},{s:0,p:[[50,15],[78,100]]},{s:0,p:[[33,70],[67,70]]}],
  B:[{s:0,p:[[26,15],[26,100]]},{s:1,p:[[26,15],[52,15],[66,24],[66,46],[52,56],[26,56]]},{s:1,p:[[26,56],[56,56],[72,67],[72,89],[56,100],[26,100]]}],
  C:[{s:1,p:[[74,31],[62,18],[45,15],[30,24],[23,42],[23,73],[30,91],[45,100],[62,97],[74,85]]}],
@@ -44,5 +66,12 @@ function u6chuSVG(ch){ const G=u6chu(ch); if(!G) return `<svg viewBox="0 0 60 60
   const P=st=>u6path(st.p.map(q=>[q[0]/2,q[1]/1.4]),!!st.s).map(q=>`${(q[0]*2).toFixed(1)},${(q[1]*1.4).toFixed(1)}`).join(' ');
   return `<svg viewBox="${x0} ${y0} ${h} ${h}">${G.map(st=>`<polyline points="${P(st)}" fill="none" stroke="#3A1B49" stroke-width="${low?11:10}" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}</svg>` }
 
-/* Unit 6: chữ s, a, t, p trên thẻ và biển của Unit 6 lấy đúng nét của Unit 6 (lưới 100 × 140 → khung 60 × 64 của U6.GLY) */
-['s','a','t','p'].forEach(ch=>{ U6.GLY[ch]=U6CHU[ch].map(st=>st.p.map(q=>[+((q[0]-50)*.4+30).toFixed(1),+((q[1]-100)*.4+44).toFixed(1)])) });
+/** the letters of a name that can be traced: the first one a capital, the others small; marks are taken off (Ánh → A, n, h), đ is traced as d. [{ch, i: its place in the name}] */
+function u6nameLetters(name){ const out=[], n=String(name||'').trim(); let i=0; for(const c of n){ const at=i; i+=c.length; let b=(c==='Đ'||c==='đ')?(out.length?'d':'Đ'):c.normalize('NFD').replace(/[\u0300-\u036f]/g,''); if(b!=='Đ'){ if(!/^[A-Za-z]$/.test(b)) continue; b=out.length?b.toLowerCase():b.toUpperCase() } out.push({ch:b,i:at}) } return out.length?out:[{ch:'B',i:0}] }
+/** a letter of this file in the 60 × 64 frame of the cards and signs (same as Unit 5's u5gly): strokes, made round where the letter is round */
+function u6gly(ch){ const G=U6CHU[ch]||null; if(!G) return (U6.GLY[ch]||[]); return G.map(st=>{ let pts=st.p.map(q=>[(q[0]-50)*.4+30,(q[1]-100)*.4+44]);
+    if(st.s) for(let r=0;r<3;r++){ const q=[pts[0]]; for(let i=0;i<pts.length-1;i++){ const a=pts[i], b=pts[i+1]; q.push([a[0]*.75+b[0]*.25,a[1]*.75+b[1]*.25],[a[0]*.25+b[0]*.75,a[1]*.25+b[1]*.75]) } q.push(pts[pts.length-1]); pts=q }
+    if(pts.length===2&&Math.hypot(pts[0][0]-pts[1][0],pts[0][1]-pts[1][1])<1) pts=[pts[0],[pts[0][0]+.1,pts[0][1]]];   // a dot
+    return pts.map(q=>[+q[0].toFixed(1),+q[1].toFixed(1)]) }) }
+/* Unit 6: every small letter on the cards, the signs and the labels uses the strokes of this file, the same strokes as Unit 5 (i, n, o, k included) */
+'abcdefghijklmnopqrstuvwxyz'.split('').forEach(ch=>{ if(U6CHU[ch]) U6.GLY[ch]=u6gly(ch) });

@@ -96,7 +96,7 @@ Kỹ năng: `L2.M.SHAPE.07`
 - **Na:** Why did the watermelon fall down?  
   *Vì sao quả dưa hấu lại rơi xuống nhỉ?*
 - **Ben:** Because it is round: round things roll!  
-  *Vì nó tròn: thứ gì tròn thì lăn!*
+  *“Because”, vì, nó tròn: thứ gì tròn thì lăn!*
 - → **Bé lật trang.**
 
 ## Trang 6 · Làm · Mới phụ: trả lời "Why?" bằng "because"

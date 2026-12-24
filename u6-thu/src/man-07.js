@@ -25,7 +25,7 @@ U6.L[7]={key:'ben-cang',en:'The Dock',vi:'Bến cảng',bg0:'ben-cang',
   anim:[['mv','dua',30,32.2,600,{arc:8}],['wait',400],['par',[['mv','dua',44,5,500,{ease:'ease-in'}],['rot','dua',200,500],['sfx','roll']]],['par',[['mv','dua',78,5,900,{ease:'linear'}],['rot','dua',740,900],['sfx','crash'],['rot','l0',80,300],['seq',[['wait',200],['rot','l1',84,300]]],['seq',[['wait',400],['rot','l2',88,300]]]]],
    ['art','pip','do/pip-o'],['say','P','Strike! Because it is round!','Trúng hết! Vì nó tròn mà!'],['sfx','giggle']],end:[['dua',78,5]]},
  {t:'doc',n:'Vì sao dưa hấu lăn xuống',bg:D,cast:[...KIDS,PL],props:[pip(52,'pip-so'),A('xe','xe-tai',84,5,{w:30})],
-  say:[['Na','Why did the watermelon fall down?','Vì sao quả dưa hấu lại rơi xuống nhỉ?'],['Ben','*Because* it is round: round things roll!','*Vì* nó tròn: thứ gì tròn thì lăn!']]},
+  say:[['Na','Why did the watermelon fall down?','Vì sao quả dưa hấu lại rơi xuống nhỉ?'],['Ben','*Because* it is round: round things roll!','“Because”, *vì*, nó tròn: thứ gì tròn thì lăn!']]},
  {t:'lam',n:'Mới phụ: trả lời "Why?" bằng "because"',bg:T,cast:[['Na',14,4,{w:15}]],props:[A('dua','dua-hau',44,5,{w:13}),A('h1','hop',70,5,{w:12}),A('h2','hop',70,21.4,{w:12,on:'h1'})],
   do:[{k:'pick',cards:[['do/bong'],['do/m-vuong']],rowAt:'top',sk:SK.ls9,rounds:[
     {ok:0,c:'because:round',ask:['Why does the watermelon roll: because it is round, or because it is flat?','Vì sao quả dưa hấu lăn: vì nó tròn, hay vì nó phẳng?'],lab:[null,['Flat things do not roll.','Thứ phẳng thì không lăn.']],pr:['It rolls because it is round!','Nó lăn vì nó tròn!']},

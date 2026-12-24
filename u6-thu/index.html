@@ -12212,7 +12212,6 @@ const u6arc=(cx,cy,r,a0,a1,n=10)=>[...Array(n+1).keys()].map(i=>{ const a=(a0+(a
 U6.GLY={ c:[u6arc(31,34,10,-45,-315,12)], d:[[...u6arc(28,34,10,-35,-325,12),[38,10],[38,44]]], g:[[...u6arc(28,32,10,-35,-325,12),[38,22],[38,50],[35,56],[29,58],[22,55]]],
   m:[[[12,24],[12,44],[12,30],...u6arc(21,32,9,-170,-10,6),[30,44],[30,30],...u6arc(39,32,9,-170,-10,6),[48,44]]], s:[[[39,27],[34,24],[28,24],[23,27],[24,32],[30,34],[36,37],[38,42],[33,45],[27,45],[21,42]]],
   a:[[...u6arc(28,34,10,-35,-325,12),[38,24],[38,44]]], t:[[[30,10],[30,40],[33,44],[38,43]],[[22,24],[39,24]]], p:[[[22,24],[22,58]],[[22,30],...u6arc(31,34,10,-155,155,12),[22,38]]] };
-Object.assign(U6.GLY,{ i:[[[30,24],[30,44]],[[30,14.5],[30,16.5]]], n:[[[20,24],[20,44],[20,31],...u6arc(29,33,9,-170,-10,6),[38,44]]], o:[u6arc(30,34,10,-90,-450,16)], k:[[[22,10],[22,44]],[[37,24],[23,35]],[[27,31.5],[38,44]]] });
 /* numerals to trace (NUM.16): strokes on the letter grid of chu.js (100 × 140: top 15, line 100), in writing order, each from its right starting point; s: 1 = round, 0 = straight */
 U6.DIG=(()=>{ const D={ '0':[[1,[[50,15],[36,21],[28,42],[28,73],[36,94],[50,100],[64,94],[72,73],[72,42],[64,21],[50,15]]]], '1':[[0,[[36,32],[52,15],[52,100]]]],
   '2':[[1,[[30,34],[38,20],[52,15],[66,22],[69,38],[60,56],[30,100]]],[0,[[30,100],[72,100]]]], '3':[[1,[[30,26],[42,16],[58,17],[67,30],[60,48],[46,55]]],[1,[[46,55],[62,60],[70,76],[62,94],[46,100],[30,90]]]],
@@ -12221,7 +12220,7 @@ U6.DIG=(()=>{ const D={ '0':[[1,[[50,15],[36,21],[28,42],[28,73],[36,94],[50,100
   '8':[[1,[[66,30],[52,16],[38,22],[34,36],[50,54],[66,72],[62,94],[48,100],[34,92],[34,74],[50,54],[64,40],[66,30]]]], '9':[[1,[[68,36],[58,19],[42,16],[30,30],[34,50],[50,56],[66,46],[69,30]]],[1,[[69,30],[69,60],[62,88],[44,100]]]] };
   const o={}; for(const k in D) o[k]=D[k].map(([s,p])=>({s,p:p.map(([x,y])=>[+(30+(x-50)*.4).toFixed(1),+(10+(y-15)*.4).toFixed(1)])})); return o })();
 /** the strokes of a numeral or a letter, on the 60 × 64 grid */
-U6.strokes=ch=>U6.DIG[ch]||(U6.GLY[ch]||[]).map(p=>({s:p.length>2?1:0,p}));
+U6.strokes=ch=>U6.DIG[ch]||(U6.GLY[ch]||[]).map(p=>({s:0,p}));
 U6.glyPath=(ch,cx,cy,size)=>U6.GLY[ch][0].map(([x,y])=>[+(cx+(x-30)/60*size).toFixed(1),+(cy+(y-32)/60*size*200/140).toFixed(1)]);
 function u6art(k){ if(!k) return '';
   if(k.startsWith('ltr:')){ const g=U6.GLY[k.slice(4)]||[]; return `<svg viewBox="0 0 60 64">${g.map(st=>`<polyline points="${st.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#3A1B49" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}</svg>` }
@@ -12490,12 +12489,13 @@ const U6DO={
     await say(en,vi,{who:D.who||'C',q:false}); if(D.mic!==0) await U6.micRaw.call(U6DO,sc,{who:D.who&&D.who!=='C'?D.who:null,model:[en,vi],kws:[...(D.kw||[]),it[1].split(' ').pop()],x:D.x,b:D.b,sk:D.sk}); e.classList.remove('right') },
   /* sign: the child's whole name, letter by letter (WR.07: Unit 5 grew the signature from the first letter to the whole name; Unit 6 keeps it whole),
      on a ticket card. Capitals, no marks (Ánh → ANH, Đ stays Đ), at most 6 letters. Chồi never reads the name. {at} */
-  async sign(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), L=u6letters(me), N=L.length, n=u6S().signs||0, k=N<=2?.5:N<=4?.4:.3, gap=k*31, [cx,cy]=D.at||[50,34], cw=Math.max(34,N*gap+10);
-    const card=el(`<div class="u6signcard" style="left:${cx}%;top:${cy}%;width:${cw}%"><b>${esc(me)}</b></div>`); card.dataset.on='*'; sc.box.append(card);
+  async sign(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), LT=u6nameLetters(me).slice(0,6), N=LT.length, n=u6S().signs||0;
+    const k=Math.min(D.size||.56,150/(62*N)), adv=62*k/2, [cx,cy]=D.at||[50,34], x0=cx-adv*(N-1)/2, cut=LT[N-1].i+1;
+    const card=el(`<div class="u6signcard" style="left:${cx}%;top:${cy}%;width:${Math.max(34,adv*N+14).toFixed(1)}%"><b><span>${esc(me.slice(0,cut))}</span>${esc(me.slice(cut))}</b></div>`); card.dataset.on='*'; sc.box.append(card);
     const ask=n===0?U6.SIGN[0]:U6.SIGN[1]; RUN.qfn=()=>say(ask[0],ask[1],{replay:true}); await say(ask[0],ask[1],{q:true});
-    for(const [j,ch] of L.entries()){ const G=u6chu(ch)||u6chu('B'), ox=cx+(j-(N-1)/2)*gap, M=p=>[ox+(p[0]-50)*k/2,cy+(p[1]-58)*k/1.4];
-      for(const st of G){ chk(); await U6.traceRaw.call(U6DO,sc,{path:st.p.map(M),smooth:!!st.s,col:'#C2315A',keepLine:1}); await sleep(120) } }
-    u6rec('L2.E.WR.07','sign:name',true); u6S().signs=n+1; save() ; await u6praise(U6.SIGN[2],true) },
+    for(const [j,L] of LT.entries()){ const G=u6chu(L.ch)||u6chu('B'), M=p=>[x0+adv*j+(p[0]-50)*k/2,cy+(p[1]-58)*k/1.4];
+      for(const st of G){ chk(); await U6.traceRaw.call(U6DO,sc,{path:st.p.map(M),smooth:!!st.s,col:'#C2315A',keepLine:1}); await sleep(160) } }
+    u6rec('L2.E.WR.07','name:all',true); u6S().signs=n+1; save() ; await u6praise(U6.SIGN[2],true) },
   /* name: find your own name in print (PH.04). Chồi never reads the name. {others:[names]} */
   async name(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), first=!u6S().names, pool=(D.others||['Lam','Polly','Ben','Na']).filter(n=>n.toLowerCase()!==me.toLowerCase()), names=first?[me]:shuffle([me,...shuffle(pool).slice(0,2)]);
     const row=el('<div class="u6row top"></div>'); const opts=names.map(n=>{ const b=el(`<button class="u6opt wide u6name">${esc(n)}</button>`); row.append(b); return b }); sc.pg.append(row);
@@ -12505,7 +12505,6 @@ const U6DO={
     u6S().names=(u6S().names||0)+1; save(); row.remove() },
 };
 /** the letters of a name as capitals that can be traced: marks are taken off, Đ stays Đ, at most 6 */
-function u6letters(name){ const out=[]; for(const c of String(name||'').trim()){ if(c==='Đ'||c==='đ'){ out.push('Đ'); continue } const b=c.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase(); if(/^[A-Z]$/.test(b)) out.push(b) } return out.length?out.slice(0,6):['B'] }
 U6.traceRaw=U6DO.trace; U6.micRaw=U6DO.mic;   // the plain ones, for tasks made of several strokes (the page-capture tool wraps U6DO.*)
 /** points of a path: a few given points, made round (smooth) and cut into small steps */
 function u6path(P,smooth){ let pts=P.map(p=>p.slice());
@@ -12674,7 +12673,7 @@ function u6boot(){ if(!S.child){ S.child={name:U6.q.get('ten')||'Bin'}; S.consen
     if(AUTO||U6.q.get('ngay')==='1') go(); else { u6home(); const n=$('#u6note'); if(n) n.textContent='Chạm bất kỳ đâu để mở Màn '+m+'.'; addEventListener('pointerup',function f(){ removeEventListener('pointerup',f,true); go() },true) } }
   else u6home() }
 
-/* CHỮ ĐỂ TÔ (Unit 6 (chép sang Unit 6)) · bốn chữ in thường s, a, t, p của giáo trình (WR.06) và 26 chữ hoa cho chữ đầu của tên bé (WR.05).
+/* CHỮ ĐỂ TÔ (Unit 6, chép từ u5-thu/src/chu.js để nét chữ giống hệt Unit 5) · 26 chữ in thường (s, a, t, p của Unit 3; i, n, o, k của Chương 5; các chữ còn lại để bé tô cả tên mình, WR.07) và 26 chữ hoa cho chữ đầu của tên bé (WR.05).
    Mỗi chữ là một dãy nét; mỗi nét là các điểm trên lưới 100 × 140 (dòng kẻ dưới y = 100, đỉnh chữ thường y = 50, đỉnh chữ hoa y = 15,
    đuôi chữ y = 136), viết đúng thứ tự và đúng chiều dạy ở lớp. s: 1 = nét lượn (được làm tròn), 0 = nét thẳng (giữ góc).
    Thẻ chữ (u6art('chu:s')) vẽ từ chính các nét này, nên chữ trên thẻ và chữ bé tô luôn là một. */
@@ -12683,6 +12682,28 @@ const U6CHU={
  a:[{s:1,p:[[69,61],[56,51],[40,52],[30,64],[29,83],[38,97],[52,100],[64,92],[69,78],[69,52],[69,74],[69,100]]}],
  t:[{s:1,p:[[48,18],[48,60],[48,84],[52,96],[62,100],[72,96]]},{s:0,p:[[28,50],[70,50]]}],
  p:[{s:1,p:[[32,52],[32,100],[32,136],[32,100],[32,64],[42,53],[56,51],[68,60],[71,76],[66,92],[54,100],[42,98],[32,88]]}],
+ b:[{s:1,p:[[32,15],[32,60],[32,100],[32,64],[42,53],[56,51],[68,60],[71,76],[66,92],[54,100],[42,98],[32,88]]}],
+ c:[{s:1,p:[[68,61],[56,51],[42,52],[32,62],[29,76],[32,90],[42,99],[56,100],[68,91]]}],
+ d:[{s:1,p:[[69,61],[56,51],[40,52],[30,64],[29,83],[38,97],[52,100],[64,92],[69,78],[69,40],[69,15],[69,60],[69,100]]}],
+ e:[{s:1,p:[[31,76],[50,76],[69,74],[66,60],[54,51],[40,53],[31,64],[30,80],[36,94],[50,100],[64,96],[70,88]]}],
+ f:[{s:1,p:[[70,22],[62,15],[52,17],[47,28],[47,60],[47,100]]},{s:0,p:[[30,52],[66,52]]}],
+ g:[{s:1,p:[[69,61],[56,51],[40,52],[30,64],[29,83],[38,97],[52,100],[64,92],[69,78],[69,52],[69,100],[69,120],[62,133],[48,136],[36,130]]}],
+ h:[{s:1,p:[[32,15],[32,60],[32,100],[32,68],[42,55],[55,51],[66,58],[69,72],[69,100]]}],
+ i:[{s:0,p:[[50,52],[50,100]]},{s:0,p:[[50,31],[50,32]]}],
+ j:[{s:1,p:[[56,52],[56,100],[56,120],[50,132],[38,136],[28,130]]},{s:0,p:[[56,31],[56,32]]}],
+ k:[{s:0,p:[[32,15],[32,100]]},{s:0,p:[[66,52],[32,78],[68,100]]}],
+ l:[{s:0,p:[[50,15],[50,100]]}],
+ m:[{s:1,p:[[18,52],[18,100],[18,66],[26,55],[37,51],[47,58],[50,70],[50,100],[50,66],[58,55],[69,51],[79,58],[82,70],[82,100]]}],
+ n:[{s:1,p:[[32,52],[32,100],[32,68],[42,55],[55,51],[66,58],[69,72],[69,100]]}],
+ o:[{s:1,p:[[50,51],[37,55],[30,68],[30,84],[37,96],[50,100],[63,96],[70,84],[70,68],[63,55],[50,51]]}],
+ q:[{s:1,p:[[69,61],[56,51],[40,52],[30,64],[29,83],[38,97],[52,100],[64,92],[69,78],[69,52],[69,100],[69,136]]}],
+ r:[{s:1,p:[[34,52],[34,100],[34,70],[42,57],[54,51],[66,55]]}],
+ u:[{s:1,p:[[31,52],[31,80],[35,94],[47,100],[60,95],[69,82],[69,52],[69,80],[69,100]]}],
+ v:[{s:0,p:[[28,52],[50,100],[72,52]]}],
+ w:[{s:0,p:[[18,52],[34,100],[50,62],[66,100],[82,52]]}],
+ x:[{s:0,p:[[30,52],[70,100]]},{s:0,p:[[70,52],[30,100]]}],
+ y:[{s:0,p:[[30,52],[50,98]]},{s:0,p:[[70,52],[50,98],[38,128],[30,136]]}],
+ z:[{s:0,p:[[30,52],[70,52],[30,100],[70,100]]}],
  A:[{s:0,p:[[50,15],[22,100]]},{s:0,p:[[50,15],[78,100]]},{s:0,p:[[33,70],[67,70]]}],
  B:[{s:0,p:[[26,15],[26,100]]},{s:1,p:[[26,15],[52,15],[66,24],[66,46],[52,56],[26,56]]},{s:1,p:[[26,56],[56,56],[72,67],[72,89],[56,100],[26,100]]}],
  C:[{s:1,p:[[74,31],[62,18],[45,15],[30,24],[23,42],[23,73],[30,91],[45,100],[62,97],[74,85]]}],
@@ -12720,8 +12741,15 @@ function u6chuSVG(ch){ const G=u6chu(ch); if(!G) return `<svg viewBox="0 0 60 60
   const P=st=>u6path(st.p.map(q=>[q[0]/2,q[1]/1.4]),!!st.s).map(q=>`${(q[0]*2).toFixed(1)},${(q[1]*1.4).toFixed(1)}`).join(' ');
   return `<svg viewBox="${x0} ${y0} ${h} ${h}">${G.map(st=>`<polyline points="${P(st)}" fill="none" stroke="#3A1B49" stroke-width="${low?11:10}" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}</svg>` }
 
-/* Unit 6: chữ s, a, t, p trên thẻ và biển của Unit 6 lấy đúng nét của Unit 6 (lưới 100 × 140 → khung 60 × 64 của U6.GLY) */
-['s','a','t','p'].forEach(ch=>{ U6.GLY[ch]=U6CHU[ch].map(st=>st.p.map(q=>[+((q[0]-50)*.4+30).toFixed(1),+((q[1]-100)*.4+44).toFixed(1)])) });
+/** the letters of a name that can be traced: the first one a capital, the others small; marks are taken off (Ánh → A, n, h), đ is traced as d. [{ch, i: its place in the name}] */
+function u6nameLetters(name){ const out=[], n=String(name||'').trim(); let i=0; for(const c of n){ const at=i; i+=c.length; let b=(c==='Đ'||c==='đ')?(out.length?'d':'Đ'):c.normalize('NFD').replace(/[\u0300-\u036f]/g,''); if(b!=='Đ'){ if(!/^[A-Za-z]$/.test(b)) continue; b=out.length?b.toLowerCase():b.toUpperCase() } out.push({ch:b,i:at}) } return out.length?out:[{ch:'B',i:0}] }
+/** a letter of this file in the 60 × 64 frame of the cards and signs (same as Unit 5's u5gly): strokes, made round where the letter is round */
+function u6gly(ch){ const G=U6CHU[ch]||null; if(!G) return (U6.GLY[ch]||[]); return G.map(st=>{ let pts=st.p.map(q=>[(q[0]-50)*.4+30,(q[1]-100)*.4+44]);
+    if(st.s) for(let r=0;r<3;r++){ const q=[pts[0]]; for(let i=0;i<pts.length-1;i++){ const a=pts[i], b=pts[i+1]; q.push([a[0]*.75+b[0]*.25,a[1]*.75+b[1]*.25],[a[0]*.25+b[0]*.75,a[1]*.25+b[1]*.75]) } q.push(pts[pts.length-1]); pts=q }
+    if(pts.length===2&&Math.hypot(pts[0][0]-pts[1][0],pts[0][1]-pts[1][1])<1) pts=[pts[0],[pts[0][0]+.1,pts[0][1]]];   // a dot
+    return pts.map(q=>[+q[0].toFixed(1),+q[1].toFixed(1)]) }) }
+/* Unit 6: every small letter on the cards, the signs and the labels uses the strokes of this file, the same strokes as Unit 5 (i, n, o, k included) */
+'abcdefghijklmnopqrstuvwxyz'.split('').forEach(ch=>{ if(U6CHU[ch]) U6.GLY[ch]=u6gly(ch) });
 
 /* Unit 6 · thứ dùng chung của các màn: chỗ đứng của ba bạn, bề rộng (% khung) của từng chiếc xe, mã kỹ năng, trang ký vé cuối màn. */
 U6.H=(()=>{ const W={'o-to':20,'o-to-trai':20,'o-to-trang':24,'taxi':20,'xe-buyt':44,'xe-buyt-trai':44,'xe-buyt-la':36,'xe-dap':11,'xe-dap-trai':11,'xe-may':13,'xe-may-trai':13,'xe-giao-hang':14,'xe-tai':36,'dau-tau':32,'toa-do':26,'toa-xanh':26,
@@ -12754,7 +12782,7 @@ U6.L[0]={key:'san-choi',en:'The Playground',vi:'Sân chơi buổi sáng',bg0:'sa
   do:{k:'pick',cards:[['mot-ngay-sang'],['mot-ngay-chieu'],['mot-ngay-toi']],rowAt:'top',ok:2,sk:'L2.M.POS.02',c:'day:night',ask:['It is morning now, and we must be there before night. Tap the night!','Bây giờ là buổi sáng, và mình phải tới nơi trước buổi tối. Con chạm vào buổi tối nhé!'],
    lab:[['That is the morning. It is morning now!','Đó là buổi sáng. Bây giờ đang là buổi sáng!'],['That is the afternoon.','Đó là buổi chiều.'],null],pr:['You found the night!','Con tìm ra buổi tối rồi!']}},
  {t:'doc',n:'Đi bằng gì cho kịp',bg:G,cast:[...KIDS,PL],props:[pip(52,'pip-so'),POT,A('thu','thu-la',90,4,{w:12})],
-  say:[['Lam','We cannot walk so far in one day: how will we get there?','Đi bộ một ngày không tới được đâu: mình tới đó bằng cách nào?'],['Na','Then we go by bus, by train, and by boat!','Vậy mình đi xe buýt, đi tàu hoả, rồi đi thuyền!']]},
+  say:[['Lam','We cannot walk so far in one day: how will we get there?','Đi bộ một ngày không tới được đâu: mình tới đó bằng cách nào?'],['Na','Let’s go by bus, by train, and by boat!','Vậy mình đi xe buýt, đi tàu hoả, rồi đi thuyền!']]},
  {t:'lam',n:'Mầm: car, bus, bike, motorbike (Pip chưa thấy xe bao giờ)',bg:'pho-tron',cast:[],props:[A('oto','o-to',13,5),A('bus','xe-buyt',44,5,{w:36}),A('dap','xe-dap',74,5),A('may','xe-may',91,5)],
   do:{k:'pick',opts:['oto','bus','dap','may'],sk:SK.t1,lab:[['That is the car.','Đó là chiếc ô tô.'],['That is the bus.','Đó là chiếc xe buýt.'],['That is the bike.','Đó là chiếc xe đạp.'],['That is the motorbike.','Đó là chiếc xe máy.']],rounds:[
    {ok:'bus',c:'name:bus',pre:[['sfx','beep']],ask:['Outside the gate, Pip sees things it has never seen. Tap the *bus*!','Ngoài cổng, Pip thấy những thứ chưa thấy bao giờ. Con chạm vào “bus”, chiếc xe buýt, nhé!'],pr:['You found the bus!','Con tìm ra chiếc xe buýt rồi!']},
@@ -12769,9 +12797,9 @@ U6.L[0]={key:'san-choi',en:'The Playground',vi:'Sân chơi buổi sáng',bg0:'sa
   say:[['Ben','I know the way: look at my map!','Mình biết đường: các bạn xem bản đồ của mình này!'],['C','Ben draws the trip: three rides, one after another.','Ben vẽ chuyến đi: ba chặng xe, chặng này nối chặng kia.']]},
  {t:'lam',n:'Mới: chặng nào đầu tiên, cuối cùng, tiếp theo',bg:'ban-do',cast:[],props:[CARD('c1','xe-buyt',29,14),CARD('c2','dau-tau',50,14),CARD('c3','thuyen',71,14)],
   do:{k:'pick',opts:['c1','c2','c3'],sk:SK.pos6,lab:[['That one comes first.','Chặng đó ở đầu tiên.'],['That one is in the middle: it comes next.','Chặng đó ở giữa: nó là chặng tiếp theo.'],['That one comes last.','Chặng đó ở cuối cùng.']],rounds:[
-   {ok:'c1',c:'trip:first',ask:['This is our trip, from the playground to Fern Cove. Tap what comes *first*!','Đây là chuyến đi của mình, từ sân chơi tới Vịnh Dương Xỉ. Con chạm vào chặng *đầu tiên* nhé!'],pr:['First, the bus!','Đầu tiên là xe buýt!']},
-   {ok:'c3',c:'trip:last',ask:['Now tap what comes *last*!','Giờ con chạm vào chặng *cuối cùng* nhé!'],pr:['Last, the boat!','Cuối cùng là thuyền!']},
-   {ok:'c2',c:'trip:next',ask:['After the bus, what comes *next*?','Sau xe buýt, chặng *tiếp theo* là gì?'],pr:['Next, the train!','Tiếp theo là tàu hoả!']}]}},
+   {ok:'c1',c:'trip:first',ask:['This is our trip, from the playground to Fern Cove. Tap what comes *first*!','Đây là chuyến đi của mình, từ sân chơi tới Vịnh Dương Xỉ. Con chạm vào chặng “first”, *đầu tiên*, nhé!'],pr:['First, the bus!','Đầu tiên là xe buýt!']},
+   {ok:'c3',c:'trip:last',ask:['Now tap what comes *last*!','Giờ con chạm vào chặng “last”, *cuối cùng*, nhé!'],pr:['Last, the boat!','Cuối cùng là thuyền!']},
+   {ok:'c2',c:'trip:next',ask:['After the bus, what comes *next*?','Sau xe buýt, chặng “next”, *tiếp theo*, là gì?'],pr:['Next, the train!','Tiếp theo là tàu hoả!']}]}},
  {t:'xem',n:'Cảnh hài: Polly đậu giữa bản đồ, quạt bay hết thẻ',funny:1,bg:'ban-do',cast:[['Polly',112,70,{w:9,pose:'bay-1'}]],props:[CARD('c1','xe-buyt',29,14),CARD('c2','dau-tau',50,14),CARD('c3','thuyen',71,14)],
   anim:[['fly','polly',50,24,800],['sfx','tweet'],['say','Ben','Polly, we cannot see the trip!','Polly ơi, tụi mình không thấy đường đi nữa!'],['cls','polly','u6flap'],['sfx','whoosh'],
    ['par',[['mv','c3',20,72,500,{arc:6}],['mv','c1',50,72,500,{arc:10}],['mv','c2',80,72,500,{arc:6}],['fly','polly',92,74,600]]],['uncls','polly','u6flap'],['say','P','Oops! Sorry!','Ối! Xin lỗi nhé!'],['sfx','giggle']],
@@ -12832,11 +12860,11 @@ U6.L[1]={key:'nga-tu',en:'The Crossroads',vi:'Ngã tư',bg0:'nga-tu',
   after:[['par',[['walk','lam',52,4,900],['walk','na',66,4,900],['walk','ben',80,4,900],['mv','pip',93,4,900]]]]},
  {t:'doc',n:'Xe đạp đi chậm, xe máy đi nhanh',bg:T,cast:[],props:[A('dap','xe-dap',8,5),A('may','xe-may',8,22,{z:0})],
   pre:[['par',[['mv','dap',36,5,2600,{ease:'linear'}],['seq',[['wait',500],['sfx','vroom'],['mv','may',94,22,800,{ease:'ease-in'}]]]]]],
-  say:[['C','Look: the bike is *slow*.','Nhìn kìa: xe đạp đi *chậm*.'],['C','And the motorbike is *fast*!','Còn xe máy thì đi *nhanh*!']]},
+  say:[['C','Look: the bike is *slow*.','Nhìn kìa: xe đạp đi “slow”, đi *chậm*.'],['C','And the motorbike is *fast*!','Còn xe máy thì đi “fast”, đi *nhanh*!']]},
  {t:'lam',n:'Mới: xe nào nhanh, xe nào chậm',bg:T,cast:[],props:[A('dap','xe-dap',8,5),A('may','xe-may',8,24,{z:0})],
   do:{k:'pick',opts:['dap','may'],sk:SK.t3,lab:[['The bike is slow.','Xe đạp đi chậm.'],['The motorbike is fast.','Xe máy đi nhanh.']],rounds:[
-   {ok:'may',c:'fast',replay:1,pre:[['par',[['mv','dap',8,5,1],['mv','may',8,24,1]]],['wait',250],['sfx','vroom'],['par',[['mv','dap',34,5,2200,{ease:'linear'}],['mv','may',90,24,900,{ease:'ease-in'}]]]],ask:['Which one is *fast*?','Xe nào đi *nhanh*?'],pr:['The motorbike is fast!','Xe máy đi nhanh!']},
-   {ok:'dap',c:'slow',ask:['And which one is *slow*?','Còn xe nào đi *chậm*?'],pr:['The bike is slow!','Xe đạp đi chậm!']}]}},
+   {ok:'may',c:'fast',replay:1,pre:[['par',[['mv','dap',8,5,1],['mv','may',8,24,1]]],['wait',250],['sfx','vroom'],['par',[['mv','dap',34,5,2200,{ease:'linear'}],['mv','may',90,24,900,{ease:'ease-in'}]]]],ask:['Which one is *fast*?','Xe nào đi “fast”, đi *nhanh*?'],pr:['The motorbike is fast!','Xe máy đi nhanh!']},
+   {ok:'dap',c:'slow',ask:['And which one is *slow*?','Còn xe nào đi “slow”, đi *chậm*?'],pr:['The bike is slow!','Xe đạp đi chậm!']}]}},
  {t:'lam',n:'Mới: ô tô nhanh, xe tải chậm; bé nói "The car is fast."',bg:T,cast:[],props:[A('tai','xe-tai',20,5),A('oto','o-to',12,26,{z:0})],
   do:[{k:'pick',opts:['tai','oto'],sk:SK.t3,lab:[['The truck is slow: it is heavy.','Xe tải đi chậm: nó nặng lắm.'],['The car is fast.','Ô tô đi nhanh.']],rounds:[
     {ok:'tai',c:'slow',replay:1,pre:[['par',[['mv','tai',20,5,1],['mv','oto',12,26,1]]],['wait',250],['sfx','vroom'],['par',[['mv','tai',40,5,2200,{ease:'linear'}],['mv','oto',86,26,900,{ease:'ease-in'}]]]],ask:['The truck is heavy. Tap the *slow* one!','Xe tải rất nặng. Con chạm vào xe đi *chậm* nhé!'],pr:['The truck is slow!','Xe tải đi chậm!']},
@@ -12907,7 +12935,7 @@ U6.L[2]={key:'xe-buyt',en:'Bus Number Eight',vi:'Xe buýt số 8',bg0:'tram-xe',
    lab:[['That is nine. Count them all!','Đó là số chín. Con đếm tất cả xem!'],null,['That is eight. Count them all!','Đó là số tám. Con đếm tất cả xem!']],pr:['Seven and three make ten!','Bảy với ba là mười!']}},
  {t:'doc',n:'Mười ghế, mười người; bài hát trên xe',bg:IN,de:'khách ngồi trên ghế',cast:[],props:[...SEATS,...[...Array(10).keys()].map(i=>who(i,1))],
   pre:[['par',[['sfx','magic'],...[...Array(10).keys()].map(i=>['cls','p'+(i+1),'u6hop',900])]]],
-  say:[['C','Ten seats, ten people: the bus is full!','Mười ghế, mười người: xe đầy rồi!'],['C','The wheels on the bus go round and round, all through the town.','Bánh xe buýt quay tròn, quay tròn, qua khắp phố phường.']]},
+  say:[['C','Ten seats, ten people: the bus is full!','Mười ghế, mười người: xe đầy rồi!'],['C','The bus rolls on through the busy town, and the whole team hums a song.','Xe lăn bánh qua phố đông, và cả đội ngân nga một bài hát.']]},
  {t:'lam',n:'Ôn Màn 1: truck; xe nào nhanh',bg:T,cast:[],props:[A('tai','xe-tai',22,5),['bus','bxe:8',22,26,34,{z:0}]],
   do:{k:'pick',opts:['tai','bus'],rounds:[
    {ok:'tai',sk:SK.t2,c:'name:truck',ask:['Look out of the window! Which one is the *truck*?','Con nhìn ra cửa sổ kìa! Xe nào là xe tải?'],lab:[null,['That is our bus.','Đó là xe buýt của mình.']],pr:['You found the truck!','Con tìm ra chiếc xe tải rồi!']},
@@ -12937,7 +12965,7 @@ U6.L[3]={key:'nha-ga',en:'The Station',vi:'Nhà ga',bg0:'nha-ga',
    lab:[['Six comes after five. Count: one, two…','Sáu đứng sau năm rồi. Con đếm nhé: một, hai…'],null,['Eight is too far. Count: one, two…','Tám xa quá rồi. Con đếm nhé: một, hai…']],pr:['Three is the missing number!','Số còn thiếu là số ba!'],then:[['show','c3'],['sfx','pop']]}},
  {t:'doc',n:'Đoàn tàu vào ga',bg:G,cast:[...KIDS],props:[pip(52,'pip-o'),...train(-40)],
   pre:[['par',[['sfx','toot'],['mv','dau',84,TB,1600,{ease:'ease-out'}],['mv','t1',56,TB,1600,{ease:'ease-out'}],['mv','t2',30.6,TB,1600,{ease:'ease-out'}]]],['sfx','brake']],
-  say:[['C','Toot, toot: here comes the *train*!','Tu tu: đoàn tàu hoả tới rồi!'],['C','It is long, and it goes on the track.','Nó thật dài, và nó chạy trên đường ray.']]},
+  say:[['C','Toot, toot: here comes the *train*!','Tu tu: đoàn tàu hoả tới rồi!'],['C','It is long, and it goes on the track.','Nó thật dài, và nó chạy trên “track”, đường ray.']]},
  {t:'lam',n:'Mới: train; xe nào đi trên đường; xe nào chậm; "It goes on the track."',bg:G,cast:[],props:[...train(84)],
   do:[{k:'pick',cards:[['do/xe-buyt'],['do/dau-tau'],['do/xe-dap']],rowAt:'top',optCls:'wide',rounds:[
     {ok:1,sk:SK.t2,c:'name:train',ask:['Tap the picture of the *train*!','Con chạm vào tấm hình “train”, tàu hoả, nhé!'],lab:[['That is a bus.','Đó là xe buýt.'],null,['That is a bike.','Đó là xe đạp.']],pr:['You found the train!','Con tìm ra tàu hoả rồi!']},
@@ -13050,7 +13078,7 @@ U6.L[5]={key:'ben-song',en:'The River Landing',vi:'Bến sông',bg0:'ben-song',
   do:{k:'count',ids:[...Array(12).keys()].map(i=>'b'+(i+1)),sk:SK.n15,c:'count:12',cmd:['Steps go down to the boat. Tap each step, and count past ten!','Có những bậc gỗ đi xuống thuyền. Con chạm vào từng bậc và đếm quá mười nhé!'],pr:['Ten, eleven, twelve: twelve steps!','Mười, mười một, mười hai: mười hai bậc!']}},
  {t:'lam',n:'Mới: boat; ôn truck, train; "It goes in the water."',bg:W,cast:[],props:[A('th','thuyen',50,7,{w:44,on:'nen'})],
   do:[{k:'pick',cards:[['do/xe-tai'],['do/thuyen'],['do/dau-tau']],rowAt:'top',optCls:'wide',rounds:[
-    {ok:1,sk:SK.t2,c:'name:boat',pre:[['sfx','putt']],ask:['This is a *boat*: it floats on the water. Tap the picture of the boat!','Đây là “boat”, chiếc thuyền: nó nổi trên mặt nước. Con chạm vào tấm hình chiếc thuyền nhé!'],lab:[['That is a truck.','Đó là xe tải.'],null,['That is a train.','Đó là tàu hoả.']],pr:['You found the boat!','Con tìm ra chiếc thuyền rồi!']},
+    {ok:1,sk:SK.t2,c:'name:boat',pre:[['sfx','putt']],ask:['This is a *boat*: it floats on the water. Tap the picture of the boat!','Đây là “boat”, chiếc thuyền: nó đi trên “water”, mặt nước. Con chạm vào tấm hình chiếc thuyền nhé!'],lab:[['That is a truck.','Đó là xe tải.'],null,['That is a train.','Đó là tàu hoả.']],pr:['You found the boat!','Con tìm ra chiếc thuyền rồi!']},
     {ok:0,sk:SK.t2,c:'name:truck',ask:['Which one is the truck?','Hình nào là xe tải?'],lab:[null,['That is the boat.','Đó là chiếc thuyền.'],['That is a train.','Đó là tàu hoả.']],pr:['You found the truck!','Con tìm ra xe tải rồi!']},
     {ok:2,sk:SK.t3,c:'on:track',ask:['And which one goes on the track?','Còn xe nào chạy trên đường ray?'],lab:[['A truck goes on the road.','Xe tải đi trên đường.'],['A boat goes in the water.','Thuyền đi dưới nước.'],null],pr:['The train goes on the track!','Tàu hoả chạy trên đường ray!']}]},
    {k:'mic',who:'Lam',model:['It goes in the water.','Nó đi dưới nước.'],kws:['water','goes'],x:50,b:88,sk:SK.t3}]},
@@ -13071,8 +13099,8 @@ U6.L[5]={key:'ben-song',en:'The River Landing',vi:'Bến sông',bg0:'ben-song',
  {t:'lam',n:'Mới phụ: thuyền nào hai bên bằng nhau',bg:W,de:'bao hàng nằm trên thuyền',cast:[],props:[A('ta','thuyen-sau',26,6,{w:42,z:2,on:'nen'}),A('tb','thuyen-sau',74,6,{w:42,z:2,on:'nen',rot:-7}),
    bag('a1',14,24,{on:'ta',z:3}),bag('a2',21,24,{on:'ta',z:3}),bag('a3',31,24,{on:'ta',z:3}),bag('a4',38,24,{on:'ta',z:3}),bag('b1',59,26,{on:'tb',z:3}),bag('b2',65.5,25,{on:'tb',z:3}),bag('b3',62,33,{on:'tb',z:3}),bag('b4',86,21.5,{on:'tb',z:3}),['ga','@',26,6,44,{ar:1.3}],['gb','@',74,6,44,{ar:1.3}]],
   do:{k:'pick',opts:['ga','gb'],sk:SK.grp4,rounds:[
-   {ok:'ga',c:'equal',ask:['Two bags on each side: the two sides are *equal*. Tap the boat with equal sides!','Mỗi bên hai bao: hai bên *bằng nhau*. Con chạm vào chiếc thuyền có hai bên bằng nhau nhé!'],lab:[null,['Three on one side, one on the other: not equal.','Một bên ba bao, một bên một bao: không bằng nhau.']],pr:['Two and two: equal!','Hai và hai: bằng nhau!']},
-   {ok:'gb',c:'unequal',ask:['Now tap the boat with sides that are *not equal*!','Giờ con chạm vào chiếc thuyền có hai bên *không bằng nhau* nhé!'],lab:[['Two and two are equal.','Hai và hai là bằng nhau.'],null],pr:['Three and one: not equal, so the boat tips!','Ba và một: không bằng nhau, nên thuyền bị nghiêng!']}]}},
+   {ok:'ga',c:'equal',ask:['Two bags on each side: the two sides are *equal*. Tap the boat with equal sides!','Mỗi bên hai bao: hai bên “equal”, *bằng nhau*. Con chạm vào chiếc thuyền có hai bên bằng nhau nhé!'],lab:[null,['Three on one side, one on the other: not equal.','Một bên ba bao, một bên một bao: không bằng nhau.']],pr:['Two and two: equal!','Hai và hai: bằng nhau!']},
+   {ok:'gb',c:'unequal',ask:['Now tap the boat with sides that are *not equal*!','Giờ con chạm vào chiếc thuyền có hai bên “not equal”, *không bằng nhau*, nhé!'],lab:[['Two and two are equal.','Hai và hai là bằng nhau.'],null],pr:['Three and one: not equal, so the boat tips!','Ba và một: không bằng nhau, nên thuyền bị nghiêng!']}]}},
  {t:'lam',n:'Mới phụ: xếp 6 bao cho hai bên bằng nhau',bg:B,de:'bao hàng nằm trên thuyền',cast:[],props:[A('ts','thuyen-sau',73,6,{w:50,z:2,on:'nen'}),['pl','zone',61,19.6,20,{ar:1.9,on:'ts',z:3}],['pr','zone',85,19.6,20,{ar:1.9,on:'ts',z:3}],...[0,1,2,3,4,5].map(i=>bag('g'+(i+1),9+(i%3)*12,i<3?5:22,{on:'*',z:4}))],
   do:{k:'share',items:['g1','g2','g3','g4','g5','g6'],plates:['pl','pr'],names:[['The left side','Bên trái'],['the right side','bên phải']],numUp:21,lift:1,spread:6,sk:SK.grp4,c:'equal:6',
    cmd:['Load six bags so that the two sides are *equal*: the same on each side!','Con xếp sáu bao lên thuyền sao cho hai bên *bằng nhau*: mỗi bên một số như nhau nhé!'],pr:['Three and three: the two sides are equal!','Ba và ba: hai bên bằng nhau rồi!']}},
@@ -13125,7 +13153,7 @@ U6.L[6]={key:'tren-song',en:'Down the River',vi:'Xuôi dòng sông',bg0:'song-ch
    {ok:'ca',c:'can:swim',ask:['And who can swim, like our boat?','Còn bạn nào bơi được, giống thuyền của mình?'],lab:[['The bird flies.','Chú chim thì bay.'],null,['The frog can swim too, but find the one with a tail!','Chú ếch cũng bơi được, nhưng con tìm bạn có cái đuôi nhé!']],oks:['ca','ech'],pr:['Yes, it can swim!','Đúng rồi, bạn ấy bơi được!']}]}},
  {t:'lam',n:'Mới phụ: wheels, wings, engine; "It has wings."',bg:'trang-so',cast:[],props:[A('xe','xe-buyt',50,22,{w:50})],
   do:[{k:'pick',cards:[['do/banh-xe'],['do/canh'],['do/dong-co']],rowAt:'top',sk:SK.t4,lab:[['Those are wheels.','Đó là bánh xe.'],['Those are wings.','Đó là cánh.'],['That is an engine.','Đó là động cơ.']],rounds:[
-    {ok:0,c:'part:wheels',ask:['A bus has *wheels*: they go round and round. Tap the wheels!','Xe buýt có “wheels”, bánh xe: chúng quay tròn, quay tròn. Con chạm vào bánh xe nhé!'],pr:['It has wheels!','Nó có bánh xe!']},
+    {ok:0,c:'part:wheels',ask:['A bus has *wheels*: they roll on the road. Tap the wheels!','Xe buýt có “wheels”, bánh xe: chúng lăn trên đường. Con chạm vào bánh xe nhé!'],pr:['It has wheels!','Nó có bánh xe!']},
     {ok:1,c:'part:wings',pre:[['par',[['art','xe','do/may-bay'],['mv','xe',50,22,1]]],['sfx','jet']],ask:['A plane has *wings*, so it can fly. Tap the wings!','Máy bay có “wings”, đôi cánh, nên nó bay được. Con chạm vào đôi cánh nhé!'],pr:['It has wings!','Nó có cánh!']},
     {ok:2,c:'part:engine',pre:[['par',[['art','xe','do/thuyen-mo'],['mv','xe',50,22,1]]],['sfx','putt']],ask:['Our boat has an *engine*: putt, putt, it makes the boat go. Tap the engine!','Thuyền của mình có “engine”, động cơ: bạch bạch, nó làm thuyền chạy. Con chạm vào động cơ nhé!'],pr:['It has an engine!','Nó có động cơ!']}]},
    {k:'mic',who:'Ben',model:['It has wings.','Nó có cánh.'],kws:['wings','has'],x:50,b:92,sk:SK.t4,pre:[['par',[['art','xe','do/may-bay'],['mv','xe',50,14,1]]]]}]},
@@ -13175,7 +13203,7 @@ U6.L[7]={key:'ben-cang',en:'The Dock',vi:'Bến cảng',bg0:'ben-cang',
   anim:[['mv','dua',30,32.2,600,{arc:8}],['wait',400],['par',[['mv','dua',44,5,500,{ease:'ease-in'}],['rot','dua',200,500],['sfx','roll']]],['par',[['mv','dua',78,5,900,{ease:'linear'}],['rot','dua',740,900],['sfx','crash'],['rot','l0',80,300],['seq',[['wait',200],['rot','l1',84,300]]],['seq',[['wait',400],['rot','l2',88,300]]]]],
    ['art','pip','do/pip-o'],['say','P','Strike! Because it is round!','Trúng hết! Vì nó tròn mà!'],['sfx','giggle']],end:[['dua',78,5]]},
  {t:'doc',n:'Vì sao dưa hấu lăn xuống',bg:D,cast:[...KIDS,PL],props:[pip(52,'pip-so'),A('xe','xe-tai',84,5,{w:30})],
-  say:[['Na','Why did the watermelon fall down?','Vì sao quả dưa hấu lại rơi xuống nhỉ?'],['Ben','*Because* it is round: round things roll!','*Vì* nó tròn: thứ gì tròn thì lăn!']]},
+  say:[['Na','Why did the watermelon fall down?','Vì sao quả dưa hấu lại rơi xuống nhỉ?'],['Ben','*Because* it is round: round things roll!','“Because”, *vì*, nó tròn: thứ gì tròn thì lăn!']]},
  {t:'lam',n:'Mới phụ: trả lời "Why?" bằng "because"',bg:T,cast:[['Na',14,4,{w:15}]],props:[A('dua','dua-hau',44,5,{w:13}),A('h1','hop',70,5,{w:12}),A('h2','hop',70,21.4,{w:12,on:'h1'})],
   do:[{k:'pick',cards:[['do/bong'],['do/m-vuong']],rowAt:'top',sk:SK.ls9,rounds:[
     {ok:0,c:'because:round',ask:['Why does the watermelon roll: because it is round, or because it is flat?','Vì sao quả dưa hấu lăn: vì nó tròn, hay vì nó phẳng?'],lab:[null,['Flat things do not roll.','Thứ phẳng thì không lăn.']],pr:['It rolls because it is round!','Nó lăn vì nó tròn!']},
@@ -13329,7 +13357,7 @@ U6.L[9]={key:'vinh',en:'Fern Cove at Sunset',vi:'Vịnh Dương Xỉ lúc hoàng
 
 /* MÀN 10 · Đêm Đom Đóm (The Firefly Night) — màn ôn: 5 trạm; 3 trạm luôn có (thứ tự chuyến đi và "I go home by ___" · đường, nước, trời và 12 chữ ·
    đếm tiếp tới 20 và "I feel proud"), 2 trạm chọn theo dữ liệu của bé (những điều bé chọn sai nhiều nhất trong Màn 0–9; chưa có dữ liệu:
-   gộp đến 10 + phần còn thiếu). Cuối: hát "The Wheels on the Bus", tấm vé cuối cùng, Sổ Vé còn trang trắng (để ngỏ cho "My Book" của Unit 7). */
+   gộp đến 10 + phần còn thiếu). Cuối: hát bài "Off We Go" (lời tự viết cho chuyến đi này), tấm vé cuối cùng, Sổ Vé còn trang trắng (để ngỏ cho "My Book" của Unit 7). */
 (()=>{ const {A,pip,SK}=U6.H, N='vinh-dem', T='vinh-dem-tron', KIDS=[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',36,4,{w:15}]], PG=['Polly',48,4,{w:8}], TEAM=[...KIDS,PG], MUM=['me','do/me-pip-vui',84,4,30,{z:2}], PIP=pip(64,'pip-vui',{w:12});
  const ff=(id,x,b,o)=>A(id,'dom-dom',x,b,{w:7,...(o||{})}), X5=[14,32,50,68,86];
  const wg=(id,c,x,o)=>A(id,'toa-nho-'+c,x,10.5,{w:10.6,on:'nen',...(o||{})});
@@ -13402,9 +13430,9 @@ U6.L[9]={key:'vinh',en:'Fern Cove at Sunset',vi:'Vịnh Dương Xỉ lúc hoàng
   pre:[['par',[...Array(10).keys()].map(i=>['seq',[['wait',i*90],['show','l'+(i+1)]]])]],
   do:[{k:'count',from:10,ids:[...Array(10).keys()].map(i=>'l'+(i+1)),sk:SK.n15,c:'count:11-20',cmd:['Ten fireflies are in the jar already. Tap each new one, and count on from eleven!','Trong lọ đã có mười con đom đóm rồi. Con chạm vào từng con mới và đếm tiếp từ mười một nhé!'],pr:['You counted all the way to twenty!','Con đếm được tới tận hai mươi!']},
    {k:'mic',who:'Lam',pre:[['say','Lam','We got Pip home before sunset.','Tụi mình đưa được Pip về nhà trước khi mặt trời lặn.']],model:['I feel proud.','Mình thấy tự hào.'],kws:['proud','feel'],x:50,b:88,sk:'L2.E.LS.03'}]},
- {t:'lam',n:'Hát: The Wheels on the Bus',bg:N,cast:TEAM,props:[PIP,MUM],
+ {t:'lam',n:'Hát: Off We Go (bài hát của chuyến đi)',bg:N,cast:TEAM,props:[PIP,MUM],
   do:{k:'body',ms:12500,cmd:['Sing with us, and roll your arms like wheels!','Con hát cùng cả đội và quay hai tay như bánh xe nhé!'],
-   anim:[['par',[['seq',[['say','C','The wheels on the bus go round and round, round and round, round and round.','“The wheels on the bus go round and round, round and round, round and round.”',{gap:0}],['say','C','The wheels on the bus go round and round, all through the town!','“The wheels on the bus go round and round, all through the town!”',{gap:0}]]],
+   anim:[['par',[['seq',[['say','C','By bus, by train, by boat, by truck: off we go, off we go!','“By bus, by train, by boat, by truck: off we go, off we go!”',{gap:0}],['say','C','From the playground to the cove: home before the sun is low!','“From the playground to the cove: home before the sun is low!”',{gap:0}]]],
      ['seq',[1,2,3,4,5,6].map(i=>['seq',[['par',[['cls','lam','u6hop',500],['cls','na','u6hop',500],['cls','ben','u6hop',500],['cls','pip','u6hop',500]]],['wait',900],...(i===5?[['sfx','beep']]:[])]])]]]],
    pr:['You sang and rolled with everyone!','Con hát và quay tay cùng mọi người rồi!']}},
  {t:'doc',n:'Sổ Vé còn những trang trắng',bg:N,cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',36,4,{w:15,pose:'cam-do'}],PG],props:[PIP,MUM,['so','do/so-ve',36,10.5,5.6,{z:4,on:'ben'}]],

@@ -59,15 +59,18 @@ def one(job):
         T = pg.evaluate("()=>window.__T"); br.close()
     return {'level': li, 'size': size, 'targets': T, 'done': done, 'pageerrors': errs}
 jobs = [(li, size) for size in A.sizes.split(',') for li in [int(x) for x in A.levels.split(',')]]
+bad = 0; tot = 0; res = []
+def show(r):   # Unit 6: each level is reported as soon as it ends (22 runs take about 45 minutes)
+    global bad, tot
+    T = r['targets']; tot += len(T); small = [t for t in T if min(t['ew'], t['eh']) < A.min]; cov = [t for t in T if t['cov']]
+    print(f"Màn {r['level']} {r['size']}: đo {len(T)} chỗ chạm; vùng chạm dưới {A.min}×{A.min}: {len(small)}; bị đè: {len(cov)}" + ('' if r['done'] else '; KHÔNG CHƠI HẾT') + (f"; lỗi {r['pageerrors'][:1]}" if r['pageerrors'] else ''), flush=True)
+    for t in small + [c for c in cov if c not in small]:
+        print(f"   trang {t['pg']} {t['el'][:52]:52s} hình {t['w']}×{t['h']}, vùng chạm {t['ew']}×{t['eh']}, bị đè {t['cov']}/9 {t['by'] or ''}", flush=True)
+    bad += len(small) + len(cov) + (0 if r['done'] and not r['pageerrors'] else 1)
 try:
-    with ThreadPoolExecutor(max_workers=A.jobs) as ex: res = list(ex.map(one, jobs))
+    with ThreadPoolExecutor(max_workers=A.jobs) as ex:
+        for r in ex.map(one, jobs): res.append(r); show(r)
 finally:
     srv.terminate()
-json.dump(res, open(A.out, 'w'), ensure_ascii=False, indent=0); bad = 0; tot = 0
-for r in res:
-    T = r['targets']; tot += len(T); small = [t for t in T if min(t['ew'], t['eh']) < A.min]; cov = [t for t in T if t['cov']]
-    print(f"Màn {r['level']} {r['size']}: đo {len(T)} chỗ chạm; vùng chạm dưới {A.min}×{A.min}: {len(small)}; bị đè: {len(cov)}" + ('' if r['done'] else '; KHÔNG CHƠI HẾT') + (f"; lỗi {r['pageerrors'][:1]}" if r['pageerrors'] else ''))
-    for t in small + [c for c in cov if c not in small]:
-        print(f"   trang {t['pg']} {t['el'][:52]:52s} hình {t['w']}×{t['h']}, vùng chạm {t['ew']}×{t['eh']}, bị đè {t['cov']}/9 {t['by'] or ''}")
-    bad += len(small) + len(cov) + (0 if r['done'] and not r['pageerrors'] else 1)
+json.dump(res, open(A.out, 'w'), ensure_ascii=False, indent=0)
 print(f"Tổng: đo {tot} chỗ chạm, {bad} chỗ chưa đạt (chi tiết: {A.out})"); sys.exit(1 if bad else 0)

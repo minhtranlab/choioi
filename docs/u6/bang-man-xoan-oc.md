@@ -33,7 +33,7 @@ Mới chính 3 phần · mới phụ 2 phần · ôn 4 phần (Màn 0 có Mầm)
 | 7 | xếp khối: chồng được, lăn được, mặt phẳng | "because": trả lời câu hỏi "Why?" | – | plane, helicopter; đường, nước, trời · wheels, wings, engine · ball, box, can (nền cho xếp khối) · <u>ghép hình từ các hình phẳng</u> (ghép xe tải) · đếm 13 thùng hàng |
 | 8 | 12 chữ đã học, hỏi lẫn (s a t p · d g c m · i n o k) | ghi chữ đầu cho hình vẽ (car: c, train: t, plane: p, motorbike: m) | – | xếp khối · because · hình và chữ đầu của Unit 4 (nền cho ghi chữ) · tô số (cột cây số) · fast / slow |
 | 9 | kể lại chuyến đi bằng thẻ tranh (các tấm vé) | "I go to ___ by ___." | – | 12 chữ · ghi chữ đầu · first, next, last · because · đường, nước, trời · gộp đến 10 · *tối; vui, "I feel happy"* |
-| 10 Ôn | – | – | – | 2 trạm chọn theo dữ liệu của bé trong 11 nhóm (chưa có dữ liệu: gộp đến 10 + phần còn thiếu); 3 trạm luôn có: kể lại bốn chặng theo thứ tự và "I go home by ___" · đường / nước / trời và 12 chữ · đếm tiếp tới 20 và *"I feel proud"*; hát "The Wheels on the Bus" |
+| 10 Ôn | – | – | – | 2 trạm chọn theo dữ liệu của bé trong 11 nhóm (chưa có dữ liệu: gộp đến 10 + phần còn thiếu); 3 trạm luôn có: kể lại bốn chặng theo thứ tự và "I go home by ___" · đường / nước / trời và 12 chữ · đếm tiếp tới 20 và *"I feel proud"*; hát "Off We Go" (bài hát của chuyến đi, lời tự viết) |
 
 ## Kiểm luật
 
@@ -58,7 +58,7 @@ Mới chính 3 phần · mới phụ 2 phần · ôn 4 phần (Màn 0 có Mầm)
 - Ghi chữ đầu (WR.09) chỉ dùng xe có chữ đầu nằm trong 12 chữ đã học: **c**ar, **t**rain, **t**ruck, **p**lane, **m**otorbike. Không hỏi chữ đầu của bus, boat, bike, helicopter (b, h chưa học).
 - 12 chữ: giọng máy đọc tên chữ chứ không đọc âm rời (việc còn mở từ Unit 4). Bài chữ vì vậy hỏi theo kiểu "chữ đầu của ___" và "chạm chữ t, chữ đầu của truck"; khi có giọng thật thì thêm câu "t says /t/". Từ dùng cho bốn chữ i, n, o, k là đúng các từ Unit 5 đã dạy: insect, nest, orange, kite.
 - Chất keo: cuối mỗi màn bé nhận một tấm vé và ký **cả tên mình** (WR.07). Unit 5 cho chữ ký lớn dần (chữ đầu → hai chữ đầu → cả tên ở Màn 8, 9); Unit 6 giữ cả tên ở cả 11 màn. Chồi không đọc tên bé. Tên tô bằng chữ in hoa, không dấu, nhiều nhất 6 chữ.
-- Bài hát của chương: "The Wheels on the Bus" (đồng dao, dùng tự do): nghe ở Màn 2 (trang Xem), hát ở Màn 10.
+- Bài hát của chương: giáo trình ghi "The Wheels on the Bus". Bản thử **không chép lời bài này** (bài in lần đầu khoảng năm 1937–1939, tớ chưa chắc lời đã dùng tự do được; kế hoạch "Thế giới quanh bé" cũng dặn kiểm tra từng tác phẩm trước khi dùng). Thay vào đó, Màn 10 có bài đồng thanh "Off We Go" do tớ tự viết cho chuyến đi (hai câu, bé quay tay như bánh xe); Màn 2 chỉ kể là cả đội ngân nga một bài hát. Chờ Minh quyết: dùng bài của giáo trình (sau khi kiểm tra quyền) hay giữ bài tự viết.
 - Lớp hình ảnh đời thực (`claude/ke-hoach-the-gioi-quanh-be.md`): xe ngoài đường của Unit 1 thành nội dung (xe máy, xe đạp, ô tô, xe buýt lấy từ `art/props/xe/`), ga tàu, bến sông có ghe, máy bay trên trời. Không logo, không tên hãng, bảng tuyến xe buýt chỉ có số.
 - Phụ đề tiếng Việt: car = "ô tô", bus = "xe buýt", bike = "xe đạp", motorbike = "xe máy", truck = "xe tải", train = "tàu hoả", boat = "thuyền", plane = "máy bay", helicopter = "trực thăng"; fast / slow = "nhanh / chậm"; equal = "bằng nhau"; stack / roll = "chồng lên / lăn".
 
@@ -121,7 +121,7 @@ Bản 1 của bảng này viết lúc 20 giờ ngày 24/12, khi `docs/u5/` chưa
 
 1. **Chỗ kết thúc.** Unit 5 kết thúc buổi chiều ở góc vườn của Sân chơi: sáu chậu hướng dương con là quà cho mẹ Pip, Pip còn ở Sân chơi với cả đội, mẹ Pip ở vịnh. Hai câu cuối: "Fern Cove is far away, and the pots are heavy." và "How will we get there?". Trang 1 của Màn 0 Unit 6 lặp lại đúng ý đó, rồi cả chương trả lời câu hỏi "đi bằng gì". Món quà tặng mẹ Pip ở Màn 9 là sáu chậu hướng dương con.
 2. **Tên tiếng Anh của vịnh.** Unit 4 và Unit 5 gọi là "Fern Cove"; bản đầu của Unit 6 viết "Fern Bay", đã sửa hết thành "Fern Cove". (Màn 0 của Unit 7 đang viết "Fern Bay" theo bản đầu của tớ: cần sửa theo.)
-3. **Chữ ký.** Unit 5 cho bé tô cả tên từ Màn 8. Unit 6 không quay lại chữ đầu: mọi tấm vé đều ký cả tên.
+3. **Chữ ký.** Unit 5 cho bé tô cả tên từ Màn 8. Unit 6 không quay lại chữ đầu: mọi tấm vé đều ký cả tên (xem số 6).
 4. **Phần ôn Unit 5** chỉ hỏi những gì bảng Unit 5 có dạy, đúng cách Unit 5 dạy:
    - cây cần gì (soil, water, sun): Màn 0 hỏi nước và nắng;
    - mẫu AB (chép lại, xếp tiếp một thứ): Màn 1 và Màn 3 xếp tiếp một thứ;
@@ -133,4 +133,4 @@ Bản 1 của bảng này viết lúc 20 giờ ngày 24/12, khi `docs/u5/` chưa
    - ghép tranh từ các hình: Màn 7 (ghép xe tải).
 5. **Ranh giới ADD.04 / ADD.06.** Unit 5 ghi rõ không hỏi "còn thiếu mấy". Unit 6 là nơi đầu tiên hỏi câu đó (Màn 4).
 
-Chưa khớp được: nét chữ i, n, o, k và nét chữ của cả tên. Máy của Unit 5 (`u5-thu/src/`) chưa lên `main` lúc tớ làm xong; Unit 6 tự vẽ bốn chữ i, n, o, k theo cùng lưới với d, g, c, m của Unit 4 và ký tên bằng chữ in hoa của `chu.js` (Unit 3). Khi Unit 5 lên, cần so lại hai chỗ này.
+6. **Nét chữ và chữ ký (khớp lúc máy của Unit 5 lên `main`, tối 24/12).** `u6-thu/src/chu.js` chép từ `u5-thu/src/chu.js`: 26 chữ in thường và 26 chữ hoa, cùng nét. Chữ trên thẻ, trên biển và chữ bé viết lên hình vẽ (c, t, p, m; i, n, o, k) lấy đúng nét đó. Chữ ký giống hệt cuối Unit 5: chữ đầu in hoa, các chữ sau in thường, bỏ dấu, tối đa 6 chữ (tên "Phương" tô "Phuong"; tên hai tiếng "Giang Đức" tô "Giangd" như Unit 5).

@@ -48,7 +48,7 @@ U6.L[2]={key:'xe-buyt',en:'Bus Number Eight',vi:'Xe buýt số 8',bg0:'tram-xe',
    lab:[['That is nine. Count them all!','Đó là số chín. Con đếm tất cả xem!'],null,['That is eight. Count them all!','Đó là số tám. Con đếm tất cả xem!']],pr:['Seven and three make ten!','Bảy với ba là mười!']}},
  {t:'doc',n:'Mười ghế, mười người; bài hát trên xe',bg:IN,de:'khách ngồi trên ghế',cast:[],props:[...SEATS,...[...Array(10).keys()].map(i=>who(i,1))],
   pre:[['par',[['sfx','magic'],...[...Array(10).keys()].map(i=>['cls','p'+(i+1),'u6hop',900])]]],
-  say:[['C','Ten seats, ten people: the bus is full!','Mười ghế, mười người: xe đầy rồi!'],['C','The wheels on the bus go round and round, all through the town.','Bánh xe buýt quay tròn, quay tròn, qua khắp phố phường.']]},
+  say:[['C','Ten seats, ten people: the bus is full!','Mười ghế, mười người: xe đầy rồi!'],['C','The bus rolls on through the busy town, and the whole team hums a song.','Xe lăn bánh qua phố đông, và cả đội ngân nga một bài hát.']]},
  {t:'lam',n:'Ôn Màn 1: truck; xe nào nhanh',bg:T,cast:[],props:[A('tai','xe-tai',22,5),['bus','bxe:8',22,26,34,{z:0}]],
   do:{k:'pick',opts:['tai','bus'],rounds:[
    {ok:'tai',sk:SK.t2,c:'name:truck',ask:['Look out of the window! Which one is the *truck*?','Con nhìn ra cửa sổ kìa! Xe nào là xe tải?'],lab:[null,['That is our bus.','Đó là xe buýt của mình.']],pr:['You found the truck!','Con tìm ra chiếc xe tải rồi!']},

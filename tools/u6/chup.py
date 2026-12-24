@@ -5,14 +5,14 @@ file de.json ghi từng cặp hình đè nhau (phần giao / hình nhỏ hơn) t
   python3 tools/u6/chup.py --out /tmp/chup                # mọi màn
   python3 tools/u6/chup.py --man 1 --out /tmp/chup --to   # chỉ Màn 1, giữ cả ảnh to từng trang
   --size 1180x740 · --browser webkit · --them tram=all"""
-import argparse, json, os, socket, subprocess, sys, time
+import urllib.parse, argparse, json, os, socket, subprocess, sys, time
 from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ap = argparse.ArgumentParser(); ap.add_argument('--man', default='0-10'); ap.add_argument('--out', default='/tmp/chup'); ap.add_argument('--size', default='1180x740')
 ap.add_argument('--browser', default='chromium'); ap.add_argument('--them', default=''); ap.add_argument('--to', action='store_true', help='giữ ảnh to từng trang'); ap.add_argument('--nguong', type=float, default=.04)
-ap.add_argument('--cot', type=int, default=4); ap.add_argument('--rong', type=int, default=404)
+ap.add_argument('--ten', default='Na'); ap.add_argument('--trang', default='', help='vd. 15-15: chỉ chụp các trang này'); ap.add_argument('--cot', type=int, default=4); ap.add_argument('--rong', type=int, default=404)
 A = ap.parse_args()
-a, b = (A.man.split('-') + [None])[:2]; LV = list(range(int(a), int(b or a) + 1)); W, H = map(int, A.size.split('x')); os.makedirs(A.out, exist_ok=True)
+a, b = (A.man.split('-') + [None])[:2]; LV = list(range(int(a), int(b or a) + 1)); TR = (',' + ','.join(str(int(x) - 1) for x in A.trang.split('-'))) if A.trang else ''; W, H = map(int, A.size.split('x')); os.makedirs(A.out, exist_ok=True)
 s = socket.socket(); s.bind(('127.0.0.1', 0)); port = s.getsockname()[1]; s.close()
 srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(port), '--bind', '127.0.0.1'], cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL); time.sleep(1)
 HOOK = r"""()=>{
@@ -34,8 +34,8 @@ try:
         br = getattr(p, A.browser).launch(); ctx = br.new_context(viewport={'width': W, 'height': H}, has_touch=True, device_scale_factor=1)
         for li in LV:
             pg = ctx.new_page(); errs = []; pg.on('pageerror', lambda e: errs.append(str(e))); cnt = {}
-            pg.goto(f'http://127.0.0.1:{port}/u6-thu/index.html?lang=en&ten=Na&moi=1&nhan=0' + (('&' + A.them) if A.them else '') + '&be=9000#time'); pg.wait_for_function('()=>typeof U6DO!=="undefined"&&window.__u6')
-            pg.evaluate(HOOK); pg.evaluate(f'()=>{{ SPEED=.05; window.__vrate=20; window.__u6done=0; __u6.level({li}) }}')
+            pg.goto(f'http://127.0.0.1:{port}/u6-thu/index.html?lang=en&ten={urllib.parse.quote(A.ten)}&moi=1&nhan=0' + (('&' + A.them) if A.them else '') + '&be=9000#time'); pg.wait_for_function('()=>typeof U6DO!=="undefined"&&window.__u6')
+            pg.evaluate(HOOK); pg.evaluate(f'()=>{{ SPEED=.05; window.__vrate=20; window.__u6done=0; __u6.level({li}{TR}) }}')
             t0 = time.time()
             while time.time() - t0 < 400:
                 st = pg.evaluate("()=>({done:window.__u6done||0,want:window.__want,b:window.__want?window.__boxes():null})")

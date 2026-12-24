@@ -319,7 +319,10 @@
 {
 "part": "u6-man0",
 "en": "This is our trip, from the playground to Fern Cove. Tap what comes first!",
-"vi": "Đây là chuyến đi của mình, từ sân chơi tới Vịnh Dương Xỉ. Con chạm vào chặng đầu tiên nhé!"
+"vi": "Đây là chuyến đi của mình, từ sân chơi tới Vịnh Dương Xỉ. Con chạm vào chặng “first”, đầu tiên, nhé!",
+"tiengAnhTrongCauViet": [
+"first"
+]
 },
 {
 "part": "u6-man0",
@@ -329,7 +332,10 @@
 {
 "part": "u6-man0",
 "en": "Now tap what comes last!",
-"vi": "Giờ con chạm vào chặng cuối cùng nhé!"
+"vi": "Giờ con chạm vào chặng “last”, cuối cùng, nhé!",
+"tiengAnhTrongCauViet": [
+"last"
+]
 },
 {
 "part": "u6-man0",
@@ -339,7 +345,10 @@
 {
 "part": "u6-man0",
 "en": "After the bus, what comes next?",
-"vi": "Sau xe buýt, chặng tiếp theo là gì?"
+"vi": "Sau xe buýt, chặng “next”, tiếp theo, là gì?",
+"tiengAnhTrongCauViet": [
+"next"
+]
 },
 {
 "part": "u6-man0",
@@ -630,17 +639,26 @@
 {
 "part": "u6-man1",
 "en": "Look: the bike is slow.",
-"vi": "Nhìn kìa: xe đạp đi chậm."
+"vi": "Nhìn kìa: xe đạp đi “slow”, đi chậm.",
+"tiengAnhTrongCauViet": [
+"slow"
+]
 },
 {
 "part": "u6-man1",
 "en": "And the motorbike is fast!",
-"vi": "Còn xe máy thì đi nhanh!"
+"vi": "Còn xe máy thì đi “fast”, đi nhanh!",
+"tiengAnhTrongCauViet": [
+"fast"
+]
 },
 {
 "part": "u6-man1",
 "en": "Which one is fast?",
-"vi": "Xe nào đi nhanh?"
+"vi": "Xe nào đi “fast”, đi nhanh?",
+"tiengAnhTrongCauViet": [
+"fast"
+]
 },
 {
 "part": "u6-man1",
@@ -650,7 +668,10 @@
 {
 "part": "u6-man1",
 "en": "And which one is slow?",
-"vi": "Còn xe nào đi chậm?"
+"vi": "Còn xe nào đi “slow”, đi chậm?",
+"tiengAnhTrongCauViet": [
+"slow"
+]
 },
 {
 "part": "u6-chung",
@@ -1157,7 +1178,10 @@
 {
 "part": "u6-man3",
 "en": "It is long, and it goes on the track.",
-"vi": "Nó thật dài, và nó chạy trên đường ray."
+"vi": "Nó thật dài, và nó chạy trên “track”, đường ray.",
+"tiengAnhTrongCauViet": [
+"track"
+]
 },
 {
 "part": "u6-man3",
@@ -1748,9 +1772,10 @@
 {
 "part": "u6-man5",
 "en": "This is a boat: it floats on the water. Tap the picture of the boat!",
-"vi": "Đây là “boat”, chiếc thuyền: nó nổi trên mặt nước. Con chạm vào tấm hình chiếc thuyền nhé!",
+"vi": "Đây là “boat”, chiếc thuyền: nó đi trên “water”, mặt nước. Con chạm vào tấm hình chiếc thuyền nhé!",
 "tiengAnhTrongCauViet": [
-"boat"
+"boat",
+"water"
 ]
 },
 {
@@ -1891,7 +1916,10 @@
 {
 "part": "u6-man5",
 "en": "Two bags on each side: the two sides are equal. Tap the boat with equal sides!",
-"vi": "Mỗi bên hai bao: hai bên bằng nhau. Con chạm vào chiếc thuyền có hai bên bằng nhau nhé!"
+"vi": "Mỗi bên hai bao: hai bên “equal”, bằng nhau. Con chạm vào chiếc thuyền có hai bên bằng nhau nhé!",
+"tiengAnhTrongCauViet": [
+"equal"
+]
 },
 {
 "part": "u6-chung",
@@ -1906,7 +1934,10 @@
 {
 "part": "u6-man5",
 "en": "Now tap the boat with sides that are not equal!",
-"vi": "Giờ con chạm vào chiếc thuyền có hai bên không bằng nhau nhé!"
+"vi": "Giờ con chạm vào chiếc thuyền có hai bên “not equal”, không bằng nhau, nhé!",
+"tiengAnhTrongCauViet": [
+"not equal"
+]
 },
 {
 "part": "u6-man5",
@@ -2532,8 +2563,11 @@
 {
 "part": "u6-man7",
 "en": "Because it is round: round things roll!",
-"vi": "Vì nó tròn: thứ gì tròn thì lăn!",
-"who": "Ben"
+"vi": "“Because”, vì, nó tròn: thứ gì tròn thì lăn!",
+"who": "Ben",
+"tiengAnhTrongCauViet": [
+"Because"
+]
 },
 {
 "part": "u6-chung",

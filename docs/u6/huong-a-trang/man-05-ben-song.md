@@ -27,7 +27,7 @@ Kỹ năng: `L2.M.NUM.15`
 Kỹ năng: `L2.W.TRANS.02`, `L2.W.TRANS.03`
 
 - **Chồi:** This is a boat: it floats on the water. Tap the picture of the boat!  
-  *Đây là “boat”, chiếc thuyền: nó nổi trên mặt nước. Con chạm vào tấm hình chiếc thuyền nhé!*
+  *Đây là “boat”, chiếc thuyền: nó đi trên “water”, mặt nước. Con chạm vào tấm hình chiếc thuyền nhé!*
 - Nếu chọn sai · **Chồi:** That is a truck.  
   *Đó là xe tải.*
 - Nếu chọn sai · **Chồi:** That is a train.  
@@ -120,14 +120,14 @@ Kỹ năng: `L2.M.SORT.04`
 Kỹ năng: `L2.M.GRP.04`
 
 - **Chồi:** Two bags on each side: the two sides are equal. Tap the boat with equal sides!  
-  *Mỗi bên hai bao: hai bên bằng nhau. Con chạm vào chiếc thuyền có hai bên bằng nhau nhé!*
+  *Mỗi bên hai bao: hai bên “equal”, bằng nhau. Con chạm vào chiếc thuyền có hai bên bằng nhau nhé!*
 - Nếu chọn sai · **Chồi:** Three on one side, one on the other: not equal.  
   *Một bên ba bao, một bên một bao: không bằng nhau.*
 - → **Bé chọn.**
 - Khen · **Chồi:** Two and two: equal!  
   *Hai và hai: bằng nhau!*
 - **Chồi:** Now tap the boat with sides that are not equal!  
-  *Giờ con chạm vào chiếc thuyền có hai bên không bằng nhau nhé!*
+  *Giờ con chạm vào chiếc thuyền có hai bên “not equal”, không bằng nhau, nhé!*
 - Nếu chọn sai · **Chồi:** Two and two are equal.  
   *Hai và hai là bằng nhau.*
 - → **Bé chọn.**

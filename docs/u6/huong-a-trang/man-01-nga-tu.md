@@ -125,16 +125,16 @@ Kỹ năng: `L2.W.TRANS.02`, `L2.W.BODY.05`, `L2.W.TRANS.03`
 ## Trang 8 · Đọc · Xe đạp đi chậm, xe máy đi nhanh
 
 - **Chồi:** Look: the bike is slow.  
-  *Nhìn kìa: xe đạp đi chậm.*
+  *Nhìn kìa: xe đạp đi “slow”, đi chậm.*
 - **Chồi:** And the motorbike is fast!  
-  *Còn xe máy thì đi nhanh!*
+  *Còn xe máy thì đi “fast”, đi nhanh!*
 - → **Bé lật trang.**
 
 ## Trang 9 · Làm · Mới: xe nào nhanh, xe nào chậm
 Kỹ năng: `L2.W.TRANS.03`
 
 - **Chồi:** Which one is fast?  
-  *Xe nào đi nhanh?*
+  *Xe nào đi “fast”, đi nhanh?*
 - Nếu chọn sai · **Chồi:** The bike is slow.  
   *Xe đạp đi chậm.*
 - Nếu chọn sai · **Chồi:** The motorbike is fast.  
@@ -143,7 +143,7 @@ Kỹ năng: `L2.W.TRANS.03`
 - Khen · **Chồi:** The motorbike is fast!  
   *Xe máy đi nhanh!*
 - **Chồi:** And which one is slow?  
-  *Còn xe nào đi chậm?*
+  *Còn xe nào đi “slow”, đi chậm?*
 - Nếu chọn sai · **Chồi:** The bike is slow.  
   *Xe đạp đi chậm.*
 - Nếu chọn sai · **Chồi:** The motorbike is fast.  
