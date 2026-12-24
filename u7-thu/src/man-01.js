@@ -1,0 +1,43 @@
+/* MÀN 1 · Lên xe tải (All Aboard the Truck) · quay lại Unit 1: Me and My Feelings
+   📖 My Book trang 1: "I feel ___." · ⭐ thử thách (tuỳ chọn): thấy bạn buồn thì giúp (FEEL.06)
+   🔁 "I feel ___ when ___." (FEEL.04) · in / on / under (POS.01) · xếp theo màu, "They are all red." (SORT.01, SORT.03) · 📊 1 trạm của Unit 1 theo dữ liệu */
+(()=>{ const {A,KIDS,PL,pip,SK,bookDoc,bookPic,bookSay,stick}=U7.H, D='duong-bien', T='cat-tron', XE=A('xe','xe-tai',80,4,{w:40,z:2}), MUM=['me','do/me-pip',85,4,28,{z:2}];
+U7.L[1]=U7.withTram({key:'xe-tai',en:'All Aboard the Truck',vi:'Lên xe tải',bg0:'duong-bien',
+ clue:['sach:1','Page one: how you feel!','Trang một: con cảm thấy thế nào!'],
+ bye:[['C','Next: a boat on the river.','Tiếp theo: một chiếc thuyền trên sông.']],
+ pages:[
+ {t:'doc',n:'Xe tải chờ bên vịnh',bg:D,go:1,cast:[...KIDS],props:[pip(50,'pip'),XE],
+  say:[['C','The truck waits on the road by the bay.','Xe tải chờ trên con đường bên vịnh.'],['Lam','Time to say goodbye, Fern Bay!','Tới lúc tạm biệt Vịnh Dương Xỉ rồi!']]},
+ {t:'doc',n:'Pip cũng đi thành phố',bg:D,cast:[...KIDS],props:[pip(50,'pip-vui'),XE],pre:[['sfx','pip'],['cls','pip','u7hop',800]],
+  say:[['C','Pip is coming to the city, too!','Pip cũng được đi thành phố!'],['Na','Look, Pip feels excited!','Nhìn kìa, Pip thấy hào hứng lắm!']]},
+ {t:'lam',n:'Ôn: I feel ___ when ___ (chuyện gì, cảm xúc nào)',bg:T,cast:[['Ben',14,4,{w:15}],['Na',30,4,{w:15}]],props:[pip(54,'pip'),MUM],
+  do:{k:'pick',cards:[['face:happy'],['face:sad'],['face:scared'],['face:excited']],rowAt:'top',sk:SK('W.FEEL.04'),lab:[['That face is happy.','Đó là khuôn mặt vui.'],['That face is sad.','Đó là khuôn mặt buồn.'],['That face is scared.','Đó là khuôn mặt sợ.'],['That face is excited.','Đó là khuôn mặt hào hứng.']],rounds:[
+   {ok:1,c:'when:sad',pre:[['art','pip','do/pip-khoc'],['mv','pip',66,4,500]],ask:['Pip says goodbye to Mum. How does Pip feel?','Pip chào tạm biệt mẹ. Pip cảm thấy thế nào?'],pr:['You know it: Pip feels sad when Pip says goodbye.','Con biết rồi: Pip thấy buồn khi phải chào tạm biệt.'],then:[['art','pip','do/pip'],['mv','pip',54,4,400]]},
+   {ok:2,c:'when:scared',pre:[['sfx','honk'],['par',[['face','ben','scared'],['cls','ben','u7hop',500]]]],ask:['Beep! The truck is very loud. How does Ben feel?','Bíp! Xe tải kêu to quá. Ben cảm thấy thế nào?'],pr:['You know it: Ben feels scared when it is too loud.','Con biết rồi: Ben thấy sợ khi tiếng động to quá.'],then:[['face','ben','happy']]},
+   {ok:3,c:'when:excited',pre:[['par',[['face','na','excited'],['pose','na','nhay',900]]]],ask:['Tonight is the big show! How does Na feel?','Tối nay là buổi diễn lớn! Na cảm thấy thế nào?'],pr:['You know it: Na feels excited when a show is coming.','Con biết rồi: Na thấy hào hứng khi sắp có buổi diễn.']}]}},
+ {t:'xem',n:'Lam mang đồ ra xe, hộp đổ',bg:D,cast:[['Lam',10,4,{w:15,pose:'cam-do'}]],props:[['hop','do/hop',10,14,9,{z:4,on:'lam'}],XE],
+  anim:[['say','C','Lam brings the box of toys to the truck.','Lam mang hộp đồ chơi ra xe.'],['par',[['walk','lam',36,4,1000],['mv','hop',36,14,1000]]],['par',[['rot','lam',-12,200],['sfx','slide']]],['par',[['mv','hop',50,4,400,{arc:8}],['rot','hop',90,400]]],['sfx','thump'],['rot','lam',0,200],['face','lam','surprised'],
+   ['say','Lam','Oops! Everything fell out.','Ối! Đồ rơi ra hết rồi.']]},
+ {t:'lam',n:'Ôn: in, on, under (xếp đồ)',bg:T,cast:[],props:[['hm','do/hop-mo',14,5,20,{on:'*'}],['hm2','do/hop-mo-truoc',14,5,20,{z:5,on:'*'}],['ban','do/ban-go',80,5,30,{on:'*'}],['zin','zone',14,9,13],['zon','zone',80,22.5,13],['zun','zone',80,5.5,13],['bong','do/bong',32,5,9,{z:4}],['mu','do/mu',43.5,5,10,{z:4}],['balo','do/ba-lo',55,5,9,{z:4}]],
+  do:[{k:'drag',items:[['bong','zin']],zones:['zon','zun'],at:{bong:[14,11]},sk:SK('M.POS.01'),c:'pos:in',cmd:['Help Lam pack. Put the ball in the box!','Con giúp Lam xếp đồ nhé. Con bỏ quả bóng vào trong hộp!'],bad:['In the box: inside it.','Vào trong hộp: ở bên trong cái hộp.']},
+   {k:'drag',items:[['mu','zon']],zones:['zin','zun'],at:{mu:[80,24.5]},sk:SK('M.POS.01'),c:'pos:on',cmd:['Put the hat on the table!','Con đặt cái mũ lên trên bàn!'],bad:['On the table: on top of it.','Lên trên bàn: ở phía trên mặt bàn.']},
+   {k:'drag',items:[['balo','zun']],zones:['zin','zon'],at:{balo:[80,5.5]},sk:SK('M.POS.01'),c:'pos:under',cmd:['Put the bag under the table!','Con để cái túi xuống dưới bàn!'],bad:['Under the table: down below it.','Dưới bàn: ở bên dưới mặt bàn.'],pr:['In, on, under: all packed!','Trong, trên, dưới: xếp xong hết rồi!']}]},
+ {t:'doc',n:'Ben thấy lại tấm bản đồ kho báu',bg:D,cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',36,4,{w:15,pose:'cam-do'}]],props:[['bd','do/ban-do',36,14,9,{z:4,on:'ben'}],pip(52,'pip'),XE],
+  say:[['C','In the box, Ben finds the old treasure map.','Trong hộp, Ben thấy lại tấm bản đồ kho báu ngày nào.'],['Ben','Our first adventure! I feel proud.','Chuyến phiêu lưu đầu tiên của tụi mình! Mình thấy tự hào ghê.']]},
+ {tram:{u:1,bg:T}},
+ bookDoc(1,D,[...KIDS],[pip(52,'pip'),XE],[['C','Now, page one of My Book: a page about feelings.','Giờ làm trang một của “My Book”: trang nói về cảm xúc.'],['Na','How do you feel today?','Hôm nay bạn cảm thấy thế nào?']]),
+ bookPic(1,T,['face:happy','face:excited','face:proud','face:surprised','do/tim','do/pip-vui']),
+ bookSay(1,T,'Na',[['face:happy','I feel happy.','Con thấy vui.',['happy']],['face:excited','I feel excited.','Con thấy hào hứng.',['excited']],['face:proud','I feel proud.','Con thấy tự hào.',['proud']]],['How do you feel? Choose one for your page!','Con cảm thấy thế nào? Con chọn một câu cho trang của mình nhé!'],['Page one says how you feel!','Trang một đã nói con cảm thấy thế nào rồi!']),
+ {t:'xem',n:'Cảnh hài: Pip leo lên thùng xe',funny:1,bg:D,cast:[['Lam',30,4,{w:15}],PL(87,28,{on:'xe'})],props:[XE,pip(46,'pip')],
+  anim:[['say','C','Pip climbs into the truck.','Pip leo lên thùng xe.'],['mv','pip',56,8,500,{arc:6}],['sfx','thump'],['mv','pip',52,4,300],['say','Lam','I will push… one, two, whoa!','Để mình đẩy… một, hai, ối!'],['walk','lam',40,4,400],['par',[['mv','pip',71,15,500,{arc:10}],['rot','pip',360,500],['rot','lam',80,500]]],['sfx','thump'],
+   ['par',[['say','P','Beep! Beep!','Bíp! Bíp!'],['sfx','honk'],['cls','polly','u7hop',700]]],['rot','lam',0,400],['face','lam','happy'],['sfx','giggle']]},
+ {t:'lam',n:'Thử thách: thấy bạn buồn thì giúp',opt:'L2.W.FEEL.06',bg:T,cast:[['Na',14,4,{w:15}]],props:[['em','do/pip-khoc',52,4,11],MUM],
+  do:{k:'pick',cards:[['do/the-om'],['do/the-chia'],['do/the-bo-di']],rowAt:'top',ok:0,oks:[0,1],sk:SK('W.FEEL.06'),c:'help:sad',ask:['Pip’s little sister is sad: Pip is going away. What can we do to help?','Em gái của Pip đang buồn: Pip sắp đi xa. Mình làm gì để giúp em?'],lab:[null,null,['Walking away does not help a sad friend.','Bỏ đi thì không giúp được bạn đang buồn.']],pr:['You helped a sad friend!','Con đã giúp một bạn đang buồn!'],
+   then:[['walk','na',38,4,600],['pose','na','vay-chao',700],['art','em','do/pip-em'],['par',[['sfx','pip'],['cls','em','u7hop',700]]]]}},
+ {t:'lam',n:'Ôn: xếp hộp theo màu, nói They are all red',bg:T,cast:[],props:[['od','do/o-do',13,3,22,{on:'*'}],['ox','do/o-xanh',87,3,22,{on:'*'}],['h1','do/hop-do',34,5,9,{z:4}],['h2','do/hop-lam',45,5,9,{z:4}],['h3','do/hop-do',56,5,9,{z:4}],['h4','do/hop-lam',67,5,9,{z:4}]],
+  do:[{k:'drag',items:[['h1','od'],['h2','ox'],['h3','od'],['h4','ox']],at:{h1:[8,5],h3:[18,5],h2:[82,5],h4:[92,5]},sk:SK('M.SORT.01'),c:'sort:colour',cmd:['Red boxes on the red mat, blue boxes on the blue mat!','Hộp đỏ lên thảm đỏ, hộp xanh lên thảm xanh nhé!'],bad:['Look at the colour.','Con nhìn màu nhé.'],pr:['You sorted by colour!','Con xếp theo màu rồi!']},
+   {k:'mic',who:'Lam',model:['They are all red.','Tất cả đều màu đỏ.'],kws:['red','all'],x:50,b:60,sk:SK('M.SORT.03'),pre:[['par',[['cls','h1','u7hop',600],['cls','h3','u7hop',600]]],['say','Lam','Look at this mat: They are all red.','Nhìn tấm thảm này xem: Tất cả đều màu đỏ.']]}]},
+ {t:'doc',n:'Tạm biệt, hẹn tối nay',bg:D,cast:[PL(87,28,{on:'xe'})],props:[XE,['me','do/me-pip-vui',22,4,28,{z:2}],['em','do/pip-em',44,4,10]],
+  say:[['Mum','See you tonight, at the show!','Hẹn tối nay gặp ở buổi diễn nhé!'],['C','Everyone waves, and the truck rolls down to the port.','Ai cũng vẫy tay, rồi xe tải lăn bánh xuống bến cảng.']]},
+ stick(1,T,[]),
+]}); })();

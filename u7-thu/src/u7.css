@@ -1,0 +1,196 @@
+/* ===== UNIT 2 (bản thử u7-thu) · khung sách truyện · chỉ thêm, không sửa CSS Unit 1 ===== */
+body.u7 #card{padding:0;gap:0;background:#FFF8E6;perspective:2200px}
+.u7pg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;container-type:size;background:#FFF8E6;border-radius:24px;overflow:hidden;transform-origin:0 50%;backface-visibility:hidden}
+.u7pg.out{z-index:5;pointer-events:none;box-shadow:18px 0 30px rgba(58,27,73,.28)}
+.u7box{position:relative;aspect-ratio:200/140;width:min(100%,calc(100cqh*200/140));flex:none;container-type:size;--u:1cqh;touch-action:none;user-select:none;-webkit-user-select:none}
+.u7box>svg.u7bg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.u7no{position:absolute;left:14px;bottom:8px;font:900 13px Nunito,sans-serif;color:rgba(58,27,73,.45);z-index:7;font-style:normal;background:rgba(255,248,230,.8);border-radius:9px;padding:1px 8px;pointer-events:none}
+.u7kind{position:absolute;left:14px;top:10px;z-index:7;font:900 12px Nunito,sans-serif;color:#fff;background:var(--pl);border-radius:10px;padding:2px 9px;font-style:normal;opacity:.85;pointer-events:none}
+/* things and friends in the picture: left = middle (%), bottom (%), width (%) of the 200 × 140 box */
+.u7p{position:absolute;translate:-50% 0;z-index:2;border:0;background:none;padding:0;margin:0;display:block;font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+.u7p>svg{width:100%;height:auto;display:block;overflow:visible;pointer-events:none}
+.u7p.hide{visibility:hidden}
+.u7p.gone{opacity:0;pointer-events:none}
+.u7p[data-live]{cursor:pointer}
+.u7p[data-live]::before,.u7z[data-live]::before,.u7opt::before,.u7p[data-zone]::before,.u7zone[data-zone]::before{content:'';position:absolute;left:50%;top:50%;translate:-50% -50%;width:max(100%,var(--hit,64px));height:max(100%,var(--hit,64px));border-radius:16px}
+.u7z{position:absolute;translate:-50% -50%;border:0;background:none;padding:0;z-index:6;border-radius:50%;-webkit-tap-highlight-color:transparent}
+.u7z[data-live]:not(.u7sky)::before{border-radius:50%}   /* a round touch area: two spots that sit diagonally (knee, toes) never reach into each other */
+.u7z.show{background:radial-gradient(circle,rgba(255,210,31,.75) 0 42%,rgba(255,210,31,0) 70%);animation:u7pulse 1s ease-in-out infinite}
+.u7guide .u7z.ring,.u7z.hint{box-shadow:0 0 0 3px rgba(255,255,255,.95),0 0 0 5px rgba(58,27,73,.35)}
+.u7z.hide{display:none}
+.u7z.counted{background:radial-gradient(circle,rgba(255,210,31,.85) 0 45%,rgba(255,210,31,0) 72%)}
+.u7z.right{background:radial-gradient(circle,rgba(88,181,146,.8) 0 42%,rgba(88,181,146,0) 70%)}
+@keyframes u7pulse{0%,100%{scale:1}50%{scale:1.22}}
+.skid.u7c{transition:none}
+.skid.u7c .u7zs{position:absolute;left:0;top:0;width:100%;aspect-ratio:200/260;pointer-events:none}
+.skid.u7c .u7zs>*{pointer-events:auto}
+.u7c.talk>svg,.u7p.talk>svg{animation:u7talk .5s ease-in-out infinite}
+@keyframes u7talk{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.2%)}}
+.u7p.zoomme,.u7c.zoomme{--zs:1.14}
+.u7p.counted>svg{filter:drop-shadow(0 0 0 #FFD21F) drop-shadow(2px 0 0 #FFD21F) drop-shadow(-2px 0 0 #FFD21F) drop-shadow(0 2px 0 #FFD21F) drop-shadow(0 -2px 0 #FFD21F)}
+.u7p.used{pointer-events:none}
+.u7p.nope,.u7opt.nope,.u7z.nope{animation:shake .35s}
+.u7p.right>svg{filter:drop-shadow(2px 0 0 #58B592) drop-shadow(-2px 0 0 #58B592) drop-shadow(0 2px 0 #58B592) drop-shadow(0 -2px 0 #58B592)}
+.u7p.hint>svg{filter:drop-shadow(2px 0 0 #9B6BD0) drop-shadow(-2px 0 0 #9B6BD0) drop-shadow(0 2px 0 #9B6BD0) drop-shadow(0 -2px 0 #9B6BD0)}
+.u7p.held{opacity:.25}
+.u7p.snapnear,.u7zone.snapnear{filter:drop-shadow(0 0 6px #FFD21F)}
+.u7zone{position:absolute;translate:-50% 0;z-index:1;border:0;background:none;padding:0}
+.u7zone.dash{border:3px dashed transparent;border-radius:14px}
+.u7guide .u7zone.dash,.u7zone.dash.hint{border-color:#fff;box-shadow:0 0 0 2px rgba(58,27,73,.35);animation:dzpulse 1.2s ease-in-out infinite}
+.u7zone.snapnear{border:3px solid #FFD21F;background:rgba(255,210,31,.2)}
+.u7zone>svg{width:100%;height:auto;display:block}
+.u7box.u7guide.zhold .u7zone.dash{border-color:#FFD21F}
+/* little moves */
+.u7hop{animation:hop .5s 2}.u7shake{animation:shake .4s 2}.u7spin{animation:u7spin .7s ease}.u7wig{animation:wiggle .8s ease-in-out 2}.u7pop{animation:pop .45s}
+.u7bob>svg{animation:cbob 1.8s ease-in-out infinite}.u7float>svg{animation:floatUp 2.8s ease-in-out infinite alternate}
+.u7glow>svg{filter:drop-shadow(0 0 8px #FFE066) drop-shadow(0 0 2px #fff)}
+.u7flap .pl-st{display:none}.u7flap .pl-f1{display:block;animation:u7f1 .28s steps(1) infinite}.u7flap .pl-f2{display:block;animation:u7f2 .28s steps(1) infinite}
+@keyframes u7f1{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes u7f2{0%,49%{opacity:0}50%,100%{opacity:1}}
+@keyframes u7spin{to{rotate:360deg}}
+.u7steam>svg{animation:u7steam 1.6s ease-in-out infinite}@keyframes u7steam{0%{transform:translateY(6%);opacity:.2}50%{opacity:.9}100%{transform:translateY(-10%);opacity:0}}
+.u7shiver{animation:u7shiver .18s linear infinite}@keyframes u7shiver{0%,100%{transform:translateX(-1.5%)}50%{transform:translateX(1.5%)}}
+.u7dark::after{content:'';position:absolute;left:-60%;right:-60%;top:-60%;bottom:-60%;background:rgba(30,20,60,.5);z-index:4;pointer-events:none}
+/* the count badge, labels, cards */
+.u7num{position:absolute;right:4%;top:6%;z-index:8;min-width:13cqh;height:13cqh;border-radius:3cqh;background:#fff;border:4px solid var(--pl);box-shadow:4px 5px 0 var(--pl);display:grid;place-items:center;font:900 8.5cqh Nunito,sans-serif;color:var(--pl);padding:0 2cqh}
+.u7num.beat{animation:pop .3s}
+.u7tag{position:absolute;translate:-50% 0;z-index:7;background:#FFE066;border:3px solid var(--pl);box-shadow:3px 4px 0 var(--pl);border-radius:12px;padding:0 10px;font:900 clamp(14px,4.6cqh,26px) Nunito,sans-serif;color:var(--pl);white-space:nowrap;animation:pop .35s;pointer-events:none}
+.u7row{position:absolute;left:50%;translate:-50% 0;bottom:3cqh;z-index:8;display:flex;gap:3cqw;align-items:flex-end}
+.u7row.top{bottom:auto;top:3cqh}.u7row.right{left:auto;right:2.5cqw;translate:none;top:50%;bottom:auto;translate:0 -50%;flex-direction:column}
+.u7opt{position:relative;width:min(24cqh,17cqw,150px);height:min(24cqh,17cqw,150px);flex:none;border-radius:22px;background:#fff;border:4px solid var(--pl);box-shadow:5px 6px 0 var(--pl);display:grid;place-items:center;padding:6px;-webkit-tap-highlight-color:transparent}
+.u7opt>svg{width:100%;height:100%;min-height:0;max-height:100%}.u7opt.wide{width:auto;min-width:min(26cqh,150px);height:min(15cqh,96px);padding:0 18px;font:900 clamp(20px,6.5cqh,40px) Nunito,sans-serif;color:var(--pl)}
+.u7opt.big{width:min(34cqh,24cqw,220px);height:min(34cqh,24cqw,220px)}
+.u7opt.right{background:#D8F7E6}.u7opt.hint{border-color:#9B6BD0;animation:wiggle .8s ease-in-out 3}
+.u7opt:active{transform:translate(3px,4px);box-shadow:2px 2px 0 var(--pl)}
+.u7opt.playing{animation:u7pulse .6s ease-in-out infinite}
+/* the page corner (the yellow arrow of Unit 1, drawn as a paper corner) */
+.u7turn.nextbtn{position:absolute;right:0;bottom:0;width:clamp(84px,20cqh,124px);aspect-ratio:1;border-radius:0;border:0;background:none;box-shadow:none;padding:0;z-index:9;opacity:0;scale:1;transform-origin:100% 100%;transition:opacity .3s}
+.u7turn.nextbtn.show{opacity:1;animation:u7corner 1.6s ease-in-out infinite}
+.u7turn.nextbtn svg{width:100%;height:100%;display:block}
+.u7turn .tw{transform-box:fill-box;transform-origin:50% 50%;animation:u7tw 1.1s ease-in-out infinite}
+.u7turn .tw2{animation-delay:.45s}
+@keyframes u7corner{0%,100%{transform:scale(1)}50%{transform:scale(1.13)}}
+@keyframes u7tw{0%,100%{scale:.4;opacity:.3}50%{scale:1.15;opacity:1}}
+/* trace */
+.u7trace{position:absolute;inset:0;width:100%;height:100%;z-index:5;overflow:visible;pointer-events:none}
+.u7trace .gd{fill:none;stroke:#fff;stroke-width:1.5;stroke-dasharray:.4 3.2;stroke-linecap:round;opacity:.95}
+.u7trace .gd0{fill:none;stroke:rgba(58,27,73,.28);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.u7trace .ln0{fill:none;stroke:#fff;stroke-width:4.4;stroke-linecap:round;stroke-linejoin:round}
+.u7trace .ln{fill:none;stroke:var(--tc,#E8607E);stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.u7start{position:absolute;translate:-50% -50%;width:max(11cqh,68px);aspect-ratio:1;border-radius:50%;background:rgba(63,190,125,.9);border:4px solid #fff;box-shadow:0 0 0 3px var(--pl);z-index:30;animation:u7pulse 1s ease-in-out infinite}
+/* off-screen moves: the "you do it" clock */
+.u7body{position:absolute;right:4%;top:6%;z-index:8;width:15cqh;aspect-ratio:1}
+.u7body svg{width:100%;height:100%}.u7body circle.pr{fill:none;stroke:#58B592;stroke-width:5;stroke-linecap:round;transform:rotate(-90deg);transform-origin:50% 50%;stroke-dasharray:132;stroke-dashoffset:132}
+/* the microphone in a page */
+.u7mic.mic{position:absolute;translate:-50% 0;z-index:8;width:clamp(72px,17cqh,104px);height:clamp(72px,17cqh,104px);border:4px solid #fff;box-shadow:0 0 0 calc(var(--lvl,0)*40px) rgba(232,96,126,.22),0 0 0 3px var(--pl)}
+.u7words{position:absolute;translate:-50% 0;z-index:7;background:#fff;border:4px solid var(--pl);box-shadow:4px 5px 0 var(--pl);border-radius:18px;padding:4px 16px;font:900 clamp(18px,6cqh,34px) Nunito,sans-serif;color:#C9BBD2;white-space:nowrap}
+.u7words span.on{color:var(--pl)}
+/* name cards */
+.u7name{font:900 clamp(22px,7.5cqh,46px) Nunito,sans-serif;letter-spacing:.02em}
+/* the book text (the dock caption, bigger, with the words lighting up) */
+body.u7 .wrap-kid:not(.map) .dock .caption{background:#FFF8E6;border:4px solid var(--pl);box-shadow:5px 6px 0 var(--pl);flex-direction:column;align-items:flex-start;justify-content:center;gap:0;padding:6px 18px;min-height:calc(clamp(20px,2.8vw,34px)*1.3 + clamp(12px,1.45vw,17px)*1.4 + 18px)}
+body.u7 .wrap-kid:not(.map) .dock .caption .en{font-size:clamp(20px,2.8vw,34px);line-height:1.3;color:#BDAEC8;font-weight:900}
+body.u7 .wrap-kid:not(.map) .dock .caption .vi{font-size:clamp(12px,1.45vw,17px);color:#7B6A88}
+body.u7 .caption .en span{border-radius:8px;padding:0 2px;margin:0 -2px;transition:color .1s,background-color .1s}
+body.u7 .caption .en span.on{color:var(--pl)}
+body.u7 .caption .en span.now{color:var(--pl);background:#FFD21F}
+body.u7 .caption .en span.key{text-decoration:underline;text-decoration-color:#E8607E;text-decoration-thickness:3px;text-underline-offset:4px;cursor:pointer}
+body.u7 .caption .en span.key.on{color:#C2315A}
+body.u7 .caption .u7who{display:inline-block;font:900 .62em Nunito,sans-serif;font-style:normal;color:#fff;background:var(--c,#3A1B49);border-radius:10px;padding:1px 10px;margin-right:8px;vertical-align:.18em}
+/* ===== home: the Clue Book ===== */
+.u7home{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;padding:10px 16px 12px;gap:8px;max-width:1180px;margin:0 auto}
+.u7top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.u7title{background:#E8484F;color:#fff;font:900 clamp(18px,2.6vw,28px) Nunito,sans-serif;border:4px solid var(--pl);box-shadow:4px 5px 0 var(--pl);border-radius:14px;padding:2px 16px;rotate:-1.5deg}
+.u7badge{font:800 12px Nunito,sans-serif;background:#fff;border:2.5px solid var(--pl);border-radius:10px;padding:2px 8px;color:var(--pl)}
+.u7sp{flex:1}
+.u7btn{font:900 14px Nunito,sans-serif;background:#fff;border:3px solid var(--pl);box-shadow:3px 4px 0 var(--pl);border-radius:14px;padding:6px 12px;color:var(--pl);min-height:44px;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.u7btn.on{background:#FFD21F}
+.u7book{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.5fr);gap:0;background:#FFF8E6;border:4px solid var(--pl);box-shadow:7px 9px 0 var(--pl);border-radius:26px;overflow:hidden;container-type:size}
+.u7left{border-right:4px dashed rgba(58,27,73,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:10px;min-width:0}
+.u7left h3{margin:0;font:900 clamp(16px,5cqh,26px) Nunito,sans-serif;color:var(--pl)}
+.u7who2{width:min(100%,62cqh);aspect-ratio:1;background:#DDF1F8;border:4px solid var(--pl);border-radius:22px;position:relative;overflow:hidden}
+.u7who2>svg{position:absolute;inset:6%;width:88%;height:88%}
+.u7who2 .mys{display:none}
+.u7who2 .qm{font:900 46px Nunito,sans-serif;fill:#3A1B49;opacity:.28}
+.u7clues{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;width:min(100%,62cqh)}
+.u7clue{aspect-ratio:1;border-radius:10px;border:2.5px dashed rgba(58,27,73,.35);display:grid;place-items:center;background:rgba(255,255,255,.5)}
+.u7clue.got{border:2.5px solid var(--pl);background:#fff;box-shadow:2px 3px 0 var(--pl)}.u7clue svg{width:86%;height:86%}
+.u7right{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:1fr;gap:8px;padding:10px;min-width:0;min-height:0}
+.u7ch{position:relative;border:4px solid var(--pl);box-shadow:4px 5px 0 var(--pl);border-radius:18px;background:#fff;padding:0;overflow:hidden;display:flex;flex-direction:column;min-height:0;min-width:0;-webkit-tap-highlight-color:transparent}
+.u7ch .pic{flex:1;min-height:0;position:relative;overflow:hidden;background:#CBE7F5}
+.u7ch .pic>svg{position:absolute;left:50%;top:50%;translate:-50% -50%;width:150%;height:auto}
+.u7ch .lb{font:900 clamp(10px,2.9cqh,15px) Nunito,sans-serif;color:var(--pl);padding:2px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#fff;border-top:3px solid var(--pl)}
+.u7ch .n{position:absolute;left:5px;top:5px;z-index:2;width:26px;height:26px;border-radius:50%;background:#FFD21F;border:2.5px solid var(--pl);font:900 14px/21px Nunito,sans-serif;color:var(--pl)}
+.u7ch .ok{position:absolute;right:5px;top:5px;z-index:2;width:26px;height:26px;border-radius:50%;background:#58B592;border:2.5px solid var(--pl)}
+.u7ch.lock .pic{filter:grayscale(1) opacity(.45)}.u7ch.next{animation:u7pulse 1.3s ease-in-out infinite;z-index:2}
+.u7ch:active{transform:translate(3px,4px);box-shadow:1px 1px 0 var(--pl)}
+.u7foot{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font:700 12px Nunito,sans-serif;color:var(--pl)}
+.u7foot input{font:800 14px Nunito,sans-serif;border:3px solid var(--pl);border-radius:12px;padding:6px 8px;width:92px;min-height:40px}
+.u7foot select{font:800 14px Nunito,sans-serif;border:3px solid var(--pl);border-radius:12px;padding:6px;min-height:40px;background:#fff}
+/* the clue card page at the end of a chapter */
+.u7end{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:5cqw;background:#FFF8E6}
+.u7card{width:min(46cqh,30cqw);aspect-ratio:3/4;background:#fff;border:4px solid var(--pl);box-shadow:6px 8px 0 var(--pl);border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2cqh;padding:3cqh;rotate:-3deg;animation:pop .5s}
+.u7card svg{width:78%;height:auto}.u7card b{font:900 clamp(15px,4.6cqh,26px) Nunito,sans-serif;color:var(--pl);text-align:center}
+.u7card i{font:900 clamp(13px,3.6cqh,20px) Nunito,sans-serif;font-style:normal;color:#C2315A;border:3px solid #C2315A;border-radius:10px;padding:0 10px;rotate:-6deg}
+@media (prefers-reduced-motion: reduce){ .u7pg{animation:none!important} .u7hop,.u7shake,.u7wig{animation-iteration-count:1!important} .u7turn.nextbtn.show{animation-duration:3s} }
+
+/* while a task waits for the child, the things of the picture that are not part of it let the touch through (a zone under a prop, a thing behind another) */
+.u7box.u7busy .u7p:not([data-live]):not([data-hold]):not([data-zone]),.u7box.u7busy .u7p:not([data-live]):not([data-hold]):not([data-zone]) *{pointer-events:none}
+/* Polly is a thing of the scene (Unit 1: not touchable); in the book she answers a tap and can be picked up */
+.u7box .sthing.u7c{pointer-events:auto}
+.u7box .u7z[data-live]{pointer-events:auto!important}
+
+/* 24/12 · cạnh và đỉnh của một hình: chạm vào thì chính cạnh, chính đỉnh đó sáng vàng (không còn ô vuông) */
+.u7p .hl0{fill:none;stroke:transparent;stroke-linecap:round}.u7p .hl{fill:none;stroke:transparent;stroke-linecap:round}
+.u7p.counted .hl0,.u7p.right .hl0,.u7p.hint .hl0,.u7p.lit .hl0{stroke:var(--pl)}.u7p.counted .hl,.u7p.right .hl,.u7p.lit .hl{stroke:#FFD21F}.u7p.hint .hl{stroke:#fff}
+.u7p circle.hl0,.u7p circle.hl{fill:transparent;stroke:none}
+.u7p.counted circle.hl0,.u7p.right circle.hl0,.u7p.lit circle.hl0{fill:var(--pl)}.u7p.counted circle.hl,.u7p.right circle.hl,.u7p.lit circle.hl{fill:#FFD21F}
+.u7zone.tron{border-radius:50%}
+
+/* 24/12 · trò thưởng sau mỗi màn */
+.u7fly{z-index:5;cursor:pointer;border:0;background:none;padding:0}
+.u7p.lit{filter:drop-shadow(0 0 10px #FFD21F) brightness(1.18)}
+.u7p.lit2{filter:drop-shadow(0 0 12px #FFF3A8) brightness(1.3)}
+.u7z.u7sky{z-index:3}
+
+/* Unit 4: the card the child signs with the first letter of their name */
+.u7signcard{position:absolute;translate:-50% -50%;width:34%;height:62%;background:#fff;border:4px solid var(--pl);border-radius:22px;box-shadow:5px 6px 0 var(--pl);z-index:3;pointer-events:none}
+.u7signcard b{position:absolute;left:0;right:0;bottom:4%;text-align:center;font:900 clamp(14px,4.4cqh,26px) Nunito,sans-serif;color:var(--pl);letter-spacing:.04em}.u7signcard b span{color:#C2315A;font-size:1.25em}
+.u7signcard~.u7trace,.u7signcard~.u7start{z-index:5}
+
+/* ===== UNIT 7 · My Book, thử thách, trình bày (u7-sach.js) ===== */
+.u7paper{position:absolute;translate:-50% 0;background:#fff;border:4px solid var(--pl);border-radius:18px;box-shadow:5px 6px 0 var(--pl);z-index:3;touch-action:none;cursor:crosshair;overflow:hidden}
+.u7paper>b{position:absolute;right:8px;top:6px;width:max(6cqh,30px);height:max(6cqh,30px);border-radius:50%;background:#FFD21F;border:3px solid var(--pl);display:grid;place-items:center;font:900 max(3.6cqh,16px) Nunito,sans-serif;color:var(--pl);pointer-events:none}
+.u7ink{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.u7crayons{position:absolute;left:2.4%;top:50%;translate:0 -50%;display:flex;flex-direction:column;gap:1.7cqh;z-index:8}
+.u7cr{position:relative;width:max(10.2cqh,66px);height:max(10.2cqh,66px);border-radius:50%;background:var(--c);border:4px solid #fff;box-shadow:0 0 0 3px var(--pl);padding:0;-webkit-tap-highlight-color:transparent}
+.u7cr.on{scale:1.12;box-shadow:0 0 0 3px var(--pl),0 0 0 7px #FFD21F}
+.u7tray{position:absolute;right:2.2%;top:9%;width:27%;display:grid;grid-template-columns:1fr 1fr;gap:1.6cqh 1.4cqw;z-index:8}
+.u7stk{position:relative;aspect-ratio:1;min-width:66px;min-height:66px;border-radius:18px;background:#fff;border:4px solid var(--pl);box-shadow:4px 5px 0 var(--pl);padding:5px;display:grid;place-items:center;-webkit-tap-highlight-color:transparent}
+.u7stk>svg{width:100%;height:100%;min-height:0;pointer-events:none}.u7stk.used{background:#D8F7E6;box-shadow:1px 2px 0 var(--pl);translate:3px 3px}
+.u7stk:active{transform:translate(3px,4px);box-shadow:1px 1px 0 var(--pl)}
+.u7done{position:absolute;right:4%;bottom:4%;width:max(15cqh,84px);aspect-ratio:1;border:0;background:none;padding:0;z-index:9;animation:u7pulse 1s ease-in-out infinite;-webkit-tap-highlight-color:transparent}
+.u7done.hide{display:none}.u7done svg,.u7wipe svg{width:100%;height:100%}
+.u7wipe{position:absolute;left:40%;translate:-50% 0;bottom:4%;width:max(11cqh,66px);aspect-ratio:1;border:0;background:none;padding:0;z-index:9;-webkit-tap-highlight-color:transparent}
+.u7mypg{z-index:3;filter:drop-shadow(5px 6px 0 rgba(58,27,73,.9))}
+.u7p>svg text,.u7opt>svg text{user-select:none}
+.u7star{position:absolute;left:50%;top:46%;translate:-50% -50%;width:max(30cqh,150px);aspect-ratio:1;border:0;background:none;padding:0;z-index:9;animation:u7pulse 1.1s ease-in-out infinite;filter:drop-shadow(5px 7px 0 rgba(58,27,73,.9));-webkit-tap-highlight-color:transparent}
+.u7star svg,.u7starfly svg,.u7next svg{width:100%;height:100%;display:block}
+.u7starfly{position:absolute;left:50%;top:44%;translate:-50% -50%;width:26cqh;aspect-ratio:1;z-index:10;pointer-events:none;animation:u7starfly 1.5s ease-in forwards}
+@keyframes u7starfly{0%{scale:.2;rotate:-40deg;opacity:0}25%{scale:1.15;rotate:8deg;opacity:1}60%{scale:1;rotate:0deg;opacity:1;left:50%;top:44%}100%{scale:.2;left:6%;top:92%;opacity:.2}}
+.u7opt2{left:auto;right:14px;background:#C2315A}
+.u7showbk{position:absolute;inset:0;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2cqh;pointer-events:none}
+.u7showbk .pg{width:min(78cqw,calc(74cqh*4/3));aspect-ratio:4/3;filter:drop-shadow(7px 9px 0 rgba(58,27,73,.9));transform-origin:0 50%}
+.u7showbk .pg svg{width:100%;height:100%;display:block}
+.u7showbk .pg.flip{animation:u7flipin .5s cubic-bezier(.3,.7,.3,1)}
+@keyframes u7flipin{0%{transform:perspective(1600px) rotateY(-70deg);opacity:.2}100%{transform:none;opacity:1}}
+.u7showbk .dots{display:flex;gap:1.4cqw}.u7showbk .dots i{width:2.4cqh;height:2.4cqh;border-radius:50%;background:#fff;border:3px solid var(--pl)}.u7showbk .dots i.on{background:#FFD21F}
+.u7next{position:absolute;right:3%;bottom:6%;width:max(17cqh,92px);aspect-ratio:1;border:0;background:none;padding:0;z-index:9;opacity:.25;-webkit-tap-highlight-color:transparent}
+.u7next.show{opacity:1;animation:u7pulse 1s ease-in-out infinite}
+.u7brow{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:min(100%,70cqh)}
+.u7bth{aspect-ratio:4/3;opacity:.38;filter:grayscale(1)}.u7bth.got{opacity:1;filter:none}.u7bth svg{width:100%;height:100%;display:block}
+.u7end7{flex-direction:column;gap:3cqh}.u7end7 .u7brow{width:min(86cqw,150cqh);grid-template-columns:repeat(8,1fr)}
+.u7card7{width:min(62cqh,46cqw);aspect-ratio:auto;rotate:-2deg;padding:2.4cqh}.u7card7 svg{width:100%}
+.u7bigbk{width:min(64%,42cqh)}.u7bigbk svg{width:100%;height:auto;display:block}
+.u7stars{font:900 clamp(14px,4cqh,22px) Nunito,sans-serif;color:var(--pl)}
+.u7bkbtn{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.u7right.u7r3{grid-template-columns:repeat(3,1fr)}
