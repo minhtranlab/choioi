@@ -227,6 +227,15 @@ Kỹ năng: `L2.M.POS.02`
 
 - **Chồi:** Clue nine: two big eyes, and it is very shy!  
   *Manh mối số chín: hai con mắt to, và nó rất nhút nhát!*
+- → **Bé lật trang.**
+
+## Trò thưởng: Chim bay qua chòi ngắm (chơi tự do, không có đúng sai)
+
+- **Chồi:** Play time! Tap the birds!  
+  *Giờ chơi rồi! Con chạm vào những chú chim nhé!*
+- → **Bé chơi trò thưởng.**
+- Khen · **Chồi:** Tweet, tweet! You found eight birds.  
+  *Chíp, chíp! Con tìm được tám chú chim.*
 - **Chồi:** To the big tree, on tiptoe!  
   *Nhón chân tới chỗ cái cây to nào!*
 - → **Bé lật trang.**

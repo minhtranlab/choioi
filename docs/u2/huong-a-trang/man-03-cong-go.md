@@ -77,11 +77,19 @@ Kỹ năng: `L2.M.SHAPE.03`
   *Cạnh đó dài.*
 - Nếu chọn sai · **Chồi:** That side is short.  
   *Cạnh đó ngắn.*
+- Nếu chọn sai · **Chồi:** That side is long.  
+  *Cạnh đó dài.*
+- Nếu chọn sai · **Chồi:** That side is short.  
+  *Cạnh đó ngắn.*
 - → **Bé chọn.**
 - Khen · **Chồi:** You found a long side!  
   *Con tìm ra cạnh dài rồi!*
 - **Chồi:** Which side is short? Tap a short side!  
   *Cạnh nào ngắn? Con chạm vào một cạnh ngắn nhé!*
+- Nếu chọn sai · **Chồi:** That side is long.  
+  *Cạnh đó dài.*
+- Nếu chọn sai · **Chồi:** That side is short.  
+  *Cạnh đó ngắn.*
 - Nếu chọn sai · **Chồi:** That side is long.  
   *Cạnh đó dài.*
 - Nếu chọn sai · **Chồi:** That side is short.  
@@ -259,6 +267,15 @@ Kỹ năng: `L2.E.LS.03`
 
 - **Chồi:** Clue four: it came out of a smooth egg!  
   *Manh mối số bốn: nó nở ra từ một quả trứng trơn!*
+- → **Bé lật trang.**
+
+## Trò thưởng: Đàn ván dài ngắn (chơi tự do, không có đúng sai)
+
+- **Chồi:** Play time! Tap the boards, and make music!  
+  *Giờ chơi rồi! Con chạm vào các tấm ván để chơi nhạc nhé!*
+- → **Bé chơi trò thưởng.**
+- Khen · **Chồi:** Long boards sing low, and short boards sing high!  
+  *Ván dài kêu trầm, ván ngắn kêu cao!*
 - **Chồi:** Up the hill, a rope bridge is waiting.  
   *Trên đồi có một cây cầu dây đang chờ.*
 - → **Bé lật trang.**

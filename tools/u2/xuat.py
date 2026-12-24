@@ -39,14 +39,14 @@ idx = ['# Hướng A · Dấu chân trên đồi: truyện chia trang', '',
        '## Các màn', '', '| Màn | Tên | Số trang (Đọc / Xem / Làm) | Học gì | File |', '|---|---|---|---|---|']
 tot = collections.Counter()
 for L in D['levels']:
-    li = L['i']; H = head(li); pages = L['pages'][:-1]; cnt = collections.Counter(P['t'] for P in pages); fn = f"man-{li:02d}-{L['key']}.md"
+    li = L['i']; H = head(li); pages = [P for P in L['pages'] if P['t'] in ('doc', 'xem', 'lam')]; cnt = collections.Counter(P['t'] for P in pages); fn = f"man-{li:02d}-{L['key']}.md"
     if L['pool']: note = f"{len([P for P in pages if not P['n'].startswith('Trạm theo')])} trang cố định + 2 trong {len(L['pool'])} trạm theo dữ liệu"
     else: note = f"{len(pages)} ({cnt['doc']} / {cnt['xem']} / {cnt['lam']})"; tot.update(cnt)
     idx.append(f"| {li} | {L['vi']} · {L['en']} | {note} | {H[1] if len(H) > 1 else ''} | [{fn}]({fn}) |")
     md = [f"# Màn {li} · {L['vi']} ({L['en']})", ''] + [h for h in H[1:]] + ['', f"Thẻ manh mối cuối màn: “{L['clue'][1]}” · *{L['clue'][2]}*", '']
     if L['pool']: md += ['Màn ôn: bốn trạm đầu luôn có. Hai trạm tiếp theo app chọn theo những điều bé chọn sai nhiều nhất ở Màn 0–9 (chưa có dữ liệu thì lấy "giác quan" và "đếm"). Dưới đây in đủ mọi trạm có thể gặp.', '']
     for pi, P in enumerate(L['pages']):
-        t = '## Thẻ manh mối' if P['t'] == 'the' else f"## Trang {pi + 1} · {KIND[P['t']]} · {P['n']}" + (' · cảnh hài' if P.get('funny') else '')
+        t = '## Thẻ manh mối' if P['t'] == 'the' else ('## ' + P['n'] + ' (chơi tự do, không có đúng sai)') if P['t'] == 'thuong' else f"## Trang {pi + 1} · {KIND[P['t']]} · {P['n']}" + (' · cảnh hài' if P.get('funny') else '')
         md.append(t)
         if P['sk']: md.append('Kỹ năng: ' + ', '.join(f'`{k}`' for k in P['sk']))
         md.append('')

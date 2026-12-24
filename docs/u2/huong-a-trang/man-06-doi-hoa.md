@@ -179,6 +179,15 @@ Kỹ năng: `L2.W.BODY.03`
 
 - **Chồi:** Clue seven: it has a little round nose!  
   *Manh mối số bảy: nó có cái mũi tròn nhỏ xíu!*
+- → **Bé lật trang.**
+
+## Trò thưởng: Bướm trên đồi hoa (chơi tự do, không có đúng sai)
+
+- **Chồi:** Play time! Tap the butterflies!  
+  *Giờ chơi rồi! Con chạm vào những chú bướm nhé!*
+- → **Bé chơi trò thưởng.**
+- Khen · **Chồi:** So many butterflies! You touched eight.  
+  *Nhiều bướm quá! Con chạm được tám chú.*
 - **Chồi:** Shh, what is that big sound?  
   *Suỵt, tiếng gì mà to thế nhỉ?*
 - → **Bé lật trang.**

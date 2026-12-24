@@ -450,6 +450,16 @@
 },
 {
 "part": "u2-man0",
+"en": "Play time! Pop the bubbles!",
+"vi": "Giờ chơi rồi! Con chạm vào bong bóng cho vỡ nhé!"
+},
+{
+"part": "u2-man0",
+"en": "Pop, pop, pop! You popped five bubbles!",
+"vi": "Bụp, bụp, bụp! Con làm vỡ năm cái bong bóng!"
+},
+{
+"part": "u2-man0",
 "en": "Let’s follow the footprints up Pine Hill!",
 "vi": "Mình đi theo dấu chân lên Đồi Thông nào!"
 },
@@ -696,6 +706,16 @@
 "part": "u2-man1",
 "en": "Clue two: it can jump across the stream!",
 "vi": "Manh mối số hai: nó nhảy được qua suối!"
+},
+{
+"part": "u2-man1",
+"en": "Play time! Tap the stones, and make music!",
+"vi": "Giờ chơi rồi! Con chạm vào đá để chơi nhạc nhé!"
+},
+{
+"part": "u2-man1",
+"en": "Ribbit! What a happy song!",
+"vi": "Ộp ộp! Bài nhạc vui quá!"
 },
 {
 "part": "u2-man1",
@@ -1063,6 +1083,16 @@
 "part": "u2-man2",
 "en": "Clue three: it is heavy, and its bed is still hot!",
 "vi": "Manh mối số ba: nó nặng, và cái ổ của nó vẫn còn nóng!"
+},
+{
+"part": "u2-man2",
+"en": "Who is hiding? Tap the bushes!",
+"vi": "Ai đang trốn thế? Con chạm vào các bụi cây nhé!"
+},
+{
+"part": "u2-man2",
+"en": "Peekaboo! You found everyone!",
+"vi": "Ú oà! Con tìm ra hết các bạn rồi!"
 },
 {
 "part": "u2-man2",
@@ -1468,6 +1498,16 @@
 },
 {
 "part": "u2-man3",
+"en": "Play time! Tap the boards, and make music!",
+"vi": "Giờ chơi rồi! Con chạm vào các tấm ván để chơi nhạc nhé!"
+},
+{
+"part": "u2-man3",
+"en": "Long boards sing low, and short boards sing high!",
+"vi": "Ván dài kêu trầm, ván ngắn kêu cao!"
+},
+{
+"part": "u2-man3",
 "en": "Up the hill, a rope bridge is waiting.",
 "vi": "Trên đồi có một cây cầu dây đang chờ."
 },
@@ -1821,6 +1861,16 @@
 },
 {
 "part": "u2-man4",
+"en": "Play time! Tap the planks, and help the duck across!",
+"vi": "Giờ chơi rồi! Con chạm vào ván cầu để giúp cô vịt qua cầu nhé!"
+},
+{
+"part": "u2-man4",
+"en": "Quack, quack! The duck is across.",
+"vi": "Quạc, quạc! Cô vịt qua cầu rồi."
+},
+{
+"part": "u2-man4",
 "en": "Picnic time, in the meadow!",
 "vi": "Ra bãi cỏ ăn trưa thôi!"
 },
@@ -2065,6 +2115,16 @@
 "part": "u2-man5",
 "en": "Clue six: it loves fruit!",
 "vi": "Manh mối số sáu: nó thích ăn quả!"
+},
+{
+"part": "u2-man5",
+"en": "Play time! Catch the fruit!",
+"vi": "Giờ chơi rồi! Con bắt lấy trái cây nhé!"
+},
+{
+"part": "u2-man5",
+"en": "Yum! You caught eight!",
+"vi": "Ngon quá! Con bắt được tám quả!"
 },
 {
 "part": "u2-man5",
@@ -2337,6 +2397,16 @@
 "part": "u2-man6",
 "en": "Clue seven: it has a little round nose!",
 "vi": "Manh mối số bảy: nó có cái mũi tròn nhỏ xíu!"
+},
+{
+"part": "u2-man6",
+"en": "Play time! Tap the butterflies!",
+"vi": "Giờ chơi rồi! Con chạm vào những chú bướm nhé!"
+},
+{
+"part": "u2-man6",
+"en": "So many butterflies! You touched eight.",
+"vi": "Nhiều bướm quá! Con chạm được tám chú."
 },
 {
 "part": "u2-man6",
@@ -2744,6 +2814,16 @@
 },
 {
 "part": "u2-man7",
+"en": "Play time! Tap the crystals, and light up the cave!",
+"vi": "Giờ chơi rồi! Con chạm vào pha lê cho hang sáng lên nhé!"
+},
+{
+"part": "u2-man7",
+"en": "The cave is full of light!",
+"vi": "Cả hang sáng rực rồi!"
+},
+{
+"part": "u2-man7",
 "en": "Up the steps, to the lookout!",
 "vi": "Leo bậc thang lên chòi ngắm nào!"
 },
@@ -3086,6 +3166,16 @@
 },
 {
 "part": "u2-man8",
+"en": "Play time! Tap the birds!",
+"vi": "Giờ chơi rồi! Con chạm vào những chú chim nhé!"
+},
+{
+"part": "u2-man8",
+"en": "Tweet, tweet! You found eight birds.",
+"vi": "Chíp, chíp! Con tìm được tám chú chim."
+},
+{
+"part": "u2-man8",
 "en": "To the big tree, on tiptoe!",
 "vi": "Nhón chân tới chỗ cái cây to nào!"
 },
@@ -3403,6 +3493,16 @@
 "part": "u2-man9",
 "en": "Clue ten: Pip is our new friend!",
 "vi": "Manh mối số mười: Pip là bạn mới của tụi mình!"
+},
+{
+"part": "u2-man9",
+"en": "Pip is hiding. Tap the rocks!",
+"vi": "Pip đang trốn. Con chạm vào các tảng đá nhé!"
+},
+{
+"part": "u2-man9",
+"en": "Peekaboo! You found Pip and friends!",
+"vi": "Ú oà! Con tìm ra Pip và các bạn rồi!"
 },
 {
 "part": "u2-man9",
@@ -3943,6 +4043,16 @@
 "part": "u2-man10",
 "en": "The last card: a photo with Pip!",
 "vi": "Tấm thẻ cuối cùng: ảnh chụp cùng Pip!"
+},
+{
+"part": "u2-man10",
+"en": "Play time! Tap the sky, and make fireworks!",
+"vi": "Giờ chơi rồi! Con chạm lên trời để bắn pháo hoa nhé!"
+},
+{
+"part": "u2-man10",
+"en": "Boom! What a party for Pip!",
+"vi": "Bùm! Đêm hội của Pip vui quá!"
 },
 {
 "part": "u2-man10",

@@ -126,7 +126,7 @@ do('la-giot', 40, 64, f'<path d="M9 64 Q5 40 10 17" fill="none" stroke="{PL}" st
 def choi_ngam(sunset=False, plain=False):
     b = sky('#FFC98A' if sunset else '#7FD0F5')
     if sunset: b += f'<rect x="-400" y="-300" width="1000" height="330" fill="#FF9F7A" opacity=".55"/><circle cx="150" cy="54" r="12" fill="#FFE27A" {S()}/>' + cloud_tl('#FFE3D0')
-    else: b += cloud_tl() + sun(180, 18, 7)
+    else: b += cloud_tl() + sun(146, 20, 7)
     if not plain: b += far_band('#C9B99A' if sunset else '#BFE8CF', '#9FB08A' if sunset else '#8FD3A6', 76, ((-60, 60, .34), (30, 62, .3), (64, 58, .34), (118, 62, .3), (186, 58, .34), (250, 62, .3)))
     b += f'<rect x="-400" y="92" width="1000" height="260" fill="{WOOD3}"/>' + ''.join(f'<path d="M-400 {y} H600" stroke="{WOOD}" stroke-width="1.4"/>' for y in (104, 120)) + ''.join(f'<path d="M{x} 92 V104 M{x+50} 104 V120 M{x+20} 120 V142" stroke="{WOOD}" stroke-width="1.4"/>' for x in range(-380, 600, 100))
     if not plain:
@@ -162,3 +162,11 @@ def dem_hoi(plain=False):
 nen('san-choi-toi', dem_hoi()); nen('san-choi-toi-tron', dem_hoi(True))
 # sợi dây căng ngang để treo đèn lồng (trang đếm đèn)
 do('day-treo', 208, 8, f'<path d="M0 2 Q52 8 104 4 Q156 8 208 2" fill="none" stroke="{PL}" stroke-width="2.6" stroke-linecap="round"/><path d="M0 2 Q52 8 104 4 Q156 8 208 2" fill="none" stroke="#D9B98A" stroke-width="1.2" stroke-linecap="round"/>')
+
+# ================================================================== TRÒ THƯỞNG sau mỗi màn (24/12): bong bóng, pha lê, sáu tấm ván dài ngắn, bướm vàng
+do('bong-bong', 40, 40, f'<circle cx="20" cy="20" r="17" fill="#DDF4FF" fill-opacity=".55" stroke="{PL}" stroke-width="1.8"/><path d="M10 15 q3 -7 10 -8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="27" cy="27" r="2.4" fill="#fff" opacity=".8"/>')
+def _phale(c, c2): return f'<ellipse cx="20" cy="45" rx="15" ry="3" fill="#000" opacity=".18"/><path d="M8 44 L4 26 L12 8 L20 24 L24 4 L34 22 L36 44Z" fill="{c}" {S(1.9)}/><path d="M12 8 L14 44 M24 4 L24 44 M20 24 L4 26 M34 22 L24 30" stroke="{c2}" stroke-width="1.3" fill="none"/><path d="M26 10 l3 7" stroke="#fff" stroke-width="2" stroke-linecap="round"/>'
+do('pha-le', 40, 48, _phale('#57D6C2', '#2BA896')); do('pha-le-hong', 40, 48, _phale('#FF9FC2', '#E0679A')); do('pha-le-vang', 40, 48, _phale('#FFE066', '#D9A800'))
+for i, h in enumerate([96, 84, 72, 60, 48, 36]):
+    do(f'van-nhac-{i+1}', 24, h + 6, f'<ellipse cx="12" cy="{h+3}" rx="11" ry="2.2" fill="#000" opacity=".14"/><rect x="3" y="2" width="18" height="{h}" rx="3" fill="{WOOD3}" {S(1.9)}/><path d="M8 8 V{h*.55:.0f}" stroke="#F6DDB8" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="{h-6}" r="1.6" fill="{PL}"/>')
+ART['do/buom-vang'] = ART['do/buom'].replace('#FF8FB1', '#FFD21F').replace('#FF7FA5', '#FFB33B')

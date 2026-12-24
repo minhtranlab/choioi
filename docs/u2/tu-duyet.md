@@ -74,6 +74,36 @@ Không còn tiêu chí nào dưới 4.
 
 Sau các sửa này, bé chạm liên tục ở nhịp của trẻ (khoảng 1 cú mỗi giây, có vuốt) không cắt câu nào của Chồi ở cả 11 màn.
 
+## Vòng 4 · Minh chơi thử và góp ý (sáng 24/12), sửa cả 11 màn
+
+Ba vòng trước tớ chấm "hấp dẫn" 5 và "bé hiểu và chơi được" 4, nhưng bỏ sót một điều mà Minh thấy ngay khi chơi: **hình đè lên nhau và sai vật lý**. Máy tự chơi không thấy lỗi này, và tớ đã không mở từng trang ra xem bằng mắt ở cỡ thật. Phần hình của ba vòng trước vì vậy chấm quá tay.
+
+Góp ý của Minh và việc đã sửa:
+
+| Góp ý | Đã sửa |
+|---|---|
+| Bập bênh phải chạm vào tam giác | Tấm ván tì lên đỉnh tam giác, đầu nặng chạm đất, đồ vật nằm trên mặt ván và nghiêng theo ván (Màn 2). |
+| Đá qua suối trông như bay, có viên đè lên bờ, có viên che các bạn | Đá vẽ lại: nửa chìm, có vòng sóng. Trang đếm dùng cảnh cận suối, không có ai đứng chen. Toàn cảnh: suối ở một bên, cả đội đứng trên bờ bên kia (Màn 1). |
+| Hình đè lên nhau ở nhiều khung, rối mắt; đèn che mất xích đu | Vẽ lại mọi nền theo luật ba dải, bố cục lại cả 164 trang: mỗi chỗ một thứ. Đèn lồng treo trên dây ở khoảng trời phía trên hàng rào. Bỏ xích đu, cầu trượt, toà nhà xa, hoa và bụi cây ở chỗ chơi. |
+| Chọn cạnh thì cạnh phải sáng vàng, chọn đỉnh thì đỉnh sáng | Cạnh và đỉnh là hình riêng đặt trên mép tấm ván; chạm vào là sáng vàng (Màn 3). |
+| Ô vuông gợi ý chỉ nên hiện lần đầu, lần sau bé tự làm | Ô chỉ hiện ở ba trang giới thiệu (Màn 1, 4, 8) và tắt ngay sau lượt đúng đầu tiên. Các trang ôn không còn vòng, không còn ô. |
+| Vẽ khủng long đẹp hơn | Vẽ lại Pip ở mọi dáng: đầu to, mắt to có ánh sáng, má hồng, bụng kem, gai lưng tròn, đuôi mập. |
+| Màn phần thưởng sau khi chơi | Mỗi màn thêm một trò thưởng chơi tự do sau thẻ manh mối (`u2-thu/src/tro-thuong.js`). |
+
+Luật rút ra, dùng cho các unit sau: `docs/u2/luat-hinh-va-bo-cuc.md`.
+
+Cách kiểm mới: `tools/u2/chup.py` chụp mọi trang lúc bé đang làm và lúc trang xong, ghép thành tờ để xem bằng mắt, và in ra từng cặp hình đè nhau chưa khai báo. Lần chạy cuối: 0 cặp. Tớ cũng đã xem hết các tờ ghép của cả 11 màn.
+
+Điểm cả chương sau vòng 4 (tự chấm lại, lần này đã xem từng trang):
+
+| Tiêu chí | Vòng 3 | Vòng 4 | Ghi chú |
+|---|---|---|---|
+| Truyện trôi | 4 | 4 | Không đổi lời thoại. |
+| Logic | 5 | 5 | Hình giờ khớp với lời hơn (đá trong nước, bập bênh). |
+| Giáo dục | 5 | 5 | Cạnh và đỉnh sáng lên đúng chỗ bé chạm; bé tự làm ở lượt ôn. |
+| Bé hiểu và chơi được | 4 | 4 | Bỏ ô gợi ý ở trang ôn làm bài khó hơn một chút: cần xem bé thật. |
+| Hấp dẫn | 5 | 4 | Hình gọn và đúng hơn, có trò thưởng; nhưng tớ chưa đủ căn cứ để chấm 5 khi lần trước đã chấm sai. Chờ Minh và bé thật. |
+
 ## Vì sao "bé hiểu và chơi được" chỉ dừng ở 4
 
 Mấy điều này máy không chấm thay bé được:
@@ -82,6 +112,7 @@ Mấy điều này máy không chấm thay bé được:
 - Bé có hiểu "starts like" khi chỉ nghe hai từ, không nghe âm rời.
 - Nhấn giữ để "sờ" (nóng/lạnh, sần/trơn) có tự nhiên với bé không.
 - Trang lệnh hai bước: bé có nhớ được bước hai không.
+- Trang ôn không còn ô gợi ý (từ 24/12): bé có tự tìm ra chỗ đặt, chỗ chạm không, hay phải chờ bàn tay gợi ý.
 - Một bé chạm loạn xạ rất nhanh (5 cú mỗi giây, liên tục) làm Màn 4 kéo dài quá 10 phút vì app trả lời từng lượt chọn sai. Ở nhịp chạm của trẻ (khoảng 1 cú mỗi giây) màn chơi hết bình thường và không câu nào của Chồi bị cắt.
 
 ## Kết quả các bộ kiểm

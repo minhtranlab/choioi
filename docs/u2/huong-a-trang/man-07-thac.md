@@ -247,6 +247,15 @@ Kỹ năng: `L2.W.FEEL.02`
 
 - **Chồi:** Clue eight: it says “pip”, and it has a tail!  
   *Manh mối số tám: nó kêu “pip” và nó có đuôi!*
+- → **Bé lật trang.**
+
+## Trò thưởng: Pha lê trong hang (chơi tự do, không có đúng sai)
+
+- **Chồi:** Play time! Tap the crystals, and light up the cave!  
+  *Giờ chơi rồi! Con chạm vào pha lê cho hang sáng lên nhé!*
+- → **Bé chơi trò thưởng.**
+- Khen · **Chồi:** The cave is full of light!  
+  *Cả hang sáng rực rồi!*
 - **Chồi:** Up the steps, to the lookout!  
   *Leo bậc thang lên chòi ngắm nào!*
 - → **Bé lật trang.**

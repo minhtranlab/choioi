@@ -220,6 +220,15 @@ Kỹ năng: `L2.W.BODY.02`
 
 - **Chồi:** Clue one: a footprint with three big toes!  
   *Manh mối số một: dấu chân có ba ngón to!*
+- → **Bé lật trang.**
+
+## Trò thưởng: Chọc bong bóng xà phòng (chơi tự do, không có đúng sai)
+
+- **Chồi:** Play time! Pop the bubbles!  
+  *Giờ chơi rồi! Con chạm vào bong bóng cho vỡ nhé!*
+- → **Bé chơi trò thưởng.**
+- Khen · **Chồi:** Pop, pop, pop! You popped five bubbles!  
+  *Bụp, bụp, bụp! Con làm vỡ năm cái bong bóng!*
 - **Chồi:** Let’s follow the footprints up Pine Hill!  
   *Mình đi theo dấu chân lên Đồi Thông nào!*
 - → **Bé lật trang.**

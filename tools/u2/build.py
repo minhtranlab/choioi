@@ -39,6 +39,7 @@ for p in sorted(glob.glob(os.path.join(ROOT, 'art', 'u2', '**', '*.svg'), recurs
 css = open(os.path.join(SRC, 'u2.css'), encoding='utf-8').read()
 js = [open(os.path.join(SRC, 'u2-may.js'), encoding='utf-8').read()]
 for p in sorted(glob.glob(os.path.join(SRC, 'man-*.js'))): js.append(open(p, encoding='utf-8').read())
+js.append(open(os.path.join(SRC, 'tro-thuong.js'), encoding='utf-8').read())   # the reward game of each chapter
 js.append('u2boot();')
 for j in js:
     if '</script' in j.lower(): sys.exit('build: </script trong mã')

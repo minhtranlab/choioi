@@ -231,6 +231,15 @@ Kỹ năng: `L2.M.SORT.03`
 
 - **Chồi:** Clue ten: Pip is our new friend!  
   *Manh mối số mười: Pip là bạn mới của tụi mình!*
+- → **Bé lật trang.**
+
+## Trò thưởng: Ú oà với Pip (chơi tự do, không có đúng sai)
+
+- **Chồi:** Pip is hiding. Tap the rocks!  
+  *Pip đang trốn. Con chạm vào các tảng đá nhé!*
+- → **Bé chơi trò thưởng.**
+- Khen · **Chồi:** Peekaboo! You found Pip and friends!  
+  *Ú oà! Con tìm ra Pip và các bạn rồi!*
 - **Polly:** Party! Party!  
   *Mở hội! Mở hội!*
 - → **Bé lật trang.**

@@ -421,6 +421,15 @@ Kỹ năng: `L2.E.LS.03`
 
 - **Chồi:** The last card: a photo with Pip!  
   *Tấm thẻ cuối cùng: ảnh chụp cùng Pip!*
+- → **Bé lật trang.**
+
+## Trò thưởng: Bắn pháo hoa (chơi tự do, không có đúng sai)
+
+- **Chồi:** Play time! Tap the sky, and make fireworks!  
+  *Giờ chơi rồi! Con chạm lên trời để bắn pháo hoa nhé!*
+- → **Bé chơi trò thưởng.**
+- Khen · **Chồi:** Boom! What a party for Pip!  
+  *Bùm! Đêm hội của Pip vui quá!*
 - **Chồi:** See you tomorrow, Pip!  
   *Hẹn gặp lại ngày mai nhé, Pip!*
 - → **Bé lật trang.**

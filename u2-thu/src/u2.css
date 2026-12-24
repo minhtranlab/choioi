@@ -144,3 +144,9 @@ body.u2 .caption .u2who{display:inline-block;font:900 .62em Nunito,sans-serif;fo
 .u2p circle.hl0,.u2p circle.hl{fill:transparent;stroke:none}
 .u2p.counted circle.hl0,.u2p.right circle.hl0,.u2p.lit circle.hl0{fill:var(--pl)}.u2p.counted circle.hl,.u2p.right circle.hl,.u2p.lit circle.hl{fill:#FFD21F}
 .u2zone.tron{border-radius:50%}
+
+/* 24/12 · trò thưởng sau mỗi màn */
+.u2fly{z-index:5;cursor:pointer;border:0;background:none;padding:0}
+.u2p.lit{filter:drop-shadow(0 0 10px #FFD21F) brightness(1.18)}
+.u2p.lit2{filter:drop-shadow(0 0 12px #FFF3A8) brightness(1.3)}
+.u2z.u2sky{z-index:3}

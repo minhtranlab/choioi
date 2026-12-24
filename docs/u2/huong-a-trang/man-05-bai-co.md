@@ -177,6 +177,15 @@ Kỹ năng: `L2.W.BODY.03`
 
 - **Chồi:** Clue six: it loves fruit!  
   *Manh mối số sáu: nó thích ăn quả!*
+- → **Bé lật trang.**
+
+## Trò thưởng: Bắt trái cây (chơi tự do, không có đúng sai)
+
+- **Chồi:** Play time! Catch the fruit!  
+  *Giờ chơi rồi! Con bắt lấy trái cây nhé!*
+- → **Bé chơi trò thưởng.**
+- Khen · **Chồi:** Yum! You caught eight!  
+  *Ngon quá! Con bắt được tám quả!*
 - **Chồi:** Something smells sweet, up on the hill!  
   *Trên đồi có mùi gì thơm quá!*
 - → **Bé lật trang.**

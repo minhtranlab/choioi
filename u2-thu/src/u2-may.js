@@ -377,7 +377,7 @@ function u2lines(L){ if(L.build) L.build(L,true); const out=[], add=(who,en,vi)=
       for(const R of d.rounds||[]){ pair(R.ask); pair(R.pr); if(R.pr&&R.pr[0].startsWith('You ')) pair(again(R.pr)); ops(R.pre); ops(R.then); (R.lab||[]).forEach(x=>pair(x)) }
       (d.lab||[]).forEach(x=>pair(x)); if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair(x));
       Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.anim) ops(d.anim) } }
-  if(L.clue) add('C',L.clue[1],L.clue[2]); if(L.bye) L.bye.forEach(l=>add(l[0],l[1],l[2])); if(L.build) L.build(L);
+  if(L.clue) add('C',L.clue[1],L.clue[2]); const R=U2.RW&&U2.RW[U2.L.indexOf(L)]; if(R){ pair(R.cmd); pair(R.pr) } if(L.bye) L.bye.forEach(l=>add(l[0],l[1],l[2])); if(L.build) L.build(L);
   return out }
 /** the lines of a chapter in the order they are said, with every thing the child does in between: [{t,n,ev:[{k:'say',role,who,en,vi}|{k:'act',what}]}]
     (roles: story · cmd · praise · echo (Polly repeats a word) · react (said only after a wrong answer)). Used by tools/u2/kiem_cau.py and tools/u2/xuat.py */
@@ -395,8 +395,11 @@ function u2walk(L,all){ if(L.build) L.build(L,all); const pages=[];
         act({count:'chạm và đếm',drag:'kéo thả',share:'chia',trace:'di ngón tay',hold:'nhấn giữ',seq:'chạm hai bước',body:'làm ngoài màn hình'}[d.k]||d.k); Object.values(d.onPut||{}).forEach(o=>ops(o)); (d.thenStep||[]).forEach(o=>ops(o)); if(d.anim) ops(d.anim) }
       if(Array.isArray(d.then)&&d.k!=='pick') ops(d.then); ops(d.done); if(d.k!=='pick') pair('praise',d.pr); (d.end||[]).forEach(l=>add('story',l[0],l[1],l[2])) }
     ops(P.after); act('lật trang'); pages.push({t:P.t,n:P.n||'',funny:!!P.funny,ev,kinds:(P.do?(Array.isArray(P.do)?P.do:[P.do]):[]).map(d=>d.k),sk:[...new Set((P.do?(Array.isArray(P.do)?P.do:[P.do]):[]).flatMap(d=>[d.sk,...(d.rounds||[]).map(R=>R.sk)]).filter(Boolean))]}) });
-  const ev=[]; if(L.build&&all) L.build(L); if(L.clue) ev.push({k:'say',role:'story',who:'C',en:u2clean(L.clue[1]),vi:u2clean(L.clue[2])}); (L.bye||[]).forEach(l=>ev.push({k:'say',role:l[0]==='P'&&u2clean(l[1]).split(/\s+/).length<=4?'echo':'story',who:l[0],en:u2clean(l[1]),vi:u2clean(l[2])})); ev.push({k:'act',what:'lật trang'});
-  pages.push({t:'the',n:'Thẻ manh mối vào sổ',ev,kinds:[],sk:[]}); return pages }
+  const ev=[], R=U2.RW&&U2.RW[U2.L.indexOf(L)], bye=e=>(L.bye||[]).forEach(l=>e.push({k:'say',role:l[0]==='P'&&u2clean(l[1]).split(/\s+/).length<=4?'echo':'story',who:l[0],en:u2clean(l[1]),vi:u2clean(l[2])}));
+  if(L.build&&all) L.build(L); if(L.clue) ev.push({k:'say',role:'story',who:'C',en:u2clean(L.clue[1]),vi:u2clean(L.clue[2])}); if(!R) bye(ev); ev.push({k:'act',what:'lật trang'});
+  pages.push({t:'the',n:'Thẻ manh mối vào sổ',ev,kinds:[],sk:[]});
+  if(R){ const e2=[{k:'say',role:'cmd',who:'C',en:u2clean(R.cmd[0]),vi:u2clean(R.cmd[1])},{k:'act',what:'chơi trò thưởng'},{k:'say',role:'praise',who:'C',en:u2clean(R.pr[0]),vi:u2clean(R.pr[1])}]; bye(e2); e2.push({k:'act',what:'lật trang'}); pages.push({t:'thuong',n:'Trò thưởng: '+R.n,ev:e2,kinds:[R.k],sk:[]}) }
+  return pages }
 /** play a chapter. from…to: only those pages (no clue card). list: only these pages, in this order (for filming; to==='end': then the clue card) */
 async function u2level(li,from=0,to=null,list=null){ const L=U2.L[li]; ac(); try{ if(!window.__u2nomusic) Music.start() }catch(e){}
   RUN={aborted:false,start:Date.now(),lesson:100+li,u2:{li,pg:0,rec:false},replay:!!(u2S().done[li])}; abortFns.clear(); document.body.classList.add('u2'); renderPlay();
@@ -408,7 +411,7 @@ async function u2level(li,from=0,to=null,list=null){ const L=U2.L[li]; ac(); try
   try{ $('#card').innerHTML=''; const last=to==null||to==='end'?L.pages.length-1:Math.min(to,L.pages.length-1);
     const seq=list||[...Array(Math.max(0,last-from+1)).keys()].map(k=>k+from);
     for(const i of seq){ if(window.__u2sai) window.__autoWrong=window.__u2sai[li+':'+i]||0; sc=await u2page(L,i,sc); if(!list){ u2S().at={li,pg:i+1}; saveLocal() } }
-    if(list?to==='end':to==null){ await u2clue(li,sc); ended=!list } }
+    if(list?to==='end':to==null){ sc=await u2clue(li,sc); if(u2hasRW(li)&&(!list||U2.q.get('thuong')==='1')) sc=await u2reward(li,sc); ended=!list } }
   catch(e){ if(e!==ABORT) console.error(e) }
   const silent=RUN.silent; RUN.aborted=true; [...abortFns].forEach(f=>{ try{ f() }catch(e){} }); abortFns.clear(); Hand.hide(); unpinHand(); try{ speechSynthesis.cancel() }catch(e){} try{ Music.stop() }catch(e){}
   if(ended){ u2S().done[li]=(u2S().done[li]||0)+1; u2S().at=null; save() }
@@ -416,7 +419,54 @@ async function u2level(li,from=0,to=null,list=null){ const L=U2.L[li]; ac(); try
 /** the end of a chapter: the clue card goes into the Clue Book (one kind of thing to collect, like the map pieces of Unit 1) */
 async function u2clue(li,old){ const L=U2.L[li]; const pg=el(`<div class="u2pg"><div class="u2end"><div class="u2card">${L.clue?u2art(L.clue[0]):''}<b></b>${S.child&&S.child.name?`<i>${esc(S.child.name)}</i>`:''}</div><div class="u2who2" style="width:min(56cqh,36cqw)">${u2whoSVG(li+1)}</div></div></div>`); const sc={pg,box:pg,ids:{},P:{t:'doc'}};
   await u2show(sc,old); SFX.magic(); confetti(); if(L.clue){ $('.u2card b',pg).textContent=isVi()?L.clue[2]:L.clue[1]; await say(L.clue[1],L.clue[2],{q:false}) }
-  for(const l of L.bye||[]) await say(l[1],l[2],{who:l[0],q:false}); await u2turn(sc) }
+  if(!u2hasRW(li)) for(const l of L.bye||[]) await say(l[1],l[2],{who:l[0],q:false}); await u2turn(sc); return sc }
+
+/* ---------------- the reward game after each chapter (24/12): free play, nothing can go wrong, it ends by itself ----------------
+   pop: things fly by, tap them · music: tap the keys, each one sings · peek: tap the hiding places · fire: tap the sky */
+const u2hasRW=li=>!!(U2.RW&&U2.RW[li])&&U2.q.get('thuong')!=='0';
+function u2rwNudge(pick,click){ let n=0,t=null,off=false; const arm=()=>{ clearTimeout(t); if(!off&&!AUTO) t=setTimeout(go,[5000,7000,9000][Math.min(n,2)]*Math.max(.3,SPEED)) };
+  const go=async()=>{ if(off) return; const e=pick(); n++; if(e&&e.isConnected){ try{ await Hand.moveTo(center(e),500); await Hand.tap(); if(n>=3&&click&&!off) click(e) }catch(_){} Hand.hide() } arm() };
+  arm(); return {hit(){ n=0; arm() },stop(){ off=true; clearTimeout(t); Hand.hide() }} }
+const U2RW={
+  async pop(sc,R){ const g=gate(); let n=0, alive=true, id=0, tm=null; u2num(sc,0); const quick=AUTO&&HASH==='auto';
+    const hit=e=>{ if(!alive||e.dataset.hit) return; e.dataset.hit='1'; delete e.dataset.live; n++; nd.hit(); if(R.sfx) u2sfx(R.sfx); else SFX.pop(); tone(520+n*40,.1,'triangle',.1); burst(center(e),{n:8}); u2num(sc,n); e.getAnimations().forEach(a=>a.pause()); e.classList.add('u2pop'); setTimeout(()=>e.remove(),220); if(n>=R.goal){ alive=false; setTimeout(()=>g.done(),quick?5:u2ms(500)) } };
+    const spawn=()=>{ if(!alive||sc.box.querySelectorAll('.u2fly').length>=(R.max||5)) return; const k=id++, art=R.art[k%R.art.length], w=R.w||10, x=(R.x0||18)+((k*37)%((R.x1||82)-(R.x0||18)));
+      const e=el(`<button class="u2p u2fly" style="width:${w}%">${u2art(art)}</button>`); e.dataset.live='1'; e.dataset.id='rw'+k; e.dataset.art=art; e.dataset.on='*'; sc.box.append(e);
+      const dur=quick?900:u2ms(R.ms||6200)*(0.85+((k*13)%7)/20); let K;
+      if(R.dir==='across'){ const b=(R.b0||52)+((k*29)%((R.b1||84)-(R.b0||52))); e.style.bottom=b+'%'; K=[{left:'-10%'},{left:'110%'}] }
+      else if(R.from){ e.style.left=x+'%'; K=[{left:R.from[0]+'%',bottom:R.from[1]+'%'},{left:(R.from[0]+x)/2+'%',bottom:'70%',offset:.45},{left:x+'%',bottom:'112%'}] }
+      else { e.style.left=x+'%'; K=[{bottom:'-20%',translate:'-50% 0'},{bottom:'46%',translate:'calc(-50% + 4cqw) 0',offset:.5},{bottom:'112%',translate:'-50% 0'}] }
+      const a=e.animate(K,{duration:dur,easing:'linear'}); a.onfinish=()=>e.remove(); e.addEventListener('click',ev=>{ ev.stopPropagation(); hit(e) }) };
+    const nd=u2rwNudge(()=>sc.box.querySelector('.u2fly:not([data-hit])'),hit);
+    tm=setInterval(spawn,quick?120:u2ms(R.every||1100)); spawn(); abortFns.add(()=>{ alive=false; clearInterval(tm) });
+    if(AUTO) (async()=>{ while(alive&&RUN&&!RUN.aborted){ await u2wait(u2kidMs()+70); const e=sc.box.querySelector('.u2fly:not([data-hit])'); if(e) e.click() } })();
+    try{ await g.p }finally{ alive=false; clearInterval(tm); nd.stop(); sc.box.querySelectorAll('.u2fly').forEach(e=>e.remove()) } },
+  async music(sc,R){ const els=R.keys.map(i=>sc.ids[i]), g=gate(), F=R.notes||[523,587,659,784,880,1047,1175,1319,1568], mv=R.mover&&sc.ids[R.mover]; let n=0, over=false; u2num(sc,0);
+    const hit=e=>{ if(over) return; const i=els.indexOf(e); n++; nd.hit(); tone(F[i%F.length],.42,'triangle',.13); tone(F[i%F.length]*2,.2,'sine',.04); e.classList.remove('u2pop'); void e.offsetWidth; e.classList.add('u2pop'); e.classList.add(R.stay?'lit2':'lit'); if(!R.stay) setTimeout(()=>e.classList.remove('lit'),450); burst(center(e),{n:4}); u2num(sc,n);
+      if(mv){ const p=u2pos(e); u2mv(mv,p.x+(R.dx||0),p.b+(R.dy||0),200,{arc:8}).catch(()=>{}) } if(n>=R.goal){ over=true; setTimeout(()=>g.done(),AUTO&&HASH==='auto'?5:u2ms(600)) } };
+    els.forEach(e=>{ e.dataset.live='1'; e.addEventListener('click',ev=>{ ev.stopPropagation(); hit(e) }) });
+    const nd=u2rwNudge(()=>els[n%els.length],hit);
+    if(AUTO) (async()=>{ while(!over&&RUN&&!RUN.aborted){ await u2wait(u2kidMs()+70); els[n%els.length].click() } })();
+    try{ await g.p }finally{ nd.stop(); els.forEach(e=>{ delete e.dataset.live }) } },
+  async peek(sc,R){ const g=gate(), places=R.hides.map(h=>sc.ids[h[0]]); let n=0;
+    const hit=p=>{ if(p.dataset.hit) return; const h=R.hides[places.indexOf(p)], c=sc.ids[h[1]]; p.dataset.hit='1'; delete p.dataset.live; nd.hit(); p.classList.add('u2shake'); setTimeout(()=>p.classList.remove('u2shake'),900); u2sfx(h[2]||'pop'); c.classList.remove('hide'); const q=u2pos(c); u2mv(c,q.x+(h[4]||0),q.b+(h[3]==null?12:h[3]),320,{arc:3}).catch(()=>{}); burst(center(p),{n:6}); n++; u2num(sc,n); if(n>=places.length) setTimeout(()=>g.done(),AUTO&&HASH==='auto'?5:u2ms(900)) };
+    places.forEach(p=>{ p.dataset.live='1'; p.addEventListener('click',ev=>{ ev.stopPropagation(); hit(p) }) }); u2num(sc,0);
+    const nd=u2rwNudge(()=>places.find(p=>!p.dataset.hit),hit);
+    if(AUTO) (async()=>{ for(const p of places){ await u2wait(u2kidMs()+70); if(!RUN||RUN.aborted) return; p.click() } })();
+    try{ await g.p }finally{ nd.stop() } },
+  async fire(sc,R){ const g=gate(); let n=0, over=false; const z=el('<button class="u2z u2sky" style="left:50%;top:31%;width:100%;aspect-ratio:200/86;border-radius:0"></button>'); z.dataset.live='1'; z.dataset.id='sky'; sc.box.append(z); u2num(sc,0);
+    const at=(x,b)=>{ if(over) return; n++; nd.hit(); const f=el(`<div class="u2p u2pop" data-on="*" style="left:${x}%;bottom:${b-8}%;width:${13+(n%3)*4}%;pointer-events:none;z-index:2">${u2art('do/phao-hoa')}</div>`); sc.box.append(f); u2sfx('firework'); u2num(sc,n);
+      setTimeout(()=>{ f.animate([{opacity:1},{opacity:0}],{duration:u2ms(700),fill:'forwards'}).finished.then(()=>f.remove(),()=>f.remove()) },u2ms(650)); if(n>=R.goal){ over=true; setTimeout(()=>g.done(),AUTO&&HASH==='auto'?5:u2ms(1100)) } };
+    z.addEventListener('click',ev=>{ ev.stopPropagation(); const r=sc.box.getBoundingClientRect(); if(ev.clientX||ev.clientY) at((ev.clientX-r.left)/r.width*100,100-(ev.clientY-r.top)/r.height*100); else at(20+(n*23)%60,56+(n*11)%30) });
+    const nd=u2rwNudge(()=>z,()=>at(20+(n*23)%60,56+(n*11)%30));
+    if(AUTO) (async()=>{ while(!over&&RUN&&!RUN.aborted){ await u2wait(u2kidMs()+70); z.click() } })();
+    try{ await g.p }finally{ nd.stop(); z.remove() } },
+};
+async function u2reward(li,old){ const R=U2.RW[li], L=U2.L[li], P={t:'lam',n:R.n,bg:R.bg,cast:R.cast||[],props:R.props||[],de:'trò thưởng'}, sc=u2scene(P); RUN.u2.pg=L.pages.length; RUN.u2.sc=sc; RUN.gate=false; RUN.qfn=null; unpinHand(); Hand.hide();
+  if(U2.TRIAL&&U2.q.get('nhan')!=='0') sc.pg.append(el(`<i class="u2kind">Chơi</i>`)); u2log({ev:'page',t:'thuong',n:L.pages.length,title:R.n}); setCaption('',''); const c=$('#caption'); if(c) c.innerHTML='';
+  await u2show(sc,old); RUN.qfn=()=>say(R.cmd[0],R.cmd[1],{replay:true}); await say(R.cmd[0],R.cmd[1],{q:true}); RUN.gate=true; turn('kid'); sc.box.classList.add('u2busy');
+  try{ await U2RW[R.k](sc,R) }finally{ sc.box.classList.remove('u2busy') } turn(null); u2num(sc,null);
+  SFX.magic(); confetti(); await say(R.pr[0],R.pr[1],{q:false}); for(const l of L.bye||[]) await say(l[1],l[2],{who:l[0],q:false}); await u2turn(sc); return sc }
 /** the mystery picture: the parts of Pip found so far are in colour, the rest is a dark shape */
 function u2whoSVG(n){ const s=u2art('do/pip-ghep'); return s.replace(/data-k="(\d+)"/g,(m,k)=>+k<n?m:m+' class="mys"').replace(/<\/svg>\s*$/,(n<9?`<text class="qm" x="${n<3?60:22}" y="${n<3?62:40}" text-anchor="middle">?</text>`:'')+'</svg>') }
 

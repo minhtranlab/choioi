@@ -185,6 +185,15 @@ Kỹ năng: `L2.E.WR.03`
 
 - **Chồi:** Clue two: it can jump across the stream!  
   *Manh mối số hai: nó nhảy được qua suối!*
+- → **Bé lật trang.**
+
+## Trò thưởng: Đàn đá qua suối (chơi tự do, không có đúng sai)
+
+- **Chồi:** Play time! Tap the stones, and make music!  
+  *Giờ chơi rồi! Con chạm vào đá để chơi nhạc nhé!*
+- → **Bé chơi trò thưởng.**
+- Khen · **Chồi:** Ribbit! What a happy song!  
+  *Ộp ộp! Bài nhạc vui quá!*
 - **Chồi:** Next, we look in the forest.  
   *Tiếp theo, mình vào rừng tìm nhé.*
 - → **Bé lật trang.**

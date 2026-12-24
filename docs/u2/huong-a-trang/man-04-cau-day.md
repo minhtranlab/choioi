@@ -231,6 +231,15 @@ Kỹ năng: `L2.M.POS.01`
 
 - **Chồi:** Clue five: little hands, with three fingers!  
   *Manh mối số năm: bàn tay nhỏ xíu, có ba ngón!*
+- → **Bé lật trang.**
+
+## Trò thưởng: Cô vịt qua cầu (chơi tự do, không có đúng sai)
+
+- **Chồi:** Play time! Tap the planks, and help the duck across!  
+  *Giờ chơi rồi! Con chạm vào ván cầu để giúp cô vịt qua cầu nhé!*
+- → **Bé chơi trò thưởng.**
+- Khen · **Chồi:** Quack, quack! The duck is across.  
+  *Quạc, quạc! Cô vịt qua cầu rồi.*
 - **Chồi:** Picnic time, in the meadow!  
   *Ra bãi cỏ ăn trưa thôi!*
 - → **Bé lật trang.**

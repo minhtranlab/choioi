@@ -233,6 +233,15 @@ Kỹ năng: `L2.E.WR.03`
 
 - **Chồi:** Clue three: it is heavy, and its bed is still hot!  
   *Manh mối số ba: nó nặng, và cái ổ của nó vẫn còn nóng!*
+- → **Bé lật trang.**
+
+## Trò thưởng: Ai trốn trong bụi cây? (chơi tự do, không có đúng sai)
+
+- **Chồi:** Who is hiding? Tap the bushes!  
+  *Ai đang trốn thế? Con chạm vào các bụi cây nhé!*
+- → **Bé chơi trò thưởng.**
+- Khen · **Chồi:** Peekaboo! You found everyone!  
+  *Ú oà! Con tìm ra hết các bạn rồi!*
 - **Chồi:** The footprints go on, to an old wooden gate.  
   *Dấu chân đi tiếp tới một cái cổng gỗ cũ.*
 - → **Bé lật trang.**
