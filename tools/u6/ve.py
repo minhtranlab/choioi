@@ -104,8 +104,9 @@ def duong_bien(plain=False):
     if not plain: s += ''.join(f'<rect x="{x}" y="80" width="3" height="10" fill="#fff" {S(1)}/>' for x in range(-398, 600, 26)) + f'<path d="M-400 83 H600" stroke="#fff" stroke-width="2.2"/><path d="M-400 82 H600 M-400 84.2 H600" stroke="{PL}" stroke-width=".7"/>'
     return s + road(90, True)
 def night(inner):
-    """a place at night: the same picture under a dark blue veil, with stars and a moon"""
+    """a place at night: the same picture under a dark blue veil, with stars and a moon (the corner cloud is taken out)"""
     body = re.sub(r'^<svg[^>]*>|</svg>$', '', inner)
+    body = re.sub(r'<path transform="translate\(-16 6\) scale\(0\.8\)"[^>]*/>', '', body, count=1)   # no cloud next to the moon: rows of four cards need the room
     stars = ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#FFF3B0"/>' for x, y, r in [(-120, 20, 1), (-60, 34, .8), (58, 12, 1), (96, 30, .8), (128, 10, 1), (150, 26, .8), (240, 30, 1), (300, 12, .8), (-200, 34, 1), (40, 28, .7), (184, 8, .8)])
     return body + f'<rect x="-400" y="-300" width="1000" height="700" fill="#0E1640" opacity=".7"/>' + stars + f'<circle cx="-8" cy="17" r="8" fill="#FFF3B0" {S()}/><circle cx="-11" cy="14.6" r="1.8" fill="#EBD98A"/><circle cx="-5.4" cy="19.6" r="1.3" fill="#EBD98A"/>'
 nen('pho', pho()); nen('pho-tron', pho(plain=True)); nen('nga-tu', pho(zebra=True)); nen('nga-tu-tron', pho(plain=True, zebra=True)); nen('tram-xe', pho(stop=True))

@@ -158,5 +158,6 @@ body.u6 .caption .u6who{display:inline-block;font:900 .62em Nunito,sans-serif;fo
 .u6signcard~.u6trace,.u6signcard~.u6start{z-index:5}
 
 /* Unit 6 */
-.u6opt.wide{max-width:27cqw}.u6opt.wide>svg{width:auto;max-width:100%}
+.u6row{width:max-content}.u6opt.wide{max-width:min(27cqw,32cqh)}.u6opt.wide>svg{width:auto;max-width:100%}
 .u6z[style*="border-radius:14px"].right{background:none;box-shadow:0 0 0 4px #58B592,0 0 0 7px rgba(255,255,255,.85)}
+.u6opt.wide.w4{max-width:27cqh;padding:0 10px}

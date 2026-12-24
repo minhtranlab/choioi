@@ -1,7 +1,7 @@
 # Màn 10 · Đêm Đom Đóm (The Firefly Night)
 
 đếm tiếp tới 20 và "I feel proud"), 2 trạm chọn theo dữ liệu của bé (những điều bé chọn sai nhiều nhất trong Màn 0–9; chưa có dữ liệu:
-gộp đến 10 + phần còn thiếu). Cuối: hát "The Wheels on the Bus", tấm vé cuối cùng, Sổ Vé còn trang trắng (để ngỏ cho "My Book" của Unit 7).
+gộp đến 10 + phần còn thiếu). Cuối: hát bài "Off We Go" (lời tự viết cho chuyến đi này), tấm vé cuối cùng, Sổ Vé còn trang trắng (để ngỏ cho "My Book" của Unit 7).
 
 Tấm vé cuối màn: “The last ticket: the Firefly Night!” · *Tấm vé cuối cùng: Đêm Đom Đóm!*
 
@@ -374,15 +374,15 @@ Kỹ năng: `L2.M.NUM.15`, `L2.E.LS.03`
   *Nghe này, giọng của con đấy!*
 - → **Bé lật trang.**
 
-## Trang 19 · Làm · Hát: The Wheels on the Bus
+## Trang 19 · Làm · Hát: Off We Go (bài hát của chuyến đi)
 
 - **Chồi:** Sing with us, and roll your arms like wheels!  
   *Con hát cùng cả đội và quay hai tay như bánh xe nhé!*
 - → **Bé làm ngoài màn hình.**
-- **Chồi:** The wheels on the bus go round and round, round and round, round and round.  
-  *“The wheels on the bus go round and round, round and round, round and round.”*
-- **Chồi:** The wheels on the bus go round and round, all through the town!  
-  *“The wheels on the bus go round and round, all through the town!”*
+- **Chồi:** By bus, by train, by boat, by truck: off we go, off we go!  
+  *“By bus, by train, by boat, by truck: off we go, off we go!”*
+- **Chồi:** From the playground to the cove: home before the sun is low!  
+  *“From the playground to the cove: home before the sun is low!”*
 - Khen · **Chồi:** You sang and rolled with everyone!  
   *Con hát và quay tay cùng mọi người rồi!*
 - → **Bé lật trang.**

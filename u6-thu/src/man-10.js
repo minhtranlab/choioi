@@ -13,7 +13,7 @@
     ask:['Five fireflies play hide and seek. I see two: how many are hiding in the jar?','Năm con đom đóm chơi trốn tìm. Mình thấy hai con: mấy con đang trốn trong lọ?'],lab:[['Two is what I see. How many do I not see?','Hai là số con mình thấy. Còn mấy con mình không thấy?'],null,['Four is too many. Two are out here!','Bốn thì nhiều quá. Có hai con ở ngoài này rồi!']],
     pr:['Three were hiding: two and three make five!','Ba con đang trốn: hai với ba là năm!'],then:[['par',[['show','f3'],['show','f4'],['show','f5'],['sfx','twinkle']]]]}})},
   names:{keys:['name:'],page:()=>({t:'lam',n:'Trạm theo dữ liệu: tên xe',bg:T,cast:[],props:[],
-   do:{k:'pick',cards:[['do/truc-thang'],['do/dau-tau'],['do/thuyen'],['do/xe-tai']],rowAt:'top',optCls:'wide',sk:SK.t2,lab:[['That is the helicopter.','Đó là trực thăng.'],['That is the train.','Đó là tàu hoả.'],['That is the boat.','Đó là chiếc thuyền.'],['That is the truck.','Đó là xe tải.']],rounds:[
+   do:{k:'pick',cards:[['do/truc-thang'],['do/dau-tau'],['do/thuyen'],['do/xe-tai']],rowAt:'top',optCls:'wide w4',sk:SK.t2,lab:[['That is the helicopter.','Đó là trực thăng.'],['That is the train.','Đó là tàu hoả.'],['That is the boat.','Đó là chiếc thuyền.'],['That is the truck.','Đó là xe tải.']],rounds:[
     {ok:1,c:'name:train',ask:['Mum wants to know every ride. Which one is the train?','Mẹ Pip muốn biết từng chiếc xe. Hình nào là tàu hoả?'],pr:['You found the train!','Con tìm ra tàu hoả rồi!']},
     {ok:3,c:'name:truck',ask:['Which one is the truck?','Hình nào là xe tải?'],pr:['You found the truck!','Con tìm ra xe tải rồi!']},
     {ok:0,c:'name:helicopter',ask:['And which one is the helicopter?','Còn hình nào là trực thăng?'],pr:['You found the helicopter!','Con tìm ra trực thăng rồi!']}]}})},

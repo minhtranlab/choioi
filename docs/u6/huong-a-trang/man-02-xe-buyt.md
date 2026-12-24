@@ -148,8 +148,8 @@ Kỹ năng: `L2.M.ADD.05`
 
 - **Chồi:** Ten seats, ten people: the bus is full!  
   *Mười ghế, mười người: xe đầy rồi!*
-- **Chồi:** The wheels on the bus go round and round, all through the town.  
-  *Bánh xe buýt quay tròn, quay tròn, qua khắp phố phường.*
+- **Chồi:** The bus rolls on through the busy town, and the whole team hums a song.  
+  *Xe lăn bánh qua phố đông, và cả đội ngân nga một bài hát.*
 - → **Bé lật trang.**
 
 ## Trang 13 · Làm · Ôn Màn 1: truck; xe nào nhanh

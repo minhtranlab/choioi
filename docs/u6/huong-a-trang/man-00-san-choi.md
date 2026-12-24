@@ -41,7 +41,7 @@ Kỹ năng: `L2.M.POS.02`
 
 - **Lam:** We cannot walk so far in one day: how will we get there?  
   *Đi bộ một ngày không tới được đâu: mình tới đó bằng cách nào?*
-- **Na:** Then we go by bus, by train, and by boat!  
+- **Na:** Let’s go by bus, by train, and by boat!  
   *Vậy mình đi xe buýt, đi tàu hoả, rồi đi thuyền!*
 - → **Bé lật trang.**
 

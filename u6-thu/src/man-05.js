@@ -4,7 +4,7 @@
 (()=>{ const {A,KIDS,pip,SK,sign}=U6.H, B='ben-song', W='song';
  const bag=(id,x,b,o)=>A(id,'bao',x,b,{w:7,...(o||{})});
  const BANK=[['Lam',6,4,{w:14}],['Na',18,4,{w:14}],['Ben',30,4,{w:14}]], PB=a=>pip(41,a||'pip',{w:12});   // the bank of 'ben-song' ends at 46%: nobody stands in the water
- const CREW=[['Lam',39,25,{w:13,z:1,on:'th'}],['Na',52,25,{w:13,z:1,on:'th'}],['Ben',65,25,{w:13,z:1,on:'th'}],['Polly',80,34,{w:7,z:4,on:'th'}]], PIPB=a=>pip(27,a||'pip-vui',{b:29,w:11,z:1,on:'th'});
+ const CREW=[['Lam',39,25,{w:13,z:1,on:'th'}],['Na',52,25,{w:13,z:1,on:'th'}],['Ben',65,25,{w:13,z:1,on:'th'}],['Polly',80,34,{w:7,z:4,on:'th'}]], PIPB=a=>pip(27,a||'pip-vui',{b:32,w:12,z:1,on:'th'});
 U6.L[5]={key:'ben-song',en:'The River Landing',vi:'Bến sông',bg0:'ben-song',
  clue:['ve:do/thuyen','A ticket for the Ticket Book: the boat!','Một tấm vé cho Sổ Vé: chiếc thuyền!'],
  bye:[['C','Next, we ride down the river.','Tiếp theo, mình đi thuyền xuôi dòng sông nhé.']],

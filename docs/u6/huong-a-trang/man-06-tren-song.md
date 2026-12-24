@@ -139,8 +139,8 @@ Kỹ năng: `L2.W.ANIM.04`
 ## Trang 8 · Làm · Mới phụ: wheels, wings, engine; "It has wings."
 Kỹ năng: `L2.W.TRANS.04`
 
-- **Chồi:** A bus has wheels: they go round and round. Tap the wheels!  
-  *Xe buýt có “wheels”, bánh xe: chúng quay tròn, quay tròn. Con chạm vào bánh xe nhé!*
+- **Chồi:** A bus has wheels: they roll on the road. Tap the wheels!  
+  *Xe buýt có “wheels”, bánh xe: chúng lăn trên đường. Con chạm vào bánh xe nhé!*
 - Nếu chọn sai · **Chồi:** Those are wheels.  
   *Đó là bánh xe.*
 - Nếu chọn sai · **Chồi:** Those are wings.  

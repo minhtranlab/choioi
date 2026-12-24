@@ -203,7 +203,7 @@
 },
 {
 "part": "u6-man0",
-"en": "Then we go by bus, by train, and by boat!",
+"en": "Let’s go by bus, by train, and by boat!",
 "vi": "Vậy mình đi xe buýt, đi tàu hoả, rồi đi thuyền!",
 "who": "Na"
 },
@@ -1065,8 +1065,8 @@
 },
 {
 "part": "u6-man2",
-"en": "The wheels on the bus go round and round, all through the town.",
-"vi": "Bánh xe buýt quay tròn, quay tròn, qua khắp phố phường."
+"en": "The bus rolls on through the busy town, and the whole team hums a song.",
+"vi": "Xe lăn bánh qua phố đông, và cả đội ngân nga một bài hát."
 },
 {
 "part": "u6-man2",
@@ -2219,8 +2219,8 @@
 },
 {
 "part": "u6-man6",
-"en": "A bus has wheels: they go round and round. Tap the wheels!",
-"vi": "Xe buýt có “wheels”, bánh xe: chúng quay tròn, quay tròn. Con chạm vào bánh xe nhé!",
+"en": "A bus has wheels: they roll on the road. Tap the wheels!",
+"vi": "Xe buýt có “wheels”, bánh xe: chúng lăn trên đường. Con chạm vào bánh xe nhé!",
 "tiengAnhTrongCauViet": [
 "wheels"
 ]
@@ -4124,18 +4124,18 @@
 },
 {
 "part": "u6-man10",
-"en": "The wheels on the bus go round and round, round and round, round and round.",
-"vi": "“The wheels on the bus go round and round, round and round, round and round.”",
+"en": "By bus, by train, by boat, by truck: off we go, off we go!",
+"vi": "“By bus, by train, by boat, by truck: off we go, off we go!”",
 "tiengAnhTrongCauViet": [
-"The wheels on the bus go round and round, round and round, round and round."
+"By bus, by train, by boat, by truck: off we go, off we go!"
 ]
 },
 {
 "part": "u6-man10",
-"en": "The wheels on the bus go round and round, all through the town!",
-"vi": "“The wheels on the bus go round and round, all through the town!”",
+"en": "From the playground to the cove: home before the sun is low!",
+"vi": "“From the playground to the cove: home before the sun is low!”",
 "tiengAnhTrongCauViet": [
-"The wheels on the bus go round and round, all through the town!"
+"From the playground to the cove: home before the sun is low!"
 ]
 },
 {

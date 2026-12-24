@@ -3,7 +3,7 @@
    🔁 boat · bằng nhau / không bằng nhau · "It has ___. It can ___." (Unit 4) · tả tranh bằng hai câu (Unit 5) · chữ n, k (Unit 5) */
 (()=>{ const {A,KIDS,pip,SK,sign}=U6.H, W='song-chieu';
  const bag=(id,x,b,o)=>A(id,'bao',x,b,{w:7,...(o||{})});
- const BOAT=[A('th','thuyen-mo',50,8,{w:70,z:2,on:'nen'})], CREW=[['Lam',39,25,{w:13,z:1,on:'th'}],['Na',52,25,{w:13,z:1,on:'th'}],['Ben',65,25,{w:13,z:1,on:'th'}],['Polly',80,34,{w:7,z:4,on:'th'}]], PIPB=(a)=>pip(27,a||'pip',{b:29,w:11,z:1,on:'th'});
+ const BOAT=[A('th','thuyen-mo',50,8,{w:70,z:2,on:'nen'})], CREW=[['Lam',39,25,{w:13,z:1,on:'th'}],['Na',52,25,{w:13,z:1,on:'th'}],['Ben',65,25,{w:13,z:1,on:'th'}],['Polly',80,34,{w:7,z:4,on:'th'}]], PIPB=(a)=>pip(27,a||'pip',{b:32,w:12,z:1,on:'th'});
 U6.L[6]={key:'tren-song',en:'Down the River',vi:'Xuôi dòng sông',bg0:'song-chieu',
  clue:['ve:do/may-bay','A ticket for the Ticket Book: the plane!','Một tấm vé cho Sổ Vé: chiếc máy bay!'],
  bye:[['C','Next, the boat stops at the dock.','Tiếp theo, thuyền cập bến cảng.']],
@@ -24,9 +24,9 @@ U6.L[6]={key:'tren-song',en:'Down the River',vi:'Xuôi dòng sông',bg0:'song-ch
     {ok:'th',sk:SK.t3,c:'in:water',ask:['Two go in the sky. Which one goes in the water?','Hai chiếc đi trên trời. Chiếc nào đi dưới nước?'],lab:[['The plane goes in the sky.','Máy bay đi trên trời.'],['The helicopter goes in the sky.','Trực thăng đi trên trời.'],null],pr:['The boat goes in the water!','Thuyền đi dưới nước!']}]},
    {k:'mic',who:'Na',model:['It goes in the sky.','Nó đi trên trời.'],kws:['sky','goes'],x:50,b:90,sk:SK.t3}]},
  {t:'xem',n:'Cảnh hài: Pip vỗ tay như cánh máy bay, rơi phịch xuống thuyền',funny:1,bg:W,de:'các bạn ngồi trong thuyền',cast:[...CREW],props:[...BOAT,PIPB('pip-chao'),A('n1','giot-nuoc',30,44,{w:3,hide:1,z:5}),A('n2','giot-nuoc',44,48,{w:3,hide:1,z:5}),A('n3','giot-nuoc',58,46,{w:3,hide:1,z:5})],
-  anim:[['say','C','Pip wants to fly like the plane.','Pip muốn bay như máy bay.'],['par',[['cls','pip','u6hop',500],['sfx','pip']]],['mv','pip',27,42,350],['par',[['mv','pip',27,27,300],['sfx','splash'],['show','n1'],['show','n2'],['show','n3'],['art','pip','do/pip-ngoi']]],
+  anim:[['say','C','Pip wants to fly like the plane.','Pip muốn bay như máy bay.'],['par',[['cls','pip','u6hop',500],['sfx','pip']]],['mv','pip',27,44,350],['par',[['mv','pip',27,30,300],['sfx','splash'],['show','n1'],['show','n2'],['show','n3'],['art','pip','do/pip-ngoi']]],
    ['par',[['mv','n1',30,36,500],['mv','n2',44,38,500],['mv','n3',58,36,500],['face','lam','surprised'],['face','na','surprised'],['face','ben','surprised']]],['par',[['hide','n1'],['hide','n2'],['hide','n3']]],
-   ['say','Lam','Pip, you have no wings!','Pip ơi, bạn làm gì có cánh!'],['sfx','giggle']],end:[['pip',27,27,{art:'do/pip-ngoi'}]]},
+   ['say','Lam','Pip, you have no wings!','Pip ơi, bạn làm gì có cánh!'],['sfx','giggle']],end:[['pip',27,30,{art:'do/pip-ngoi'}]]},
  {t:'lam',n:'Mới: xếp xe về đúng chỗ: trên đường, dưới nước, trên trời',bg:'ba-noi',cast:[],props:[['zs','zone',50,66,70,{ar:3.6}],['zr','zone',24,5,40,{ar:2.3}],['zw','zone',76,5,40,{ar:2.3}],A('mb','may-bay',14,38,{w:18}),A('bus','xe-buyt',33,38,{w:17}),A('th','thuyen-mo',52,38,{w:17}),A('tt','truc-thang',70,38,{w:15}),A('tai','xe-tai',88,38,{w:16})],
   do:{k:'drag',items:[['mb','zs'],['bus','zr'],['th','zw'],['tt','zs'],['tai','zr']],at:{mb:[36,70],tt:[66,70],bus:[14,7],tai:[36,7],th:[76,8]},sk:SK.t3,c:'where:3',cmd:['On the road, in the water, or in the sky? Put each one where it goes!','Trên đường, dưới nước hay trên trời? Con đặt mỗi chiếc về đúng chỗ của nó nhé!'],
    bad:{mb:['A plane goes in the sky.','Máy bay đi trên trời.'],tt:['A helicopter goes in the sky.','Trực thăng đi trên trời.'],bus:['A bus goes on the road.','Xe buýt đi trên đường.'],tai:['A truck goes on the road.','Xe tải đi trên đường.'],th:['A boat goes in the water.','Thuyền đi dưới nước.']},pr:['You put them all in the right place!','Con đặt đúng chỗ hết rồi!']}},

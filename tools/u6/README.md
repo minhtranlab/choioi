@@ -52,3 +52,4 @@ Mỗi màn của Unit 6 có đúng 15 trang: Đọc 5 / Xem 2 / Làm 8 (trang L�
 ## Video
 
 `tools/u6/video/giong.py` cần Kokoro (`kokoro-v1.0.onnx`, `voices-v1.0.bin`) và Piper `vi_VN-vais1000-medium` trong thư mục `CHOI_MODELS` (mặc định `/home/claude/models`).
+- `ve_chung.py` là thư viện nét vẽ dùng chung (trời, mây, đất, hàng rào…) mà `ve.py` gọi; **không chạy riêng** (chạy riêng sẽ vẽ ra hình của Unit 4).
