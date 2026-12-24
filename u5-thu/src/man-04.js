@@ -3,19 +3,19 @@
    🔁 nhìn xem cái gì đổi khác · chữ n (lẫn o, m) · cây cần gì · xếp số 1–5 (Unit 4) · số liền sau (Unit 3: lời gợi ý "đếm tiếp") · buồn (Unit 1)
    Bé thấy trước (cây rũ, cây vàng), sửa (tưới, mang ra nắng), thấy cây khoẻ lại, rồi mới bị hỏi. */
 (()=>{ const {A,KIDS,PL,SK,sign,NUMLAB}=U5.H, G='goc-vuon', T='goc-vuon-tron', X5=[12,29,46,63,80];
- const ROW=(arts,tags)=>[...X5.map((x,i)=>A('c'+(i+1),arts[i],x,4,{w:arts[i].startsWith('ly')?8:10})),...X5.map((x,i)=>['t'+(i+1),'tag:'+tags[i],x+7.4,3,5.4,{hide:tags[i]===''}])];
+ const ROW=(arts,tags)=>[...X5.map((x,i)=>A('c'+(i+1),arts[i],x,4,{w:arts[i].startsWith('ly')?8:9.4})),...X5.map((x,i)=>['t'+(i+1),'tag:'+tags[i],x+8.6,3,7,{hide:tags[i]===''}])];
  const P5=['chau-cay','ly-mam','chau-cay','chau-cay','chau-cay'], TREE=[A('cay','cay-cao',93,4,{w:17,z:1}),A('to','to-chim',93,33,{w:8,z:2,on:'cay'})];
 U5.L[4]={key:'u-ru',en:'The Droopy Plant',vi:'Cái cây ủ rũ',bg0:'goc-vuon',
  clue:['do/nk-4','A page for the Plant Diary: the plant is green again!','Một trang cho Nhật ký cây: cái cây xanh trở lại!'],
  bye:[['C','Next, the big seed wakes up, and we go to the park.','Tiếp theo, hạt to thức dậy, và mình ra công viên nhé.']],
  pages:[
- {t:'doc',n:'Ben làm thẻ số cho từng chậu',bg:G,go:1,cast:[...KIDS],props:[A('c1','chau-cay',58,4,{w:10}),A('c2','chau-cay',72,4,{w:10}),['t1','tag:1',65.4,3,5.4],['t2','tag:2',79.4,3,5.4],A('to','chau-to-nut',91,4,{w:13})],
+ {t:'doc',n:'Ben làm thẻ số cho từng chậu',bg:G,go:1,cast:[...KIDS],props:[A('c1','chau-cay',53,4,{w:9.4}),A('c2','chau-cay',70,4,{w:9.4}),['t1','tag:1',61.6,3,7],['t2','tag:2',78.6,3,7],A('to','chau-to-nut',91.5,4,{w:13})],
   say:[['C','Ben makes number tags, so the diary knows which pot is which.','Ben làm thẻ số, để nhật ký biết chậu nào là chậu nào.'],['Ben','One, two, three, four, five!','Một, hai, ba, bốn, năm!']]},
  {t:'lam',n:'Ôn Unit 4: chạm thẻ số theo thứ tự 1–5',bg:T,cast:[],props:[3,1,5,2,4].map((n,i)=>['s'+n,'tag:'+n,[14,32,50,68,86][i],4,10,{z:3}]),
   do:{k:'order',ids:[1,2,3,4,5].map(n=>'s'+n),keepMark:1,sk:SK.n12,c:'order:1-5',cmd:['The tags are all mixed up. Tap them in order, from one to five!','Mấy tấm thẻ bị lộn xộn rồi. Con chạm theo thứ tự, từ một tới năm nhé!'],bad:['Look for the next number.','Con tìm số tiếp theo nhé.'],
    each:Object.fromEntries([1,2,3,4,5].map(n=>['s'+n,[cap(W[n])+'.',cap(VI_N[n])+'.']])),pr:['From one to five: in order!','Từ một tới năm: đúng thứ tự rồi!']}},
  {t:'xem',n:'Cảnh hài: chim sẻ mượn thẻ số 4 về làm số nhà',funny:1,bg:T,cast:[],props:[...ROW(P5,['1','2','3','4','5']).filter(p=>p[0]!=='c5'&&p[0]!=='t5'),...TREE,A('chim','chim',93,40,{w:7,z:4,on:'*'})],
-  anim:[['sfx','tweet'],['fly','chim',70.4,14,800],['par',[['fly','chim',87,30,800],['mv','t4',87,24,800,{arc:6}]]],['par',[['sfx','tweet'],['cls','chim','u5hop',700]]],
+  anim:[['sfx','tweet'],['fly','chim',71.6,16,800],['par',[['fly','chim',87,30,800],['mv','t4',87,23,800,{arc:6}]]],['par',[['sfx','tweet'],['cls','chim','u5hop',700]]],
    ['say','C','The sparrow borrows a tag for its nest, like a little door number!','Chim sẻ mượn một tấm thẻ về treo trước tổ, như một cái số nhà tí hon!'],['sfx','giggle']]},
  {t:'lam',n:'Mới phụ: thiếu số nào (trong 1–5, rồi trong 6–10)',bg:T,cast:[],props:ROW(P5,['1','2','3','4','5']).map(p=>p[0]==='t4'?[...p.slice(0,5),{hide:1}]:p),
   do:[{k:'pick',cards:[['num:2'],['num:4'],['num:6']],rowAt:'top',ok:1,sk:SK.n14,c:'missing:1-5',ask:['Look at the tags: one, two, three, then five. Which number is missing?','Con nhìn các tấm thẻ: một, hai, ba, rồi tới năm. Thiếu số nào nhỉ?'],
@@ -23,8 +23,8 @@ U5.L[4]={key:'u-ru',en:'The Droopy Plant',vi:'Cái cây ủ rũ',bg0:'goc-vuon',
    {k:'pick',pre:[['par',[...[1,2,3,4,5].map(i=>['art','c'+i,'do/ly-mam']),...[6,7,8,9,10].map((n,i)=>['art','t'+(i+1),'tag:'+n]),['hide','t3'],['sfx','magic']]]],cards:[['num:5'],['num:10'],['num:8']],rowAt:'top',ok:2,sk:SK.n14,c:'missing:6-10',
     ask:['Ben’s cups have tags, too: six, seven, then nine, ten. Which number is missing?','Ly của Ben cũng có thẻ: sáu, bảy, rồi tới chín, mười. Thiếu số nào nhỉ?'],
     lab:[['Five comes before six. Count on: six, seven…','Số năm đứng trước số sáu. Con đếm tiếp nhé: sáu, bảy…'],['Ten is there already. Count on: six, seven…','Số mười có rồi. Con đếm tiếp nhé: sáu, bảy…'],null],pr:['Eight is missing!','Thiếu số tám!'],then:[['show','t3'],['sfx','pop']]}]},
- {t:'doc',n:'Chậu số 4 trông không khoẻ',bg:T,cast:[['Lam',14,4,{w:15,f:'sad'}]],props:[A('c3','chau-cay',40,4,{w:11}),['t3','tag:3',48,3,5.4],A('c4','chau-cay-ru',62,4,{w:11}),['t4','tag:4',70,3,5.4],A('c5','chau-cay',84,4,{w:11}),['t5','tag:5',92,3,5.4]],
-  say:[['C','Pot number four does not look well: it hangs its head.','Chậu số bốn trông không khoẻ: nó gục đầu xuống.'],['Lam','Oh no! I feel sad.','Ôi không! Mình thấy buồn quá.']]},
+ {t:'doc',n:'Chậu số 4 trông không khoẻ',bg:T,cast:[['Lam',14,4,{w:15,f:'sad'}]],props:[A('c3','chau-cay',38,4,{w:11}),['t3','tag:3',47.6,3,7],A('c4','chau-cay-ru',60,4,{w:11}),['t4','tag:4',69.6,3,7],A('c5','chau-cay',82,4,{w:11}),['t5','tag:5',91.6,3,7]],
+  say:[['C','Pot number four does not look well: it hangs its head.','Chậu số bốn trông không khoẻ: nó gục đầu xuống.'],['Lam','Oh no, I feel sad.','Ôi không, mình thấy buồn quá.']]},
  {t:'lam',n:'Ôn: cây nào khác hôm qua',bg:T,cast:[],props:[A('trang','tr-cay',14,4,{w:20,rot:-4}),A('a','chau-cay',42,4,{w:13}),A('b','chau-cay-ru',64,4,{w:13}),A('c','chau-cay',86,4,{w:13})],
   do:{k:'pick',opts:['a','b','c'],ok:'b',sk:SK.pl4,c:'new:droop',ask:['Yesterday, every plant stood up straight. Which one looks different today?','Hôm qua cây nào cũng đứng thẳng. Hôm nay cây nào trông khác đi?'],
    lab:[['That plant looks the same as yesterday.','Cây đó vẫn giống hôm qua.'],null,['That plant looks the same as yesterday.','Cây đó vẫn giống hôm qua.']],pr:['That plant is drooping today!','Hôm nay cây đó rũ xuống rồi!']}},
@@ -45,9 +45,9 @@ U5.L[4]={key:'u-ru',en:'The Droopy Plant',vi:'Cái cây ủ rũ',bg0:'goc-vuon',
     {ok:'xanh',c:'pl3:which',ask:['And which plant had water and sun?','Còn cây nào có đủ nước và nắng?'],pr:['Water and sun: the plant is green!','Đủ nước, đủ nắng: cây xanh tốt!']}]},
    {k:'mic',who:'Na',pre:[['say','Na','The plant is green.','Cái cây xanh tốt.']],model:['The plant is green.','Cái cây xanh tốt.'],kws:['plant','green'],x:50,b:87,sk:SK.ls3}]},
  {t:'xem',n:'Cảnh hài: Lam bê cả xô nước',funny:1,bg:T,cast:[['Lam',14,4,{w:15,pose:'cam-do'}],['Ben',52,4,{w:15,dir:'trai'}],PL(84,{w:9,dir:'trai'})],props:[['xo','do/xo',15,10,8,{z:4,on:'lam'}],A('n1','nuoc',40,16,{w:6,hide:1,z:5}),A('n2','nuoc',40,16,{w:6,hide:1,z:5})],
-  anim:[['say','Lam','Water! Lots and lots of water!','Nước đây! Thật là nhiều nước!'],['par',[['walk','lam',30,4,700],['mv','xo',31,10,700]]],['face','ben','surprised'],['say','Ben','Not too much, Lam!','Đừng tưới nhiều quá, Lam ơi!'],
+  anim:[['say','Lam','Lots and lots of water!','Thật là nhiều nước đây!'],['par',[['walk','lam',30,4,700],['mv','xo',31,10,700]]],['face','ben','surprised'],['say','Ben','Not too much, Lam!','Đừng tưới nhiều quá, Lam ơi!'],
    ['par',[['rot','xo',70,250],['mv','xo',40,8,250],['show','n1'],['show','n2'],['sfx','splash']]],['par',[['mv','n1',84,18,500,{arc:20}],['mv','n2',80,10,550,{arc:24}]]],['par',[['hide','n1'],['hide','n2'],['cls','polly','u5hop',800],['sfx','drip']]],
-   ['say','P','I am not a plant!','Tớ có phải cái cây đâu!'],['sfx','giggle']]},
+   ['say','P','I’m not a plant!','Tớ có phải cây đâu!'],['sfx','giggle']]},
  {t:'lam',n:'Ôn: chữ n (lẫn o, m)',bg:T,cast:[['Ben',12,4,{w:15,pose:'chi-tay'}]],props:[A('pic','to-chim',56,5,{w:17})],
   do:{k:'pick',cards:[['ltr:m'],['ltr:n'],['ltr:o']],rowAt:'top',sk:SK.ph10,lab:[['That letter is for monkey.','Chữ đó là chữ đầu của “monkey”.'],['That letter is for nest.','Chữ đó là chữ đầu của “nest”.'],['That letter is for orange.','Chữ đó là chữ đầu của “orange”.']],rounds:[
    {ok:1,c:'ltr:n',ask:['Ben makes letter tags for the diary. Which letter does *nest* start with?','Ben làm thẻ chữ cho cuốn nhật ký. “Nest” bắt đầu bằng chữ nào?'],pr:['Nest starts with n!','“Nest” bắt đầu bằng chữ “n”!']},

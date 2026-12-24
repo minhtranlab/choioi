@@ -37,7 +37,7 @@ U5.L[7]={key:'bu-nhin',en:'The Scarecrow',vi:'Bạn bù nhìn',bg0:'goc-vuon',
   anim:[['fly','polly',36,4,500],['par',[['cls','polly','u5hop',600],['sfx','pop']]],['say','P','Aaah! Who is that?','Áaa! Ai thế kia?'],['fly','polly',92,4,700],
    ['par',[['fly','chim',18,54,900],['sfx','tweet']]],['say','C','The sparrow is not scared at all: it likes the hat!','Chim sẻ chẳng sợ chút nào: nó còn thích cái mũ nữa!'],
    ['par',[['art','pip','do/pip-vui'],['sfx','magic']]],['fly','chim',70,27,800],['par',[['sfx','achoo'],['cls','pip','u5hop',700],['fly','chim',40,60,500]]],['sfx','giggle']]},
- {t:'lam',n:'Mới: gọi tên hình đã dùng',bg:T,de:'bốn tấm hình ghép chồng lên cái cọc thành bù nhìn',cast:[],props:SC(50),
+ {t:'lam',n:'Mới: gọi tên hình đã dùng',bg:'co-tron',de:'bốn tấm hình ghép chồng lên cái cọc thành bù nhìn',cast:[],props:SC(50),
   do:{k:'pick',cards:[[SH.c],[SH.t],[SH.s],[SH.r]],rowAt:'top',sk:SK.sh6,lab:[['That is a circle.','Đó là hình tròn.'],['That is a triangle.','Đó là hình tam giác.'],['That is a square.','Đó là hình vuông.'],['That is a rectangle.','Đó là hình chữ nhật.']],rounds:[
    {ok:1,c:'shape:used',pre:[['cls','tg','u5hop',800]],ask:['Look at our scarecrow. What shape is the hat?','Con nhìn bạn bù nhìn xem. Cái mũ là hình gì?'],pr:['The hat is a triangle!','Cái mũ là hình tam giác!']},
    {ok:0,c:'shape:used',pre:[['cls','tron','u5hop',800]],ask:['What shape is the head?','Cái đầu là hình gì?'],pr:['The head is a circle!','Cái đầu là hình tròn!']},

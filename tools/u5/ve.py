@@ -183,6 +183,7 @@ do('tam-go', 60, 60, f'<rect x="2" y="2" width="56" height="56" rx="6" fill="#F6
 # ================================================================== cờ, nhật ký, các trang nhật ký
 def flag(c): return f'<path d="M0 3 H18" {S(1.4)}/><path d="M2 3 H16 L9 19Z" fill="{c}" {S(1.6)}/>'
 do('co-vang', 18, 20, flag('#FFD21F')); do('co-xanh', 18, 20, flag('#4CB86B'))
+do('sao-co', 160, 60, f'<rect x="6" y="6" width="4.4" height="54" rx="1.5" fill="#C98A52" {S(1.5)}/><rect x="149.6" y="6" width="4.4" height="54" rx="1.5" fill="#C98A52" {S(1.5)}/><rect x="2" y="8" width="156" height="3.4" rx="1.6" fill="#E2B978" {S(1.4)}/>')
 do('nhat-ky', 40, 50, f'<rect x="4" y="3" width="33" height="45" rx="4" fill="#3FA35B" {S(2)}/><rect x="4" y="3" width="7" height="45" rx="3" fill="#2F7F47" {S(1.6)}/><rect x="15" y="10" width="18" height="15" rx="3" fill="#F6E7C8" {S(1.3)}/>' + stem('M24 22 V16', 1.3) + leaf(24, 17, -4, -3, GR, .4, .9) + leaf(24, 17, 4, -3, GR, .4, .9) + f'<path d="M15 32 h18 M15 38 h12" stroke="#BFE8CF" stroke-width="2" stroke-linecap="round"/>')
 def page(name, inner, k=1, dy=0, extra='', no=None):
     """một trang nhật ký: tờ giấy có lỗ gáy, bên trong là hình thu nhỏ của thứ vừa xảy ra"""

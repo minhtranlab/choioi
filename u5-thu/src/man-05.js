@@ -3,7 +3,7 @@
    🔁 thiếu nước, thiếu nắng · số còn thiếu trong 1–10 (dãy bắt đầu ở giữa) · dài/ngắn (Unit 2) · nhiều hơn (Unit 3)
    Vòng hỏi của chữ k không dùng từ bắt đầu bằng c làm đáp án sai (c và k cùng một âm). Từ màn này bé ký hai chữ đầu của tên. */
 (()=>{ const {A,KIDS,PL,SK,sign}=U5.H, G='goc-vuon', C='cong-vien', T='cong-vien-tron', TX=[13,37,61,85];
- const TREES=tags=>[...TX.map((x,i)=>A('cay'+(i+1),'cay-cao',x,4,{w:17,z:1})),...TX.map((x,i)=>['t'+(i+1),'tag:'+tags[i],x+9.6,3,5.6,{z:2,hide:tags[i]===''}])];
+ const TREES=tags=>[...TX.map((x,i)=>A('cay'+(i+1),'cay-cao',x,4,{w:17,z:1})),...TX.map((x,i)=>['t'+(i+1),'tag:'+tags[i],x+10.4,3,7.4,{z:2,on:'cay'+(i+1),hide:tags[i]===''}])];
  const KITE=[A('cay','cay-cao',84,4,{w:22,z:1}),A('dieu','dieu',84,36,{w:9,z:2,rot:24,on:'cay'})];
 U5.L[5]={key:'cay-cao',en:'The Tall Trees',vi:'Hàng cây cao',bg0:'cong-vien',
  clue:['do/nk-5','A page for the Plant Diary: the big plant and its stick!','Một trang cho Nhật ký cây: cái cây to và cây que chống!'],
@@ -38,16 +38,16 @@ U5.L[5]={key:'cay-cao',en:'The Tall Trees',vi:'Hàng cây cao',bg0:'cong-vien',
    {k:'pick',cards:[['num:10'],['num:9']],rowAt:'top',ok:0,sk:SK.n13,c:'more:10v9',ask:['And which is *more*: ten, or nine?','Còn số nào *nhiều* hơn: mười hay chín?'],lab:[null,['Nine is less. Ten comes after nine.','Chín thì ít hơn. Mười đứng sau chín mà.']],pr:['Ten is more than nine!','Mười thì nhiều hơn chín!']}]},
  {t:'xem',n:'Cảnh hài: Ben vác cây que dài',funny:1,bg:T,cast:[['Ben',26,4,{w:15,pose:'cam-do'}],['Lam',56,4,{w:15,dir:'trai'}],['Na',76,4,{w:15,dir:'trai'}],PL(94,{w:8,dir:'trai'})],props:[['que','do/que-dai',34,12,34,{z:5,on:'ben'}]],
   anim:[['say','Ben','I found the longest stick in the park!','Mình tìm được cây que dài nhất công viên!'],['par',[['dir','ben','trai'],['rot','que',-12,250],['mv','que',22,13,250],['sfx','whoosh']]],['par',[['dir','ben','phai'],['rot','que',10,250],['mv','que',38,13,250],['sfx','whoosh'],['face','lam','surprised'],['pose','lam','ngoi'],['face','na','surprised'],['pose','na','ngoi']]],
-   ['par',[['fly','polly',46,17,600],['rot','que',0,200]]],['say','P','Wheee!','Uyyy!'],['say','Ben','Sorry! This stick is very long.','Xin lỗi nhé! Cây que này dài quá.'],['par',[['pose','lam','dung'],['pose','na','dung'],['face','lam','happy'],['face','na','happy'],['sfx','giggle']]]]},
+   ['par',[['fly','polly',46,17,600],['rot','que',0,200]]],['say','P','Wheee!','Uyyy!'],['say','Ben','Sorry, this stick is very long!','Xin lỗi nhé, cây que này dài quá!'],['par',[['pose','lam','dung'],['pose','na','dung'],['face','lam','happy'],['face','na','happy'],['sfx','giggle']]]]},
  {t:'doc',n:'Một con diều mắc trên cây',bg:T,cast:[...KIDS],props:[...KITE,A('chim','chim',68,36,{w:7,z:3,on:'*'})],
-  say:[['C','Up in a tree, a kite is stuck!','Trên cây có một con diều bị mắc!'],['Ben','A kite! I will draw it in the diary.','Con diều kìa! Mình sẽ vẽ nó vào nhật ký.']]},
+  say:[['C','Up in a tree, a kite is stuck!','Trên cây có một con diều bị mắc!'],['Ben','I will draw the kite in the diary.','Mình sẽ vẽ con diều vào nhật ký.']]},
  {t:'lam',n:'Mới phụ: âm đầu của kite và key; chữ k',bg:T,cast:[],props:[A('trang','tr-dieu',50,4,{w:24})],
   do:[{k:'pick',cards:[['do/chia-khoa'],['do/mat-troi']],rowAt:'top',ok:0,sk:SK.ph10,c:'ltr:k',ask:['Which one starts like *kite*: *key*, or *sun*?','Từ nào bắt đầu giống “kite”: “key” hay “sun”?'],
     lab:[null,['Kite, sun: they do not start the same.','“Kite”, “sun”: hai từ này bắt đầu không giống nhau.']],pr:['Kite, key: they start the same!','“Kite”, “key”: hai từ bắt đầu giống nhau!']},
    {k:'pick',cards:[['ltr:n'],['ltr:o'],['ltr:k']],rowAt:'top',ok:2,sk:SK.ph10,c:'ltr:k',ask:['Kite and key start with *k*. Tap the letter *k*!','“Kite” và “key” bắt đầu bằng chữ “k”. Con chạm vào chữ “k” nhé!'],
     lab:[['That letter is for nest.','Chữ đó là chữ đầu của “nest”.'],['That letter is for orange.','Chữ đó là chữ đầu của “orange”.'],null],pr:['You found the letter k!','Con tìm ra chữ “k” rồi!']}]},
  {t:'lam',n:'Mới phụ: tô chữ k cạnh hình con diều',bg:'bang-go',cast:[],props:[['bc','do/but-chi',68,70,5,{z:7,rot:20,on:'*'}]],
-  do:{k:'write',ch:'k',at:[50,48],size:1,mover:'bc',dx:1.5,sk:SK.wr10,c:'write:k',cmd:['Ben wants the kite’s letter next to his drawing. Write *k* for kite!','Ben muốn viết chữ của con diều cạnh hình vẽ. Con viết chữ “k” cho con diều nhé!'],pr:['You wrote the letter k!','Con viết được chữ “k” rồi!']}},
+  do:{k:'write',ch:'k',at:[50,54],size:.84,mover:'bc',dx:1.5,sk:SK.wr10,c:'write:k',cmd:['Ben wants the kite’s letter next to his drawing. Write *k* for kite!','Ben muốn viết chữ của con diều cạnh hình vẽ. Con viết chữ “k” cho con diều nhé!'],pr:['You wrote the letter k!','Con viết được chữ “k” rồi!']}},
  {t:'xem',n:'Cảnh hài: chim sẻ gỡ diều, Polly bị diều kéo bay',funny:1,bg:T,cast:[['Na',20,4,{w:15}],PL(48,{w:9})],props:[...KITE,A('chim','chim',66,40,{w:7,z:3,on:'*'})],
   anim:[['fly','chim',80,42,600],['par',[['sfx','tweet'],['cls','dieu','u5shake',500]]],['par',[['mv','dieu',62,30,700],['rot','dieu',0,400]]],['fly','polly',62,22,600],['say','P','I have got it!','Tớ giữ được rồi!'],
    ['par',[['sfx','whoosh'],['mv','dieu',40,62,1200],['mv','polly',40,54,1200],['face','na','surprised']]],['say','P','Help! Hello! Help!','Cứu với! Xin chào! Cứu với!'],['say','Na','Hold on, Polly!','Bám chắc vào, Polly!'],

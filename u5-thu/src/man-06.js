@@ -10,7 +10,7 @@ U5.L[6]={key:'pip-tham',en:'Pip Comes to Visit',vi:'Pip tới thăm',bg0:'goc-vu
  pages:[
  {t:'xem',n:'Cổng mở: Pip và mẹ Pip tới thăm',bg:G,cast:[...KIDS],props:[pip(120,'pip-vui'),MUM(140)],
   anim:[['sfx','thump'],['par',[['mv','me',84,4,1400],['mv','pip',104,4,1400]]],['par',[['mv','pip',56,4,600,{arc:14}],['sfx','pip']]],['par',[['pose','lam','nhay'],['pose','na','nhay'],['pose','ben','nhay'],['cls','pip','u5hop',900]]],
-   ['say','Na','Pip! You came to play!','Pip! Bạn lên chơi với tụi mình!'],['say','C','Pip’s mum walked with Pip all the way up the river.','Mẹ Pip đã dắt Pip đi ngược dòng sông suốt cả quãng đường.']]},
+   ['say','Na','Pip, you came to play!','Pip, bạn lên chơi với tụi mình!'],['say','C','Pip’s mum walked with Pip all the way up the river.','Mẹ Pip đã dắt Pip đi ngược dòng sông suốt cả quãng đường.']]},
  {t:'doc',n:'Hạt của mẹ thành cây rồi',bg:G,cast:[...KIDS],props:[pip(53,'pip-o'),A('c1','chau-cay',65,4,{w:9}),A('to','to-que',80,4,{w:15})],
   say:[['C','Pip looks at the pots: the seeds from mum are plants now!','Pip nhìn mấy cái chậu: hạt của mẹ thành cây cả rồi!'],['Lam','And the big one is taller than you, Pip!','Cây to còn cao hơn cả Pip đấy!']]},
  {t:'lam',n:'Ôn: số nào nhiều hơn, số nào ít hơn (chỉ mặt số)',bg:T,cast:[],props:[pip(14,'pip'),A('c1','chau-cay',50,4,{w:13}),A('c2','chau-cay',76,4,{w:13})],
@@ -29,7 +29,7 @@ U5.L[6]={key:'pip-tham',en:'Pip Comes to Visit',vi:'Pip tới thăm',bg0:'goc-vu
     {ok:'hat',c:'stages:first',ask:['And what was there first of all?','Còn đầu tiên thì có gì?'],pr:['First of all, a seed!','Đầu tiên là hạt!']}]},
    {k:'mic',who:'Ben',pre:[['say','Ben','First a seed, then a sprout.','Trước tiên là hạt, sau đó là mầm.']],model:['First a seed, then a sprout.','Trước tiên là hạt, sau đó là mầm.'],kws:['first','seed','then','sprout'],x:50,b:87,ms:5200,sk:SK.ls3}]},
  {t:'xem',n:'Cảnh hài: Pip diễn hạt, mầm, cây rồi ngã ngồi',funny:1,bg:T,cast:[['Lam',12,4,{w:15}],['Na',28,4,{w:15}]],props:[pip(62,'pip-ngu',{w:15})],
-  anim:[['say','C','Pip plays the seed…','Pip làm cái hạt…'],['wait',400],['par',[['art','pip','do/pip-ngoi'],['sfx','pop']]],['say','C','…the sprout…','…rồi làm cái mầm…'],['par',[['art','pip','do/pip-vui'],['mv','pip',62,10,300,{arc:6}],['sfx','magic']]],['say','C','…and the plant!','…rồi làm cái cây!'],
+  anim:[['wait',400],['par',[['art','pip','do/pip-ngoi'],['sfx','pop']]],['say','C','Pip plays the seed, then the sprout…','Pip làm cái hạt, rồi làm cái mầm…'],['par',[['art','pip','do/pip-vui'],['mv','pip',62,10,300,{arc:6}],['sfx','magic']]],['say','C','…and now the plant!','…và giờ thì làm cái cây!'],
    ['par',[['mv','pip',62,4,200],['art','pip','do/pip-ngoi'],['sfx','thump'],['face','lam','surprised'],['face','na','surprised']]],['par',[['pose','lam','nhay'],['pose','na','nhay'],['face','lam','happy'],['face','na','happy'],['sfx','giggle']]]]},
  {t:'doc',n:'Pip đói, hít hít mấy cây đậu',bg:T,cast:[['Na',88,4,{w:15,dir:'trai',f:'surprised'}]],props:[pip(34,'pip-o',{w:14}),A('c1','chau-cay',52,4,{w:11}),A('c2','chau-cay',66,4,{w:11})],pre:[['sfx','sniff']],
   say:[['C','All that growing makes Pip hungry, and Pip sniffs the little plants.','Diễn cái cây xong thì Pip đói bụng, và Pip hít hít mấy cái cây nhỏ.'],['Na','No, Pip: not our plants!','Đừng mà Pip: cây của tụi mình đấy!']]},

@@ -52,6 +52,6 @@ U5.L[3]={key:'mam',en:'The First Sprout',vi:'Cái mầm đầu tiên',bg0:'goc-v
    more:['Now split the five stones another way!','Giờ con chia năm viên sỏi theo một cách khác nhé!'],same:['That is the same as before. Try another way!','Cách này giống lúc nãy rồi. Con thử cách khác nhé!'],empty:['One pot has no stones! Put some in each pot.','Có một chậu chưa có viên nào! Chậu nào cũng phải có sỏi nhé.'],
    pr:['You split five in two ways!','Con tách năm theo hai cách rồi!']}},
  {t:'doc',n:'Tấm biển treo trên cây; chậu to vẫn im',bg:G,cast:[...KIDS],props:[...TREE,['bien','bien:n',70,4,10],A('toc','chau-to',54,4,{w:13})],
-  say:[['C','The sign stands by the tree: n for nest.','Tấm biển đứng cạnh cái cây: chữ “n” của “nest”.'],['Lam','And the big seed? Still sleeping!','Còn hạt to thì sao? Vẫn đang ngủ!']]},
+  say:[['C','The sign stands by the tree: n for nest.','Tấm biển đứng cạnh cái cây: chữ “n” của “nest”.'],['Lam','And the big seed is still sleeping!','Còn hạt to thì vẫn đang ngủ!']]},
  sign(G,['C','Page four of the Plant Diary: the first sprout.','Trang bốn của Nhật ký cây: cái mầm đầu tiên.']),
 ]}; })();
