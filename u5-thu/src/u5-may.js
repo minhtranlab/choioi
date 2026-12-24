@@ -228,11 +228,11 @@ const u5wrongNow=()=>AUTO&&window.__autoWrong&&Math.random()<window.__autoWrong;
 /** a question with choices (the rule of phiếu #6): the choices can be tapped at once. Right before the question ends: the question
  *  stops, praise. Wrong before the question ends: not a wrong answer: "Listen!", and the question again. Wrong twice: the hand goes
  *  to the answer and stays. Returns true when right at the first counted try. */
-async function u5pick(sc,opts,ok,ask,{lab=null,sk=null,c='',pr=null,again=null,retry=['Try again!','Con thử lại nhé!'],oks=null}={}){
+async function u5pick(sc,opts,ok,ask,{lab=null,sk=null,c='',pr=null,again=null,retry=['Try again!','Con thử lại nhé!'],oks=null,who=null}={}){
   const OK=oks&&oks.length?oks:[ok]; ok=OK[0];
   opts.forEach((o,i)=>{ delete o.dataset.ok; o.classList.remove('hint','nope','right'); if(OK.includes(i)) o.dataset.ok='1' });
-  let wrong=0, phase='ask', gen=0; const asking=()=>{ const my=++gen; phase='ask'; return say(ask[0],ask[1],{q:true}).then(()=>{ if(my===gen) phase='wait' }) };
-  RUN.qfn=()=>say(ask[0],ask[1],{replay:true}); const stamp=q=>q.then(i=>({i,t:performance.now()})); let fbEnd=-1e9, lastW=-1e9;   /* when each tap came: a tap made while Chồi was answering, or within 1.5 s of the last counted wrong one, is not a new wrong answer */
+  let wrong=0, phase='ask', gen=0; const asking=()=>{ const my=++gen; phase='ask'; return say(ask[0],ask[1],{q:true,who:who||undefined}).then(()=>{ if(my===gen) phase='wait' }) };
+  RUN.qfn=()=>say(ask[0],ask[1],{replay:true,who:who||undefined}); const stamp=q=>q.then(i=>({i,t:performance.now()})); let fbEnd=-1e9, lastW=-1e9;   /* when each tap came: a tap made while Chồi was answering, or within 1.5 s of the last counted wrong one, is not a new wrong answer */
   let tapP=stamp(u5tapOnce(opts)), askP=asking().catch(e=>{ if(e===ABORT) throw e });
   let over=false; const auto=async()=>{ if(!AUTO) return; try{ await askP }catch(e){} for(let k=0;k<60&&!over;k++){ await u5wait(u5kidMs()); if(!RUN||RUN.aborted||over) return; if(k<2&&u5wrongNow()){ const w=opts.findIndex((o,i)=>!OK.includes(i)); if(w>=0){ opts[w].click(); await u5wait(u5kidMs()*2+400*SPEED); continue } } opts[ok].click(); await u5wait(600*SPEED+60) } }; auto();
   for(;;){ const {i,t}=await tapP; unpinHand();
@@ -285,13 +285,13 @@ const U5DO={
     const rounds=D.rounds||[{...D,pre:null}];   // a single question: its 'pre' was already played by the page (Unit 3 found it played twice)
     opts.forEach(o=>{ delete o.dataset.used; o.classList.remove('counted','used','zoomme') }); if(D.ring) opts.forEach(o=>{ if(!/^zm/.test(o.dataset.id||'')) o.classList.add('ring') });
     for(const R of rounds){ if(R.pre) await u5anim(sc,R.pre);
-      const ok=typeof R.ok==='number'?R.ok:(D.opts||[]).indexOf(R.ok); const first=await u5pick(sc,opts,ok,R.ask,{lab:R.lab||D.lab,sk:R.sk||D.sk,c:R.c||D.c,pr:R.pr,again:R.replay&&R.pre?()=>u5anim(sc,R.pre):null,oks:R.oks?R.oks.map(x=>(D.opts||[]).indexOf(x)):null});
+      const ok=typeof R.ok==='number'?R.ok:(D.opts||[]).indexOf(R.ok); const first=await u5pick(sc,opts,ok,R.ask,{lab:R.lab||D.lab,sk:R.sk||D.sk,c:R.c||D.c,pr:R.pr,again:R.replay&&R.pre?()=>u5anim(sc,R.pre):null,oks:R.oks?R.oks.map(x=>(D.opts||[]).indexOf(x)):null,who:R.who||D.who||null});
       if(R.then) await u5anim(sc,R.then); if(rounds.length>1){ await sleep(350); opts.forEach(o=>o.classList.remove('right','hint')) } }
     if(D.cards&&!D.keep) sc.pg.querySelector('.u5row').remove() },
   /* drag: each thing to its place. {items:[[id,zoneId]…], bad:[en,vi] | {id:[en,vi]}, snapTo:{zoneId:[x,b]}} */
   async drag(sc,D){ const items=D.items.map(([i])=>sc.ids[i]), zones=[...new Set(D.items.map(([,z])=>z).concat(D.zones||[]))].map(z=>sc.ids[z]), G=D.grp||null, fits=(t,z)=>G&&!z.dataset.full&&G[z.dataset.id]===G[t.dataset.id], want=t=>G?(zones.find(z=>fits(t,z))||zones[0]):sc.ids[D.items.find(([i])=>i===t.dataset.id)[1]];
     let wrong=0, left=items.length; const g=gate(), cnt={};
-    const put=async(t,z)=>{ if(z!==want(t)&&!fits(t,z)){ if(u5burstW()){ t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); return false } wrong++; if(wrong===1) u5rec(D.sk,D.c,false); if(wrong>=2) want(t).classList.add('hint'); t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); boing(); const L=u5lab(D.bad,t.dataset.id); if(L) say(L[0],L[1],{gap:0,q:false,react:true}).catch(()=>{}); return false }
+    const put=async(t,z)=>{ if(D.adj&&z!==want(t)&&(D.adj[want(t).dataset.id]||[]).includes(z.dataset.id)) z=want(t); if(z!==want(t)&&!fits(t,z)){ if(u5burstW()){ t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); return false } wrong++; if(wrong===1) u5rec(D.sk,D.c,false); if(wrong>=2) want(t).classList.add('hint'); t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); boing(); const L=u5lab(D.bad,t.dataset.id); if(L) say(L[0],L[1],{gap:0,q:false,react:true}).catch(()=>{}); return false }
       t.dataset.used='1'; if(G) z.dataset.full='1'; sc.box.classList.remove('u5guide'); zones.forEach(q=>q.classList.remove('hint')); const zi=z.dataset.id, k=cnt[zi]=(cnt[zi]||0)+1, sp=D.spread==null?4:D.spread, zp=u5pos(z), zw=parseFloat(z.style.width)||10, tw=parseFloat(t.style.width)||6;
       const at=D.at&&D.at[t.dataset.id]; setOff(t,0,0); await u5mv(t,at?at[0]:zp.x+(D.stack?0:((k-1)%3-1)*sp),at?at[1]:zp.b+(D.lift==null?zw*.18:D.lift)+(D.stack?(k-1)*D.stack:Math.floor((k-1)/3)*sp*.9),320,{arc:4}); t.style.zIndex=3; SFX.pop(); if(D.onPut&&D.onPut[t.dataset.id]) await u5anim(sc,D.onPut[t.dataset.id]); left--; if(!left) g.done(); return true };
     holdPlace(sc.box,items,()=>zones,{put,want}); items.forEach(t=>{ t.dataset.live='1' });
@@ -486,8 +486,8 @@ function u5allRecorded(L){ try{ const set=vSet(isVi()?'vi':'en'); if(!VOICE.idx[
 function u5lines(L){ if(L.build) L.build(L,true); const out=[], add=(who,en,vi)=>{ if(en) out.push({who:who||'C',en:u5clean(en),vi:u5clean(vi||'')}) }, ops=a=>{ for(const o of a||[]){ if(o[0]==='say') add(o[1],o[2],o[3]); if(o[0]==='par'||o[0]==='seq') ops(o[1]) } };
   const pair=(p,who)=>{ if(p) add(who,p[0],p[1]) };
   for(const P of L.pages){ (P.say||[]).forEach(l=>add(l[0],l[1],l[2])); ops(P.pre); ops(P.anim); ops(P.after);
-    for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ pair(d.cmd); ops(d.pre); ops(Array.isArray(d.then)?d.then:null); ops(d.done); pair(d.pr); if(d.pr&&d.pr[0].startsWith('You ')) pair(again(d.pr)); (d.end||[]).forEach(l=>add(l[0],l[1],l[2])); pair(d.ask); pair(d.first); pair(d.second); pair(d.third); pair(d.few); pair(d.many); pair(d.more); pair(d.same); pair(d.empty);
-      for(const R of d.rounds||[]){ pair(R.ask); pair(R.pr); if(R.pr&&R.pr[0].startsWith('You ')) pair(again(R.pr)); ops(R.pre); ops(R.then); (R.lab||[]).forEach(x=>pair(x)) }
+    for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ pair(d.cmd); ops(d.pre); ops(Array.isArray(d.then)?d.then:null); ops(d.done); pair(d.pr); if(d.pr&&d.pr[0].startsWith('You ')) pair(again(d.pr)); (d.end||[]).forEach(l=>add(l[0],l[1],l[2])); pair(d.ask,d.k==='pick'?d.who:null); pair(d.first); pair(d.second); pair(d.third); pair(d.few); pair(d.many); pair(d.more); pair(d.same); pair(d.empty);
+      for(const R of d.rounds||[]){ pair(R.ask,R.who||d.who); pair(R.pr); if(R.pr&&R.pr[0].startsWith('You ')) pair(again(R.pr)); ops(R.pre); ops(R.then); (R.lab||[]).forEach(x=>pair(x)) }
       (d.lab||[]).forEach(x=>pair(x)); if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair(x));
       Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.anim) ops(d.anim); if(d.k==='share'&&d.names){ pair(U5.unfair(d.names,0)); pair(U5.unfair(d.names,1)) } } }
   if(L.clue) add('C',L.clue[1],L.clue[2]); const R=U5.RW&&U5.RW[U5.L.indexOf(L)]; if(R){ pair(R.cmd); pair(R.pr) } if(L.bye) L.bye.forEach(l=>add(l[0],l[1],l[2])); if(L.build) L.build(L);
@@ -501,7 +501,7 @@ function u5walk(L,all){ if(L.build) L.build(L,all); const pages=[];
     ops(P.pre); (P.say||[]).forEach(l=>add('story',l[0],l[1],l[2])); ops(P.anim);
     for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ ops(d.pre); pair('cmd',d.cmd);
       if(d.k==='tap'||d.k==='order'){ if(d.bad) pair('react',d.bad); for(const id of d.ids){ act(d.k==='order'?'chạm theo thứ tự':'chạm'); if(d.then&&d.then[id]) ops(d.then[id]); const e=d.each&&d.each[id]; if(e) add('story',e[2],e[0],e[1]) } }
-      else if(d.k==='pick'){ for(const R of d.rounds||[d]){ ops(R.pre); pair('cmd',R.ask||d.ask); (R.lab||d.lab||[]).forEach(x=>pair('react',x)); act('chọn'); pair('praise',R.pr); ops(R.then) } }
+      else if(d.k==='pick'){ for(const R of d.rounds||[d]){ ops(R.pre); pair('cmd',R.ask||d.ask,R.who||d.who); (R.lab||d.lab||[]).forEach(x=>pair('react',x)); act('chọn'); pair('praise',R.pr); ops(R.then) } }
       else if(d.k==='mic'){ pair('cmd',d.ask||U5.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U5.COMMON[5].slice(1)) }
       else if(d.k==='split'){ pair('react',d.same); pair('react',d.empty); for(let w=0;w<(d.ways||1);w++){ if(w) pair('cmd',d.more); act('tách thành hai phần'); add('story','C','(Chồi nói hai phần, ví dụ:) Two and three make five.','(Chồi nói hai phần, ví dụ:) Hai với ba là năm.') } }
       else if(d.k==='sign'){ const T=U5.signT(d.n); pair('cmd',T[0]); act(d.n==='all'?'tô cả tên mình':d.n===2?'tô hai chữ đầu của tên mình':'tô chữ đầu của tên mình'); pair('praise',T[1]) }

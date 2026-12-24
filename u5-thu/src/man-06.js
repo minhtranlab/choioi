@@ -1,0 +1,58 @@
+/* MÀN 6 · Pip tới thăm (Pip Comes to Visit)
+   ⭐ cây lớn lên theo thứ tự: seed, sprout, plant; "First a seed, then a sprout." (PLANT.05) · ➕ một số gồm hai phần, gọi tên hai phần: "2 and 3 are parts of 5." (GRP.03)
+   🔁 số nào nhiều hơn, ít hơn · chữ k (lẫn n, o) · tách 5 (nền cho hai phần) · first, then, last (Unit 4) · con vật ăn gì (Unit 4)
+   Mẹ Pip đưa Pip lên thăm rồi về vịnh ngay trong màn này; Pip ở lại Sân chơi tới hết Unit 5. */
+(()=>{ const {A,KIDS,PL,SK,sign,pip}=U5.H, G='goc-vuon', T='goc-vuon-tron', X5=[29.6,39.8,50,60.2,70.4];
+ const MUM=(x,art)=>['me','do/'+(art||'me-pip-vui'),x,4,28,{z:2}], BOX=[A('k1','chau-dai',26,4,{w:30,z:1}),A('k2','chau-dai',74,4,{w:30,z:1})], PL5=xs=>xs.map((x,i)=>A('p'+(i+1),'cay-con',x,13.4,{w:6,z:2,on:'*'}));
+U5.L[6]={key:'pip-tham',en:'Pip Comes to Visit',vi:'Pip tới thăm',bg0:'goc-vuon',
+ clue:['do/nk-6','A page for the Plant Diary: seed, sprout, plant!','Một trang cho Nhật ký cây: hạt, mầm, cây!'],
+ bye:[['C','Next, some hungry birds come, and we build a friend for the garden.','Tiếp theo, có mấy chú chim đói bụng ghé qua, và mình dựng một người bạn cho khu vườn.']],
+ pages:[
+ {t:'xem',n:'Cổng mở: Pip và mẹ Pip tới thăm',bg:G,cast:[...KIDS],props:[pip(120,'pip-vui'),MUM(140)],
+  anim:[['sfx','thump'],['par',[['mv','me',84,4,1400],['mv','pip',104,4,1400]]],['par',[['mv','pip',56,4,600,{arc:14}],['sfx','pip']]],['par',[['pose','lam','nhay'],['pose','na','nhay'],['pose','ben','nhay'],['cls','pip','u5hop',900]]],
+   ['say','Na','Pip! You came to play!','Pip! Bạn lên chơi với tụi mình!'],['say','C','Pip’s mum walked with Pip all the way up the river.','Mẹ Pip đã dắt Pip đi ngược dòng sông suốt cả quãng đường.']]},
+ {t:'doc',n:'Hạt của mẹ thành cây rồi',bg:G,cast:[...KIDS],props:[pip(53,'pip-o'),A('c1','chau-cay',65,4,{w:9}),A('to','to-que',80,4,{w:15})],
+  say:[['C','Pip looks at the pots: the seeds from mum are plants now!','Pip nhìn mấy cái chậu: hạt của mẹ thành cây cả rồi!'],['Lam','And the big one is taller than you, Pip!','Cây to còn cao hơn cả Pip đấy!']]},
+ {t:'lam',n:'Ôn: số nào nhiều hơn, số nào ít hơn (chỉ mặt số)',bg:T,cast:[],props:[pip(14,'pip'),A('c1','chau-cay',50,4,{w:13}),A('c2','chau-cay',76,4,{w:13})],
+  do:[{k:'pick',cards:[['num:6'],['num:8']],rowAt:'top',ok:1,sk:SK.n13,c:'more:8v6',ask:['Pip counts the leaves: one plant has six, and one has eight. Which number is *more*?','Pip đếm lá: một cây có sáu lá, một cây có tám lá. Số nào *nhiều* hơn?'],lab:[['Six is less than eight.','Sáu thì ít hơn tám.'],null],pr:['Eight is more than six!','Tám thì nhiều hơn sáu!']},
+   {k:'pick',cards:[['num:4'],['num:9']],rowAt:'top',ok:0,sk:SK.n13,c:'less:4v9',ask:['And which number is *less*: four, or nine?','Còn số nào *ít* hơn: bốn hay chín?'],lab:[null,['Nine is more than four.','Chín thì nhiều hơn bốn.']],pr:['Four is less than nine!','Bốn thì ít hơn chín!']}]},
+ {t:'doc',n:'Ben giở nhật ký, các trang rơi lộn xộn',bg:T,cast:[['Ben',12,4,{w:15,f:'surprised'}]],props:[A('cay','tr-cay',36,3,{w:17,rot:-12}),A('hat','tr-hat',58,3,{w:17,rot:9}),A('mam','tr-mam',80,3,{w:17,rot:-6})],pre:[['sfx','whoosh']],
+  say:[['C','Ben opens the diary to show Pip, and the pages fall out!','Ben giở nhật ký ra cho Pip xem thì các trang rơi hết xuống đất!'],['Ben','Oh no: which one comes first?','Ôi không: trang nào trước nhỉ?']]},
+ {t:'lam',n:'Mới: xếp ba trang theo thứ tự seed, sprout, plant',bg:T,cast:[],props:[A('cay','tr-cay',22,3,{w:20}),A('hat','tr-hat',50,3,{w:20}),A('mam','tr-mam',78,3,{w:20})],
+  do:{k:'order',ids:['hat','mam','cay'],keepMark:1,sk:SK.pl5,c:'stages:order',cmd:['How does a plant grow? Tap the pages in order: first, then, last.','Cái cây lớn lên thế nào? Con chạm các trang theo thứ tự: trước tiên, sau đó, cuối cùng.'],
+   bad:['Think: what was there at the very start?','Con nghĩ xem: lúc đầu tiên thì có gì?'],each:{hat:['First, a *seed*.','Trước tiên là “seed”, hạt.'],mam:['Then, a *sprout*.','Sau đó là “sprout”, mầm.'],cay:['Last, a *plant*.','Cuối cùng là “plant”, cây.']},
+   pr:['Seed, sprout, plant: that is how it grows!','Hạt, mầm, cây: cái cây lớn lên như thế đấy!']}},
+ {t:'lam',n:'Mới: sprout ở đâu, sau sprout là gì; nói "First a seed, then a sprout."',bg:T,cast:[],props:[A('hat','chau-hat',20,4,{w:14}),A('mam','chau-mam',50,4,{w:14}),A('cay','chau-cay',80,4,{w:14})],
+  do:[{k:'pick',opts:['hat','mam','cay'],sk:SK.pl5,lab:[['That is the seed.','Đó là hạt.'],['That is the sprout.','Đó là mầm.'],['That is the plant.','Đó là cây.']],rounds:[
+    {ok:'mam',c:'stages:sprout',ask:['Pip wants to see them all again. Tap the *sprout*!','Pip muốn xem lại hết. Con chạm vào “sprout”, cái mầm nhé!'],pr:['You found the sprout!','Con tìm ra cái mầm rồi!']},
+    {ok:'cay',c:'stages:after',ask:['What comes after the sprout?','Sau cái mầm là gì?'],pr:['After the sprout comes the plant!','Sau mầm là cây!']},
+    {ok:'hat',c:'stages:first',ask:['And what was there first of all?','Còn đầu tiên thì có gì?'],pr:['First of all, a seed!','Đầu tiên là hạt!']}]},
+   {k:'mic',who:'Ben',pre:[['say','Ben','First a seed, then a sprout.','Trước tiên là hạt, sau đó là mầm.']],model:['First a seed, then a sprout.','Trước tiên là hạt, sau đó là mầm.'],kws:['first','seed','then','sprout'],x:50,b:87,ms:5200,sk:SK.ls3}]},
+ {t:'xem',n:'Cảnh hài: Pip diễn hạt, mầm, cây rồi ngã ngồi',funny:1,bg:T,cast:[['Lam',12,4,{w:15}],['Na',28,4,{w:15}]],props:[pip(62,'pip-ngu',{w:15})],
+  anim:[['say','C','Pip plays the seed…','Pip làm cái hạt…'],['wait',400],['par',[['art','pip','do/pip-ngoi'],['sfx','pop']]],['say','C','…the sprout…','…rồi làm cái mầm…'],['par',[['art','pip','do/pip-vui'],['mv','pip',62,10,300,{arc:6}],['sfx','magic']]],['say','C','…and the plant!','…rồi làm cái cây!'],
+   ['par',[['mv','pip',62,4,200],['art','pip','do/pip-ngoi'],['sfx','thump'],['face','lam','surprised'],['face','na','surprised']]],['par',[['pose','lam','nhay'],['pose','na','nhay'],['face','lam','happy'],['face','na','happy'],['sfx','giggle']]]]},
+ {t:'doc',n:'Pip đói, hít hít mấy cây đậu',bg:T,cast:[['Na',88,4,{w:15,dir:'trai',f:'surprised'}]],props:[pip(34,'pip-o',{w:14}),A('c1','chau-cay',52,4,{w:11}),A('c2','chau-cay',66,4,{w:11})],pre:[['sfx','sniff']],
+  say:[['C','All that growing makes Pip hungry, and Pip sniffs the little plants.','Diễn cái cây xong thì Pip đói bụng, và Pip hít hít mấy cái cây nhỏ.'],['Na','No, Pip: not our plants!','Đừng mà Pip: cây của tụi mình đấy!']]},
+ {t:'lam',n:'Ôn Unit 4: mẹ Pip ăn gì, Pip ăn gì',bg:G,cast:[],props:[pip(46,'pip',{w:13}),MUM(80)],
+  do:[{k:'pick',cards:[['do/ca'],['do/la-duong-xi'],['do/banh']],rowAt:'top',ok:1,sk:SK.an5,c:'eat:mum',ask:['Pip’s mum is hungry, too. What does she eat?','Mẹ Pip cũng đói rồi. Mẹ Pip ăn gì nhỉ?'],lab:[['That is a fish. Pip’s mum eats leaves.','Đó là con cá. Mẹ Pip ăn lá cơ.'],null,['That is a cake. Pip’s mum eats leaves.','Đó là cái bánh. Mẹ Pip ăn lá cơ.']],pr:['Pip’s mum eats leaves!','Mẹ Pip ăn lá!']},
+   {k:'pick',cards:[['do/chuoi'],['do/da-cuoi'],['do/chuong']],rowAt:'top',ok:0,sk:SK.an5,c:'eat:pip',ask:['And what does Pip love to eat?','Còn Pip thì thích ăn gì nhất?'],lab:[null,['That is a stone!','Đó là viên sỏi mà!'],['That is a bell!','Đó là cái chuông mà!']],pr:['Pip loves bananas!','Pip thích chuối nhất!'],then:[['cls','pip','u5hop',800],['sfx','crunch']]}]},
+ {t:'lam',n:'Ôn: tách 5 chiếc lá vào hai cái đĩa',bg:T,cast:[],props:[A('d1','dia',13,4,{w:17,z:1}),A('d2','dia',87,4,{w:22,z:1}),...X5.map((x,i)=>A('l'+(i+1),'la-duong-xi',x,5,{w:7.4,z:3,on:'*'}))],
+  do:{k:'split',items:['l1','l2','l3','l4','l5'],zones:['d1','d2'],ways:1,lift:2,spread:3.6,numUp:14,sk:SK.add4,c:'split:5',
+   cmd:['Five leaves for lunch: a small plate for Pip, a big plate for mum. Put some on each plate!','Năm chiếc lá cho bữa trưa: đĩa nhỏ của Pip, đĩa to của mẹ. Con bỏ vào mỗi đĩa vài chiếc nhé!'],
+   same:['That is the same as before. Try another way!','Cách này giống lúc nãy rồi. Con thử cách khác nhé!'],empty:['One plate is empty! Put some on each plate.','Có một cái đĩa chưa có gì! Đĩa nào cũng phải có lá nhé.'],pr:['Five leaves, in two parts!','Năm chiếc lá, chia làm hai phần!']}},
+ {t:'doc',n:'Năm cây đậu ở trong hai cái chậu',bg:T,cast:[],props:[...BOX,...PL5([19,29,65,74,83])],
+  say:[['C','Five bean plants live in two long pots.','Năm cây đậu sống trong hai cái chậu dài.'],['Ben','Two here, and three there.','Bên này hai cây, bên kia ba cây.']]},
+ {t:'lam',n:'Mới phụ: hai phần của 5 (2 và 3; rồi 3 và 2)',bg:T,cast:[],props:[...BOX,...PL5([17,26,65,74,83])],
+  do:[{k:'pick',cards:[['num:4'],['num:5'],['num:6']],rowAt:'top',ok:1,sk:SK.grp3,c:'parts:2+3',ask:['Two plants here, and three plants there. Two and three are parts of which number?','Bên này hai cây, bên kia ba cây. Hai và ba là hai phần của số mấy?'],
+    lab:[['That is four. Count all the plants!','Đó là số bốn. Con đếm hết các cây xem!'],null,['That is six. Count all the plants!','Đó là số sáu. Con đếm hết các cây xem!']],pr:['Two and three are parts of five!','Hai và ba là hai phần của năm!']},
+   {k:'pick',pre:[['mv','p3',35,13.4,700,{arc:12}],['sfx','pop']],cards:[['pair:1:4'],['pair:3:2'],['pair:2:2']],rowAt:'top',ok:1,sk:SK.grp3,c:'parts:3+2',ask:['Ben moves one plant across. Which card shows the two parts now?','Ben chuyển một cây sang chậu bên kia. Thẻ nào vẽ đúng hai phần lúc này?'],
+    lab:[['That card shows one and four. Count each pot!','Thẻ đó là một và bốn. Con đếm từng chậu xem!'],null,['That card shows two and two. Count each pot!','Thẻ đó là hai và hai. Con đếm từng chậu xem!']],pr:['Three and two are parts of five, too!','Ba và hai cũng là hai phần của năm!']}]},
+ {t:'lam',n:'Ôn: chữ k (lẫn n, o)',bg:T,cast:[],props:[pip(14,'pip-o'),A('pic','dieu',56,5,{w:13})],
+  do:{k:'pick',cards:[['ltr:o'],['ltr:k'],['ltr:n']],rowAt:'top',sk:SK.ph10,lab:[['That letter is for orange.','Chữ đó là chữ đầu của “orange”.'],['That letter is for kite.','Chữ đó là chữ đầu của “kite”.'],['That letter is for nest.','Chữ đó là chữ đầu của “nest”.']],rounds:[
+   {ok:1,c:'ltr:k',ask:['Pip finds the letter tags. Which letter does *kite* start with?','Pip thấy mấy tấm thẻ chữ. “Kite” bắt đầu bằng chữ nào?'],pr:['Kite starts with k!','“Kite” bắt đầu bằng chữ “k”!']},
+   {ok:2,c:'ltr:n',pre:[['art','pic','do/to-chim']],ask:['Which letter does *nest* start with?','“Nest” bắt đầu bằng chữ nào?'],pr:['Nest starts with n!','“Nest” bắt đầu bằng chữ “n”!']},
+   {ok:1,c:'ltr:k',pre:[['art','pic','do/chia-khoa']],ask:['And which letter does *key* start with?','Còn “key” bắt đầu bằng chữ nào?'],pr:['Key starts with k!','“Key” bắt đầu bằng chữ “k”!']}]}},
+ {t:'doc',n:'Mẹ Pip về vịnh, Pip ở lại; cây to có nụ',bg:G,cast:[...KIDS],props:[pip(53,'pip-vui'),A('to','to-nu',78,4,{w:16})],
+  say:[['C','Mum walks home to Fern Cove, and Pip stays to play.','Mẹ Pip đi bộ về Vịnh Dương Xỉ, còn Pip ở lại chơi.'],['Lam','Look up, Pip: the big plant has a bud!','Nhìn lên kìa Pip: cái cây to có nụ rồi!']]},
+ sign(G,['C','Page seven of the Plant Diary: seed, sprout, plant.','Trang bảy của Nhật ký cây: hạt, mầm, cây.'],2),
+]}; })();

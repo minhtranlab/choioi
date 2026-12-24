@@ -1,0 +1,60 @@
+/* MÀN 8 · Hoa nở (The Flower Opens)
+   ⭐ tả một bức tranh bằng hai câu (LS.07): nghe hai câu rồi chọn tranh, rồi tự nói hai câu · ➕ tô cả tên mình lên bìa nhật ký (WR.07)
+   🔁 ghép tranh từ hình · chữ i, rồi lẫn cả o, n, k, i · flower, leaf, stem, root trên cây đã lớn · cây cần gì · số nào nhiều hơn
+   Hạt to là hoa hướng dương. Cuối màn cả đội gieo sáu chậu hướng dương con để tặng mẹ Pip (chỗ nối sang Unit 6). */
+(()=>{ const {A,KIDS,PL,SK,sign,pip}=U5.H, G='goc-vuon', T='goc-vuon-tron';
+ const PARTS=[['re','do/bp-re',50,3,30,{z:1}],['than','do/bp-than',50,22,4.6,{z:2,on:'re'}],['la','do/bp-la',60,36,16,{z:3,on:'than'}],['hoa','do/dau-hoa',50,52,24,{z:4,on:'than'}]];
+U5.L[8]={key:'hoa-no',en:'The Flower Opens',vi:'Hoa nở',bg0:'goc-vuon',
+ clue:['do/nk-8','A page for the Plant Diary: the sunflower!','Một trang cho Nhật ký cây: bông hướng dương!'],
+ bye:[['C','Next: a garden party for the sunflower!','Tiếp theo: tiệc vườn mừng bông hướng dương!']],
+ pages:[
+ {t:'doc',n:'Sáng sớm, cái nụ bắt đầu mở',bg:G,go:1,cast:[['Lam',10,4,{w:15,f:'excited'}]],props:[pip(28,'pip-o'),A('to','to-nu-to',70,4,{w:18})],
+  say:[['C','Early in the morning, the big bud begins to open.','Sáng sớm, cái nụ to bắt đầu mở ra.'],['Lam','Everybody, come quick!','Mọi người ơi, ra đây nhanh lên!']]},
+ {t:'xem',n:'Hạt to là hoa hướng dương, cao hơn cả Lam',bg:G,cast:[...KIDS],props:[pip(52,'pip-o'),A('to','to-nu-to',76,4,{w:18})],
+  anim:[['par',[['cls','to','u5shake',700],['sfx','creak']]],['wait',300],['par',[['art','to','do/huong-duong'],['sfx','magic'],['confetti']]],['par',[['pose','lam','nhay'],['pose','na','nhay'],['pose','ben','nhay'],['art','pip','do/pip-vui'],['sfx','pip']]],
+   ['say','C','It is a sunflower: a great big sunflower, taller than Lam!','Đó là một bông hướng dương: một bông hướng dương thật to, cao hơn cả Lam!']]},
+ {t:'lam',n:'Ôn: flower, leaf, stem, root trên cây hướng dương',bg:T,de:'cây hướng dương gồm bốn bộ phận nối liền nhau',cast:[],props:PARTS,
+  do:{k:'pick',opts:['hoa','la','than','re'],sk:SK.pl1,lab:[['That is the flower.','Đó là bông hoa.'],['That is the leaf.','Đó là cái lá.'],['That is the stem.','Đó là cái thân.'],['That is the root.','Đó là cái rễ.']],rounds:[
+   {ok:'than',c:'part:stem',ask:['Our sunflower has all four parts. Tap the tall *stem*!','Cây hướng dương của mình có đủ bốn bộ phận. Con chạm vào “stem”, cái thân cao nhé!'],pr:['You found the stem!','Con tìm ra cái thân rồi!']},
+   {ok:'hoa',c:'part:flower',ask:['Tap the *flower*!','Con chạm vào “flower”, bông hoa nhé!'],pr:['You found the flower!','Con tìm ra bông hoa rồi!']},
+   {ok:'re',c:'part:root',ask:['Where is the *root*?','“Root”, cái rễ, ở đâu?'],pr:['You found the root!','Con tìm ra cái rễ rồi!']},
+   {ok:'la',c:'part:leaf',ask:['And tap the *leaf*!','Con chạm vào “leaf”, cái lá nữa nhé!'],pr:['You found the leaf!','Con tìm ra cái lá rồi!']}]}},
+ {t:'lam',n:'Ôn: cây cần nắng; số nào nhiều hơn',bg:T,cast:[],props:[A('c1','chau-cay',30,4,{w:12}),A('to','huong-duong',68,4,{w:19})],
+  do:[{k:'pick',cards:[['do/chuong'],['do/mat-troi'],['do/ca']],rowAt:'top',ok:1,sk:SK.pl2,c:'need:sun',ask:['All day long, the sunflower turns its face. What does it turn to?','Suốt cả ngày, bông hướng dương cứ quay mặt đi. Nó quay về phía cái gì?'],
+    lab:[['That is a bell. Think: what does a plant need?','Đó là cái chuông. Con nghĩ xem: cây cần gì?'],null,['That is a fish. Think: what does a plant need?','Đó là con cá. Con nghĩ xem: cây cần gì?']],pr:['It turns to the sun: a plant needs sun!','Nó quay về phía mặt trời: cây cần nắng mà!']},
+   {k:'pick',cards:[['num:10'],['num:6']],rowAt:'top',ok:0,sk:SK.n13,c:'more:10v6',ask:['The sunflower has ten leaves, and the bean plant has six. Which number is *more*?','Cây hướng dương có mười lá, cây đậu có sáu lá. Số nào *nhiều* hơn?'],lab:[null,['Six is less than ten.','Sáu thì ít hơn mười.']],pr:['Ten is more than six!','Mười thì nhiều hơn sáu!']}]},
+ {t:'doc',n:'Pip muốn kể hết cho mẹ nghe',bg:G,cast:[['Ben',10,4,{w:15,pose:'cam-do'}],['Na',26,4,{w:15}]],props:[['so','do/nhat-ky',10,9.5,5.6,{z:4,on:'ben'}],pip(46,'pip-vui'),A('to','huong-duong',76,4,{w:19})],
+  say:[['C','Pip wants to tell mum everything about the garden.','Pip muốn kể cho mẹ nghe mọi chuyện về khu vườn.'],['Ben','Take the diary pictures, Pip, and say two things about each one!','Pip cầm tranh trong nhật ký đi, mỗi tranh nói hai điều nhé!']]},
+ {t:'lam',n:'Mới: nghe Na tả hai câu, chọn đúng tranh',bg:T,cast:[['Na',9,4,{w:14}]],props:[A('hat','tr-hat',32,3,{w:19}),A('mam','tr-mam',56,3,{w:19}),A('hoa','tr-hoa',80,3,{w:19})],
+  do:[{k:'tap',ids:['na'],cmd:['Na tells about her pictures. Tap Na, then tap the picture she tells about!','Na sẽ tả các bức tranh. Con chạm vào Na, rồi chạm vào bức tranh mà Na tả nhé!']},
+   {k:'pick',opts:['hat','mam','hoa'],who:'Na',sk:SK.ls7,lab:[['That picture shows the seeds.','Bức đó vẽ mấy cái hạt.'],['That picture shows the sprout.','Bức đó vẽ cái mầm.'],['That picture shows the flower.','Bức đó vẽ bông hoa.']],rounds:[
+    {ok:'hoa',c:'tell:flower',ask:['This is a flower. It is yellow.','Đây là bông hoa. Nó màu vàng.'],pr:['Na told about the flower!','Na tả bông hoa đấy!']},
+    {ok:'hat',c:'tell:seed',ask:['This is a seed. It is small.','Đây là cái hạt. Nó nhỏ xíu.'],pr:['Na told about the seed!','Na tả cái hạt đấy!']},
+    {ok:'mam',c:'tell:sprout',ask:['This is a sprout. It has two leaves.','Đây là cái mầm. Nó có hai cái lá.'],pr:['Na told about the sprout!','Na tả cái mầm đấy!']}]}]},
+ {t:'lam',n:'Mới: bé tự tả bông hướng dương bằng hai câu',bg:T,cast:[['Lam',12,4,{w:15,pose:'chi-tay'}]],props:[A('to','huong-duong',80,4,{w:19})],
+  do:[{k:'mic',who:'Lam',pre:[['say','Lam','This is a sunflower.','Đây là bông hướng dương.']],model:['This is a sunflower.','Đây là bông hướng dương.'],kws:['this','sunflower'],x:46,b:87,sk:SK.ls7},
+   {k:'mic',who:'Lam',pre:[['say','Lam','It is tall.','Nó cao lắm.']],model:['It is tall.','Nó cao lắm.'],kws:['tall'],x:46,b:87,sk:SK.ls7},
+   {k:'mic',who:'Lam',ask:['Now say the two together! Tap the microphone.','Giờ con nói liền hai câu nhé! Con chạm vào micro.'],model:['This is a sunflower. It is tall.','Đây là bông hướng dương. Nó cao lắm.'],kws:['sunflower','tall'],x:46,b:87,ms:6500,sk:SK.ls7}]},
+ {t:'xem',n:'Cảnh hài: ai cao bằng bông hoa?',funny:1,bg:T,cast:[['Lam',40,4,{w:15}],PL(14,{w:9})],props:[pip(22,'pip',{w:13}),A('to','huong-duong',64,4,{w:19,z:1})],
+  anim:[['say','Lam','Am I as tall as the sunflower?','Mình có cao bằng bông hướng dương không?'],['pose','lam','nhay',600],['wait',500],['par',[['mv','pip',40,28,600,{arc:10}],['sfx','pip']]],['say','C','Not even with Pip on top!','Cả khi có Pip đứng lên trên cũng chưa bằng!'],
+   ['fly','polly',64,60,900],['say','P','I am tall!','Tớ cao này!'],['par',[['rot','to',14,500],['mv','polly',74,52,500],['sfx','creak']]],['par',[['mv','polly',84,4,600],['sfx','slide']]],['par',[['rot','to',0,300],['mv','pip',22,4,500,{arc:8}],['sfx','giggle']]]]},
+ {t:'lam',n:'Ôn: ghép bông hoa từ hình tròn, chữ nhật và tam giác để làm bìa',bg:T,guide:1,de:'các hình ghép sát nhau thành bông hoa',cast:[],props:[['zs','zone',22,5,4,{ar:.22}],['zc','zone',22,23,12,{ar:1}],['z1','zone',13,39,7,{ar:.92}],['z2','zone',22,41.5,7,{ar:.92}],['z3','zone',31,39,7,{ar:.92}],
+   A('tron','h-tron-nau',50,4,{w:12,z:3,on:'*'}),A('cn','h-cn-xanh',63,4,{w:4,z:3,on:'*'}),A('t1','h-tg-vang',74,4,{w:7,z:3,on:'*'}),A('t2','h-tg-vang',84,4,{w:7,z:3,on:'*'}),A('t3','h-tg-vang',94,4,{w:7,z:3,on:'*'})],
+  do:{k:'drag',items:[['cn','zs'],['tron','zc'],['t1','z1'],['t2','z2'],['t3','z3']],grp:{cn:'S',zs:'S',tron:'C',zc:'C',t1:'T',t2:'T',t3:'T',z1:'T',z2:'T',z3:'T'},spread:0,lift:0,sk:SK.sh6,c:'build:flower',
+   cmd:['Make a sunflower for the cover of the diary! Put each shape in its place.','Con ghép một bông hướng dương cho bìa nhật ký nhé! Hình nào đặt vào chỗ của hình đó.'],
+   bad:{cn:['The long rectangle is the stem.','Hình chữ nhật dài là cái thân.'],tron:['The circle is the middle of the flower.','Hình tròn là giữa bông hoa.'],t1:['The triangles are the petals, at the top.','Mấy hình tam giác là cánh hoa, ở trên cùng.'],t2:['The triangles are the petals, at the top.','Mấy hình tam giác là cánh hoa, ở trên cùng.'],t3:['The triangles are the petals, at the top.','Mấy hình tam giác là cánh hoa, ở trên cùng.']},
+   pr:['You made a flower from a circle, a rectangle and three triangles!','Con ghép được bông hoa từ một hình tròn, một hình chữ nhật và ba hình tam giác!']}},
+ {t:'lam',n:'Ôn: hình nào, chữ đầu nào (o, n, k, i)',bg:T,cast:[],props:[A('pic','bo-rua',50,5,{w:13})],
+  do:{k:'pick',cards:[['ltr:o'],['ltr:n'],['ltr:k'],['ltr:i']],rowAt:'top',sk:SK.ph10,lab:[['That letter is for orange.','Chữ đó là chữ đầu của “orange”.'],['That letter is for nest.','Chữ đó là chữ đầu của “nest”.'],['That letter is for kite.','Chữ đó là chữ đầu của “kite”.'],['That letter is for insect.','Chữ đó là chữ đầu của “insect”.']],rounds:[
+   {ok:3,c:'ltr:i',ask:['Every page of the diary gets a letter. Which letter does *insect* start with?','Trang nhật ký nào cũng có một chữ. “Insect” bắt đầu bằng chữ nào?'],pr:['Insect starts with i!','“Insect” bắt đầu bằng chữ “i”!']},
+   {ok:2,c:'ltr:k',pre:[['art','pic','do/dieu']],ask:['Which letter does *kite* start with?','“Kite” bắt đầu bằng chữ nào?'],pr:['Kite starts with k!','“Kite” bắt đầu bằng chữ “k”!']},
+   {ok:0,c:'ltr:o',pre:[['art','pic','do/qua-cam']],ask:['Which letter does *orange* start with?','“Orange” bắt đầu bằng chữ nào?'],pr:['Orange starts with o!','“Orange” bắt đầu bằng chữ “o”!']},
+   {ok:1,c:'ltr:n',pre:[['art','pic','do/to-chim']],ask:['And which letter does *nest* start with?','Còn “nest” bắt đầu bằng chữ nào?'],pr:['Nest starts with n!','“Nest” bắt đầu bằng chữ “n”!']}]}},
+ {t:'doc',n:'Cuốn nhật ký cần một cái bìa có tên',bg:G,cast:[['Ben',10,4,{w:15,pose:'cam-do'}],['Na',26,4,{w:15,pose:'chi-tay'}]],props:[['so','do/bia',10,9.5,5.6,{z:4,on:'ben'}],pip(46,'pip'),A('to','huong-duong',76,4,{w:19})],
+  say:[['C','The diary is nearly full: now it needs a cover, with the gardener’s name.','Cuốn nhật ký sắp đầy rồi: giờ nó cần một cái bìa có tên người làm vườn.'],['Na','That is you!','Là con đấy!']]},
+ sign(G,['C','This Plant Diary belongs to its gardener.','Cuốn Nhật ký cây này là của người làm vườn.'],'all'),
+ {t:'doc',n:'Mặt bông hoa đầy hạt mới',bg:T,cast:[PL(30,{w:10})],props:[A('hoa','dau-hoa-hat',64,5,{w:30})],
+  say:[['C','The sunflower’s face is full of new seeds: some to plant, and some for Polly.','Mặt bông hướng dương đầy hạt mới: một ít để gieo, một ít cho Polly.'],['P','Seeds! At last!','Hạt! Cuối cùng cũng có!']]},
+ {t:'doc',n:'Gieo sáu chậu hướng dương con tặng mẹ Pip',bg:G,cast:[...KIDS],props:[pip(47,'pip-vui',{w:11}),...[57.5,65,72.5,80,87.5,95].map((x,i)=>A('c'+(i+1),'chau-hat',x,4,{w:6.6}))],
+  say:[['C','The team plants six seeds in six little pots: a present for Pip’s mum.','Cả đội gieo sáu hạt vào sáu cái chậu nhỏ: quà tặng mẹ Pip.'],['Lam','And now, a garden party!','Còn bây giờ, mở tiệc vườn thôi!']]},
+]}; })();

@@ -175,7 +175,7 @@ do('h-tron', 34, 34, f'<circle cx="17" cy="17" r="15" fill="#FFE8C9" {S(2)}/>' +
 do('h-vuong', 36, 36, f'<rect x="2" y="2" width="32" height="32" fill="#5BA7E0" {S(2)}/><rect x="19" y="18" width="10" height="10" fill="#FFD21F" {S(1.3)}/><circle cx="18" cy="9" r="1.7" fill="#fff" {S(.9)}/>')
 do('h-chu-nhat', 70, 14, f'<rect x="2" y="2" width="66" height="10" fill="#E58A5B" {S(2)}/><path d="M12 2 v10 M58 2 v10" {S(1.1)}/>')
 do('coc', 8, 60, f'<rect x="1.6" y="1" width="4.8" height="58" rx="1.6" fill="#C98A52" {S(1.6)}/>')
-do('bu-nhin', 72, 94, f'<rect x="33.6" y="30" width="4.8" height="62" rx="1.6" fill="#C98A52" {S(1.6)}/><g transform="translate(1 38)">{BODY["h-chu-nhat"][2]}</g><g transform="translate(18 44)">{BODY["h-vuong"][2]}</g><g transform="translate(19 16)">{BODY["h-tron"][2]}</g><g transform="translate(16 -2)">{BODY["h-tam-giac"][2]}</g>')
+do('bu-nhin', 72, 118, f'<rect x="33.6" y="62" width="4.8" height="55" rx="1.6" fill="#C98A52" {S(1.6)}/><g transform="translate(1 58)">{BODY["h-chu-nhat"][2]}</g><g transform="translate(18 70)">{BODY["h-vuong"][2]}</g><g transform="translate(19 26)">{BODY["h-tron"][2]}</g><g transform="translate(16 -2)">{BODY["h-tam-giac"][2]}</g>')
 do('h-tron-nau', 30, 30, f'<circle cx="15" cy="15" r="13" fill="#8A5A3C" {S(2)}/>')
 do('h-tg-vang', 22, 24, f'<path d="M11 2 L20 22 H2Z" fill="#FFD21F" {S(1.9)}/>')
 do('h-cn-xanh', 10, 46, f'<rect x="2" y="2" width="6" height="42" fill="{GR}" {S(1.9)}/>')
