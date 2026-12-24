@@ -104,8 +104,8 @@ Object.assign(U7DO,{
     paper.addEventListener('pointerdown',dn); paper.addEventListener('pointermove',mv); paper.addEventListener('pointerup',up); paper.addEventListener('pointercancel',up);
     ok.addEventListener('click',e=>{ e.stopPropagation(); if(placed.length||n>=12) g.done() });
     const hh=u7hint(()=>ok.classList.contains('hide')?(tb[0]||paper):ok,{kind:'tap'});
-    if(AUTO) (async()=>{ await u7wait(u7kidMs()); if(tb[0]) tb[0].click(); await u7wait(u7kidMs()); if(tb[2]) tb[2].click(); const mk=(c,P)=>{ const q=document.createElementNS('http://www.w3.org/2000/svg','polyline'); q.setAttribute('stroke',c); q.setAttribute('points',P.map(z=>z.map(v=>v.toFixed(1)).join(',')).join(' ')); ink.append(q); n+=P.length };
-      mk(U7CRAYON[2],[...Array(21).keys()].map(i=>[100+Math.cos(i/20*6.283)*8,14+Math.sin(i/20*6.283)*8])); mk(U7CRAYON[3],[...Array(12).keys()].map(i=>[8+i*9.4,64+Math.sin(i*1.3)*2.4])); draw(); await u7wait(u7kidMs()+300*SPEED); if(RUN&&!RUN.aborted) ok.click() })();
+    if(AUTO) (async()=>{ await u7wait(u7kidMs()); const i0=(D.n*2)%tb.length, i1=(i0+3)%tb.length; if(tb[i0]) tb[i0].click(); await u7wait(u7kidMs()); if(tb[i1]) tb[i1].click(); await u7wait(u7kidMs()); const mk=(c,P)=>{ const q=document.createElementNS('http://www.w3.org/2000/svg','polyline'); q.setAttribute('stroke',c); q.setAttribute('points',P.map(z=>z.map(v=>v.toFixed(1)).join(',')).join(' ')); ink.append(q); n+=P.length };
+      mk(U7CRAYON[(D.n+1)%5],[...Array(12).keys()].map(i=>[8+i*9.4,62+Math.sin(i*1.3+D.n)*3])); draw(); await u7wait(u7kidMs()); mk(U7CRAYON[D.n%5],[...Array(15).keys()].map(i=>[16+i*2.2+Math.sin(i*2.1)*3,48-i*.3+Math.cos(i*1.7)*4])); draw(); await u7wait(u7kidMs()+300*SPEED); if(RUN&&!RUN.aborted) ok.click() })();
     try{ await g.p }finally{ hh(); paper.removeEventListener('pointerdown',dn); paper.removeEventListener('pointermove',mv); paper.removeEventListener('pointerup',up); paper.removeEventListener('pointercancel',up); delete paper.dataset.live }
     tray.remove(); bar.remove(); ok.remove(); wipe.remove(); SFX.chime(); burst(center(paper),{n:10});
     if(!(RUN&&RUN.dev)){ let s=ink.innerHTML; if(s.length>40000) s=s.slice(0,s.lastIndexOf('<polyline',40000)); B.p[D.n]={...old,ink:s,st:placed.map(q=>q.slice())}; save() }
@@ -115,7 +115,7 @@ Object.assign(U7DO,{
      {n, cards:[[art,en,vi,kws]…], who} */
   async booksay(sc,D){ const B=u7B(); const pg=el(`<div class="u7p u7mypg" style="left:27%;bottom:9%;width:42%">${u7bookArt(D.n)}</div>`); pg.dataset.id='trang'; sc.box.append(pg); sc.ids.trang=pg;
     const row=el('<div class="u7row top"></div>'); const opts=D.cards.map((c,i)=>{ const q=el(`<button class="u7opt" data-id="k${i}">${u7art(c[0])}</button>`); q.dataset.ok='1'; row.append(q); sc.ids['k'+i]=q; return q }); sc.pg.append(row);
-    const hh=u7hint(()=>opts[0],{kind:'tap',think:true,area:()=>opts}); if(AUTO) setTimeout(()=>{ const t=opts[D.auto||0]; if(t&&t.isConnected) t.click() },u7kidMs()+60);
+    const hh=u7hint(()=>opts[0],{kind:'tap',think:true,area:()=>opts}); if(AUTO) setTimeout(()=>{ const t=opts[D.auto!=null?D.auto:(D.n*2)%opts.length]; if(t&&t.isConnected) t.click() },u7kidMs()+60);
     let i=-1; try{ i=await u7tapOnce(opts,{nudge:false}) }finally{ hh() } unpinHand(); const C=D.cards[i]; SFX.chime(); opts[i].classList.add('right'); burst(center(opts[i]));
     B.p[D.n]={...(B.p[D.n]||{}),en:u7clean(C[1]),vi:u7clean(C[2]),who:D.who||'C',clip:null}; save(); pg.innerHTML=u7bookArt(D.n);
     await say(C[1],C[2],{who:D.who||'C',q:false}); row.remove();
