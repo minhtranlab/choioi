@@ -55,6 +55,8 @@ def tabletop(y=86, c=WOOD3, c2=WOOD, lines=True):
     return s
 # close to the stall's counter: the awning above, the wooden top below; fruit and baskets stand on the wood
 nen('sap-ban', sky() + shophouses(86) + awning(-20, 220, -9, n=14, drop=9) + tabletop())
+# close to the bánh mì cart: its yellow awning above, the steel counter below
+nen('xe-ban', sky() + shophouses(86) + awning(-20, 220, -9, '#FFB81C', '#fff', n=14, drop=9) + tabletop(86, '#DDE5EE', '#C9D3E0'))
 # ---- inside the market hall
 WALL, WALL2 = '#FFF1D8', '#F3E2C2'
 def hall(tron=False):
