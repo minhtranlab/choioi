@@ -75,6 +75,7 @@ EN_WORDS = {'cat', 'fish', 'star', 'buh', 'loon', 'pre', 'zent', 'ap', 'pull', '
             'apple', 'mango', 'lotus', 'butterfly', 'island', 'coconut'}
 EN_ALONE = {'ba', 'na', 'co', 'lo', 'go', 'man', 'is'}     # also Vietnamese-looking: English only as a slow syllable on its own ("~ba")
 VI_SYL = {'hoa', 'sen', 'con'}                             # Vietnamese clapping syllables written without marks
+QUOTES = '“”"'; READ = re.compile(r'[\wÀ-ỹ]')   # a piece with nothing to read (only marks) is left out (24/12: it was given to VieNeu, which made a sound for "?")
 SPAN = re.compile(r'"([^"]*[A-Za-z][^"]*)"|\b([A-Za-z]+(?:\s*-\s*[A-Za-z]+)+)\b|\b([A-Za-z]+)\b')
 # the English words of a Vietnamese line, as chat U1 writes them in pending-unit1.json ("tiengAnhTrongCauViet"), kept by key
 HINTS_PATH = os.path.join(HERE, 'tieng-anh-trong-cau-viet.json')
@@ -89,10 +90,14 @@ def vi_spans(raw, phrases=None):
              (drill is not None and not all(x.strip().lower() in VI_SYL for x in drill.split('-'))) or \
              (w is not None and w.lower() in EN_WORDS)
         if not en: continue
-        if raw[i:m.start()].strip(' :,'): out.append(('vi', raw[i:m.start()].strip()))
-        tail = re.match(r'[!?.…]*', raw[m.end():]).group(0)
-        out.append(('en', (q if q is not None else m.group(0)) + tail)); i = m.end() + len(tail)
-    if raw[i:].strip(' .,:'): out.append(('vi', raw[i:].strip()))
+        pre = raw[i:m.start()].strip().strip(QUOTES).strip()   # Unit 2 writes the English words in “…”: the marks are not read
+        if READ.search(pre): out.append(('vi', pre))
+        tail = re.match(r'[”"]?([!?.…]*)', raw[m.end():])       # “nose”? : the question mark belongs to the English word (VieNeu reads a lone "?" as a little "ừm")
+        txt = (q if q is not None else m.group(0)) + tail.group(1); i = m.end() + len(tail.group(0))
+        if raw[m.end():m.end() + 1] == '”' and not tail.group(1) and re.match(r'\s*[,:]', raw[i:]): txt += ','   # “Nose”, “rose”: … a list or a colon: a small pause after the word
+        out.append(('en', txt))
+    rest = raw[i:].strip().lstrip(QUOTES + ' :,')
+    if READ.search(rest): out.append(('vi', rest if rest != raw[i:].strip().lstrip(QUOTES) else raw[i:].strip()))
     return out or [('vi', raw)]
 def mixed(key, lang, who):
     """a Vietnamese line of Chồi's with English words in it"""
@@ -129,6 +134,10 @@ def score(expected, heard):
     if b and b[0] != a[0] and b[0] in STRAY: sc -= 0.3
     return sc
 _asr = {}
+def more_tokens(s):
+    """sherpa-onnx 2.x: Whisper stops at 6 tokens for each second of sound unless told otherwise, so a short clip came back cut"""
+    try: s.set_option('max_tokens_per_second', '30')
+    except Exception: pass
 def transcribe(a, sr, lang, which=None):
     """which: None = main recognizer; 'w' = Whisper small (second opinion for Vietnamese)"""
     import sherpa_onnx, soxr
@@ -138,7 +147,7 @@ def transcribe(a, sr, lang, which=None):
         if 'w' not in _asr:
             d = f'{MODELS}/sherpa-onnx-whisper-small/'
             _asr['w'] = sherpa_onnx.OfflineRecognizer.from_whisper(encoder=d + 'small-encoder.int8.onnx', decoder=d + 'small-decoder.int8.onnx', tokens=d + 'small-tokens.txt', language='vi', task='transcribe', num_threads=2)
-        r = _asr['w']; s = r.create_stream(); s.accept_waveform(16000, a); r.decode_stream(s); return s.result.text.strip()
+        r = _asr['w']; s = r.create_stream(); more_tokens(s); s.accept_waveform(16000, a); r.decode_stream(s); return s.result.text.strip()
     if lang not in _asr:
         if lang == 'en':
             d = f'{MODELS}/sherpa-onnx-whisper-base.en/'
@@ -146,7 +155,7 @@ def transcribe(a, sr, lang, which=None):
         else:
             d = f'{MODELS}/sherpa-onnx-zipformer-vi-2025-04-20/'
             _asr[lang] = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=d + 'encoder-epoch-12-avg-8.onnx', decoder=d + 'decoder-epoch-12-avg-8.onnx', joiner=d + 'joiner-epoch-12-avg-8.onnx', tokens=d + 'tokens.txt', num_threads=2)
-    r = _asr[lang]; s = r.create_stream(); s.accept_waveform(16000, a.astype(np.float32)); r.decode_stream(s)
+    r = _asr[lang]; s = r.create_stream(); more_tokens(s); s.accept_waveform(16000, a.astype(np.float32)); r.decode_stream(s)
     return s.result.text.strip()
 
 # ---------------------------------------------------------------- audio helpers
@@ -274,7 +283,8 @@ def cmd_lines(a):
         who = x.get('who') or 'chồi'   # a friend's line (Lam, Na, Ben): in that friend's own voice, keyed "@Lam:" + the line
         for lang in ('en', 'vi'):
             add(lang, None, None, who, x['part'], key=(f'@{who}:' if who != 'chồi' else '') + vkey(x[lang], x.get('slow')))
-        if x.get('tiengAnhTrongCauViet'): HINTS[vkey(x['vi'], x.get('slow'))] = x['tiengAnhTrongCauViet']
+        eng = [w for w in x.get('tiengAnhTrongCauViet') or [] if not re.search(r'[À-ỹđĐ]', w)]   # “ộp” in “…” is a Vietnamese sound: VieNeu reads it
+        if eng: HINTS[vkey(x['vi'], x.get('slow'))] = eng
     json.dump(HINTS, open(HINTS_PATH, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     kp = os.path.join(HERE, 'cau-ban-nho.json')   # each child's own voice: "@Lam:" + the line (ban_nho.py)
     if os.path.exists(kp):
@@ -350,7 +360,7 @@ def make_mixed(o, slow_speed):
             e, c, sp = (engine('kokoro'), ce, sp_en) if l == 'en' else (engine('vieneu'), cv, cv.get('speed', 1))
             b = pick_best(e, c, txt, l, sp, False)
             if b is None: raise RuntimeError('no audio for ' + txt)
-            info.append([round(b[0], 2), f'{l}: {txt}', b[2]]); parts += [loud(b[1]), np.zeros(int(0.15 * SR_OUT), np.float32)]
+            info.append([round(b[0], 2), f'{l}: {txt}', b[2]]); parts += [loud(b[1]), np.zeros(int((0.3 if txt.endswith(',') else 0.15) * SR_OUT), np.float32)]
         parts[-1] = np.zeros(int(CFG['gap'] * SR_OUT), np.float32)
     return loud(np.concatenate(parts[:-1])), info
 def cmd_make(a):

@@ -17031,6 +17031,20 @@
 "who": "chồi",
 "g": "u2-man5"
 },
+"1evep0c": {
+"k": "Lam has more. That is not fair! Move one to Na.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man5",
+"who": "chồi",
+"g": "u2-man5"
+},
+"2il5o": {
+"k": "Na has more. That is not fair! Move one to Lam.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man5",
+"who": "chồi",
+"g": "u2-man5"
+},
 "1i23mlc": {
 "k": "A hill full of flowers!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
@@ -17327,6 +17341,20 @@
 },
 "50yj6o": {
 "k": "So many butterflies! You touched eight.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"ivyov9": {
+"k": "Na has more. That is not fair! Move one to Ben.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"azgyrf": {
+"k": "Ben has more. That is not fair! Move one to Na.",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
 "part": "u2-man6",
 "who": "chồi",
@@ -19294,6 +19322,20 @@
 },
 "w7ld83": {
 "k": "Boom! What a party for Pip!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"546iuk": {
+"k": "Pip has more. That is not fair! Move one to Polly.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"1atlpsc": {
+"k": "Polly has more. That is not fair! Move one to Pip.",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
 "part": "u2-man10",
 "who": "chồi",

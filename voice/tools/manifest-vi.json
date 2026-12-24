@@ -17381,6 +17381,20 @@
 "who": "chồi",
 "g": "u2-man5"
 },
+"1v2ukzj": {
+"k": "Lam có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Na nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man5",
+"who": "chồi",
+"g": "u2-man5"
+},
+"1faea1f": {
+"k": "Na có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Lam nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man5",
+"who": "chồi",
+"g": "u2-man5"
+},
 "88vpve": {
 "k": "Một ngọn đồi đầy hoa!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -17677,6 +17691,20 @@
 },
 "8124kf": {
 "k": "Nhiều bướm quá! Con chạm được tám chú.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"1angx7u": {
+"k": "Na có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Ben nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"fuim2c": {
+"k": "Ben có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Na nhé.",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
 "part": "u2-man6",
 "who": "chồi",
@@ -19658,6 +19686,20 @@
 },
 "12rndxz": {
 "k": "Bùm! Đêm hội của Pip vui quá!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"84vy4z": {
+"k": "Pip có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Polly nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"1dztm1b": {
+"k": "Polly có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Pip nhé.",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
 "part": "u2-man10",
 "who": "chồi",

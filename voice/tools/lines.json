@@ -12727,6 +12727,18 @@
 },
 {
 "lang": "en",
+"key": "Play time! Pop the bubbles!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "en",
+"key": "Pop, pop, pop! You popped five bubbles!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "en",
 "key": "The footprints go down to a stream.",
 "who": "chồi",
 "part": "u2-man1"
@@ -12998,6 +13010,18 @@
 {
 "lang": "en",
 "key": "Next, we look in the forest.",
+"who": "chồi",
+"part": "u2-man1"
+},
+{
+"lang": "en",
+"key": "Play time! Tap the stones, and make music!",
+"who": "chồi",
+"part": "u2-man1"
+},
+{
+"lang": "en",
+"key": "Ribbit! What a happy song!",
 "who": "chồi",
 "part": "u2-man1"
 },
@@ -13418,6 +13442,18 @@
 {
 "lang": "en",
 "key": "The footprints go on, to an old wooden gate.",
+"who": "chồi",
+"part": "u2-man2"
+},
+{
+"lang": "en",
+"key": "Who is hiding? Tap the bushes!",
+"who": "chồi",
+"part": "u2-man2"
+},
+{
+"lang": "en",
+"key": "Peekaboo! You found everyone!",
 "who": "chồi",
 "part": "u2-man2"
 },
@@ -13885,6 +13921,18 @@
 },
 {
 "lang": "en",
+"key": "Play time! Tap the boards, and make music!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "Long boards sing low, and short boards sing high!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
 "key": "A rope bridge, long and very thin!",
 "who": "chồi",
 "part": "u2-man4"
@@ -14251,6 +14299,18 @@
 },
 {
 "lang": "en",
+"key": "Play time! Tap the planks, and help the duck across!",
+"who": "chồi",
+"part": "u2-man4"
+},
+{
+"lang": "en",
+"key": "Quack, quack! The duck is across.",
+"who": "chồi",
+"part": "u2-man4"
+},
+{
+"lang": "en",
 "key": "A sunny meadow: time for a picnic!",
 "who": "chồi",
 "part": "u2-man5"
@@ -14527,6 +14587,18 @@
 },
 {
 "lang": "en",
+"key": "Play time! Catch the fruit!",
+"who": "chồi",
+"part": "u2-man5"
+},
+{
+"lang": "en",
+"key": "Yum! You caught eight!",
+"who": "chồi",
+"part": "u2-man5"
+},
+{
+"lang": "en",
 "key": "A hill full of flowers!",
 "who": "chồi",
 "part": "u2-man6"
@@ -14768,6 +14840,18 @@
 {
 "lang": "en",
 "key": "Shh, what is that big sound?",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "en",
+"key": "Play time! Tap the butterflies!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "en",
+"key": "So many butterflies! You touched eight.",
 "who": "chồi",
 "part": "u2-man6"
 },
@@ -15151,6 +15235,18 @@
 },
 {
 "lang": "en",
+"key": "Play time! Tap the crystals, and light up the cave!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "The cave is full of light!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
 "key": "The lookout, at the top of the steps!",
 "who": "chồi",
 "part": "u2-man8"
@@ -15505,6 +15601,18 @@
 },
 {
 "lang": "en",
+"key": "Play time! Tap the birds!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "en",
+"key": "Tweet, tweet! You found eight birds.",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "en",
 "key": "The big tree, at the top of the hill.",
 "who": "chồi",
 "part": "u2-man9"
@@ -15836,6 +15944,18 @@
 {
 "lang": "en",
 "key": "Party! Party!",
+"who": "chồi",
+"part": "u2-man9"
+},
+{
+"lang": "en",
+"key": "Pip is hiding. Tap the rocks!",
+"who": "chồi",
+"part": "u2-man9"
+},
+{
+"lang": "en",
+"key": "Peekaboo! You found Pip and friends!",
 "who": "chồi",
 "part": "u2-man9"
 },
@@ -16406,6 +16526,18 @@
 {
 "lang": "en",
 "key": "See you tomorrow, Pip!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "Play time! Tap the sky, and make fireworks!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "Boom! What a party for Pip!",
 "who": "chồi",
 "part": "u2-man10"
 },
@@ -29809,6 +29941,18 @@
 },
 {
 "lang": "vi",
+"key": "Giờ chơi rồi! Con chạm vào bong bóng cho vỡ nhé!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "vi",
+"key": "Bụp, bụp, bụp! Con làm vỡ năm cái bong bóng!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "vi",
 "key": "Dấu chân đi xuống một con suối.",
 "who": "chồi",
 "part": "u2-man1"
@@ -30080,6 +30224,18 @@
 {
 "lang": "vi",
 "key": "Tiếp theo, mình vào rừng tìm nhé.",
+"who": "chồi",
+"part": "u2-man1"
+},
+{
+"lang": "vi",
+"key": "Giờ chơi rồi! Con chạm vào đá để chơi nhạc nhé!",
+"who": "chồi",
+"part": "u2-man1"
+},
+{
+"lang": "vi",
+"key": "Ộp ộp! Bài nhạc vui quá!",
 "who": "chồi",
 "part": "u2-man1"
 },
@@ -30506,6 +30662,18 @@
 {
 "lang": "vi",
 "key": "Dấu chân đi tiếp tới một cái cổng gỗ cũ.",
+"who": "chồi",
+"part": "u2-man2"
+},
+{
+"lang": "vi",
+"key": "Ai đang trốn thế? Con chạm vào các bụi cây nhé!",
+"who": "chồi",
+"part": "u2-man2"
+},
+{
+"lang": "vi",
+"key": "Ú oà! Con tìm ra hết các bạn rồi!",
 "who": "chồi",
 "part": "u2-man2"
 },
@@ -30979,6 +31147,18 @@
 },
 {
 "lang": "vi",
+"key": "Giờ chơi rồi! Con chạm vào các tấm ván để chơi nhạc nhé!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Ván dài kêu trầm, ván ngắn kêu cao!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
 "key": "Một cây cầu dây, dài mà hẹp lắm!",
 "who": "chồi",
 "part": "u2-man4"
@@ -31345,6 +31525,18 @@
 },
 {
 "lang": "vi",
+"key": "Giờ chơi rồi! Con chạm vào ván cầu để giúp cô vịt qua cầu nhé!",
+"who": "chồi",
+"part": "u2-man4"
+},
+{
+"lang": "vi",
+"key": "Quạc, quạc! Cô vịt qua cầu rồi.",
+"who": "chồi",
+"part": "u2-man4"
+},
+{
+"lang": "vi",
 "key": "Một bãi cỏ đầy nắng: tới giờ ăn trưa rồi!",
 "who": "chồi",
 "part": "u2-man5"
@@ -31609,6 +31801,18 @@
 },
 {
 "lang": "vi",
+"key": "Giờ chơi rồi! Con bắt lấy trái cây nhé!",
+"who": "chồi",
+"part": "u2-man5"
+},
+{
+"lang": "vi",
+"key": "Ngon quá! Con bắt được tám quả!",
+"who": "chồi",
+"part": "u2-man5"
+},
+{
+"lang": "vi",
 "key": "Một ngọn đồi đầy hoa!",
 "who": "chồi",
 "part": "u2-man6"
@@ -31850,6 +32054,18 @@
 {
 "lang": "vi",
 "key": "Suỵt, tiếng gì mà to thế nhỉ?",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "Giờ chơi rồi! Con chạm vào những chú bướm nhé!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "Nhiều bướm quá! Con chạm được tám chú.",
 "who": "chồi",
 "part": "u2-man6"
 },
@@ -32227,6 +32443,18 @@
 },
 {
 "lang": "vi",
+"key": "Giờ chơi rồi! Con chạm vào pha lê cho hang sáng lên nhé!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Cả hang sáng rực rồi!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
 "key": "Chòi ngắm, ngay trên đầu bậc thang!",
 "who": "chồi",
 "part": "u2-man8"
@@ -32581,6 +32809,18 @@
 },
 {
 "lang": "vi",
+"key": "Giờ chơi rồi! Con chạm vào những chú chim nhé!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
+"key": "Chíp, chíp! Con tìm được tám chú chim.",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
 "key": "Cái cây to trên đỉnh đồi.",
 "who": "chồi",
 "part": "u2-man9"
@@ -32912,6 +33152,18 @@
 {
 "lang": "vi",
 "key": "Mở hội! Mở hội!",
+"who": "chồi",
+"part": "u2-man9"
+},
+{
+"lang": "vi",
+"key": "Pip đang trốn. Con chạm vào các tảng đá nhé!",
+"who": "chồi",
+"part": "u2-man9"
+},
+{
+"lang": "vi",
+"key": "Ú oà! Con tìm ra Pip và các bạn rồi!",
 "who": "chồi",
 "part": "u2-man9"
 },
@@ -33505,6 +33757,18 @@
 },
 {
 "lang": "vi",
+"key": "Giờ chơi rồi! Con chạm lên trời để bắn pháo hoa nhé!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "Bùm! Đêm hội của Pip vui quá!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
 "key": "Bụi cây!",
 "who": "chồi",
 "part": "ngoai"
@@ -33889,265 +34153,73 @@
 },
 {
 "lang": "en",
-"key": "Play time! Pop the bubbles!",
-"who": "chồi",
-"part": "u2-man0"
-},
-{
-"lang": "vi",
-"key": "Giờ chơi rồi! Con chạm vào bong bóng cho vỡ nhé!",
-"who": "chồi",
-"part": "u2-man0"
-},
-{
-"lang": "en",
-"key": "Pop, pop, pop! You popped five bubbles!",
-"who": "chồi",
-"part": "u2-man0"
-},
-{
-"lang": "vi",
-"key": "Bụp, bụp, bụp! Con làm vỡ năm cái bong bóng!",
-"who": "chồi",
-"part": "u2-man0"
-},
-{
-"lang": "en",
-"key": "Play time! Tap the stones, and make music!",
-"who": "chồi",
-"part": "u2-man1"
-},
-{
-"lang": "vi",
-"key": "Giờ chơi rồi! Con chạm vào đá để chơi nhạc nhé!",
-"who": "chồi",
-"part": "u2-man1"
-},
-{
-"lang": "en",
-"key": "Ribbit! What a happy song!",
-"who": "chồi",
-"part": "u2-man1"
-},
-{
-"lang": "vi",
-"key": "Ộp ộp! Bài nhạc vui quá!",
-"who": "chồi",
-"part": "u2-man1"
-},
-{
-"lang": "en",
-"key": "Who is hiding? Tap the bushes!",
-"who": "chồi",
-"part": "u2-man2"
-},
-{
-"lang": "vi",
-"key": "Ai đang trốn thế? Con chạm vào các bụi cây nhé!",
-"who": "chồi",
-"part": "u2-man2"
-},
-{
-"lang": "en",
-"key": "Peekaboo! You found everyone!",
-"who": "chồi",
-"part": "u2-man2"
-},
-{
-"lang": "vi",
-"key": "Ú oà! Con tìm ra hết các bạn rồi!",
-"who": "chồi",
-"part": "u2-man2"
-},
-{
-"lang": "en",
-"key": "Play time! Tap the boards, and make music!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Giờ chơi rồi! Con chạm vào các tấm ván để chơi nhạc nhé!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "en",
-"key": "Long boards sing low, and short boards sing high!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Ván dài kêu trầm, ván ngắn kêu cao!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "en",
-"key": "Play time! Tap the planks, and help the duck across!",
-"who": "chồi",
-"part": "u2-man4"
-},
-{
-"lang": "vi",
-"key": "Giờ chơi rồi! Con chạm vào ván cầu để giúp cô vịt qua cầu nhé!",
-"who": "chồi",
-"part": "u2-man4"
-},
-{
-"lang": "en",
-"key": "Quack, quack! The duck is across.",
-"who": "chồi",
-"part": "u2-man4"
-},
-{
-"lang": "vi",
-"key": "Quạc, quạc! Cô vịt qua cầu rồi.",
-"who": "chồi",
-"part": "u2-man4"
-},
-{
-"lang": "en",
-"key": "Play time! Catch the fruit!",
+"key": "Lam has more. That is not fair! Move one to Na.",
 "who": "chồi",
 "part": "u2-man5"
 },
 {
 "lang": "vi",
-"key": "Giờ chơi rồi! Con bắt lấy trái cây nhé!",
+"key": "Lam có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Na nhé.",
 "who": "chồi",
 "part": "u2-man5"
 },
 {
 "lang": "en",
-"key": "Yum! You caught eight!",
+"key": "Na has more. That is not fair! Move one to Lam.",
 "who": "chồi",
 "part": "u2-man5"
 },
 {
 "lang": "vi",
-"key": "Ngon quá! Con bắt được tám quả!",
+"key": "Na có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Lam nhé.",
 "who": "chồi",
 "part": "u2-man5"
 },
 {
 "lang": "en",
-"key": "Play time! Tap the butterflies!",
+"key": "Na has more. That is not fair! Move one to Ben.",
 "who": "chồi",
 "part": "u2-man6"
 },
 {
 "lang": "vi",
-"key": "Giờ chơi rồi! Con chạm vào những chú bướm nhé!",
+"key": "Na có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Ben nhé.",
 "who": "chồi",
 "part": "u2-man6"
 },
 {
 "lang": "en",
-"key": "So many butterflies! You touched eight.",
+"key": "Ben has more. That is not fair! Move one to Na.",
 "who": "chồi",
 "part": "u2-man6"
 },
 {
 "lang": "vi",
-"key": "Nhiều bướm quá! Con chạm được tám chú.",
+"key": "Ben có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Na nhé.",
 "who": "chồi",
 "part": "u2-man6"
 },
 {
 "lang": "en",
-"key": "Play time! Tap the crystals, and light up the cave!",
-"who": "chồi",
-"part": "u2-man7"
-},
-{
-"lang": "vi",
-"key": "Giờ chơi rồi! Con chạm vào pha lê cho hang sáng lên nhé!",
-"who": "chồi",
-"part": "u2-man7"
-},
-{
-"lang": "en",
-"key": "The cave is full of light!",
-"who": "chồi",
-"part": "u2-man7"
-},
-{
-"lang": "vi",
-"key": "Cả hang sáng rực rồi!",
-"who": "chồi",
-"part": "u2-man7"
-},
-{
-"lang": "en",
-"key": "Play time! Tap the birds!",
-"who": "chồi",
-"part": "u2-man8"
-},
-{
-"lang": "vi",
-"key": "Giờ chơi rồi! Con chạm vào những chú chim nhé!",
-"who": "chồi",
-"part": "u2-man8"
-},
-{
-"lang": "en",
-"key": "Tweet, tweet! You found eight birds.",
-"who": "chồi",
-"part": "u2-man8"
-},
-{
-"lang": "vi",
-"key": "Chíp, chíp! Con tìm được tám chú chim.",
-"who": "chồi",
-"part": "u2-man8"
-},
-{
-"lang": "en",
-"key": "Pip is hiding. Tap the rocks!",
-"who": "chồi",
-"part": "u2-man9"
-},
-{
-"lang": "vi",
-"key": "Pip đang trốn. Con chạm vào các tảng đá nhé!",
-"who": "chồi",
-"part": "u2-man9"
-},
-{
-"lang": "en",
-"key": "Peekaboo! You found Pip and friends!",
-"who": "chồi",
-"part": "u2-man9"
-},
-{
-"lang": "vi",
-"key": "Ú oà! Con tìm ra Pip và các bạn rồi!",
-"who": "chồi",
-"part": "u2-man9"
-},
-{
-"lang": "en",
-"key": "Play time! Tap the sky, and make fireworks!",
+"key": "Pip has more. That is not fair! Move one to Polly.",
 "who": "chồi",
 "part": "u2-man10"
 },
 {
 "lang": "vi",
-"key": "Giờ chơi rồi! Con chạm lên trời để bắn pháo hoa nhé!",
+"key": "Pip có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Polly nhé.",
 "who": "chồi",
 "part": "u2-man10"
 },
 {
 "lang": "en",
-"key": "Boom! What a party for Pip!",
+"key": "Polly has more. That is not fair! Move one to Pip.",
 "who": "chồi",
 "part": "u2-man10"
 },
 {
 "lang": "vi",
-"key": "Bùm! Đêm hội của Pip vui quá!",
+"key": "Polly có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Pip nhé.",
 "who": "chồi",
 "part": "u2-man10"
 }

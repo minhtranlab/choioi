@@ -1,0 +1,25 @@
+diff --git a/u2-thu/src/u2-may.js b/u2-thu/src/u2-may.js
+index f5f04fc..e4e2af9 100644
+--- a/u2-thu/src/u2-may.js
++++ b/u2-thu/src/u2-may.js
+@@ -367,6 +367,12 @@ async function u2page(L,i,old){ const P=u2resolve(L,i), sc=u2scene(P); RUN.u2.pg
+     if(P.after) await u2anim(sc,P.after);
+   }finally{ if(un) un() }
+   await u2turn(sc); return sc }
++/** the recorded voice of Unit 2 (voice/<lang>.json, groups u2-chung and u2-man<li>): the index first (the trial never asks for it
++    otherwise), then the shared lines and the first file of the chapter; the rest of the chapter loads while the child plays */
++async function u2voice(li){ if(FAST||HASH==='time'||(inDev()&&DEV.mute)) return; try{ const set=vSet(isVi()?'vi':'en'); VOICE.active=set;
++    await Promise.race([voiceInit(set),rawWait(6000)]); const P=(VOICE.idx[set]||{}).p; if(!P||!P['u2-man'+li]) return;
++    const need=[...new Set([...(P['u2-chung']||[]),...P['u2-man'+li].slice(0,1)])], rest=[...P['u2-man'+li].slice(1),...(P['u2-man'+(li+1)]||[]).slice(0,1)];
++    await Promise.race([vFetchList(set,need),rawWait(8000)]); vFetchList(set,rest) }catch(e){} }
+ /** is the whole chapter recorded? (then it plays the recordings; else the device voice reads all of it: never a mix) */
+ function u2allRecorded(L){ try{ const set=vSet(isVi()?'vi':'en'); if(!VOICE.idx[set]) return false; const lines=u2lines(L); return lines.length>0&&lines.every(l=>!!vEntry(set,u2clean(isVi()?l.vi:l.en),false,l.who&&l.who!=='C'&&l.who!=='P'?l.who:false)) }catch(e){ return false } }
+ /** every line of a chapter: [{who,en,vi}] (also used to write voice/pending-unit2.json and the pages in docs/) */
+@@ -406,6 +412,7 @@ async function u2level(li,from=0,to=null,list=null){ const L=U2.L[li]; ac(); try
+   try{ if(TALL.matches) onTurn() }catch(e){}
+   try{ const s=window.speechSynthesis; if(s&&!AUTO){ const u=new SpeechSynthesisUtterance(' '); u.volume=0; s.speak(u) } }catch(e){}   // Safari: the first words must come from a touch
+   if(L.build) L.build(L);   // the review chapter chooses its stations from what this child needs
++  await u2voice(li); if(RUN.aborted) return;   // phiếu #8: the recorded voice, when the whole chapter has it
+   RUN.u2.rec=u2allRecorded(L); u2log({ev:'level',li,rec:RUN.u2.rec,lang:S.lang,name:S.child&&S.child.name});
+   let ended=false, sc=null;
+   try{ $('#card').innerHTML=''; const last=to==null||to==='end'?L.pages.length-1:Math.min(to,L.pages.length-1);
