@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Xuất từ dữ liệu màn của u6-thu/ (không gõ tay, nên luôn khớp với app):
   1. docs/u6/huong-a-trang/man-NN-<tên>.md : truyện chia trang của Hướng A (loại trang, lời EN + VI, bé làm gì, đúng/sai thế nào);
-  2. voice/pending-unit4.json              : mọi câu của Unit 6 cho voice/tools/tao_giong.py (cùng dạng với pending-unit1.json).
+  2. voice/pending-unit6.json              : mọi câu của Unit 6 cho voice/tools/tao_giong.py (cùng dạng với pending-unit1.json).
 Chạy sau python3 tools/u6/build.py:   python3 tools/u6/xuat.py"""
 import json, os, re, socket, subprocess, sys, time, collections
 from playwright.sync_api import sync_playwright
@@ -21,21 +21,22 @@ def head(li):   # what the chapter teaches: the comment at the top of its file
 out = os.path.join(ROOT, 'docs', 'u6', 'huong-a-trang'); os.makedirs(out, exist_ok=True)
 for f in os.listdir(out):
     if f.startswith('man-'): os.remove(os.path.join(out, f))
-idx = ['# Hướng A · Theo dòng nước về nhà: truyện chia trang', '',
+idx = ['# Hướng A · Kịp hoàng hôn ở Vịnh Dương Xỉ: truyện chia trang', '',
        'Các file trong thư mục này do `tools/u6/xuat.py` viết ra từ chính dữ liệu màn của bản thử (`u6-thu/src/man-NN.js`), nên lời ở đây luôn trùng với lời trong app. Sửa lời thì sửa trong file màn, rồi chạy `python3 tools/u6/build.py && python3 tools/u6/xuat.py`.', '',
        '## Cách đọc', '',
        '- **Đọc**: trang truyện, tối đa 2 câu, bé nghe rồi lật trang. **Xem**: trang chỉ xem (cảnh chuyển động, cảnh hài). **Làm**: bé làm việc của trang, làm xong góc lật trang mới hiện.',
        '- Mỗi dòng lời: người nói, câu tiếng Anh, rồi câu tiếng Việt in nghiêng. Từ mới của màn nằm giữa hai dấu sao trong file màn và được tô trên màn hình.',
        '- "→ Bé …" là một lần bé làm. Trước mỗi lần bé làm có tối đa 2 câu (kiểm bằng `tools/u6/kiem_cau.py`).',
        '- "Nếu chọn sai" là câu Chồi chỉ nói khi bé chọn sai lựa chọn đó.', '',
-       '## Đúng, sai chung cho mọi trang Làm (luật phiếu #6, giữ nguyên ở phiếu #9)', '',
+       '## Đúng, sai chung cho mọi trang Làm (luật phiếu #6, giữ nguyên ở phiếu #14)', '',
        '- Lựa chọn chạm được ngay khi câu hỏi bắt đầu. Bé chọn đúng trước khi câu hỏi hết: câu hỏi dừng, Chồi khen luôn.',
        '- Bé chọn sai trước khi câu hỏi hết: không tính là sai. Chồi nói "Listen!" rồi đọc lại câu hỏi.',
        '- Bé chọn sai sau khi câu hỏi hết: Chồi nói lựa chọn đó là gì, rồi "Try again!". Sai lần thứ hai: bàn tay tới chỉ đáp án và ở lại đó.',
        '- Bé không làm gì: bàn tay gợi ý hiện theo đồng hồ (kiểu chạm mới 4 giây → thêm 6 → thêm 8 → làm cùng bé; kiểu quen 5,5 → 8 → 10; câu cần nghĩ 8 giây, tay lướt dưới vùng lựa chọn).',
        '- Việc ngoài màn hình (vỗ tay, sờ mũi, giậm chân): không chạm, app chờ vài giây rồi đi tiếp.',
        '- Trang nói vào micro: micro luôn hiện, app phát lại giọng bé. Bé không nói thì Chồi nói cùng bé một lần rồi đi tiếp.',
-       '- Trang ký tên (cuối mỗi màn): bé tô chữ đầu của tên mình lên thẻ bạn thú, từng nét một, bắt đầu từ chấm xanh (thói quen nối từ Unit 6). Chồi không đọc tên bé.', '',
+       '- Trang ký tên (cuối mỗi màn): bé tô cả tên mình lên tấm vé, từng chữ in hoa, từng nét một, bắt đầu từ chấm xanh (nối từ Unit 5: chữ ký đã lớn dần từ chữ đầu thành cả tên). Tên có dấu thì tô chữ không dấu, nhiều nhất 6 chữ. Chồi không đọc tên bé.',
+       '- Trang "bé tự chọn" ("I go to school by ___."): chọn xe nào cũng đúng; Chồi nói câu với chiếc xe bé chọn, rồi bé nói vào micro.', '',
        '## Các màn', '', '| Màn | Tên | Số trang (Đọc / Xem / Làm) | Học gì | File |', '|---|---|---|---|---|']
 tot = collections.Counter()
 for L in D['levels']:
@@ -43,10 +44,10 @@ for L in D['levels']:
     if L['pool']: note = f"{len([P for P in pages if not P['n'].startswith('Trạm theo')])} trang cố định + 2 trong {len(L['pool'])} trạm theo dữ liệu"
     else: note = f"{len(pages)} ({cnt['doc']} / {cnt['xem']} / {cnt['lam']})"; tot.update(cnt)
     idx.append(f"| {li} | {L['vi']} · {L['en']} | {note} | {H[1] if len(H) > 1 else ''} | [{fn}]({fn}) |")
-    md = [f"# Màn {li} · {L['vi']} ({L['en']})", ''] + [h for h in H[1:]] + ['', f"Thẻ bạn thú cuối màn: “{L['clue'][1]}” · *{L['clue'][2]}*", '']
-    if L['pool']: md += ['Màn ôn: bốn trạm đầu luôn có. Hai trạm tiếp theo app chọn theo những điều bé chọn sai nhiều nhất ở Màn 0–9 (chưa có dữ liệu thì lấy "giác quan" và "đếm"). Dưới đây in đủ mọi trạm có thể gặp.', '']
+    md = [f"# Màn {li} · {L['vi']} ({L['en']})", ''] + [h for h in H[1:]] + ['', f"Tấm vé cuối màn: “{L['clue'][1]}” · *{L['clue'][2]}*", '']
+    if L['pool']: md += ['Màn ôn: ba trạm luôn có (Trạm 1, 2, 5). Hai trạm còn lại (Trạm 3, 4) app chọn theo những điều bé chọn sai nhiều nhất ở Màn 0–9 (chưa có dữ liệu thì lấy "gộp đến 10" và "phần còn thiếu"). Dưới đây in đủ mọi trạm có thể gặp.', '']
     for pi, P in enumerate(L['pages']):
-        t = '## Thẻ bạn thú' if P['t'] == 'the' else ('## ' + P['n'] + ' (chơi tự do, không có đúng sai)') if P['t'] == 'thuong' else f"## Trang {pi + 1} · {KIND[P['t']]} · {P['n']}" + (' · cảnh hài' if P.get('funny') else '')
+        t = '## Tấm vé vào Sổ Vé' if P['t'] == 'the' else ('## ' + P['n'] + ' (chơi tự do, không có đúng sai)') if P['t'] == 'thuong' else f"## Trang {pi + 1} · {KIND[P['t']]} · {P['n']}" + (' · cảnh hài' if P.get('funny') else '')
         md.append(t)
         if P['sk']: md.append('Kỹ năng: ' + ', '.join(f'`{k}`' for k in P['sk']))
         md.append('')
@@ -76,6 +77,6 @@ def add(part, who, en, vi):
 for l in D['common']: add('u6-chung', l[0], l[1], l[2])
 for L in D['levels']:
     for l in L['lines']: add(f"u6-man{L['i']}", l['who'], l['en'], l['vi'])
-P2 = list(seen.values()); json.dump(P2, open(os.path.join(ROOT, 'voice', 'pending-unit4.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+P2 = list(seen.values()); json.dump(P2, open(os.path.join(ROOT, 'voice', 'pending-unit6.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 by = collections.Counter(o['part'] for o in P2)
-print(f"docs/u6/huong-a-trang: {len(D['levels'])} màn; voice/pending-unit4.json: {len(P2)} câu", dict(by))
+print(f"docs/u6/huong-a-trang: {len(D['levels'])} màn; voice/pending-unit6.json: {len(P2)} câu", dict(by))

@@ -1,8 +1,8 @@
-# Unit 6 · Bảng màn xoắn ốc (bản 1, 24/12/2026 · phiếu #14)
+# Unit 6 · Bảng màn xoắn ốc (bản 2, 24/12/2026 · phiếu #14)
 
 Chương 6 · Transport and Journeys · 16 kỹ năng (14 chính + 1 Mầm: TRANS.01 + 1 mở sang Lá: NUM.15). **11 màn: 10 màn truyện (Màn 0–9) + 1 màn ôn (Màn 10).** Ba hướng truyện ở `docs/u6/ba-huong/` dùng chung bảng này. Cách làm theo `claude/u2-bang-man-xoan-oc.md` (bản 4) và `docs/u4/bang-man-xoan-oc.md`.
 
-**Khớp với các unit trước.** Phần ôn Unit 1–4 lấy từ bảng đã có trong repo (`claude/bang-8-man-xoan-oc.md`, `claude/u2-bang-man-xoan-oc.md`, `docs/u3/`, `docs/u4/bang-man-xoan-oc.md`). Unit 5 đang được làm song song: mục "Khớp với Unit 5" ở cuối file ghi bảng Unit 5 đã có lúc nào và đã khớp những gì.
+**Khớp với các unit trước.** Phần ôn Unit 1–4 lấy từ bảng đã có trong repo (`claude/bang-8-man-xoan-oc.md`, `claude/u2-bang-man-xoan-oc.md`, `docs/u3/`, `docs/u4/bang-man-xoan-oc.md`). Bảng Unit 5 (`docs/u5/bang-man-xoan-oc.md`, bản 1) lên `main` lúc 21 giờ ngày 24/12; bản 2 này đã khớp với nó (mục "Khớp với Unit 5" ở cuối file).
 
 ## Vì sao 11 màn
 
@@ -17,30 +17,30 @@ Chia xong có 19 điều mới (không kể Mầm), mỗi màn 2 điều (1 chí
 
 ## Cấu trúc một màn
 
-Mới chính 3 phần · mới phụ 2 phần · ôn 4 phần (Màn 0 có Mầm). **Mỗi màn 15 trang: Đọc 5 / Xem 2 / Làm 8** (đúng khung đã chốt ở `docs/u2/khung-sach-truyen-u2.md`; Unit 3 và 4 đã lệch sang 10–13 trang Làm, Unit 6 quay lại khung). Trang Làm thứ 8 là trang nhận vé và ký tên. Chín phần học nằm trong 7 trang Làm còn lại: trang nào có hai lượt hỏi thì là hai phần.
+Mới chính 3 phần · mới phụ 2 phần · ôn 4 phần (Màn 0 có Mầm). **Mỗi màn 15 trang: Đọc 5 / Xem 2 / Làm 8** (đúng khung đã chốt ở `docs/u2/khung-sach-truyen-u2.md`; Unit 3 và 4 đã lệch sang 10–13 trang Làm, Unit 6 quay lại khung). Trang Làm thứ 8 là trang nhận vé và ký tên. Màn 10 (màn ôn) có 14 trang: Đọc 5 / Xem 2 / Làm 7. Chín phần học nằm trong 7 trang Làm còn lại: trang nào có hai lượt hỏi thì là hai phần.
 
 ## Bảng (🔁 *nghiêng* = Unit 1 · **đậm** = Unit 3 · gạch chân = Unit 5 · thường = Unit 2, Unit 4 hoặc màn trước của Unit 6)
 
 | Màn | ⭐ Mới chính | ➕ Mới phụ | 🟡 Mầm | 🔁 Ôn |
 |---|---|---|---|---|
-| 0 | xếp thứ tự một chuyến đi: first, next, last | – | tên xe quen: car, bus, bike, motorbike | first, then, last của Unit 4 (nền cho chuyến đi) · đếm ra 6 (gói đồ) · <u>cây cần nước và nắng</u> (tưới chậu cây mang theo) · *sáng, chiều, tối (phải tới nơi trước khi trời tối)* · *hào hứng, "I feel excited"* |
+| 0 | xếp thứ tự một chuyến đi: first, next, last | – | tên xe quen: car, bus, bike, motorbike | first, then của Unit 4 (lệnh hai bước, nền cho thứ tự chuyến đi) · đếm ra 6 (gói chuối) · <u>cây cần nước và nắng</u> (tưới sáu chậu hướng dương con mang theo) · *sáng, chiều, tối (phải tới nơi trước khi trời tối)* · *hào hứng, "I feel excited"* |
 | 1 | nhanh / chậm: "It is fast. It is slow." | truck; "It goes on the road." | – | car, bus, bike, motorbike · first, next, last · đếm lùi từ 5 (đèn đỏ đếm lùi) · <u>mẫu AB</u> (cọc tiêu đỏ, trắng) · to tiếng / khẽ (còi xe tải) |
-| 2 | gộp hai nhóm, tổng đến 10 | tô số 1–5 | – | nhanh / chậm · truck · gộp đến 5 (nền cho gộp đến 10) · **mặt số 6–10 (tìm xe buýt số 8)** · <u>số nào lớn hơn</u> · nét cong, nét thẳng (nền cho tô số) |
+| 2 | gộp hai nhóm, tổng đến 10 | tô số 1–5 | – | nhanh / chậm · truck · gộp đến 5 (nền cho gộp đến 10) · **mặt số 6–10 (tìm xe buýt số 8)** · <u>số nào lớn hơn (6 hay 9)</u> · nét lượn (nền cho tô số) |
 | 3 | train; "It goes on the track." | tô số 6–10 | – | gộp đến 10 · tô số 1–5 · <u>thiếu số nào</u> (số sân ga) · <u>mẫu AB</u> (toa đỏ, toa xanh) · nhanh / chậm (tàu nhanh) · **"Can I have ___, please?" (mua vé)** |
 | 4 | phần còn thiếu: có 5, thấy 3, mấy bạn đang trốn? | đếm miệng 11–20 | – | train · tô số 6–10 · <u>tách 5 thành hai phần</u> (nền cho phần còn thiếu) · đếm lùi từ 10 · *sợ; làm gì khi sợ (nắm tay bạn)* · bớt một |
 | 5 | boat; "It goes in the water." (xếp xe: trên đường hay dưới nước) | bằng nhau / không bằng nhau | – | phần còn thiếu · đếm đến 20 (bậc cầu tàu) · chia đều, nhóm bằng nhau (nền cho bằng nhau) · nặng / nhẹ · train, truck |
 | 6 | plane, helicopter; "It goes in the sky." (xếp xe: trên đường, dưới nước, trên trời) | wheels, wings, engine: "It has ___." | – | boat · bằng nhau / không bằng nhau · "It has ___. It can ___." của Unit 4 (nền cho bộ phận của xe) · <u>tả tranh bằng hai câu</u> · <u>chữ i, n, o, k</u> |
-| 7 | xếp khối: chồng được, lăn được, mặt phẳng | "because": trả lời câu hỏi "Why?" | – | plane, helicopter; đường, nước, trời · wheels, wings, engine · ball, box, can (nền cho xếp khối) · <u>ghép hình từ các hình phẳng</u> (ghép xe tải) · đếm 12 thùng hàng |
+| 7 | xếp khối: chồng được, lăn được, mặt phẳng | "because": trả lời câu hỏi "Why?" | – | plane, helicopter; đường, nước, trời · wheels, wings, engine · ball, box, can (nền cho xếp khối) · <u>ghép hình từ các hình phẳng</u> (ghép xe tải) · đếm 13 thùng hàng |
 | 8 | 12 chữ đã học, hỏi lẫn (s a t p · d g c m · i n o k) | ghi chữ đầu cho hình vẽ (car: c, train: t, plane: p, motorbike: m) | – | xếp khối · because · hình và chữ đầu của Unit 4 (nền cho ghi chữ) · tô số (cột cây số) · fast / slow |
 | 9 | kể lại chuyến đi bằng thẻ tranh (các tấm vé) | "I go to ___ by ___." | – | 12 chữ · ghi chữ đầu · first, next, last · because · đường, nước, trời · gộp đến 10 · *tối; vui, "I feel happy"* |
-| 10 Ôn | – | – | – | 2 trạm chọn theo dữ liệu của bé trong 11 nhóm (chưa có dữ liệu: gộp đến 10 + phần còn thiếu); luôn có: xếp thứ tự chuyến đi, đường / nước / trời, 12 chữ, đếm đến 20, "I go to ___ by ___", *"I feel proud"*; hát "The Wheels on the Bus" |
+| 10 Ôn | – | – | – | 2 trạm chọn theo dữ liệu của bé trong 11 nhóm (chưa có dữ liệu: gộp đến 10 + phần còn thiếu); 3 trạm luôn có: kể lại bốn chặng theo thứ tự và "I go home by ___" · đường / nước / trời và 12 chữ · đếm tiếp tới 20 và *"I feel proud"*; hát "The Wheels on the Bus" |
 
 ## Kiểm luật
 
 - **Đi từng bậc.**
   - Gộp: tổng đến 5 (ôn Unit 4, đầu Màn 2) → 6 và 7 → 8, 9 → 10 (cùng Màn 2); ôn tổng 9 ở Màn 3, tổng 10 ở Màn 9 và Màn 10.
   - Tô số: 1–5 (Màn 2) → 6–10 (Màn 3) → ôn ở Màn 4 (số 7, 9) và Màn 8 (số 10 trên cột cây số).
-  - Đếm: đếm miệng 11–20 (Màn 4) → đếm 12 bậc cầu tàu cùng Chồi (Màn 5) → đếm 12 thùng hàng (Màn 7) → Màn 10. Đếm 11–20 đồ vật (NUM.17) thuộc Chương 7: ở Unit 6 bé chỉ đếm theo Chồi, không bị chấm số cuối.
+  - Đếm: đếm miệng 11–20 (Màn 4) → đếm 12 bậc cầu tàu cùng Chồi (Màn 5) → đếm 13 thùng hàng (Màn 7) → đếm tiếp từ 11 tới 20 (Màn 10). Đếm 11–20 đồ vật (NUM.17) thuộc Chương 7: ở Unit 6 bé chỉ đếm theo Chồi, không bị chấm số cuối.
   - Phần còn thiếu: tổng 3 → 4 → 5 (Màn 4), ôn tổng 5 ở Màn 5 và Màn 10.
   - Tên xe: 4 xe quen (Màn 0) → truck (1) → train (3) → boat (5) → plane, helicopter (6).
 - **Mọi điều mới được ôn ngay màn sau.** Cột 🔁 của mỗi màn mở đầu bằng hai điều mới của màn trước.
@@ -56,8 +56,8 @@ Mới chính 3 phần · mới phụ 2 phần · ôn 4 phần (Màn 0 có Mầm)
 - Mẫu câu của chương không tính là điều mới: "It is a ___.", "It has ___.", "It goes on the ___.", "It is fast / slow.". Từ của chương gặp trong truyện mà không chấm: driver, road, stop, go.
 - Tên xe: đủ 9 từ của chương (car, bus, bike, motorbike, truck, train, plane, boat, helicopter).
 - Ghi chữ đầu (WR.09) chỉ dùng xe có chữ đầu nằm trong 12 chữ đã học: **c**ar, **t**rain, **t**ruck, **p**lane, **m**otorbike. Không hỏi chữ đầu của bus, boat, bike, helicopter (b, h chưa học).
-- 12 chữ: giọng máy đọc tên chữ chứ không đọc âm rời (việc còn mở từ Unit 4). Bài chữ vì vậy vẫn hỏi theo kiểu "từ nào bắt đầu giống từ nào" và "chữ đầu của ___"; khi có giọng thật thì thêm câu "t says /t/".
-- Chất keo: cuối mỗi màn bé nhận một tấm vé và ký bằng chữ đầu của tên (WR.05, thói quen từ Unit 3). Chồi không đọc tên bé. Nếu Unit 5 đổi sang ký cả tên (WR.07) thì đổi theo, xem mục "Khớp với Unit 5".
+- 12 chữ: giọng máy đọc tên chữ chứ không đọc âm rời (việc còn mở từ Unit 4). Bài chữ vì vậy hỏi theo kiểu "chữ đầu của ___" và "chạm chữ t, chữ đầu của truck"; khi có giọng thật thì thêm câu "t says /t/". Từ dùng cho bốn chữ i, n, o, k là đúng các từ Unit 5 đã dạy: insect, nest, orange, kite.
+- Chất keo: cuối mỗi màn bé nhận một tấm vé và ký **cả tên mình** (WR.07). Unit 5 cho chữ ký lớn dần (chữ đầu → hai chữ đầu → cả tên ở Màn 8, 9); Unit 6 giữ cả tên ở cả 11 màn. Chồi không đọc tên bé. Tên tô bằng chữ in hoa, không dấu, nhiều nhất 6 chữ.
 - Bài hát của chương: "The Wheels on the Bus" (đồng dao, dùng tự do): nghe ở Màn 2 (trang Xem), hát ở Màn 10.
 - Lớp hình ảnh đời thực (`claude/ke-hoach-the-gioi-quanh-be.md`): xe ngoài đường của Unit 1 thành nội dung (xe máy, xe đạp, ô tô, xe buýt lấy từ `art/props/xe/`), ga tàu, bến sông có ghe, máy bay trên trời. Không logo, không tên hãng, bảng tuyến xe buýt chỉ có số.
 - Phụ đề tiếng Việt: car = "ô tô", bus = "xe buýt", bike = "xe đạp", motorbike = "xe máy", truck = "xe tải", train = "tàu hoả", boat = "thuyền", plane = "máy bay", helicopter = "trực thăng"; fast / slow = "nhanh / chậm"; equal = "bằng nhau"; stack / roll = "chồng lên / lăn".
@@ -117,4 +117,20 @@ Không có kỹ năng nào của chương khác được dạy mới. Đếm 11�
 
 ## Khớp với Unit 5
 
-Lúc viết bản 1 của bảng này (24/12, 20 giờ), `docs/u5/` chưa có trên `main`. Các kỹ năng Unit 5 trong cột 🔁 lấy thẳng từ giáo trình Chương 5 (NUM.13, NUM.14, SORT.06, ADD.04, GRP.03, SHAPE.06, PLANT.02, LS.07, PH.10, WR.10, WR.07). Khi bảng Unit 5 lên `main` sẽ khớp lại và ghi ở đây.
+Bản 1 của bảng này viết lúc 20 giờ ngày 24/12, khi `docs/u5/` chưa có trên `main`. Lúc 21 giờ bảng và ba hướng của Unit 5 lên `main` (Hướng A "Hạt to bí ẩn", 10 màn). Đã đọc và khớp:
+
+1. **Chỗ kết thúc.** Unit 5 kết thúc buổi chiều ở góc vườn của Sân chơi: sáu chậu hướng dương con là quà cho mẹ Pip, Pip còn ở Sân chơi với cả đội, mẹ Pip ở vịnh. Hai câu cuối: "Fern Cove is far away, and the pots are heavy." và "How will we get there?". Trang 1 của Màn 0 Unit 6 lặp lại đúng ý đó, rồi cả chương trả lời câu hỏi "đi bằng gì". Món quà tặng mẹ Pip ở Màn 9 là sáu chậu hướng dương con.
+2. **Tên tiếng Anh của vịnh.** Unit 4 và Unit 5 gọi là "Fern Cove"; bản đầu của Unit 6 viết "Fern Bay", đã sửa hết thành "Fern Cove". (Màn 0 của Unit 7 đang viết "Fern Bay" theo bản đầu của tớ: cần sửa theo.)
+3. **Chữ ký.** Unit 5 cho bé tô cả tên từ Màn 8. Unit 6 không quay lại chữ đầu: mọi tấm vé đều ký cả tên.
+4. **Phần ôn Unit 5** chỉ hỏi những gì bảng Unit 5 có dạy, đúng cách Unit 5 dạy:
+   - cây cần gì (soil, water, sun): Màn 0 hỏi nước và nắng;
+   - mẫu AB (chép lại, xếp tiếp một thứ): Màn 1 và Màn 3 xếp tiếp một thứ;
+   - số nào nhiều hơn trong hai số: Màn 2 hỏi 6 hay 9 (bản đầu hỏi "số lớn nhất trong ba số", đã đổi);
+   - số còn thiếu trong dãy 1–5: Màn 3;
+   - hai phần của 5, câu "2 and 3 are parts of 5": Màn 4, ngay trước phần còn thiếu;
+   - tả tranh bằng hai câu (bé tự nói): Màn 6;
+   - chữ i, n, o, k và các từ của chúng (insect, nest, orange, kite): Màn 6 và Màn 8;
+   - ghép tranh từ các hình: Màn 7 (ghép xe tải).
+5. **Ranh giới ADD.04 / ADD.06.** Unit 5 ghi rõ không hỏi "còn thiếu mấy". Unit 6 là nơi đầu tiên hỏi câu đó (Màn 4).
+
+Chưa khớp được: nét chữ i, n, o, k và nét chữ của cả tên. Máy của Unit 5 (`u5-thu/src/`) chưa lên `main` lúc tớ làm xong; Unit 6 tự vẽ bốn chữ i, n, o, k theo cùng lưới với d, g, c, m của Unit 4 và ký tên bằng chữ in hoa của `chu.js` (Unit 3). Khi Unit 5 lên, cần so lại hai chỗ này.

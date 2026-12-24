@@ -1,0 +1,4164 @@
+[
+{
+"part": "u6-chung",
+"en": "Listen!",
+"vi": "Con nghe nhé!"
+},
+{
+"part": "u6-chung",
+"en": "Try again!",
+"vi": "Con thử lại nhé!"
+},
+{
+"part": "u6-chung",
+"en": "Turn the page!",
+"vi": "Con lật trang nhé!"
+},
+{
+"part": "u6-chung",
+"en": "Tap the microphone, and say it!",
+"vi": "Con chạm vào micro rồi nói nhé!"
+},
+{
+"part": "u6-chung",
+"en": "Let’s say it together!",
+"vi": "Mình cùng nói nhé!"
+},
+{
+"part": "u6-chung",
+"en": "Listen! That’s you!",
+"vi": "Nghe này, giọng của con đấy!"
+},
+{
+"part": "u6-chung",
+"en": "This is your name! Tap your name.",
+"vi": "Đây là tên của con! Con chạm vào tên mình nhé."
+},
+{
+"part": "u6-chung",
+"en": "Now tap your name!",
+"vi": "Giờ con chạm vào tên mình nhé!"
+},
+{
+"part": "u6-chung",
+"en": "That is a friend’s name.",
+"vi": "Đó là tên của một bạn khác."
+},
+{
+"part": "u6-chung",
+"en": "You found your name!",
+"vi": "Con tìm ra tên mình rồi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and found your name!",
+"vi": "Con nhìn lại và tìm ra tên mình rồi!"
+},
+{
+"part": "u6-chung",
+"en": "Hello! Hello!",
+"vi": "Xin chào! Xin chào!",
+"polly": true
+},
+{
+"part": "u6-chung",
+"en": "Hi! I’m Lam!",
+"vi": "Chào bạn! Mình là Lam!",
+"who": "Lam"
+},
+{
+"part": "u6-chung",
+"en": "Hi! I’m Na!",
+"vi": "Chào bạn! Mình là Na!",
+"who": "Na"
+},
+{
+"part": "u6-chung",
+"en": "Hi! I’m Ben!",
+"vi": "Chào bạn! Mình là Ben!",
+"who": "Ben"
+},
+{
+"part": "u6-chung",
+"en": "Keep your finger on it. Hold, hold, hold!",
+"vi": "Con giữ ngón tay thật lâu nhé. Giữ, giữ, giữ!"
+},
+{
+"part": "u6-chung",
+"en": "One.",
+"vi": "Một."
+},
+{
+"part": "u6-chung",
+"en": "Two.",
+"vi": "Hai."
+},
+{
+"part": "u6-chung",
+"en": "Three.",
+"vi": "Ba."
+},
+{
+"part": "u6-chung",
+"en": "Four.",
+"vi": "Bốn."
+},
+{
+"part": "u6-chung",
+"en": "Five.",
+"vi": "Năm."
+},
+{
+"part": "u6-chung",
+"en": "Six.",
+"vi": "Sáu."
+},
+{
+"part": "u6-chung",
+"en": "Seven.",
+"vi": "Bảy."
+},
+{
+"part": "u6-chung",
+"en": "Eight.",
+"vi": "Tám."
+},
+{
+"part": "u6-chung",
+"en": "Nine.",
+"vi": "Chín."
+},
+{
+"part": "u6-chung",
+"en": "Ten.",
+"vi": "Mười."
+},
+{
+"part": "u6-chung",
+"en": "Sign the ticket: trace your name, from the green dot!",
+"vi": "Con ký tên lên tấm vé nhé: tô tên mình, bắt đầu từ chấm xanh!"
+},
+{
+"part": "u6-chung",
+"en": "Sign the ticket: trace your name!",
+"vi": "Con ký tên lên tấm vé nhé: tô tên của con!"
+},
+{
+"part": "u6-chung",
+"en": "You wrote your name!",
+"vi": "Con viết được tên mình rồi!"
+},
+{
+"part": "u6-man0",
+"en": "Six little sunflower pots are ready: a gift for Pip’s mum.",
+"vi": "Sáu chậu hướng dương con đã sẵn sàng: quà tặng mẹ Pip."
+},
+{
+"part": "u6-man0",
+"en": "But Fern Cove is far away, and the pots are heavy.",
+"vi": "Nhưng Vịnh Dương Xỉ xa lắm, mà mấy cái chậu thì nặng.",
+"who": "Na"
+},
+{
+"part": "u6-man0",
+"en": "Polly brings a leaf letter from Pip’s mum.",
+"vi": "Polly mang về một lá thư của mẹ Pip."
+},
+{
+"part": "u6-man0",
+"en": "Firefly Night is tonight: come home before sunset!",
+"vi": "Tối nay là Đêm Đom Đóm: nhớ về trước khi mặt trời lặn!",
+"polly": true
+},
+{
+"part": "u6-man0",
+"en": "You found the night!",
+"vi": "Con tìm ra buổi tối rồi!"
+},
+{
+"part": "u6-man0",
+"en": "You looked again, and found the night!",
+"vi": "Con nhìn lại và tìm ra buổi tối rồi!"
+},
+{
+"part": "u6-man0",
+"en": "It is morning now, and we must be there before night. Tap the night!",
+"vi": "Bây giờ là buổi sáng, và mình phải tới nơi trước buổi tối. Con chạm vào buổi tối nhé!"
+},
+{
+"part": "u6-man0",
+"en": "That is the morning. It is morning now!",
+"vi": "Đó là buổi sáng. Bây giờ đang là buổi sáng!"
+},
+{
+"part": "u6-man0",
+"en": "That is the afternoon.",
+"vi": "Đó là buổi chiều."
+},
+{
+"part": "u6-man0",
+"en": "We cannot walk so far in one day: how will we get there?",
+"vi": "Đi bộ một ngày không tới được đâu: mình tới đó bằng cách nào?",
+"who": "Lam"
+},
+{
+"part": "u6-man0",
+"en": "Then we go by bus, by train, and by boat!",
+"vi": "Vậy mình đi xe buýt, đi tàu hoả, rồi đi thuyền!",
+"who": "Na"
+},
+{
+"part": "u6-man0",
+"en": "Outside the gate, Pip sees things it has never seen. Tap the bus!",
+"vi": "Ngoài cổng, Pip thấy những thứ chưa thấy bao giờ. Con chạm vào “bus”, chiếc xe buýt, nhé!",
+"tiengAnhTrongCauViet": [
+"bus"
+]
+},
+{
+"part": "u6-man0",
+"en": "You found the bus!",
+"vi": "Con tìm ra chiếc xe buýt rồi!"
+},
+{
+"part": "u6-man0",
+"en": "You looked again, and found the bus!",
+"vi": "Con nhìn lại và tìm ra chiếc xe buýt rồi!"
+},
+{
+"part": "u6-man0",
+"en": "Ring, ring! Tap the bike!",
+"vi": "Kính coong! Con chạm vào “bike”, chiếc xe đạp, nhé!",
+"tiengAnhTrongCauViet": [
+"bike"
+]
+},
+{
+"part": "u6-man0",
+"en": "You found the bike!",
+"vi": "Con tìm ra chiếc xe đạp rồi!"
+},
+{
+"part": "u6-man0",
+"en": "You looked again, and found the bike!",
+"vi": "Con nhìn lại và tìm ra chiếc xe đạp rồi!"
+},
+{
+"part": "u6-man0",
+"en": "Now tap the car!",
+"vi": "Giờ con chạm vào “car”, chiếc ô tô, nhé!",
+"tiengAnhTrongCauViet": [
+"car"
+]
+},
+{
+"part": "u6-chung",
+"en": "You found the car!",
+"vi": "Con tìm ra chiếc ô tô rồi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and found the car!",
+"vi": "Con nhìn lại và tìm ra chiếc ô tô rồi!"
+},
+{
+"part": "u6-man0",
+"en": "Vroom! Tap the motorbike!",
+"vi": "Brừm! Con chạm vào “motorbike”, chiếc xe máy, nhé!",
+"tiengAnhTrongCauViet": [
+"motorbike"
+]
+},
+{
+"part": "u6-chung",
+"en": "You found the motorbike!",
+"vi": "Con tìm ra chiếc xe máy rồi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and found the motorbike!",
+"vi": "Con nhìn lại và tìm ra chiếc xe máy rồi!"
+},
+{
+"part": "u6-chung",
+"en": "That is the car.",
+"vi": "Đó là chiếc ô tô."
+},
+{
+"part": "u6-chung",
+"en": "That is the bus.",
+"vi": "Đó là chiếc xe buýt."
+},
+{
+"part": "u6-chung",
+"en": "That is the bike.",
+"vi": "Đó là chiếc xe đạp."
+},
+{
+"part": "u6-chung",
+"en": "That is the motorbike.",
+"vi": "Đó là chiếc xe máy."
+},
+{
+"part": "u6-man0",
+"en": "Pip, that is a bucket, not a helmet!",
+"vi": "Pip ơi, đó là cái xô, không phải mũ bảo hiểm!",
+"who": "Lam"
+},
+{
+"part": "u6-man0",
+"en": "I know the way: look at my map!",
+"vi": "Mình biết đường: các bạn xem bản đồ của mình này!",
+"who": "Ben"
+},
+{
+"part": "u6-man0",
+"en": "Ben draws the trip: three rides, one after another.",
+"vi": "Ben vẽ chuyến đi: ba chặng xe, chặng này nối chặng kia."
+},
+{
+"part": "u6-man0",
+"en": "This is our trip, from the playground to Fern Cove. Tap what comes first!",
+"vi": "Đây là chuyến đi của mình, từ sân chơi tới Vịnh Dương Xỉ. Con chạm vào chặng đầu tiên nhé!"
+},
+{
+"part": "u6-man0",
+"en": "First, the bus!",
+"vi": "Đầu tiên là xe buýt!"
+},
+{
+"part": "u6-man0",
+"en": "Now tap what comes last!",
+"vi": "Giờ con chạm vào chặng cuối cùng nhé!"
+},
+{
+"part": "u6-man0",
+"en": "Last, the boat!",
+"vi": "Cuối cùng là thuyền!"
+},
+{
+"part": "u6-man0",
+"en": "After the bus, what comes next?",
+"vi": "Sau xe buýt, chặng tiếp theo là gì?"
+},
+{
+"part": "u6-man0",
+"en": "Next, the train!",
+"vi": "Tiếp theo là tàu hoả!"
+},
+{
+"part": "u6-man0",
+"en": "That one comes first.",
+"vi": "Chặng đó ở đầu tiên."
+},
+{
+"part": "u6-man0",
+"en": "That one is in the middle: it comes next.",
+"vi": "Chặng đó ở giữa: nó là chặng tiếp theo."
+},
+{
+"part": "u6-man0",
+"en": "That one comes last.",
+"vi": "Chặng đó ở cuối cùng."
+},
+{
+"part": "u6-man0",
+"en": "Polly, we cannot see the trip!",
+"vi": "Polly ơi, tụi mình không thấy đường đi nữa!",
+"who": "Ben"
+},
+{
+"part": "u6-man0",
+"en": "Oops! Sorry!",
+"vi": "Ối! Xin lỗi nhé!",
+"polly": true
+},
+{
+"part": "u6-man0",
+"en": "Put the trip back on the map: first the bus, next the train, last the boat.",
+"vi": "Con xếp lại chuyến đi lên bản đồ nhé: đầu tiên xe buýt, tiếp theo tàu hoả, cuối cùng thuyền."
+},
+{
+"part": "u6-chung",
+"en": "You put the trip in order!",
+"vi": "Con xếp đúng thứ tự chuyến đi rồi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and put the trip in order!",
+"vi": "Con nhìn lại và xếp đúng thứ tự chuyến đi rồi!"
+},
+{
+"part": "u6-man0",
+"en": "The bus comes first.",
+"vi": "Xe buýt ở đầu tiên."
+},
+{
+"part": "u6-man0",
+"en": "The train comes next, in the middle.",
+"vi": "Tàu hoả là chặng tiếp theo, ở giữa."
+},
+{
+"part": "u6-man0",
+"en": "The boat comes last.",
+"vi": "Thuyền ở cuối cùng."
+},
+{
+"part": "u6-man0",
+"en": "The little plants are thirsty before the trip. First tap the watering can, then tap the pots!",
+"vi": "Trước chuyến đi, mấy cây con đang khát. Trước tiên con chạm vào bình tưới, sau đó chạm vào các chậu cây nhé!"
+},
+{
+"part": "u6-man0",
+"en": "You watered the little plants!",
+"vi": "Con tưới cho mấy cây con rồi!"
+},
+{
+"part": "u6-man0",
+"en": "You looked again, and watered the little plants!",
+"vi": "Con nhìn lại và tưới cho mấy cây con rồi!"
+},
+{
+"part": "u6-man0",
+"en": "First the watering can!",
+"vi": "Trước tiên là bình tưới!"
+},
+{
+"part": "u6-man0",
+"en": "Then the pots!",
+"vi": "Sau đó là các chậu cây!"
+},
+{
+"part": "u6-man0",
+"en": "A plant needs water and sun!",
+"vi": "Cây cần nước và nắng!"
+},
+{
+"part": "u6-man0",
+"en": "A plant needs water. What else does it need: the sun, or a bucket?",
+"vi": "Cây cần nước. Cây còn cần gì nữa: mặt trời hay cái xô?"
+},
+{
+"part": "u6-man0",
+"en": "A plant does not need a bucket.",
+"vi": "Cây không cần cái xô."
+},
+{
+"part": "u6-man0",
+"en": "Pack six bananas for the trip. Then ring the bell!",
+"vi": "Con xếp sáu quả chuối vào giỏ cho chuyến đi. Xong thì rung chuông nhé!"
+},
+{
+"part": "u6-man0",
+"en": "You packed six bananas!",
+"vi": "Con xếp đủ sáu quả chuối rồi!"
+},
+{
+"part": "u6-man0",
+"en": "You looked again, and packed six bananas!",
+"vi": "Con nhìn lại và xếp đủ sáu quả chuối rồi!"
+},
+{
+"part": "u6-man0",
+"en": "Not six yet! Count, and put in some more.",
+"vi": "Chưa đủ sáu đâu! Con đếm rồi bỏ thêm vào nhé."
+},
+{
+"part": "u6-man0",
+"en": "Six is enough! Now ring the bell.",
+"vi": "Sáu quả là đủ rồi! Giờ con rung chuông nhé."
+},
+{
+"part": "u6-man0",
+"en": "The map, the pots and the bananas are ready: I feel excited!",
+"vi": "Bản đồ, chậu cây và chuối đủ cả rồi: mình thấy hào hứng quá!",
+"who": "Na"
+},
+{
+"part": "u6-man0",
+"en": "I feel excited!",
+"vi": "Mình thấy hào hứng quá!",
+"who": "Na"
+},
+{
+"part": "u6-man0",
+"en": "Lam carries the tray of pots, and Ben has the map.",
+"vi": "Lam bê khay chậu cây, còn Ben cầm bản đồ."
+},
+{
+"part": "u6-man0",
+"en": "The sun is still low: off we go!",
+"vi": "Mặt trời còn thấp: mình lên đường thôi!"
+},
+{
+"part": "u6-man0",
+"en": "Polly, the conductor, gives you a ticket for the Ticket Book.",
+"vi": "Polly, người soát vé, tặng con một tấm vé để dán vào Sổ Vé."
+},
+{
+"part": "u6-man0",
+"en": "Your first ticket: the map of the trip!",
+"vi": "Tấm vé đầu tiên: bản đồ của chuyến đi!"
+},
+{
+"part": "u6-man0",
+"en": "Play time! Pop the bubbles!",
+"vi": "Giờ chơi rồi! Con chạm vào bong bóng cho vỡ nhé!"
+},
+{
+"part": "u6-man0",
+"en": "Pop, pop, pop! You popped five bubbles!",
+"vi": "Bụp, bụp, bụp! Con làm vỡ năm cái bong bóng!"
+},
+{
+"part": "u6-man0",
+"en": "Next, we walk to the bus stop.",
+"vi": "Tiếp theo, mình đi bộ ra trạm xe buýt nhé."
+},
+{
+"part": "u6-man1",
+"en": "The team walks down the street to the bus stop.",
+"vi": "Cả đội đi bộ dọc con phố ra trạm xe buýt."
+},
+{
+"part": "u6-man1",
+"en": "So many things on the road: Pip looks left and right!",
+"vi": "Trên đường bao nhiêu là xe: Pip hết nhìn bên trái lại nhìn bên phải!"
+},
+{
+"part": "u6-man1",
+"en": "Pip wants to know them all. Which one is the motorbike?",
+"vi": "Pip muốn biết hết tên các xe. Xe nào là xe máy?"
+},
+{
+"part": "u6-man1",
+"en": "And which one is the car?",
+"vi": "Còn xe nào là ô tô?"
+},
+{
+"part": "u6-man1",
+"en": "At the crossroads, the light is red.",
+"vi": "Tới ngã tư, đèn đang đỏ."
+},
+{
+"part": "u6-man1",
+"en": "Red means stop, Pip!",
+"vi": "Đèn đỏ là dừng lại, Pip ơi!",
+"who": "Na"
+},
+{
+"part": "u6-man1",
+"en": "The red light counts back. Tap five, four, three, two, one!",
+"vi": "Đèn đỏ đang đếm lùi. Con chạm năm, bốn, ba, hai, một nhé!"
+},
+{
+"part": "u6-man1",
+"en": "Green light: now we can go!",
+"vi": "Đèn xanh rồi: giờ mình đi được rồi!"
+},
+{
+"part": "u6-man1",
+"en": "Count back: which number comes next?",
+"vi": "Đếm lùi nhé: số nào tiếp theo?"
+},
+{
+"part": "u6-man1",
+"en": "Honk, this big one is a truck: it carries heavy things. Tap the truck!",
+"vi": "Bim bim, chiếc xe to này là “truck”, xe tải: nó chở đồ nặng. Con chạm vào xe tải nhé!",
+"tiengAnhTrongCauViet": [
+"truck"
+]
+},
+{
+"part": "u6-chung",
+"en": "You found the truck!",
+"vi": "Con tìm ra chiếc xe tải rồi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and found the truck!",
+"vi": "Con nhìn lại và tìm ra chiếc xe tải rồi!"
+},
+{
+"part": "u6-man1",
+"en": "The truck is loud. Which one is quiet?",
+"vi": "Xe tải kêu to. Xe nào đi khẽ?"
+},
+{
+"part": "u6-man1",
+"en": "The bike is quiet!",
+"vi": "Xe đạp đi rất khẽ!"
+},
+{
+"part": "u6-man1",
+"en": "The truck is loud!",
+"vi": "Xe tải kêu to lắm!"
+},
+{
+"part": "u6-man1",
+"en": "The car is not so quiet.",
+"vi": "Ô tô không khẽ lắm đâu."
+},
+{
+"part": "u6-man1",
+"en": "That is the truck.",
+"vi": "Đó là chiếc xe tải."
+},
+{
+"part": "u6-man1",
+"en": "It goes on the road.",
+"vi": "Nó đi trên đường.",
+"who": "Lam"
+},
+{
+"part": "u6-man1",
+"en": "Too loud! Too loud!",
+"vi": "To quá! To quá!",
+"polly": true
+},
+{
+"part": "u6-man1",
+"en": "Trucks, cars and buses all go on the road.",
+"vi": "Xe tải, ô tô, xe buýt đều đi trên đường.",
+"who": "Lam"
+},
+{
+"part": "u6-man1",
+"en": "The team crosses on the white stripes.",
+"vi": "Cả đội băng qua đường trên vạch trắng."
+},
+{
+"part": "u6-man1",
+"en": "Look: the bike is slow.",
+"vi": "Nhìn kìa: xe đạp đi chậm."
+},
+{
+"part": "u6-man1",
+"en": "And the motorbike is fast!",
+"vi": "Còn xe máy thì đi nhanh!"
+},
+{
+"part": "u6-man1",
+"en": "Which one is fast?",
+"vi": "Xe nào đi nhanh?"
+},
+{
+"part": "u6-man1",
+"en": "The motorbike is fast!",
+"vi": "Xe máy đi nhanh!"
+},
+{
+"part": "u6-man1",
+"en": "And which one is slow?",
+"vi": "Còn xe nào đi chậm?"
+},
+{
+"part": "u6-chung",
+"en": "The bike is slow!",
+"vi": "Xe đạp đi chậm!"
+},
+{
+"part": "u6-man1",
+"en": "The bike is slow.",
+"vi": "Xe đạp đi chậm."
+},
+{
+"part": "u6-chung",
+"en": "The motorbike is fast.",
+"vi": "Xe máy đi nhanh."
+},
+{
+"part": "u6-man1",
+"en": "The truck is heavy. Tap the slow one!",
+"vi": "Xe tải rất nặng. Con chạm vào xe đi chậm nhé!"
+},
+{
+"part": "u6-man1",
+"en": "The truck is slow!",
+"vi": "Xe tải đi chậm!"
+},
+{
+"part": "u6-man1",
+"en": "Now tap the fast one!",
+"vi": "Giờ con chạm vào xe đi nhanh nhé!"
+},
+{
+"part": "u6-man1",
+"en": "The car is fast!",
+"vi": "Ô tô đi nhanh!"
+},
+{
+"part": "u6-man1",
+"en": "The truck is slow: it is heavy.",
+"vi": "Xe tải đi chậm: nó nặng lắm."
+},
+{
+"part": "u6-man1",
+"en": "The car is fast.",
+"vi": "Ô tô đi nhanh."
+},
+{
+"part": "u6-man1",
+"en": "The car is fast.",
+"vi": "Ô tô đi nhanh.",
+"who": "Na"
+},
+{
+"part": "u6-man1",
+"en": "It is so slow!",
+"vi": "Bạn ấy đi chậm quá!",
+"who": "Na"
+},
+{
+"part": "u6-man1",
+"en": "Slow! Slow!",
+"vi": "Chậm! Chậm!",
+"polly": true
+},
+{
+"part": "u6-man1",
+"en": "Blue comes next!",
+"vi": "Tiếp theo là cọc xanh!"
+},
+{
+"part": "u6-man1",
+"en": "Cones by the road: orange, blue, orange, blue, orange. What comes next?",
+"vi": "Hàng cọc bên đường: cam, xanh, cam, xanh, cam. Tiếp theo là cọc màu gì?"
+},
+{
+"part": "u6-man1",
+"en": "Look again: orange, blue, orange, blue…",
+"vi": "Con nhìn lại nhé: cam, xanh, cam, xanh…"
+},
+{
+"part": "u6-man1",
+"en": "First the bus, next the train, last the boat.",
+"vi": "Đầu tiên xe buýt, tiếp theo tàu hoả, cuối cùng thuyền.",
+"who": "Ben"
+},
+{
+"part": "u6-man1",
+"en": "Tap them in that order!",
+"vi": "Con chạm theo đúng thứ tự đó nhé!"
+},
+{
+"part": "u6-man1",
+"en": "You told the trip in order!",
+"vi": "Con kể đúng thứ tự chuyến đi rồi!"
+},
+{
+"part": "u6-man1",
+"en": "You looked again, and told the trip in order!",
+"vi": "Con nhìn lại và kể đúng thứ tự chuyến đi rồi!"
+},
+{
+"part": "u6-man1",
+"en": "First the bus, next the train, last the boat.",
+"vi": "Đầu tiên xe buýt, tiếp theo tàu hoả, cuối cùng thuyền."
+},
+{
+"part": "u6-man1",
+"en": "First, the bus.",
+"vi": "Đầu tiên là xe buýt."
+},
+{
+"part": "u6-man1",
+"en": "Next, the train.",
+"vi": "Tiếp theo là tàu hoả."
+},
+{
+"part": "u6-man1",
+"en": "Last, the boat.",
+"vi": "Cuối cùng là thuyền."
+},
+{
+"part": "u6-man1",
+"en": "There is the bus stop, and a bus is coming fast.",
+"vi": "Trạm xe buýt kia rồi, và một chiếc xe buýt đang tới thật nhanh."
+},
+{
+"part": "u6-man1",
+"en": "Walk fast, or we miss the bus!",
+"vi": "Đi nhanh lên, kẻo lỡ xe buýt!",
+"who": "Na"
+},
+{
+"part": "u6-man1",
+"en": "Polly gives you the ticket of the crossroads.",
+"vi": "Polly tặng con tấm vé của ngã tư."
+},
+{
+"part": "u6-man1",
+"en": "A ticket for the Ticket Book: the truck!",
+"vi": "Một tấm vé cho Sổ Vé: chiếc xe tải!"
+},
+{
+"part": "u6-man1",
+"en": "Play time! Tap the cars and bikes: beep, beep!",
+"vi": "Giờ chơi rồi! Con chạm vào xe cho xe bấm còi nhé: bíp, bíp!"
+},
+{
+"part": "u6-man1",
+"en": "Beep, beep! You tapped six.",
+"vi": "Bíp, bíp! Con chạm được sáu chiếc."
+},
+{
+"part": "u6-man1",
+"en": "Next, we get on the bus.",
+"vi": "Tiếp theo, mình lên xe buýt nhé."
+},
+{
+"part": "u6-man2",
+"en": "At the bus stop, three buses come by.",
+"vi": "Ở trạm, có ba chiếc xe buýt chạy tới."
+},
+{
+"part": "u6-man2",
+"en": "We need bus number eight: it goes to the train station.",
+"vi": "Mình cần xe số tám: xe đó chạy tới ga tàu.",
+"who": "Ben"
+},
+{
+"part": "u6-man2",
+"en": "Which bus is number eight?",
+"vi": "Xe nào là xe số tám?"
+},
+{
+"part": "u6-man2",
+"en": "You found bus number eight!",
+"vi": "Con tìm ra xe số tám rồi!"
+},
+{
+"part": "u6-man2",
+"en": "You looked again, and found bus number eight!",
+"vi": "Con nhìn lại và tìm ra xe số tám rồi!"
+},
+{
+"part": "u6-man2",
+"en": "That is bus number six.",
+"vi": "Đó là xe số sáu."
+},
+{
+"part": "u6-man2",
+"en": "That is bus number nine.",
+"vi": "Đó là xe số chín."
+},
+{
+"part": "u6-man2",
+"en": "Look at bus six and bus nine. Which number is more?",
+"vi": "Con nhìn xe số sáu và xe số chín. Số nào lớn hơn?"
+},
+{
+"part": "u6-man2",
+"en": "Nine is more than six!",
+"vi": "Chín lớn hơn sáu!"
+},
+{
+"part": "u6-man2",
+"en": "Six is less than nine.",
+"vi": "Sáu nhỏ hơn chín."
+},
+{
+"part": "u6-man2",
+"en": "Look at six and nine!",
+"vi": "Con nhìn số sáu và số chín nhé!"
+},
+{
+"part": "u6-man2",
+"en": "Wait! Pip’s tail is still outside!",
+"vi": "Khoan đã! Đuôi của Pip còn ở ngoài kìa!",
+"who": "Na"
+},
+{
+"part": "u6-man2",
+"en": "The team is on bus number eight.",
+"vi": "Cả đội đã lên xe buýt số tám."
+},
+{
+"part": "u6-man2",
+"en": "Tickets, please: every ticket needs a number!",
+"vi": "Xin mời soát vé: vé nào cũng phải có số!",
+"polly": true
+},
+{
+"part": "u6-man2",
+"en": "Warm up your finger: trace the bumpy road on the ticket!",
+"vi": "Con khởi động ngón tay nhé: tô theo con đường uốn lượn trên tấm vé!"
+},
+{
+"part": "u6-man2",
+"en": "You traced the road!",
+"vi": "Con tô xong con đường rồi!"
+},
+{
+"part": "u6-man2",
+"en": "You looked again, and traced the road!",
+"vi": "Con nhìn lại và tô xong con đường rồi!"
+},
+{
+"part": "u6-man2",
+"en": "Lam’s ticket is number one. Start at the green dot, and write one!",
+"vi": "Vé của Lam là số một. Con bắt đầu từ chấm xanh và viết số một nhé!"
+},
+{
+"part": "u6-man2",
+"en": "You wrote the number one!",
+"vi": "Con viết được số một rồi!"
+},
+{
+"part": "u6-man2",
+"en": "You looked again, and wrote the number one!",
+"vi": "Con nhìn lại và viết được số một rồi!"
+},
+{
+"part": "u6-man2",
+"en": "Na’s ticket is number two. Write two!",
+"vi": "Vé của Na là số hai. Con viết số hai nhé!"
+},
+{
+"part": "u6-man2",
+"en": "You wrote the number two!",
+"vi": "Con viết được số hai rồi!"
+},
+{
+"part": "u6-man2",
+"en": "You looked again, and wrote the number two!",
+"vi": "Con nhìn lại và viết được số hai rồi!"
+},
+{
+"part": "u6-man2",
+"en": "Ben’s ticket is number three. Write three!",
+"vi": "Vé của Ben là số ba. Con viết số ba nhé!"
+},
+{
+"part": "u6-man2",
+"en": "You wrote the number three!",
+"vi": "Con viết được số ba rồi!"
+},
+{
+"part": "u6-man2",
+"en": "You looked again, and wrote the number three!",
+"vi": "Con nhìn lại và viết được số ba rồi!"
+},
+{
+"part": "u6-man2",
+"en": "Pip’s ticket is number four. Write four!",
+"vi": "Vé của Pip là số bốn. Con viết số bốn nhé!"
+},
+{
+"part": "u6-man2",
+"en": "You wrote the number four!",
+"vi": "Con viết được số bốn rồi!"
+},
+{
+"part": "u6-man2",
+"en": "You looked again, and wrote the number four!",
+"vi": "Con nhìn lại và viết được số bốn rồi!"
+},
+{
+"part": "u6-man2",
+"en": "And Polly’s ticket is number five. Write five!",
+"vi": "Còn vé của Polly là số năm. Con viết số năm nhé!"
+},
+{
+"part": "u6-chung",
+"en": "You wrote the number five!",
+"vi": "Con viết được số năm rồi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and wrote the number five!",
+"vi": "Con nhìn lại và viết được số năm rồi!"
+},
+{
+"part": "u6-man2",
+"en": "Now everyone has a ticket, and the bus goes.",
+"vi": "Giờ ai cũng có vé rồi, xe bắt đầu chạy."
+},
+{
+"part": "u6-man2",
+"en": "At every stop, more people get on.",
+"vi": "Tới trạm nào cũng có thêm người lên xe."
+},
+{
+"part": "u6-man2",
+"en": "Two people sit on the bus, and three more get on.",
+"vi": "Trên xe có hai người đang ngồi, và ba người nữa bước lên."
+},
+{
+"part": "u6-man2",
+"en": "Tap each one, and count them all!",
+"vi": "Con chạm vào từng người và đếm tất cả nhé!"
+},
+{
+"part": "u6-man2",
+"en": "Two and three make five!",
+"vi": "Hai với ba là năm!"
+},
+{
+"part": "u6-man2",
+"en": "Five people are on the bus, and two more get on.",
+"vi": "Trên xe có năm người, và hai người nữa bước lên."
+},
+{
+"part": "u6-man2",
+"en": "Five and two make seven!",
+"vi": "Năm với hai là bảy!"
+},
+{
+"part": "u6-man2",
+"en": "Pip, the bell means stop!",
+"vi": "Pip ơi, rung chuông là xe dừng đó!",
+"who": "Na"
+},
+{
+"part": "u6-man2",
+"en": "Pip says sorry!",
+"vi": "Pip nói xin lỗi!",
+"polly": true
+},
+{
+"part": "u6-man2",
+"en": "Seven and three make ten!",
+"vi": "Bảy với ba là mười!"
+},
+{
+"part": "u6-man2",
+"en": "Seven people, and our three friends sit down. How many altogether?",
+"vi": "Bảy người, và ba bạn của mình ngồi xuống. Tất cả là mấy người?"
+},
+{
+"part": "u6-chung",
+"en": "That is nine. Count them all!",
+"vi": "Đó là số chín. Con đếm tất cả xem!"
+},
+{
+"part": "u6-chung",
+"en": "That is eight. Count them all!",
+"vi": "Đó là số tám. Con đếm tất cả xem!"
+},
+{
+"part": "u6-man2",
+"en": "Ten seats, ten people: the bus is full!",
+"vi": "Mười ghế, mười người: xe đầy rồi!"
+},
+{
+"part": "u6-man2",
+"en": "The wheels on the bus go round and round, all through the town.",
+"vi": "Bánh xe buýt quay tròn, quay tròn, qua khắp phố phường."
+},
+{
+"part": "u6-man2",
+"en": "Look out of the window! Which one is the truck?",
+"vi": "Con nhìn ra cửa sổ kìa! Xe nào là xe tải?"
+},
+{
+"part": "u6-man2",
+"en": "That is our bus.",
+"vi": "Đó là xe buýt của mình."
+},
+{
+"part": "u6-man2",
+"en": "Now, which one is fast?",
+"vi": "Giờ thì xe nào đi nhanh?"
+},
+{
+"part": "u6-man2",
+"en": "Our bus is fast!",
+"vi": "Xe buýt của mình đi nhanh!"
+},
+{
+"part": "u6-man2",
+"en": "The truck is slow.",
+"vi": "Xe tải đi chậm."
+},
+{
+"part": "u6-man2",
+"en": "Last stop: the train station!",
+"vi": "Bến cuối: ga tàu hoả!"
+},
+{
+"part": "u6-man2",
+"en": "The bus goes no farther, and the sun is climbing.",
+"vi": "Xe buýt không đi xa hơn nữa, còn mặt trời thì đang lên cao."
+},
+{
+"part": "u6-man2",
+"en": "Polly gives you the bus ticket.",
+"vi": "Polly tặng con tấm vé xe buýt."
+},
+{
+"part": "u6-man2",
+"en": "A ticket for the Ticket Book: the bus!",
+"vi": "Một tấm vé cho Sổ Vé: chiếc xe buýt!"
+},
+{
+"part": "u6-man2",
+"en": "Play time! Ring the bus bells, and make music!",
+"vi": "Giờ chơi rồi! Con rung những cái chuông xe buýt để chơi nhạc nhé!"
+},
+{
+"part": "u6-man2",
+"en": "Ding, ding! What a happy song!",
+"vi": "Kính coong! Bài nhạc vui quá!"
+},
+{
+"part": "u6-man2",
+"en": "Next, we look for our train at the station.",
+"vi": "Tiếp theo, mình tìm đoàn tàu ở nhà ga nhé."
+},
+{
+"part": "u6-man3",
+"en": "The station is big, and the clock says: hurry!",
+"vi": "Nhà ga thật to, và chiếc đồng hồ như nói: nhanh lên!"
+},
+{
+"part": "u6-man3",
+"en": "Next on my map: the train!",
+"vi": "Chặng tiếp theo trên bản đồ: tàu hoả!",
+"who": "Ben"
+},
+{
+"part": "u6-man3",
+"en": "Five friends need five tickets.",
+"vi": "Năm bạn thì cần năm tấm vé."
+},
+{
+"part": "u6-man3",
+"en": "Can I have five tickets, please?",
+"vi": "Cho cháu xin năm tấm vé ạ?",
+"who": "Na"
+},
+{
+"part": "u6-man3",
+"en": "Three is the missing number!",
+"vi": "Số còn thiếu là số ba!"
+},
+{
+"part": "u6-man3",
+"en": "Our train stops at the platform with no number. One, two, then four, five: which number is missing?",
+"vi": "Tàu của mình đỗ ở sân ga chưa có số. Một, hai, rồi bốn, năm: thiếu số nào?"
+},
+{
+"part": "u6-man3",
+"en": "Six comes after five. Count: one, two…",
+"vi": "Sáu đứng sau năm rồi. Con đếm nhé: một, hai…"
+},
+{
+"part": "u6-man3",
+"en": "Eight is too far. Count: one, two…",
+"vi": "Tám xa quá rồi. Con đếm nhé: một, hai…"
+},
+{
+"part": "u6-man3",
+"en": "Toot, toot: here comes the train!",
+"vi": "Tu tu: đoàn tàu hoả tới rồi!"
+},
+{
+"part": "u6-man3",
+"en": "It is long, and it goes on the track.",
+"vi": "Nó thật dài, và nó chạy trên đường ray."
+},
+{
+"part": "u6-man3",
+"en": "Tap the picture of the train!",
+"vi": "Con chạm vào tấm hình “train”, tàu hoả, nhé!",
+"tiengAnhTrongCauViet": [
+"train"
+]
+},
+{
+"part": "u6-chung",
+"en": "You found the train!",
+"vi": "Con tìm ra tàu hoả rồi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and found the train!",
+"vi": "Con nhìn lại và tìm ra tàu hoả rồi!"
+},
+{
+"part": "u6-man3",
+"en": "That is a bus.",
+"vi": "Đó là xe buýt."
+},
+{
+"part": "u6-man3",
+"en": "That is a bike.",
+"vi": "Đó là xe đạp."
+},
+{
+"part": "u6-man3",
+"en": "A train goes on the track. Tap one that goes on the road!",
+"vi": "Tàu hoả chạy trên đường ray. Con chạm vào một xe đi trên đường nhé!"
+},
+{
+"part": "u6-man3",
+"en": "Yes, it goes on the road!",
+"vi": "Đúng rồi, xe đó đi trên đường!"
+},
+{
+"part": "u6-man3",
+"en": "The train goes on the track.",
+"vi": "Tàu hoả chạy trên đường ray."
+},
+{
+"part": "u6-man3",
+"en": "The train is fast. Which one is slow?",
+"vi": "Tàu hoả đi nhanh. Xe nào đi chậm?"
+},
+{
+"part": "u6-man3",
+"en": "The bus is fast, too.",
+"vi": "Xe buýt cũng đi nhanh."
+},
+{
+"part": "u6-man3",
+"en": "The train is fast!",
+"vi": "Tàu hoả đi nhanh lắm!"
+},
+{
+"part": "u6-man3",
+"en": "It goes on the track.",
+"vi": "Nó chạy trên đường ray.",
+"who": "Ben"
+},
+{
+"part": "u6-man3",
+"en": "Pip thinks the train is a long-neck cousin.",
+"vi": "Pip tưởng đoàn tàu là một anh họ cổ dài."
+},
+{
+"part": "u6-man3",
+"en": "It is a train, Pip, not a dinosaur!",
+"vi": "Đó là tàu hoả, Pip ơi, không phải khủng long đâu!",
+"who": "Lam"
+},
+{
+"part": "u6-man3",
+"en": "A blue wagon comes next!",
+"vi": "Tiếp theo là toa xanh!"
+},
+{
+"part": "u6-man3",
+"en": "Look at the wagons: red, blue, red, blue, red. What comes next?",
+"vi": "Con nhìn các toa tàu: đỏ, xanh, đỏ, xanh, đỏ. Tiếp theo là toa màu gì?"
+},
+{
+"part": "u6-man3",
+"en": "Look again: red, blue, red, blue…",
+"vi": "Con nhìn lại nhé: đỏ, xanh, đỏ, xanh…"
+},
+{
+"part": "u6-man3",
+"en": "Five and four make nine!",
+"vi": "Năm với bốn là chín!"
+},
+{
+"part": "u6-man3",
+"en": "Five red wagons, and four blue wagons join them. How many wagons altogether?",
+"vi": "Năm toa đỏ, và bốn toa xanh nối vào. Tất cả là mấy toa?"
+},
+{
+"part": "u6-man3",
+"en": "That is ten. Count them all!",
+"vi": "Đó là số mười. Con đếm tất cả xem!"
+},
+{
+"part": "u6-man3",
+"en": "All aboard: show me your seat numbers!",
+"vi": "Mời lên tàu: cho xem số ghế nào!",
+"polly": true
+},
+{
+"part": "u6-man3",
+"en": "Oh no: these tickets have no seat numbers yet.",
+"vi": "Ôi: mấy tấm vé này chưa có số ghế."
+},
+{
+"part": "u6-man3",
+"en": "Lam sits in seat six. Start at the green dot, and write six!",
+"vi": "Lam ngồi ghế số sáu. Con bắt đầu từ chấm xanh và viết số sáu nhé!"
+},
+{
+"part": "u6-man3",
+"en": "You wrote the number six!",
+"vi": "Con viết được số sáu rồi!"
+},
+{
+"part": "u6-man3",
+"en": "You looked again, and wrote the number six!",
+"vi": "Con nhìn lại và viết được số sáu rồi!"
+},
+{
+"part": "u6-man3",
+"en": "Na sits in seat seven. Write seven!",
+"vi": "Na ngồi ghế số bảy. Con viết số bảy nhé!"
+},
+{
+"part": "u6-chung",
+"en": "You wrote the number seven!",
+"vi": "Con viết được số bảy rồi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and wrote the number seven!",
+"vi": "Con nhìn lại và viết được số bảy rồi!"
+},
+{
+"part": "u6-man3",
+"en": "Ben sits in seat eight. Write eight!",
+"vi": "Ben ngồi ghế số tám. Con viết số tám nhé!"
+},
+{
+"part": "u6-chung",
+"en": "You wrote the number eight!",
+"vi": "Con viết được số tám rồi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and wrote the number eight!",
+"vi": "Con nhìn lại và viết được số tám rồi!"
+},
+{
+"part": "u6-man3",
+"en": "Pip sits in seat nine. Write nine!",
+"vi": "Pip ngồi ghế số chín. Con viết số chín nhé!"
+},
+{
+"part": "u6-chung",
+"en": "You wrote the number nine!",
+"vi": "Con viết được số chín rồi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and wrote the number nine!",
+"vi": "Con nhìn lại và viết được số chín rồi!"
+},
+{
+"part": "u6-man3",
+"en": "Polly sits in seat ten: a one, and a zero. Write ten!",
+"vi": "Polly ngồi ghế số mười: một số một và một số không. Con viết số mười nhé!"
+},
+{
+"part": "u6-chung",
+"en": "You wrote the number ten!",
+"vi": "Con viết được số mười rồi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and wrote the number ten!",
+"vi": "Con nhìn lại và viết được số mười rồi!"
+},
+{
+"part": "u6-man3",
+"en": "The train leaves at five. Write five again!",
+"vi": "Tàu chạy lúc năm giờ. Con viết lại số năm nhé!"
+},
+{
+"part": "u6-man3",
+"en": "My ticket!",
+"vi": "Vé của mình!",
+"who": "Ben"
+},
+{
+"part": "u6-man3",
+"en": "Ticket checked!",
+"vi": "Soát vé xong!",
+"polly": true
+},
+{
+"part": "u6-man3",
+"en": "Six, seven, eight, nine, ten: everyone has a seat.",
+"vi": "Sáu, bảy, tám, chín, mười: ai cũng có ghế rồi."
+},
+{
+"part": "u6-man3",
+"en": "A train is fast: we will get there in time!",
+"vi": "Tàu hoả đi nhanh lắm: mình sẽ tới kịp thôi!",
+"who": "Na"
+},
+{
+"part": "u6-man3",
+"en": "All aboard!",
+"vi": "Mời cả nhà lên tàu!"
+},
+{
+"part": "u6-man3",
+"en": "The train rolls out of the station, faster and faster.",
+"vi": "Đoàn tàu lăn bánh rời ga, mỗi lúc một nhanh."
+},
+{
+"part": "u6-man3",
+"en": "Polly gives you the train ticket.",
+"vi": "Polly tặng con tấm vé tàu hoả."
+},
+{
+"part": "u6-man3",
+"en": "A ticket for the Ticket Book: the train!",
+"vi": "Một tấm vé cho Sổ Vé: đoàn tàu hoả!"
+},
+{
+"part": "u6-man3",
+"en": "Play time! The wind takes the tickets: catch them!",
+"vi": "Giờ chơi rồi! Gió thổi bay vé: con bắt lấy nhé!"
+},
+{
+"part": "u6-man3",
+"en": "Click! You caught six tickets.",
+"vi": "Tách! Con bắt được sáu tấm vé."
+},
+{
+"part": "u6-man3",
+"en": "Next, the train goes into a tunnel.",
+"vi": "Tiếp theo, đoàn tàu chui vào đường hầm."
+},
+{
+"part": "u6-man4",
+"en": "Clickety-clack: the train runs past fields and hills.",
+"vi": "Xình xịch, xình xịch: đoàn tàu chạy qua những cánh đồng và ngọn đồi."
+},
+{
+"part": "u6-man4",
+"en": "We go so fast: the trees fly by!",
+"vi": "Mình đi nhanh quá: hàng cây lướt vèo qua!",
+"who": "Lam"
+},
+{
+"part": "u6-man4",
+"en": "The number on Na’s seat rubbed off. Start at the green dot, and write seven!",
+"vi": "Số trên ghế của Na bị mờ mất rồi. Con bắt đầu từ chấm xanh và viết số bảy nhé!"
+},
+{
+"part": "u6-man4",
+"en": "Pip’s seat is number nine. Write nine!",
+"vi": "Ghế của Pip là số chín. Con viết số chín nhé!"
+},
+{
+"part": "u6-man4",
+"en": "Suddenly, everything goes dark: a tunnel!",
+"vi": "Bỗng nhiên, mọi thứ tối om: tàu vào đường hầm!"
+},
+{
+"part": "u6-man4",
+"en": "Pip does not like the dark at all.",
+"vi": "Pip chẳng thích bóng tối chút nào."
+},
+{
+"part": "u6-man4",
+"en": "Pip feels scared.",
+"vi": "Pip đang thấy sợ."
+},
+{
+"part": "u6-man4",
+"en": "Look at Pip. How does Pip feel?",
+"vi": "Con nhìn Pip kìa. Pip thấy thế nào?"
+},
+{
+"part": "u6-man4",
+"en": "That face is happy.",
+"vi": "Mặt đó là vui."
+},
+{
+"part": "u6-man4",
+"en": "That face is angry.",
+"vi": "Mặt đó là giận."
+},
+{
+"part": "u6-man4",
+"en": "A friend’s hand helps!",
+"vi": "Có bạn nắm tay là đỡ sợ ngay!"
+},
+{
+"part": "u6-man4",
+"en": "When we are scared, we hold a friend’s hand. Tap a friend to hold Pip’s hand!",
+"vi": "Khi sợ, mình nắm tay một người bạn. Con chạm vào một bạn để bạn ấy nắm tay Pip nhé!"
+},
+{
+"part": "u6-man4",
+"en": "In the dark, we only see eyes.",
+"vi": "Trong bóng tối, mình chỉ thấy những đôi mắt."
+},
+{
+"part": "u6-man4",
+"en": "Polly, that is Pip’s head, not your seat!",
+"vi": "Polly ơi, đó là đầu của Pip, không phải ghế của bạn!",
+"who": "Ben"
+},
+{
+"part": "u6-man4",
+"en": "Let’s count the tunnel lamps: then we feel brave.",
+"vi": "Mình đếm đèn trong hầm đi: đếm là hết sợ ngay.",
+"who": "Na"
+},
+{
+"part": "u6-man4",
+"en": "Ten lamps have gone by: after ten comes eleven.",
+"vi": "Mười ngọn đèn đã trôi qua: sau mười là mười một."
+},
+{
+"part": "u6-man4",
+"en": "Ten more lamps! Tap each one, and count on from eleven.",
+"vi": "Thêm mười ngọn đèn nữa! Con chạm vào từng ngọn và đếm tiếp từ mười một nhé."
+},
+{
+"part": "u6-chung",
+"en": "You counted all the way to twenty!",
+"vi": "Con đếm được tới tận hai mươi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and counted all the way to twenty!",
+"vi": "Con nhìn lại và đếm được tới tận hai mươi!"
+},
+{
+"part": "u6-man4",
+"en": "Eighteen, nineteen, twenty!",
+"vi": "Mười tám, mười chín, hai mươi!",
+"who": "Na"
+},
+{
+"part": "u6-man4",
+"en": "Grrr: is there a monster in the tunnel?",
+"vi": "Gừ gừ: trong hầm có quái vật à?"
+},
+{
+"part": "u6-man4",
+"en": "That is your tummy, Pip: you are hungry!",
+"vi": "Đó là bụng của bạn đó, Pip: bạn đói rồi!",
+"who": "Ben"
+},
+{
+"part": "u6-man4",
+"en": "Ten, nine, eight, seven!",
+"vi": "Mười, chín, tám, bảy!"
+},
+{
+"part": "u6-man4",
+"en": "Count back to get out of the tunnel: ten, nine, eight, and what comes next?",
+"vi": "Mình đếm lùi để ra khỏi hầm nhé: mười, chín, tám, rồi tới số mấy?"
+},
+{
+"part": "u6-man4",
+"en": "Nine comes before. Count back: ten, nine, eight…",
+"vi": "Số chín ở phía trước rồi. Đếm lùi nhé: mười, chín, tám…"
+},
+{
+"part": "u6-man4",
+"en": "Not yet! Count back: ten, nine, eight…",
+"vi": "Chưa tới! Đếm lùi nhé: mười, chín, tám…"
+},
+{
+"part": "u6-man4",
+"en": "Ten take away one is nine!",
+"vi": "Mười bớt một là chín!"
+},
+{
+"part": "u6-man4",
+"en": "Ten lamps, and one goes out. How many lamps are left?",
+"vi": "Mười ngọn đèn, và một ngọn tắt đi. Còn lại mấy ngọn?"
+},
+{
+"part": "u6-man4",
+"en": "Ten was before. One lamp went out.",
+"vi": "Mười là lúc nãy. Một ngọn đã tắt rồi."
+},
+{
+"part": "u6-man4",
+"en": "Eight is too few. Count the lamps!",
+"vi": "Tám thì ít quá. Con đếm đèn xem!"
+},
+{
+"part": "u6-man4",
+"en": "Light again: the train is out of the tunnel!",
+"vi": "Sáng lại rồi: đoàn tàu đã ra khỏi hầm!"
+},
+{
+"part": "u6-man4",
+"en": "Out of the window, a little train rolls into another tunnel.",
+"vi": "Ngoài cửa sổ, một đoàn tàu nhỏ đang chui vào một đường hầm khác."
+},
+{
+"part": "u6-man4",
+"en": "Five wagons split into two parts. Tap the part with two wagons!",
+"vi": "Năm toa tàu tách thành hai phần. Con chạm vào phần có hai toa nhé!"
+},
+{
+"part": "u6-man4",
+"en": "This part has two wagons.",
+"vi": "Phần này có hai toa."
+},
+{
+"part": "u6-man4",
+"en": "That part has three wagons.",
+"vi": "Phần đó có ba toa."
+},
+{
+"part": "u6-man4",
+"en": "And tap the part with three wagons!",
+"vi": "Còn phần có ba toa, con chạm vào nhé!"
+},
+{
+"part": "u6-man4",
+"en": "Two and three are the parts of five!",
+"vi": "Hai và ba là hai phần của năm!"
+},
+{
+"part": "u6-man4",
+"en": "That part has two wagons.",
+"vi": "Phần đó có hai toa."
+},
+{
+"part": "u6-man4",
+"en": "Three wagons roll to the tunnel. I see two: how many are hiding?",
+"vi": "Ba toa tàu chạy vào hầm. Mình thấy hai toa: mấy toa đang trốn?"
+},
+{
+"part": "u6-man4",
+"en": "One wagon was hiding: two and one make three!",
+"vi": "Một toa đang trốn: hai với một là ba!"
+},
+{
+"part": "u6-man4",
+"en": "Two is what I see. How many do I not see?",
+"vi": "Hai là số toa mình thấy. Còn mấy toa mình không thấy?"
+},
+{
+"part": "u6-man4",
+"en": "Three is all of them. How many do I not see?",
+"vi": "Ba là tất cả. Còn mấy toa mình không thấy?"
+},
+{
+"part": "u6-man4",
+"en": "Now four wagons. I see two: how many are hiding?",
+"vi": "Giờ có bốn toa. Mình thấy hai toa: mấy toa đang trốn?"
+},
+{
+"part": "u6-man4",
+"en": "Two wagons were hiding: two and two make four!",
+"vi": "Hai toa đang trốn: hai với hai là bốn!"
+},
+{
+"part": "u6-man4",
+"en": "Look: two are out, and four went in all.",
+"vi": "Con nhìn nhé: hai toa ở ngoài, mà có tất cả bốn toa."
+},
+{
+"part": "u6-man4",
+"en": "Three is too many. Two are out here!",
+"vi": "Ba thì nhiều quá. Có hai toa ở ngoài này rồi!"
+},
+{
+"part": "u6-man4",
+"en": "Five wagons this time. I see three: how many are hiding?",
+"vi": "Lần này có năm toa. Mình thấy ba toa: mấy toa đang trốn?"
+},
+{
+"part": "u6-man4",
+"en": "Two wagons were hiding: three and two make five!",
+"vi": "Hai toa đang trốn: ba với hai là năm!"
+},
+{
+"part": "u6-man4",
+"en": "One is too few. Five went in all!",
+"vi": "Một thì ít quá. Có tất cả năm toa mà!"
+},
+{
+"part": "u6-man4",
+"en": "Three is what I see. How many do I not see?",
+"vi": "Ba là số toa mình thấy. Còn mấy toa mình không thấy?"
+},
+{
+"part": "u6-man4",
+"en": "Five wagons again. I see four: how many are hiding?",
+"vi": "Lại năm toa nữa. Mình thấy bốn toa: mấy toa đang trốn?"
+},
+{
+"part": "u6-man4",
+"en": "One wagon was hiding: four and one make five!",
+"vi": "Một toa đang trốn: bốn với một là năm!"
+},
+{
+"part": "u6-man4",
+"en": "Two is too many. Four are out here!",
+"vi": "Hai thì nhiều quá. Có bốn toa ở ngoài này rồi!"
+},
+{
+"part": "u6-man4",
+"en": "Three is too many. Four are out here!",
+"vi": "Ba thì nhiều quá. Có bốn toa ở ngoài này rồi!"
+},
+{
+"part": "u6-man4",
+"en": "The train slows down, and stops by a wide river.",
+"vi": "Đoàn tàu chạy chậm lại, rồi dừng bên một con sông rộng."
+},
+{
+"part": "u6-man4",
+"en": "The track ends here: there is no bridge!",
+"vi": "Đường ray hết ở đây rồi: không có cầu!",
+"who": "Ben"
+},
+{
+"part": "u6-man4",
+"en": "Polly gives you the ticket of the tunnel.",
+"vi": "Polly tặng con tấm vé của đường hầm."
+},
+{
+"part": "u6-man4",
+"en": "A ticket for the Ticket Book: the tunnel!",
+"vi": "Một tấm vé cho Sổ Vé: đường hầm!"
+},
+{
+"part": "u6-man4",
+"en": "Play time! Tap the wagons, and the train will sing!",
+"vi": "Giờ chơi rồi! Con chạm vào các toa cho đoàn tàu hát nhé!"
+},
+{
+"part": "u6-man4",
+"en": "Toot, toot! What a happy song!",
+"vi": "Tu tu! Bài nhạc vui quá!"
+},
+{
+"part": "u6-man4",
+"en": "Next, the track ends at a river.",
+"vi": "Tiếp theo, đường ray dừng lại bên một con sông."
+},
+{
+"part": "u6-man5",
+"en": "No bridge, but look: something waits on the water.",
+"vi": "Không có cầu, nhưng nhìn kìa: có thứ gì đang chờ trên mặt nước."
+},
+{
+"part": "u6-man5",
+"en": "Last on my map: the boat!",
+"vi": "Chặng cuối trên bản đồ: thuyền!",
+"who": "Ben"
+},
+{
+"part": "u6-man5",
+"en": "Steps go down to the boat. Tap each step, and count past ten!",
+"vi": "Có những bậc gỗ đi xuống thuyền. Con chạm vào từng bậc và đếm quá mười nhé!"
+},
+{
+"part": "u6-man5",
+"en": "Ten, eleven, twelve: twelve steps!",
+"vi": "Mười, mười một, mười hai: mười hai bậc!"
+},
+{
+"part": "u6-man5",
+"en": "This is a boat: it floats on the water. Tap the picture of the boat!",
+"vi": "Đây là “boat”, chiếc thuyền: nó nổi trên mặt nước. Con chạm vào tấm hình chiếc thuyền nhé!",
+"tiengAnhTrongCauViet": [
+"boat"
+]
+},
+{
+"part": "u6-man5",
+"en": "You found the boat!",
+"vi": "Con tìm ra chiếc thuyền rồi!"
+},
+{
+"part": "u6-man5",
+"en": "You looked again, and found the boat!",
+"vi": "Con nhìn lại và tìm ra chiếc thuyền rồi!"
+},
+{
+"part": "u6-man5",
+"en": "That is a truck.",
+"vi": "Đó là xe tải."
+},
+{
+"part": "u6-man5",
+"en": "That is a train.",
+"vi": "Đó là tàu hoả."
+},
+{
+"part": "u6-chung",
+"en": "Which one is the truck?",
+"vi": "Hình nào là xe tải?"
+},
+{
+"part": "u6-chung",
+"en": "You found the truck!",
+"vi": "Con tìm ra xe tải rồi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and found the truck!",
+"vi": "Con nhìn lại và tìm ra xe tải rồi!"
+},
+{
+"part": "u6-chung",
+"en": "That is the boat.",
+"vi": "Đó là chiếc thuyền."
+},
+{
+"part": "u6-man5",
+"en": "And which one goes on the track?",
+"vi": "Còn xe nào chạy trên đường ray?"
+},
+{
+"part": "u6-chung",
+"en": "The train goes on the track!",
+"vi": "Tàu hoả chạy trên đường ray!"
+},
+{
+"part": "u6-chung",
+"en": "A truck goes on the road.",
+"vi": "Xe tải đi trên đường."
+},
+{
+"part": "u6-chung",
+"en": "A boat goes in the water.",
+"vi": "Thuyền đi dưới nước."
+},
+{
+"part": "u6-man5",
+"en": "It goes in the water.",
+"vi": "Nó đi dưới nước.",
+"who": "Lam"
+},
+{
+"part": "u6-man5",
+"en": "No ticket, no ride!",
+"vi": "Không có vé thì không được đi!",
+"polly": true
+},
+{
+"part": "u6-man5",
+"en": "A boat cannot go on the road, and a bus cannot go in the water!",
+"vi": "Thuyền không đi trên đường được, và xe buýt không đi dưới nước được!",
+"who": "Na"
+},
+{
+"part": "u6-man5",
+"en": "Pip laughs: a bus in the water, what a funny idea.",
+"vi": "Pip bật cười: xe buýt dưới nước, nghĩ thôi đã thấy buồn cười."
+},
+{
+"part": "u6-man5",
+"en": "On the road, or in the water? Put each one where it goes!",
+"vi": "Trên đường hay dưới nước? Con đặt mỗi chiếc về đúng chỗ của nó nhé!"
+},
+{
+"part": "u6-chung",
+"en": "You put them all in the right place!",
+"vi": "Con đặt đúng chỗ hết rồi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and put them all in the right place!",
+"vi": "Con nhìn lại và đặt đúng chỗ hết rồi!"
+},
+{
+"part": "u6-chung",
+"en": "A car goes on the road.",
+"vi": "Ô tô đi trên đường."
+},
+{
+"part": "u6-man5",
+"en": "The boat is small, and Pip is heavy.",
+"vi": "Thuyền thì nhỏ, mà Pip thì nặng."
+},
+{
+"part": "u6-man5",
+"en": "Careful, Pip: step in slowly!",
+"vi": "Cẩn thận nhé Pip: bước xuống từ từ thôi!",
+"who": "Lam"
+},
+{
+"part": "u6-man5",
+"en": "Pip, do not eat them all!",
+"vi": "Pip ơi, đừng ăn hết đó nhé!",
+"who": "Lam"
+},
+{
+"part": "u6-man5",
+"en": "Pip’s side is heavy!",
+"vi": "Bên của Pip nặng hơn!"
+},
+{
+"part": "u6-man5",
+"en": "The boat tips to one side. Tap the heavy side!",
+"vi": "Thuyền nghiêng về một bên. Con chạm vào bên nặng nhé!"
+},
+{
+"part": "u6-man5",
+"en": "That side is light: it goes up.",
+"vi": "Bên đó nhẹ: nó nhô lên cao."
+},
+{
+"part": "u6-man5",
+"en": "Two bags on each side: the two sides are equal. Tap the boat with equal sides!",
+"vi": "Mỗi bên hai bao: hai bên bằng nhau. Con chạm vào chiếc thuyền có hai bên bằng nhau nhé!"
+},
+{
+"part": "u6-chung",
+"en": "Two and two: equal!",
+"vi": "Hai và hai: bằng nhau!"
+},
+{
+"part": "u6-man5",
+"en": "Three on one side, one on the other: not equal.",
+"vi": "Một bên ba bao, một bên một bao: không bằng nhau."
+},
+{
+"part": "u6-man5",
+"en": "Now tap the boat with sides that are not equal!",
+"vi": "Giờ con chạm vào chiếc thuyền có hai bên không bằng nhau nhé!"
+},
+{
+"part": "u6-man5",
+"en": "Three and one: not equal, so the boat tips!",
+"vi": "Ba và một: không bằng nhau, nên thuyền bị nghiêng!"
+},
+{
+"part": "u6-man5",
+"en": "Two and two are equal.",
+"vi": "Hai và hai là bằng nhau."
+},
+{
+"part": "u6-man5",
+"en": "Load six bags so that the two sides are equal: the same on each side!",
+"vi": "Con xếp sáu bao lên thuyền sao cho hai bên bằng nhau: mỗi bên một số như nhau nhé!"
+},
+{
+"part": "u6-man5",
+"en": "Three and three: the two sides are equal!",
+"vi": "Ba và ba: hai bên bằng nhau rồi!"
+},
+{
+"part": "u6-man5",
+"en": "Pip was hiding two: three and two make five!",
+"vi": "Pip giấu hai quả: ba với hai là năm!"
+},
+{
+"part": "u6-man5",
+"en": "Five bananas were in the basket. Now I see three: how many is Pip hiding?",
+"vi": "Trong giỏ có năm quả chuối. Giờ mình thấy ba quả: Pip đang giấu mấy quả?"
+},
+{
+"part": "u6-man5",
+"en": "One is too few. Five were in the basket!",
+"vi": "Một thì ít quá. Trong giỏ có năm quả mà!"
+},
+{
+"part": "u6-man5",
+"en": "Three is what I see. How many do I not see?",
+"vi": "Ba là số quả mình thấy. Còn mấy quả mình không thấy?"
+},
+{
+"part": "u6-man5",
+"en": "Now both sides are equal, and the boat sits flat on the water.",
+"vi": "Giờ hai bên đã bằng nhau, và thuyền nằm cân trên mặt nước."
+},
+{
+"part": "u6-man5",
+"en": "Captain Polly says: go!",
+"vi": "Thuyền trưởng Polly ra lệnh: xuất phát!",
+"polly": true
+},
+{
+"part": "u6-man5",
+"en": "Putt, putt: the engine starts.",
+"vi": "Bạch bạch: máy thuyền nổ rồi."
+},
+{
+"part": "u6-man5",
+"en": "The sun is high now: half the day is gone.",
+"vi": "Mặt trời đã lên cao: nửa ngày trôi qua rồi."
+},
+{
+"part": "u6-man5",
+"en": "Polly gives you the boat ticket.",
+"vi": "Polly tặng con tấm vé đi thuyền."
+},
+{
+"part": "u6-man5",
+"en": "A ticket for the Ticket Book: the boat!",
+"vi": "Một tấm vé cho Sổ Vé: chiếc thuyền!"
+},
+{
+"part": "u6-man5",
+"en": "Play time! Tap the jumping fish!",
+"vi": "Giờ chơi rồi! Con chạm vào những con cá đang nhảy nhé!"
+},
+{
+"part": "u6-man5",
+"en": "Splash! You found eight fish.",
+"vi": "Tõm! Con tìm được tám con cá."
+},
+{
+"part": "u6-man5",
+"en": "Next, we ride down the river.",
+"vi": "Tiếp theo, mình đi thuyền xuôi dòng sông nhé."
+},
+{
+"part": "u6-man6",
+"en": "Putt, putt: the boat goes down the river.",
+"vi": "Bạch bạch: thuyền xuôi theo dòng sông."
+},
+{
+"part": "u6-man6",
+"en": "The sun starts to go down, little by little.",
+"vi": "Mặt trời bắt đầu xuống thấp dần, từng chút một."
+},
+{
+"part": "u6-chung",
+"en": "The boat goes in the water!",
+"vi": "Thuyền đi dưới nước!"
+},
+{
+"part": "u6-man6",
+"en": "Two boats go by. Which one goes in the water: the bus, the train, or the boat?",
+"vi": "Có hai chiếc thuyền đi ngang qua. Xe nào đi dưới nước: xe buýt, tàu hoả hay thuyền?"
+},
+{
+"part": "u6-chung",
+"en": "A bus goes on the road.",
+"vi": "Xe buýt đi trên đường."
+},
+{
+"part": "u6-man6",
+"en": "A train goes on the track.",
+"vi": "Tàu hoả chạy trên đường ray."
+},
+{
+"part": "u6-man6",
+"en": "Look at their bags. Tap the boat with equal sides!",
+"vi": "Con nhìn các bao hàng trên thuyền. Con chạm vào chiếc thuyền có hai bên bằng nhau nhé!"
+},
+{
+"part": "u6-man6",
+"en": "One and two: not equal.",
+"vi": "Một và hai: không bằng nhau."
+},
+{
+"part": "u6-man6",
+"en": "Whoosh: something big flies over, and Pip thinks it is a giant bird.",
+"vi": "Vù: có thứ gì thật to bay ngang qua, và Pip tưởng đó là một con chim khổng lồ."
+},
+{
+"part": "u6-man6",
+"en": "It is a plane, Pip: it goes in the sky!",
+"vi": "Đó là “plane”, máy bay đó, Pip: nó đi trên trời!",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"plane"
+]
+},
+{
+"part": "u6-man6",
+"en": "Tap the plane!",
+"vi": "Con chạm vào “plane”, chiếc máy bay, nhé!",
+"tiengAnhTrongCauViet": [
+"plane"
+]
+},
+{
+"part": "u6-man6",
+"en": "You found the plane!",
+"vi": "Con tìm ra máy bay rồi!"
+},
+{
+"part": "u6-man6",
+"en": "You looked again, and found the plane!",
+"vi": "Con nhìn lại và tìm ra máy bay rồi!"
+},
+{
+"part": "u6-man6",
+"en": "Chop, chop, chop: this one is a helicopter. Tap the helicopter!",
+"vi": "Phành phạch: chiếc này là “helicopter”, trực thăng. Con chạm vào trực thăng nhé!",
+"tiengAnhTrongCauViet": [
+"helicopter"
+]
+},
+{
+"part": "u6-chung",
+"en": "You found the helicopter!",
+"vi": "Con tìm ra trực thăng rồi!"
+},
+{
+"part": "u6-chung",
+"en": "You looked again, and found the helicopter!",
+"vi": "Con nhìn lại và tìm ra trực thăng rồi!"
+},
+{
+"part": "u6-man6",
+"en": "Two go in the sky. Which one goes in the water?",
+"vi": "Hai chiếc đi trên trời. Chiếc nào đi dưới nước?"
+},
+{
+"part": "u6-man6",
+"en": "The plane goes in the sky.",
+"vi": "Máy bay đi trên trời."
+},
+{
+"part": "u6-man6",
+"en": "The helicopter goes in the sky.",
+"vi": "Trực thăng đi trên trời."
+},
+{
+"part": "u6-chung",
+"en": "That is the plane.",
+"vi": "Đó là máy bay."
+},
+{
+"part": "u6-chung",
+"en": "That is the helicopter.",
+"vi": "Đó là trực thăng."
+},
+{
+"part": "u6-man6",
+"en": "It goes in the sky.",
+"vi": "Nó đi trên trời.",
+"who": "Na"
+},
+{
+"part": "u6-man6",
+"en": "Pip wants to fly like the plane.",
+"vi": "Pip muốn bay như máy bay."
+},
+{
+"part": "u6-man6",
+"en": "Pip, you have no wings!",
+"vi": "Pip ơi, bạn làm gì có cánh!",
+"who": "Lam"
+},
+{
+"part": "u6-man6",
+"en": "On the road, in the water, or in the sky? Put each one where it goes!",
+"vi": "Trên đường, dưới nước hay trên trời? Con đặt mỗi chiếc về đúng chỗ của nó nhé!"
+},
+{
+"part": "u6-chung",
+"en": "A plane goes in the sky.",
+"vi": "Máy bay đi trên trời."
+},
+{
+"part": "u6-chung",
+"en": "A helicopter goes in the sky.",
+"vi": "Trực thăng đi trên trời."
+},
+{
+"part": "u6-man6",
+"en": "Who has wings, and can fly?",
+"vi": "Bạn nào có cánh và bay được?"
+},
+{
+"part": "u6-man6",
+"en": "The bird has wings: it can fly!",
+"vi": "Chú chim có cánh: nó bay được!"
+},
+{
+"part": "u6-man6",
+"en": "And who can swim, like our boat?",
+"vi": "Còn bạn nào bơi được, giống thuyền của mình?"
+},
+{
+"part": "u6-man6",
+"en": "Yes, it can swim!",
+"vi": "Đúng rồi, bạn ấy bơi được!"
+},
+{
+"part": "u6-man6",
+"en": "The bird flies.",
+"vi": "Chú chim thì bay."
+},
+{
+"part": "u6-man6",
+"en": "The frog can swim too, but find the one with a tail!",
+"vi": "Chú ếch cũng bơi được, nhưng con tìm bạn có cái đuôi nhé!"
+},
+{
+"part": "u6-man6",
+"en": "That is the bird.",
+"vi": "Đó là chú chim."
+},
+{
+"part": "u6-man6",
+"en": "That is the fish: it has no wings.",
+"vi": "Đó là con cá: nó không có cánh."
+},
+{
+"part": "u6-man6",
+"en": "That is the frog: it has no wings.",
+"vi": "Đó là chú ếch: nó không có cánh."
+},
+{
+"part": "u6-man6",
+"en": "A bus has wheels: they go round and round. Tap the wheels!",
+"vi": "Xe buýt có “wheels”, bánh xe: chúng quay tròn, quay tròn. Con chạm vào bánh xe nhé!",
+"tiengAnhTrongCauViet": [
+"wheels"
+]
+},
+{
+"part": "u6-chung",
+"en": "It has wheels!",
+"vi": "Nó có bánh xe!"
+},
+{
+"part": "u6-man6",
+"en": "A plane has wings, so it can fly. Tap the wings!",
+"vi": "Máy bay có “wings”, đôi cánh, nên nó bay được. Con chạm vào đôi cánh nhé!",
+"tiengAnhTrongCauViet": [
+"wings"
+]
+},
+{
+"part": "u6-chung",
+"en": "It has wings!",
+"vi": "Nó có cánh!"
+},
+{
+"part": "u6-man6",
+"en": "Our boat has an engine: putt, putt, it makes the boat go. Tap the engine!",
+"vi": "Thuyền của mình có “engine”, động cơ: bạch bạch, nó làm thuyền chạy. Con chạm vào động cơ nhé!",
+"tiengAnhTrongCauViet": [
+"engine"
+]
+},
+{
+"part": "u6-man6",
+"en": "It has an engine!",
+"vi": "Nó có động cơ!"
+},
+{
+"part": "u6-chung",
+"en": "Those are wheels.",
+"vi": "Đó là bánh xe."
+},
+{
+"part": "u6-chung",
+"en": "Those are wings.",
+"vi": "Đó là cánh."
+},
+{
+"part": "u6-chung",
+"en": "That is an engine.",
+"vi": "Đó là động cơ."
+},
+{
+"part": "u6-man6",
+"en": "It has wings.",
+"vi": "Nó có cánh.",
+"who": "Ben"
+},
+{
+"part": "u6-man6",
+"en": "Wheels roll on the road, and wings fly in the sky!",
+"vi": "Bánh xe thì lăn trên đường, còn cánh thì bay trên trời!",
+"who": "Lam"
+},
+{
+"part": "u6-man6",
+"en": "And our boat needs no wheels at all.",
+"vi": "Còn thuyền của mình thì chẳng cần bánh xe nào cả.",
+"who": "Ben"
+},
+{
+"part": "u6-man6",
+"en": "I am a helicopter!",
+"vi": "Tớ là trực thăng!",
+"polly": true
+},
+{
+"part": "u6-man6",
+"en": "I see a plane.",
+"vi": "Mình thấy một chiếc máy bay.",
+"who": "Lam"
+},
+{
+"part": "u6-man6",
+"en": "It is in the sky.",
+"vi": "Nó ở trên trời.",
+"who": "Lam"
+},
+{
+"part": "u6-man6",
+"en": "A bird floats by in its nest. Tap the first letter of nest!",
+"vi": "Một chú chim trôi ngang qua trong cái “nest”, cái tổ. Con chạm vào chữ đầu của “nest” nhé!",
+"tiengAnhTrongCauViet": [
+"nest",
+"nest"
+]
+},
+{
+"part": "u6-man6",
+"en": "Nest starts with n!",
+"vi": "“Nest” bắt đầu bằng chữ “n”!",
+"tiengAnhTrongCauViet": [
+"Nest",
+"n"
+]
+},
+{
+"part": "u6-man6",
+"en": "And a kite flies in the sky. Tap the first letter of kite!",
+"vi": "Còn một con “kite”, con diều, đang bay trên trời. Con chạm vào chữ đầu của “kite” nhé!",
+"tiengAnhTrongCauViet": [
+"kite",
+"kite"
+]
+},
+{
+"part": "u6-man6",
+"en": "Kite starts with k!",
+"vi": "“Kite” bắt đầu bằng chữ “k”!",
+"tiengAnhTrongCauViet": [
+"Kite",
+"k"
+]
+},
+{
+"part": "u6-chung",
+"en": "That letter is for insect.",
+"vi": "Chữ đó là chữ đầu của “insect”.",
+"tiengAnhTrongCauViet": [
+"insect"
+]
+},
+{
+"part": "u6-chung",
+"en": "That letter is for nest.",
+"vi": "Chữ đó là chữ đầu của “nest”.",
+"tiengAnhTrongCauViet": [
+"nest"
+]
+},
+{
+"part": "u6-chung",
+"en": "That letter is for orange.",
+"vi": "Chữ đó là chữ đầu của “orange”.",
+"tiengAnhTrongCauViet": [
+"orange"
+]
+},
+{
+"part": "u6-chung",
+"en": "That letter is for kite.",
+"vi": "Chữ đó là chữ đầu của “kite”.",
+"tiengAnhTrongCauViet": [
+"kite"
+]
+},
+{
+"part": "u6-man6",
+"en": "The afternoon sun turns orange, and the river grows wide.",
+"vi": "Nắng chiều ngả màu cam, và dòng sông rộng dần ra."
+},
+{
+"part": "u6-man6",
+"en": "I can see the dock: we are nearly there!",
+"vi": "Mình thấy bến cảng rồi: sắp tới nơi rồi!",
+"who": "Ben"
+},
+{
+"part": "u6-man6",
+"en": "But from the dock to the bay, the road climbs a big hill.",
+"vi": "Nhưng từ bến cảng tới vịnh, con đường phải leo một ngọn đồi lớn."
+},
+{
+"part": "u6-man6",
+"en": "How will we get up there before sunset?",
+"vi": "Làm sao mình lên tới đó trước khi mặt trời lặn?",
+"who": "Lam"
+},
+{
+"part": "u6-man6",
+"en": "Polly gives you the ticket of the sky.",
+"vi": "Polly tặng con tấm vé của bầu trời."
+},
+{
+"part": "u6-man6",
+"en": "A ticket for the Ticket Book: the plane!",
+"vi": "Một tấm vé cho Sổ Vé: chiếc máy bay!"
+},
+{
+"part": "u6-man6",
+"en": "Play time! Tap the planes and the helicopters in the sky!",
+"vi": "Giờ chơi rồi! Con chạm vào máy bay và trực thăng trên trời nhé!"
+},
+{
+"part": "u6-man6",
+"en": "Whoosh! You waved to six of them.",
+"vi": "Vù! Con vẫy được sáu chiếc."
+},
+{
+"part": "u6-man6",
+"en": "Next, the boat stops at the dock.",
+"vi": "Tiếp theo, thuyền cập bến cảng."
+},
+{
+"part": "u6-man7",
+"en": "At the dock, a truck is going up to the bay, with boxes for the village.",
+"vi": "Ở bến cảng, một chiếc xe tải sắp chạy lên vịnh, chở hàng cho xóm chài."
+},
+{
+"part": "u6-man7",
+"en": "The driver says: help me load, and hop on!",
+"vi": "Bác tài bảo: giúp bác chất hàng rồi lên xe đi cùng!",
+"polly": true
+},
+{
+"part": "u6-man7",
+"en": "So many things to load! Tap the box.",
+"vi": "Bao nhiêu là thứ phải chất lên xe! Con chạm vào cái hộp nhé."
+},
+{
+"part": "u6-man7",
+"en": "You found the box!",
+"vi": "Con tìm ra cái hộp rồi!"
+},
+{
+"part": "u6-man7",
+"en": "You looked again, and found the box!",
+"vi": "Con nhìn lại và tìm ra cái hộp rồi!"
+},
+{
+"part": "u6-man7",
+"en": "Tap the milk can!",
+"vi": "Con chạm vào cái lon sữa nhé!"
+},
+{
+"part": "u6-man7",
+"en": "You found the can!",
+"vi": "Con tìm ra cái lon rồi!"
+},
+{
+"part": "u6-man7",
+"en": "You looked again, and found the can!",
+"vi": "Con nhìn lại và tìm ra cái lon rồi!"
+},
+{
+"part": "u6-man7",
+"en": "And which one is round like a ball?",
+"vi": "Còn cái nào tròn như quả bóng?"
+},
+{
+"part": "u6-man7",
+"en": "The watermelon is round like a ball!",
+"vi": "Quả dưa hấu tròn như quả bóng!"
+},
+{
+"part": "u6-man7",
+"en": "That one is a box.",
+"vi": "Cái đó là cái hộp."
+},
+{
+"part": "u6-man7",
+"en": "That one is round, like a ball.",
+"vi": "Cái đó tròn như quả bóng."
+},
+{
+"part": "u6-man7",
+"en": "That one is a can.",
+"vi": "Cái đó là cái lon."
+},
+{
+"part": "u6-man7",
+"en": "Does it roll down the ramp? Tap each one, and see!",
+"vi": "Nó có lăn xuống dốc không? Con chạm vào từng cái để xem nhé!"
+},
+{
+"part": "u6-man7",
+"en": "The watermelon rolls!",
+"vi": "Quả dưa hấu lăn được!"
+},
+{
+"part": "u6-man7",
+"en": "The can rolls, too!",
+"vi": "Cái lon cũng lăn được!"
+},
+{
+"part": "u6-man7",
+"en": "The box does not roll: its sides are flat.",
+"vi": "Cái hộp không lăn: các mặt của nó phẳng."
+},
+{
+"part": "u6-man7",
+"en": "Which one cannot roll?",
+"vi": "Cái nào không lăn được?"
+},
+{
+"part": "u6-chung",
+"en": "The box cannot roll: it has flat sides!",
+"vi": "Cái hộp không lăn được: các mặt của nó phẳng!"
+},
+{
+"part": "u6-chung",
+"en": "The watermelon rolls.",
+"vi": "Quả dưa hấu lăn được."
+},
+{
+"part": "u6-chung",
+"en": "The can rolls on its side.",
+"vi": "Cái lon nằm nghiêng thì lăn được."
+},
+{
+"part": "u6-man7",
+"en": "Flat things can stack. Which one cannot stack?",
+"vi": "Thứ gì phẳng thì chồng lên nhau được. Cái nào không chồng lên được?"
+},
+{
+"part": "u6-man7",
+"en": "The round watermelon cannot stack: it rolls away!",
+"vi": "Quả dưa hấu tròn không chồng lên được: nó lăn mất!"
+},
+{
+"part": "u6-chung",
+"en": "Boxes stack well: they are flat.",
+"vi": "Hộp chồng lên nhau rất dễ: chúng phẳng mà."
+},
+{
+"part": "u6-chung",
+"en": "A can stands on its flat end: it can stack.",
+"vi": "Cái lon đứng trên mặt phẳng của nó: nó chồng lên được."
+},
+{
+"part": "u6-man7",
+"en": "Strike! Because it is round!",
+"vi": "Trúng hết! Vì nó tròn mà!",
+"polly": true
+},
+{
+"part": "u6-man7",
+"en": "Why did the watermelon fall down?",
+"vi": "Vì sao quả dưa hấu lại rơi xuống nhỉ?",
+"who": "Na"
+},
+{
+"part": "u6-man7",
+"en": "Because it is round: round things roll!",
+"vi": "Vì nó tròn: thứ gì tròn thì lăn!",
+"who": "Ben"
+},
+{
+"part": "u6-chung",
+"en": "Why does the watermelon roll: because it is round, or because it is flat?",
+"vi": "Vì sao quả dưa hấu lăn: vì nó tròn, hay vì nó phẳng?"
+},
+{
+"part": "u6-chung",
+"en": "It rolls because it is round!",
+"vi": "Nó lăn vì nó tròn!"
+},
+{
+"part": "u6-chung",
+"en": "Flat things do not roll.",
+"vi": "Thứ phẳng thì không lăn."
+},
+{
+"part": "u6-man7",
+"en": "Why can the boxes stack: because they are round, or because they are flat?",
+"vi": "Vì sao hộp chồng lên nhau được: vì chúng tròn, hay vì chúng phẳng?"
+},
+{
+"part": "u6-man7",
+"en": "They stack because they are flat!",
+"vi": "Chúng chồng lên được vì chúng phẳng!"
+},
+{
+"part": "u6-man7",
+"en": "Round things roll away.",
+"vi": "Thứ tròn thì lăn mất."
+},
+{
+"part": "u6-man7",
+"en": "Why does the watermelon roll?",
+"vi": "Vì sao quả dưa hấu lăn?",
+"who": "Na"
+},
+{
+"part": "u6-chung",
+"en": "Because it is round.",
+"vi": "Vì nó tròn.",
+"who": "Ben"
+},
+{
+"part": "u6-man7",
+"en": "Stack the flat boxes on the truck. Put the round watermelons in the basket, so they cannot roll away!",
+"vi": "Con chồng những cái hộp phẳng lên xe tải. Còn dưa hấu tròn thì bỏ vào giỏ, kẻo nó lăn mất nhé!"
+},
+{
+"part": "u6-man7",
+"en": "You stacked the boxes, and the watermelons are safe!",
+"vi": "Con chồng xong hộp rồi, và dưa hấu cũng nằm yên trong giỏ!"
+},
+{
+"part": "u6-man7",
+"en": "You looked again, and stacked the boxes, and the watermelons are safe!",
+"vi": "Con nhìn lại và chồng xong hộp rồi, và dưa hấu cũng nằm yên trong giỏ!"
+},
+{
+"part": "u6-man7",
+"en": "A watermelon rolls off the truck: put it in the basket.",
+"vi": "Dưa hấu sẽ lăn khỏi xe: con bỏ nó vào giỏ nhé."
+},
+{
+"part": "u6-man7",
+"en": "Boxes are flat: stack them on the truck.",
+"vi": "Hộp thì phẳng: con chồng lên xe tải nhé."
+},
+{
+"part": "u6-man7",
+"en": "More boxes for the village! Tap each box, and count past ten.",
+"vi": "Còn nhiều thùng hàng cho xóm chài nữa! Con chạm vào từng thùng và đếm quá mười nhé."
+},
+{
+"part": "u6-man7",
+"en": "Eleven, twelve, thirteen: thirteen boxes!",
+"vi": "Mười một, mười hai, mười ba: mười ba thùng!"
+},
+{
+"part": "u6-man7",
+"en": "I want to draw this truck in the Ticket Book.",
+"vi": "Mình muốn vẽ chiếc xe tải này vào Sổ Vé.",
+"who": "Ben"
+},
+{
+"part": "u6-man7",
+"en": "A truck is easy to draw: it is made of shapes.",
+"vi": "Xe tải dễ vẽ lắm: nó được ghép từ các hình."
+},
+{
+"part": "u6-man7",
+"en": "Make a truck from shapes: the long rectangle, the square, and two circles for wheels!",
+"vi": "Con ghép một chiếc xe tải từ các hình nhé: hình chữ nhật dài, hình vuông, và hai hình tròn làm bánh xe!"
+},
+{
+"part": "u6-man7",
+"en": "You made a truck from shapes!",
+"vi": "Con ghép được chiếc xe tải từ các hình rồi!"
+},
+{
+"part": "u6-man7",
+"en": "You looked again, and made a truck from shapes!",
+"vi": "Con nhìn lại và ghép được chiếc xe tải từ các hình rồi!"
+},
+{
+"part": "u6-man7",
+"en": "The long rectangle is the back of the truck.",
+"vi": "Hình chữ nhật dài là thùng xe."
+},
+{
+"part": "u6-man7",
+"en": "The square is the front of the truck.",
+"vi": "Hình vuông là đầu xe."
+},
+{
+"part": "u6-man7",
+"en": "The circles are the wheels, at the bottom.",
+"vi": "Hình tròn là bánh xe, ở phía dưới."
+},
+{
+"part": "u6-man7",
+"en": "Chop, chop! Tap the helicopter.",
+"vi": "Phành phạch! Con chạm vào trực thăng nhé."
+},
+{
+"part": "u6-man7",
+"en": "Which one has long wings?",
+"vi": "Chiếc nào có đôi cánh dài?"
+},
+{
+"part": "u6-man7",
+"en": "The plane has wings!",
+"vi": "Máy bay có cánh!"
+},
+{
+"part": "u6-man7",
+"en": "Which one has wheels?",
+"vi": "Chiếc nào có bánh xe?"
+},
+{
+"part": "u6-man7",
+"en": "The truck has wheels!",
+"vi": "Xe tải có bánh xe!"
+},
+{
+"part": "u6-man7",
+"en": "And which one goes in the water?",
+"vi": "Còn chiếc nào đi dưới nước?"
+},
+{
+"part": "u6-chung",
+"en": "That is the truck.",
+"vi": "Đó là xe tải."
+},
+{
+"part": "u6-man7",
+"en": "Lam, you cannot see: I will steer you!",
+"vi": "Lam ơi, bạn không thấy đường: để mình lái bạn nhé!",
+"who": "Na"
+},
+{
+"part": "u6-man7",
+"en": "Left! Right! Stop!",
+"vi": "Trái! Phải! Dừng!",
+"polly": true
+},
+{
+"part": "u6-man7",
+"en": "The driver says: thank you, now hop on!",
+"vi": "Bác tài nói: cảm ơn các cháu, giờ lên xe thôi!",
+"polly": true
+},
+{
+"part": "u6-man7",
+"en": "There is room for everyone, right between the boxes.",
+"vi": "Trên thùng xe vừa đủ chỗ cho cả đội, ngồi ngay giữa các thùng hàng."
+},
+{
+"part": "u6-man7",
+"en": "Why do we go by truck?",
+"vi": "Vì sao mình phải đi xe tải nhỉ?",
+"who": "Lam"
+},
+{
+"part": "u6-man7",
+"en": "Because the hill is steep, and the sun is going down!",
+"vi": "Vì con dốc rất cao, và mặt trời đang xuống rồi!",
+"who": "Na"
+},
+{
+"part": "u6-man7",
+"en": "Polly gives you the ticket of the dock.",
+"vi": "Polly tặng con tấm vé của bến cảng."
+},
+{
+"part": "u6-man7",
+"en": "A ticket for the Ticket Book: the dock!",
+"vi": "Một tấm vé cho Sổ Vé: bến cảng!"
+},
+{
+"part": "u6-man7",
+"en": "Play time! Tap the cans and the boxes, and make music!",
+"vi": "Giờ chơi rồi! Con gõ vào lon và hộp để chơi nhạc nhé!"
+},
+{
+"part": "u6-man7",
+"en": "Ting, tong! What a happy song!",
+"vi": "Tinh, tong! Bài nhạc vui quá!"
+},
+{
+"part": "u6-man7",
+"en": "Next, the truck climbs the hill road.",
+"vi": "Tiếp theo, xe tải leo lên con đường đồi."
+},
+{
+"part": "u6-man8",
+"en": "The truck climbs the hill road, slow and steady.",
+"vi": "Xe tải leo lên con đường đồi, chậm mà chắc."
+},
+{
+"part": "u6-man8",
+"en": "Far below, the sea shines, and the sun is low.",
+"vi": "Phía dưới xa, mặt biển lấp lánh, và mặt trời đã xuống thấp."
+},
+{
+"part": "u6-man8",
+"en": "The truck is slow, because it is heavy!",
+"vi": "Xe tải đi chậm, vì nó nặng!"
+},
+{
+"part": "u6-man8",
+"en": "A motorbike goes by. Which one is slow on the hill?",
+"vi": "Một chiếc xe máy vượt qua. Trên dốc, xe nào đi chậm?"
+},
+{
+"part": "u6-man8",
+"en": "The watermelon can roll, because it is round!",
+"vi": "Quả dưa hấu lăn được, vì nó tròn!"
+},
+{
+"part": "u6-man8",
+"en": "The road is bumpy. Which one can roll off the truck?",
+"vi": "Đường xóc lắm. Thứ nào có thể lăn khỏi xe?"
+},
+{
+"part": "u6-man8",
+"en": "A box has flat sides: it stays.",
+"vi": "Cái hộp có mặt phẳng: nó nằm yên."
+},
+{
+"part": "u6-man8",
+"en": "Look, letter signs by the road: let’s play a game!",
+"vi": "Nhìn kìa, bên đường có biển chữ: mình chơi một trò đi!",
+"who": "Lam"
+},
+{
+"part": "u6-man8",
+"en": "Every sign shows one of the letters we know.",
+"vi": "Mỗi tấm biển có một chữ mình đã biết."
+},
+{
+"part": "u6-man8",
+"en": "A dog runs after the truck. Tap the first letter of dog!",
+"vi": "Một chú “dog”, chú chó, chạy theo xe tải. Con chạm vào chữ đầu của “dog” nhé!",
+"tiengAnhTrongCauViet": [
+"dog",
+"dog"
+]
+},
+{
+"part": "u6-man8",
+"en": "Dog starts with d!",
+"vi": "“Dog” bắt đầu bằng chữ “d”!",
+"tiengAnhTrongCauViet": [
+"Dog",
+"d"
+]
+},
+{
+"part": "u6-man8",
+"en": "A cat sits by the road. Tap the first letter of cat!",
+"vi": "Một chú “cat”, chú mèo, ngồi bên đường. Con chạm vào chữ đầu của “cat” nhé!",
+"tiengAnhTrongCauViet": [
+"cat",
+"cat"
+]
+},
+{
+"part": "u6-man8",
+"en": "Cat starts with c!",
+"vi": "“Cat” bắt đầu bằng chữ “c”!",
+"tiengAnhTrongCauViet": [
+"Cat",
+"c"
+]
+},
+{
+"part": "u6-man8",
+"en": "And the sun is going down. Tap the first letter of sun!",
+"vi": "Còn “sun”, mặt trời, đang xuống. Con chạm vào chữ đầu của “sun” nhé!",
+"tiengAnhTrongCauViet": [
+"sun",
+"sun"
+]
+},
+{
+"part": "u6-man8",
+"en": "Sun starts with s!",
+"vi": "“Sun” bắt đầu bằng chữ “s”!",
+"tiengAnhTrongCauViet": [
+"Sun",
+"s"
+]
+},
+{
+"part": "u6-man8",
+"en": "That letter is for car.",
+"vi": "Chữ đó là chữ đầu của “car”.",
+"tiengAnhTrongCauViet": [
+"car"
+]
+},
+{
+"part": "u6-chung",
+"en": "That letter is for dog.",
+"vi": "Chữ đó là chữ đầu của “dog”.",
+"tiengAnhTrongCauViet": [
+"dog"
+]
+},
+{
+"part": "u6-man8",
+"en": "That letter is for motorbike.",
+"vi": "Chữ đó là chữ đầu của “motorbike”.",
+"tiengAnhTrongCauViet": [
+"motorbike"
+]
+},
+{
+"part": "u6-man8",
+"en": "That letter is for sun.",
+"vi": "Chữ đó là chữ đầu của “sun”.",
+"tiengAnhTrongCauViet": [
+"sun"
+]
+},
+{
+"part": "u6-man8",
+"en": "Six signs go by. Tap the letter t, for truck!",
+"vi": "Sáu tấm biển lướt qua. Con chạm vào chữ “t”, chữ đầu của “truck”, nhé!",
+"tiengAnhTrongCauViet": [
+"t",
+"truck"
+]
+},
+{
+"part": "u6-man8",
+"en": "You found the letter t!",
+"vi": "Con tìm ra chữ “t” rồi!",
+"tiengAnhTrongCauViet": [
+"t"
+]
+},
+{
+"part": "u6-man8",
+"en": "You looked again, and found the letter t!",
+"vi": "Con nhìn lại và tìm ra chữ “t” rồi!",
+"tiengAnhTrongCauViet": [
+"t"
+]
+},
+{
+"part": "u6-man8",
+"en": "Tap m, for motorbike!",
+"vi": "Con chạm vào chữ “m”, chữ đầu của “motorbike”, nhé!",
+"tiengAnhTrongCauViet": [
+"m",
+"motorbike"
+]
+},
+{
+"part": "u6-man8",
+"en": "You found the letter m!",
+"vi": "Con tìm ra chữ “m” rồi!",
+"tiengAnhTrongCauViet": [
+"m"
+]
+},
+{
+"part": "u6-man8",
+"en": "You looked again, and found the letter m!",
+"vi": "Con nhìn lại và tìm ra chữ “m” rồi!",
+"tiengAnhTrongCauViet": [
+"m"
+]
+},
+{
+"part": "u6-man8",
+"en": "Tap k, for kite!",
+"vi": "Con chạm vào chữ “k”, chữ đầu của “kite”, nhé!",
+"tiengAnhTrongCauViet": [
+"k",
+"kite"
+]
+},
+{
+"part": "u6-man8",
+"en": "You found the letter k!",
+"vi": "Con tìm ra chữ “k” rồi!",
+"tiengAnhTrongCauViet": [
+"k"
+]
+},
+{
+"part": "u6-man8",
+"en": "You looked again, and found the letter k!",
+"vi": "Con nhìn lại và tìm ra chữ “k” rồi!",
+"tiengAnhTrongCauViet": [
+"k"
+]
+},
+{
+"part": "u6-man8",
+"en": "Tap n, for nest!",
+"vi": "Con chạm vào chữ “n”, chữ đầu của “nest”, nhé!",
+"tiengAnhTrongCauViet": [
+"n",
+"nest"
+]
+},
+{
+"part": "u6-man8",
+"en": "You found the letter n!",
+"vi": "Con tìm ra chữ “n” rồi!",
+"tiengAnhTrongCauViet": [
+"n"
+]
+},
+{
+"part": "u6-man8",
+"en": "You looked again, and found the letter n!",
+"vi": "Con nhìn lại và tìm ra chữ “n” rồi!",
+"tiengAnhTrongCauViet": [
+"n"
+]
+},
+{
+"part": "u6-man8",
+"en": "And tap a, for apple!",
+"vi": "Còn chữ “a”, chữ đầu của “apple”, con chạm vào nhé!",
+"tiengAnhTrongCauViet": [
+"a",
+"apple"
+]
+},
+{
+"part": "u6-man8",
+"en": "You found the letter a!",
+"vi": "Con tìm ra chữ “a” rồi!",
+"tiengAnhTrongCauViet": [
+"a"
+]
+},
+{
+"part": "u6-man8",
+"en": "You looked again, and found the letter a!",
+"vi": "Con nhìn lại và tìm ra chữ “a” rồi!",
+"tiengAnhTrongCauViet": [
+"a"
+]
+},
+{
+"part": "u6-chung",
+"en": "That letter is for truck.",
+"vi": "Chữ đó là chữ đầu của “truck”.",
+"tiengAnhTrongCauViet": [
+"truck"
+]
+},
+{
+"part": "u6-man8",
+"en": "That letter is for apple.",
+"vi": "Chữ đó là chữ đầu của “apple”.",
+"tiengAnhTrongCauViet": [
+"apple"
+]
+},
+{
+"part": "u6-man8",
+"en": "Six more signs! Tap the letter p, for plane.",
+"vi": "Thêm sáu tấm biển nữa! Con chạm vào chữ “p”, chữ đầu của “plane”, nhé.",
+"tiengAnhTrongCauViet": [
+"p",
+"plane"
+]
+},
+{
+"part": "u6-man8",
+"en": "You found the letter p!",
+"vi": "Con tìm ra chữ “p” rồi!",
+"tiengAnhTrongCauViet": [
+"p"
+]
+},
+{
+"part": "u6-man8",
+"en": "You looked again, and found the letter p!",
+"vi": "Con nhìn lại và tìm ra chữ “p” rồi!",
+"tiengAnhTrongCauViet": [
+"p"
+]
+},
+{
+"part": "u6-man8",
+"en": "Tap o, for orange!",
+"vi": "Con chạm vào chữ “o”, chữ đầu của “orange”, nhé!",
+"tiengAnhTrongCauViet": [
+"o",
+"orange"
+]
+},
+{
+"part": "u6-man8",
+"en": "You found the letter o!",
+"vi": "Con tìm ra chữ “o” rồi!",
+"tiengAnhTrongCauViet": [
+"o"
+]
+},
+{
+"part": "u6-man8",
+"en": "You looked again, and found the letter o!",
+"vi": "Con nhìn lại và tìm ra chữ “o” rồi!",
+"tiengAnhTrongCauViet": [
+"o"
+]
+},
+{
+"part": "u6-man8",
+"en": "Tap i, for insect!",
+"vi": "Con chạm vào chữ “i”, chữ đầu của “insect”, nhé!",
+"tiengAnhTrongCauViet": [
+"i",
+"insect"
+]
+},
+{
+"part": "u6-man8",
+"en": "You found the letter i!",
+"vi": "Con tìm ra chữ “i” rồi!",
+"tiengAnhTrongCauViet": [
+"i"
+]
+},
+{
+"part": "u6-man8",
+"en": "You looked again, and found the letter i!",
+"vi": "Con nhìn lại và tìm ra chữ “i” rồi!",
+"tiengAnhTrongCauViet": [
+"i"
+]
+},
+{
+"part": "u6-man8",
+"en": "And tap g, for goose!",
+"vi": "Còn chữ “g”, chữ đầu của “goose”, con chạm vào nhé!",
+"tiengAnhTrongCauViet": [
+"g",
+"goose"
+]
+},
+{
+"part": "u6-man8",
+"en": "You found the letter g!",
+"vi": "Con tìm ra chữ “g” rồi!",
+"tiengAnhTrongCauViet": [
+"g"
+]
+},
+{
+"part": "u6-man8",
+"en": "You looked again, and found the letter g!",
+"vi": "Con nhìn lại và tìm ra chữ “g” rồi!",
+"tiengAnhTrongCauViet": [
+"g"
+]
+},
+{
+"part": "u6-man8",
+"en": "That letter is for goose.",
+"vi": "Chữ đó là chữ đầu của “goose”.",
+"tiengAnhTrongCauViet": [
+"goose"
+]
+},
+{
+"part": "u6-man8",
+"en": "That letter is for plane.",
+"vi": "Chữ đó là chữ đầu của “plane”.",
+"tiengAnhTrongCauViet": [
+"plane"
+]
+},
+{
+"part": "u6-man8",
+"en": "p, d, c.",
+"vi": "p, d, c.",
+"who": "Na"
+},
+{
+"part": "u6-man8",
+"en": "Bump: the truck jumps, and so does Ben’s pencil.",
+"vi": "Xóc một cái: xe tải nảy lên, bút của Ben cũng nảy theo."
+},
+{
+"part": "u6-man8",
+"en": "It is a road: draw a car on it!",
+"vi": "Thành con đường rồi: bạn vẽ thêm chiếc ô tô lên đi!",
+"who": "Na"
+},
+{
+"part": "u6-man8",
+"en": "Ben draws every ride of the trip in the Ticket Book.",
+"vi": "Ben vẽ lại từng chiếc xe của chuyến đi vào Sổ Vé."
+},
+{
+"part": "u6-man8",
+"en": "But my drawings have no letters yet!",
+"vi": "Nhưng hình vẽ của mình chưa có chữ nào cả!",
+"who": "Ben"
+},
+{
+"part": "u6-man8",
+"en": "Car starts with c!",
+"vi": "“car” bắt đầu bằng chữ “c”!",
+"tiengAnhTrongCauViet": [
+"car",
+"c"
+]
+},
+{
+"part": "u6-man8",
+"en": "This drawing is the car. Which letter does car start with?",
+"vi": "Hình vẽ này là “car”, ô tô. “car” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"car",
+"car"
+]
+},
+{
+"part": "u6-man8",
+"en": "Write c under the car!",
+"vi": "Con viết chữ “c” dưới hình ô tô nhé!",
+"tiengAnhTrongCauViet": [
+"c"
+]
+},
+{
+"part": "u6-man8",
+"en": "You labelled the car!",
+"vi": "Con ghi được chữ cho hình ô tô rồi!"
+},
+{
+"part": "u6-man8",
+"en": "You looked again, and labelled the car!",
+"vi": "Con nhìn lại và ghi được chữ cho hình ô tô rồi!"
+},
+{
+"part": "u6-man8",
+"en": "Train starts with t!",
+"vi": "“train” bắt đầu bằng chữ “t”!",
+"tiengAnhTrongCauViet": [
+"train",
+"t"
+]
+},
+{
+"part": "u6-man8",
+"en": "This drawing is the train. Which letter does train start with?",
+"vi": "Hình vẽ này là “train”, tàu hoả. “train” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"train",
+"train"
+]
+},
+{
+"part": "u6-man8",
+"en": "Write t under the train!",
+"vi": "Con viết chữ “t” dưới hình tàu hoả nhé!",
+"tiengAnhTrongCauViet": [
+"t"
+]
+},
+{
+"part": "u6-man8",
+"en": "You labelled the train!",
+"vi": "Con ghi được chữ cho hình tàu hoả rồi!"
+},
+{
+"part": "u6-man8",
+"en": "You looked again, and labelled the train!",
+"vi": "Con nhìn lại và ghi được chữ cho hình tàu hoả rồi!"
+},
+{
+"part": "u6-man8",
+"en": "Plane starts with p!",
+"vi": "“plane” bắt đầu bằng chữ “p”!",
+"tiengAnhTrongCauViet": [
+"plane",
+"p"
+]
+},
+{
+"part": "u6-man8",
+"en": "This drawing is the plane. Which letter does plane start with?",
+"vi": "Hình vẽ này là “plane”, máy bay. “plane” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"plane",
+"plane"
+]
+},
+{
+"part": "u6-man8",
+"en": "Write p under the plane!",
+"vi": "Con viết chữ “p” dưới hình máy bay nhé!",
+"tiengAnhTrongCauViet": [
+"p"
+]
+},
+{
+"part": "u6-man8",
+"en": "You labelled the plane!",
+"vi": "Con ghi được chữ cho hình máy bay rồi!"
+},
+{
+"part": "u6-man8",
+"en": "You looked again, and labelled the plane!",
+"vi": "Con nhìn lại và ghi được chữ cho hình máy bay rồi!"
+},
+{
+"part": "u6-man8",
+"en": "Motorbike starts with m!",
+"vi": "“motorbike” bắt đầu bằng chữ “m”!",
+"tiengAnhTrongCauViet": [
+"motorbike",
+"m"
+]
+},
+{
+"part": "u6-man8",
+"en": "This drawing is the motorbike. Which letter does motorbike start with?",
+"vi": "Hình vẽ này là “motorbike”, xe máy. “motorbike” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"motorbike",
+"motorbike"
+]
+},
+{
+"part": "u6-man8",
+"en": "Write m under the motorbike!",
+"vi": "Con viết chữ “m” dưới hình xe máy nhé!",
+"tiengAnhTrongCauViet": [
+"m"
+]
+},
+{
+"part": "u6-man8",
+"en": "You labelled the motorbike!",
+"vi": "Con ghi được chữ cho hình xe máy rồi!"
+},
+{
+"part": "u6-man8",
+"en": "You looked again, and labelled the motorbike!",
+"vi": "Con nhìn lại và ghi được chữ cho hình xe máy rồi!"
+},
+{
+"part": "u6-man8",
+"en": "Pip wants to draw a plane, too.",
+"vi": "Pip cũng muốn vẽ một chiếc máy bay."
+},
+{
+"part": "u6-man8",
+"en": "P for Pip’s banana!",
+"vi": "P là quả chuối của Pip!",
+"polly": true
+},
+{
+"part": "u6-man8",
+"en": "The stones count the way: eight, nine, and then? Write ten on the big stone!",
+"vi": "Những cột đá đếm đường đi: tám, chín, rồi tới số mấy? Con viết số mười lên cột đá to nhé!"
+},
+{
+"part": "u6-man8",
+"en": "Stone number ten: we are nearly there!",
+"vi": "Cột đá số mười: mình sắp tới nơi rồi!",
+"who": "Na"
+},
+{
+"part": "u6-man8",
+"en": "The sky turns orange and pink.",
+"vi": "Bầu trời ngả sang màu cam và hồng."
+},
+{
+"part": "u6-man8",
+"en": "At the top of the hill, the truck stops.",
+"vi": "Lên tới đỉnh dốc, xe tải dừng lại."
+},
+{
+"part": "u6-man8",
+"en": "Down there, in the last light: Fern Cove!",
+"vi": "Phía dưới kia, trong ánh nắng cuối ngày: Vịnh Dương Xỉ!"
+},
+{
+"part": "u6-man8",
+"en": "Polly gives you the ticket of the coast road.",
+"vi": "Polly tặng con tấm vé của đường ven biển."
+},
+{
+"part": "u6-man8",
+"en": "A ticket for the Ticket Book: the letter sign!",
+"vi": "Một tấm vé cho Sổ Vé: tấm biển chữ!"
+},
+{
+"part": "u6-man8",
+"en": "Play time! Tap the letter signs, and make music!",
+"vi": "Giờ chơi rồi! Con chạm vào các tấm biển chữ để chơi nhạc nhé!"
+},
+{
+"part": "u6-man8",
+"en": "Every sign sings its own note!",
+"vi": "Mỗi tấm biển hát một nốt riêng!"
+},
+{
+"part": "u6-man8",
+"en": "Next: Fern Cove, at last!",
+"vi": "Tiếp theo: cuối cùng cũng tới Vịnh Dương Xỉ!"
+},
+{
+"part": "u6-man9",
+"en": "The sun touches the sea, and there is Fern Cove.",
+"vi": "Mặt trời vừa chạm mặt biển, và Vịnh Dương Xỉ kia rồi."
+},
+{
+"part": "u6-man9",
+"en": "Pip’s mum waits on the sand: the team is just in time!",
+"vi": "Mẹ Pip đang chờ trên bãi cát: cả đội tới vừa kịp lúc!"
+},
+{
+"part": "u6-man9",
+"en": "The night comes next!",
+"vi": "Tiếp theo là buổi tối!"
+},
+{
+"part": "u6-man9",
+"en": "The sun is going down. What comes after sunset?",
+"vi": "Mặt trời đang lặn. Sau lúc mặt trời lặn là buổi nào?"
+},
+{
+"part": "u6-man9",
+"en": "Morning was long ago, at the playground.",
+"vi": "Buổi sáng qua lâu rồi, lúc còn ở sân chơi."
+},
+{
+"part": "u6-man9",
+"en": "The afternoon is ending now.",
+"vi": "Buổi chiều sắp hết rồi."
+},
+{
+"part": "u6-man9",
+"en": "Pip feels happy!",
+"vi": "Pip thấy vui!"
+},
+{
+"part": "u6-man9",
+"en": "Pip is home with Mum. How does Pip feel?",
+"vi": "Pip đã về bên mẹ. Pip thấy thế nào?"
+},
+{
+"part": "u6-man9",
+"en": "That face is sad.",
+"vi": "Mặt đó là buồn."
+},
+{
+"part": "u6-man9",
+"en": "That face is scared.",
+"vi": "Mặt đó là sợ."
+},
+{
+"part": "u6-man9",
+"en": "Pip’s mum asks: how did you come so far in one day?",
+"vi": "Mẹ Pip hỏi: làm sao các con đi xa thế mà chỉ mất một ngày?",
+"polly": true
+},
+{
+"part": "u6-man9",
+"en": "Our tickets can tell the story!",
+"vi": "Mấy tấm vé của tụi con sẽ kể lại ạ!",
+"who": "Ben"
+},
+{
+"part": "u6-man9",
+"en": "Tell the trip with the tickets: put them on the stones, first, next, last!",
+"vi": "Con kể lại chuyến đi bằng mấy tấm vé nhé: đặt vé lên các hòn đá, đầu tiên, tiếp theo, cuối cùng!"
+},
+{
+"part": "u6-man9",
+"en": "You put the tickets in order!",
+"vi": "Con xếp vé đúng thứ tự rồi!"
+},
+{
+"part": "u6-man9",
+"en": "You looked again, and put the tickets in order!",
+"vi": "Con nhìn lại và xếp vé đúng thứ tự rồi!"
+},
+{
+"part": "u6-chung",
+"en": "The bus came first.",
+"vi": "Xe buýt là chặng đầu tiên."
+},
+{
+"part": "u6-chung",
+"en": "The train came next.",
+"vi": "Tàu hoả là chặng tiếp theo."
+},
+{
+"part": "u6-chung",
+"en": "The boat came last.",
+"vi": "Thuyền là chặng cuối cùng."
+},
+{
+"part": "u6-man9",
+"en": "Now tap each ticket, and we tell the story!",
+"vi": "Giờ con chạm vào từng tấm vé để mình cùng kể nhé!"
+},
+{
+"part": "u6-man9",
+"en": "You told the whole trip!",
+"vi": "Con kể lại được cả chuyến đi rồi!"
+},
+{
+"part": "u6-man9",
+"en": "You looked again, and told the whole trip!",
+"vi": "Con nhìn lại và kể lại được cả chuyến đi rồi!"
+},
+{
+"part": "u6-man9",
+"en": "Start with the first ticket, on stone one.",
+"vi": "Con bắt đầu từ tấm vé đầu tiên, trên hòn đá số một nhé."
+},
+{
+"part": "u6-man9",
+"en": "First, we go by bus.",
+"vi": "Đầu tiên, tụi mình đi xe buýt."
+},
+{
+"part": "u6-man9",
+"en": "Next, we go by train.",
+"vi": "Tiếp theo, tụi mình đi tàu hoả."
+},
+{
+"part": "u6-man9",
+"en": "Last, we go by boat.",
+"vi": "Cuối cùng, tụi mình đi thuyền."
+},
+{
+"part": "u6-man9",
+"en": "First, by bus.",
+"vi": "Đầu tiên, đi xe buýt.",
+"who": "Lam"
+},
+{
+"part": "u6-man9",
+"en": "Next, by train.",
+"vi": "Tiếp theo, đi tàu hoả.",
+"who": "Na"
+},
+{
+"part": "u6-man9",
+"en": "Last, by boat.",
+"vi": "Cuối cùng, đi thuyền.",
+"who": "Ben"
+},
+{
+"part": "u6-man9",
+"en": "Pip tells the trip too, with no words at all.",
+"vi": "Pip cũng kể lại chuyến đi, mà chẳng cần lời nào."
+},
+{
+"part": "u6-man9",
+"en": "No, Pip, we did not come by plane!",
+"vi": "Không phải đâu Pip, tụi mình đâu có đi máy bay!",
+"who": "Lam"
+},
+{
+"part": "u6-man9",
+"en": "And the truck up the hill makes four rides!",
+"vi": "Thêm chặng xe tải lên dốc nữa là bốn chặng!",
+"who": "Ben"
+},
+{
+"part": "u6-man9",
+"en": "Pip’s mum claps her big hands: what a trip, all in one day.",
+"vi": "Mẹ Pip vỗ đôi bàn tay to: một chuyến đi thật dài, chỉ trong một ngày."
+},
+{
+"part": "u6-man9",
+"en": "We go to Fern Cove by bus, by train, by boat and by truck!",
+"vi": "Tụi mình tới Vịnh Dương Xỉ bằng xe buýt, tàu hoả, thuyền và xe tải!",
+"who": "Na"
+},
+{
+"part": "u6-man9",
+"en": "And you: how do you go to school?",
+"vi": "Còn con: con đi học bằng gì?"
+},
+{
+"part": "u6-man9",
+"en": "How do you go to school? Tap your ride!",
+"vi": "Con đi học bằng gì? Con chạm vào chiếc xe của mình nhé!"
+},
+{
+"part": "u6-man9",
+"en": "I go to school by car.",
+"vi": "Con đi học bằng ô tô."
+},
+{
+"part": "u6-man9",
+"en": "I go to school by bus.",
+"vi": "Con đi học bằng xe buýt."
+},
+{
+"part": "u6-man9",
+"en": "I go to school by bike.",
+"vi": "Con đi học bằng xe đạp."
+},
+{
+"part": "u6-man9",
+"en": "I go to school by motorbike.",
+"vi": "Con đi học bằng xe máy."
+},
+{
+"part": "u6-man9",
+"en": "Lam says: I go to the station by bus. Tap Lam’s ticket!",
+"vi": "Lam nói: mình ra ga bằng xe buýt. Con chạm vào tấm vé của Lam nhé!"
+},
+{
+"part": "u6-man9",
+"en": "Lam goes by bus!",
+"vi": "Lam đi xe buýt!"
+},
+{
+"part": "u6-man9",
+"en": "That is the boat ticket.",
+"vi": "Đó là vé đi thuyền."
+},
+{
+"part": "u6-man9",
+"en": "That is the train ticket.",
+"vi": "Đó là vé tàu hoả."
+},
+{
+"part": "u6-man9",
+"en": "Na says: I go down the river by boat. Tap Na’s ticket!",
+"vi": "Na nói: mình xuôi dòng sông bằng thuyền. Con chạm vào tấm vé của Na nhé!"
+},
+{
+"part": "u6-man9",
+"en": "Na goes by boat!",
+"vi": "Na đi thuyền!"
+},
+{
+"part": "u6-man9",
+"en": "That is the bus ticket.",
+"vi": "Đó là vé xe buýt."
+},
+{
+"part": "u6-man9",
+"en": "And which ticket is for a ride on the track?",
+"vi": "Còn tấm vé nào là của chặng chạy trên đường ray?"
+},
+{
+"part": "u6-man9",
+"en": "I go to Fern Cove by truck.",
+"vi": "Mình tới Vịnh Dương Xỉ bằng xe tải.",
+"who": "Ben"
+},
+{
+"part": "u6-man9",
+"en": "Mum starts with m!",
+"vi": "“Mum” bắt đầu bằng chữ “m”!",
+"tiengAnhTrongCauViet": [
+"Mum",
+"m"
+]
+},
+{
+"part": "u6-man9",
+"en": "The gift needs a tag: it is for Mum. Tap the first letter of Mum!",
+"vi": "Món quà cần một tấm thẻ: quà này tặng “Mum”, mẹ. Con chạm vào chữ đầu của “Mum” nhé!",
+"tiengAnhTrongCauViet": [
+"Mum",
+"Mum"
+]
+},
+{
+"part": "u6-chung",
+"en": "That letter is for Pip.",
+"vi": "Chữ đó là chữ đầu của “Pip”.",
+"tiengAnhTrongCauViet": [
+"Pip"
+]
+},
+{
+"part": "u6-man9",
+"en": "Write m on the tag!",
+"vi": "Con viết chữ “m” lên tấm thẻ nhé!",
+"tiengAnhTrongCauViet": [
+"m"
+]
+},
+{
+"part": "u6-man9",
+"en": "You labelled the gift for Mum!",
+"vi": "Con ghi được chữ lên thẻ quà tặng mẹ Pip rồi!"
+},
+{
+"part": "u6-man9",
+"en": "You looked again, and labelled the gift for Mum!",
+"vi": "Con nhìn lại và ghi được chữ lên thẻ quà tặng mẹ Pip rồi!"
+},
+{
+"part": "u6-man9",
+"en": "Six and four make ten!",
+"vi": "Sáu với bốn là mười!"
+},
+{
+"part": "u6-man9",
+"en": "Six little lights wake up, and four more fly in. How many lights altogether?",
+"vi": "Sáu đốm sáng nhỏ thức dậy, và bốn đốm nữa bay tới. Tất cả là mấy đốm sáng?"
+},
+{
+"part": "u6-man9",
+"en": "Pip is happy because Pip is home!",
+"vi": "Pip vui vì Pip đã về nhà!"
+},
+{
+"part": "u6-man9",
+"en": "Why is Pip so happy: because Pip is home with Mum, or because Pip has a banana?",
+"vi": "Vì sao Pip vui thế: vì Pip được về bên mẹ, hay vì Pip có quả chuối?"
+},
+{
+"part": "u6-man9",
+"en": "A banana is nice, but look who is here!",
+"vi": "Chuối cũng ngon, nhưng con nhìn xem ai đang ở đây kìa!"
+},
+{
+"part": "u6-man9",
+"en": "Pip’s little brothers and sisters make a train behind Pip.",
+"vi": "Các em của Pip bám đuôi nhau thành một đoàn tàu sau lưng Pip."
+},
+{
+"part": "u6-man9",
+"en": "Choo, choo!",
+"vi": "Tu, tu!",
+"polly": true
+},
+{
+"part": "u6-man9",
+"en": "Pip gives Mum the six little sunflowers, grown from her own seeds.",
+"vi": "Pip tặng mẹ sáu cây hướng dương con, lớn lên từ chính những hạt giống của mẹ."
+},
+{
+"part": "u6-man9",
+"en": "And one by one, tiny lights wake up: the fireflies!",
+"vi": "Và từng đốm sáng nhỏ xíu thức dậy: đom đóm!"
+},
+{
+"part": "u6-man9",
+"en": "Polly gives you the ticket of Fern Cove.",
+"vi": "Polly tặng con tấm vé của Vịnh Dương Xỉ."
+},
+{
+"part": "u6-man9",
+"en": "A ticket for the Ticket Book: Fern Cove!",
+"vi": "Một tấm vé cho Sổ Vé: Vịnh Dương Xỉ!"
+},
+{
+"part": "u6-man9",
+"en": "The little ones are hiding. Tap the rocks!",
+"vi": "Các em Pip đang trốn. Con chạm vào các tảng đá nhé!"
+},
+{
+"part": "u6-man9",
+"en": "Peekaboo! You found Pip’s little ones!",
+"vi": "Ú oà! Con tìm ra các em của Pip rồi!"
+},
+{
+"part": "u6-man9",
+"en": "Next: the Firefly Night!",
+"vi": "Tiếp theo: Đêm Đom Đóm!"
+},
+{
+"part": "u6-man10",
+"en": "Night falls on Fern Cove, and the fireflies light up.",
+"vi": "Đêm xuống trên Vịnh Dương Xỉ, và đom đóm thắp sáng."
+},
+{
+"part": "u6-man10",
+"en": "Mum says: every light is a little game!",
+"vi": "Mẹ Pip bảo: mỗi đốm sáng là một trò chơi nhỏ!",
+"polly": true
+},
+{
+"part": "u6-man10",
+"en": "Tell Mum the whole trip. Tap the four tickets in order!",
+"vi": "Con kể cho mẹ Pip nghe cả chuyến đi nhé. Con chạm bốn tấm vé theo đúng thứ tự!"
+},
+{
+"part": "u6-man10",
+"en": "You told the whole trip in order!",
+"vi": "Con kể đúng thứ tự cả chuyến đi rồi!"
+},
+{
+"part": "u6-man10",
+"en": "You looked again, and told the whole trip in order!",
+"vi": "Con nhìn lại và kể đúng thứ tự cả chuyến đi rồi!"
+},
+{
+"part": "u6-man10",
+"en": "Think of our trip: bus, train, boat, truck.",
+"vi": "Con nhớ lại chuyến đi nhé: xe buýt, tàu hoả, thuyền, xe tải."
+},
+{
+"part": "u6-man10",
+"en": "First, by bus.",
+"vi": "Đầu tiên, đi xe buýt."
+},
+{
+"part": "u6-man10",
+"en": "Next, by train.",
+"vi": "Tiếp theo, đi tàu hoả."
+},
+{
+"part": "u6-man10",
+"en": "Then, by boat.",
+"vi": "Sau đó, đi thuyền."
+},
+{
+"part": "u6-man10",
+"en": "Last, by truck.",
+"vi": "Cuối cùng, đi xe tải."
+},
+{
+"part": "u6-man10",
+"en": "Tap the ride you like best for the way home!",
+"vi": "Con chạm vào chiếc xe con thích nhất cho đường về nhé!"
+},
+{
+"part": "u6-man10",
+"en": "I go home by bus.",
+"vi": "Con về nhà bằng xe buýt."
+},
+{
+"part": "u6-man10",
+"en": "I go home by train.",
+"vi": "Con về nhà bằng tàu hoả."
+},
+{
+"part": "u6-man10",
+"en": "I go home by boat.",
+"vi": "Con về nhà bằng thuyền."
+},
+{
+"part": "u6-man10",
+"en": "I go home by truck.",
+"vi": "Con về nhà bằng xe tải."
+},
+{
+"part": "u6-man10",
+"en": "The little ones chase the lights, round and round.",
+"vi": "Các em Pip đuổi theo những đốm sáng, vòng quanh vòng quanh."
+},
+{
+"part": "u6-man10",
+"en": "Look: the fireflies sit on the letter signs from the road!",
+"vi": "Nhìn kìa: đom đóm đậu lên mấy tấm biển chữ mang về từ con đường!",
+"who": "Lam"
+},
+{
+"part": "u6-man10",
+"en": "Time for the next little game.",
+"vi": "Tới trò chơi nhỏ tiếp theo rồi."
+},
+{
+"part": "u6-man10",
+"en": "Which one goes in the water?",
+"vi": "Chiếc nào đi dưới nước?"
+},
+{
+"part": "u6-man10",
+"en": "Which one goes in the sky?",
+"vi": "Chiếc nào đi trên trời?"
+},
+{
+"part": "u6-man10",
+"en": "The plane goes in the sky!",
+"vi": "Máy bay đi trên trời!"
+},
+{
+"part": "u6-man10",
+"en": "And which one goes on the road?",
+"vi": "Còn chiếc nào đi trên đường?"
+},
+{
+"part": "u6-man10",
+"en": "The bus goes on the road!",
+"vi": "Xe buýt đi trên đường!"
+},
+{
+"part": "u6-man10",
+"en": "Now letters! Tap the first letter of Pip.",
+"vi": "Giờ tới chữ! Con chạm vào chữ đầu của “Pip” nhé.",
+"tiengAnhTrongCauViet": [
+"Pip"
+]
+},
+{
+"part": "u6-man10",
+"en": "Pip starts with p!",
+"vi": "“Pip” bắt đầu bằng chữ “p”!",
+"tiengAnhTrongCauViet": [
+"Pip",
+"p"
+]
+},
+{
+"part": "u6-man10",
+"en": "Pip is a little dinosaur. Tap the first letter of dinosaur!",
+"vi": "Pip là một chú “dinosaur”, khủng long con. Con chạm vào chữ đầu của “dinosaur” nhé!",
+"tiengAnhTrongCauViet": [
+"dinosaur",
+"dinosaur"
+]
+},
+{
+"part": "u6-man10",
+"en": "Dinosaur starts with d!",
+"vi": "“Dinosaur” bắt đầu bằng chữ “d”!",
+"tiengAnhTrongCauViet": [
+"Dinosaur",
+"d"
+]
+},
+{
+"part": "u6-man10",
+"en": "And tap the first letter of truck!",
+"vi": "Còn chữ đầu của “truck”, con chạm vào nhé!",
+"tiengAnhTrongCauViet": [
+"truck"
+]
+},
+{
+"part": "u6-man10",
+"en": "Truck starts with t!",
+"vi": "“Truck” bắt đầu bằng chữ “t”!",
+"tiengAnhTrongCauViet": [
+"Truck",
+"t"
+]
+},
+{
+"part": "u6-man10",
+"en": "That letter is for sea.",
+"vi": "Chữ đó là chữ đầu của “sea”.",
+"tiengAnhTrongCauViet": [
+"sea"
+]
+},
+{
+"part": "u6-man10",
+"en": "That letter is for dinosaur.",
+"vi": "Chữ đó là chữ đầu của “dinosaur”.",
+"tiengAnhTrongCauViet": [
+"dinosaur"
+]
+},
+{
+"part": "u6-man10",
+"en": "Six fireflies here, and three fireflies there. Tap each one, and count them all!",
+"vi": "Bên này sáu con đom đóm, bên kia ba con. Con chạm vào từng con và đếm tất cả nhé!"
+},
+{
+"part": "u6-man10",
+"en": "Six and three make nine!",
+"vi": "Sáu với ba là chín!"
+},
+{
+"part": "u6-man10",
+"en": "More and more lights: I cannot count them all!",
+"vi": "Đốm sáng mỗi lúc một nhiều: mình đếm không xuể!",
+"who": "Na"
+},
+{
+"part": "u6-man10",
+"en": "Yes, you can: we know the numbers after ten.",
+"vi": "Đếm được chứ: mình biết các số sau số mười rồi mà."
+},
+{
+"part": "u6-man10",
+"en": "Three were hiding: two and three make five!",
+"vi": "Ba con đang trốn: hai với ba là năm!"
+},
+{
+"part": "u6-man10",
+"en": "Five fireflies play hide and seek. I see two: how many are hiding in the jar?",
+"vi": "Năm con đom đóm chơi trốn tìm. Mình thấy hai con: mấy con đang trốn trong lọ?"
+},
+{
+"part": "u6-man10",
+"en": "Two is what I see. How many do I not see?",
+"vi": "Hai là số con mình thấy. Còn mấy con mình không thấy?"
+},
+{
+"part": "u6-man10",
+"en": "Four is too many. Two are out here!",
+"vi": "Bốn thì nhiều quá. Có hai con ở ngoài này rồi!"
+},
+{
+"part": "u6-man10",
+"en": "Mum wants to know every ride. Which one is the train?",
+"vi": "Mẹ Pip muốn biết từng chiếc xe. Hình nào là tàu hoả?"
+},
+{
+"part": "u6-man10",
+"en": "And which one is the helicopter?",
+"vi": "Còn hình nào là trực thăng?"
+},
+{
+"part": "u6-man10",
+"en": "That is the train.",
+"vi": "Đó là tàu hoả."
+},
+{
+"part": "u6-man10",
+"en": "A race on the sand! Which one is fast?",
+"vi": "Thi chạy trên bãi cát! Bạn nào nhanh?"
+},
+{
+"part": "u6-man10",
+"en": "The firefly is fast!",
+"vi": "Đom đóm bay nhanh!"
+},
+{
+"part": "u6-man10",
+"en": "And which one is slow?",
+"vi": "Còn bạn nào chậm?"
+},
+{
+"part": "u6-man10",
+"en": "The little one is slow!",
+"vi": "Em Pip đi chậm!"
+},
+{
+"part": "u6-man10",
+"en": "The little one is slow.",
+"vi": "Em Pip đi chậm."
+},
+{
+"part": "u6-man10",
+"en": "The firefly is fast.",
+"vi": "Đom đóm bay nhanh."
+},
+{
+"part": "u6-man10",
+"en": "A game on Mum’s sand map: on the road, in the water, or in the sky? Put each one where it goes!",
+"vi": "Trò chơi trên bản đồ cát của mẹ Pip: trên đường, dưới nước hay trên trời? Con đặt mỗi chiếc về đúng chỗ nhé!"
+},
+{
+"part": "u6-man10",
+"en": "Pip draws a plane in the sand. What does a plane fly with? Tap the wings!",
+"vi": "Pip vẽ một chiếc máy bay lên cát. Máy bay bay bằng gì? Con chạm vào đôi cánh nhé!"
+},
+{
+"part": "u6-man10",
+"en": "And what does a bus roll on? Tap the wheels!",
+"vi": "Còn xe buýt lăn bằng gì? Con chạm vào bánh xe nhé!"
+},
+{
+"part": "u6-man10",
+"en": "The little ones mixed up the tickets. Put them back: first the bus, next the train, last the boat.",
+"vi": "Các em Pip làm lộn mấy tấm vé rồi. Con xếp lại nhé: đầu tiên xe buýt, tiếp theo tàu hoả, cuối cùng thuyền."
+},
+{
+"part": "u6-man10",
+"en": "The last ticket has no number yet. Start at the green dot, and write eight!",
+"vi": "Tấm vé cuối cùng chưa có số. Con bắt đầu từ chấm xanh và viết số tám nhé!"
+},
+{
+"part": "u6-man10",
+"en": "Two jars, six fireflies. Make the two jars equal!",
+"vi": "Hai cái lọ, sáu con đom đóm. Con chia cho hai lọ bằng nhau nhé!"
+},
+{
+"part": "u6-man10",
+"en": "Three and three: equal!",
+"vi": "Ba và ba: bằng nhau!"
+},
+{
+"part": "u6-man10",
+"en": "Gifts from the truck! Which one cannot roll?",
+"vi": "Quà từ xe tải đây! Cái nào không lăn được?"
+},
+{
+"part": "u6-man10",
+"en": "And which one cannot stack?",
+"vi": "Còn cái nào không chồng lên được?"
+},
+{
+"part": "u6-man10",
+"en": "The round watermelon cannot stack!",
+"vi": "Quả dưa hấu tròn không chồng lên được!"
+},
+{
+"part": "u6-man10",
+"en": "Ten fireflies are in the jar already. Tap each new one, and count on from eleven!",
+"vi": "Trong lọ đã có mười con đom đóm rồi. Con chạm vào từng con mới và đếm tiếp từ mười một nhé!"
+},
+{
+"part": "u6-man10",
+"en": "We got Pip home before sunset.",
+"vi": "Tụi mình đưa được Pip về nhà trước khi mặt trời lặn.",
+"who": "Lam"
+},
+{
+"part": "u6-man10",
+"en": "I feel proud.",
+"vi": "Mình thấy tự hào.",
+"who": "Lam"
+},
+{
+"part": "u6-man10",
+"en": "Sing with us, and roll your arms like wheels!",
+"vi": "Con hát cùng cả đội và quay hai tay như bánh xe nhé!"
+},
+{
+"part": "u6-man10",
+"en": "You sang and rolled with everyone!",
+"vi": "Con hát và quay tay cùng mọi người rồi!"
+},
+{
+"part": "u6-man10",
+"en": "You looked again, and sang and rolled with everyone!",
+"vi": "Con nhìn lại và hát và quay tay cùng mọi người rồi!"
+},
+{
+"part": "u6-man10",
+"en": "The wheels on the bus go round and round, round and round, round and round.",
+"vi": "“The wheels on the bus go round and round, round and round, round and round.”",
+"tiengAnhTrongCauViet": [
+"The wheels on the bus go round and round, round and round, round and round."
+]
+},
+{
+"part": "u6-man10",
+"en": "The wheels on the bus go round and round, all through the town!",
+"vi": "“The wheels on the bus go round and round, all through the town!”",
+"tiengAnhTrongCauViet": [
+"The wheels on the bus go round and round, all through the town!"
+]
+},
+{
+"part": "u6-man10",
+"en": "The Ticket Book is full of tickets, but the last pages are still empty.",
+"vi": "Sổ Vé đã đầy vé, nhưng mấy trang cuối vẫn còn trắng.",
+"who": "Ben"
+},
+{
+"part": "u6-man10",
+"en": "What will go on them: tomorrow will tell.",
+"vi": "Rồi sẽ có gì trên những trang ấy: ngày mai sẽ biết."
+},
+{
+"part": "u6-man10",
+"en": "Polly gives you the last ticket: the Firefly Night.",
+"vi": "Polly tặng con tấm vé cuối cùng: Đêm Đom Đóm."
+},
+{
+"part": "u6-man10",
+"en": "Pip yawns, and curls up next to Mum.",
+"vi": "Pip ngáp rồi cuộn mình nằm cạnh mẹ."
+},
+{
+"part": "u6-man10",
+"en": "Good night, Pip: you got home in time.",
+"vi": "Chúc Pip ngủ ngon: Pip đã về nhà kịp lúc."
+},
+{
+"part": "u6-man10",
+"en": "Mum says: what a journey, you should put it in a book!",
+"vi": "Mẹ Pip bảo: chuyến đi hay quá, các con nên làm thành một cuốn sách!",
+"polly": true
+},
+{
+"part": "u6-man10",
+"en": "A book: that is a story for tomorrow.",
+"vi": "Một cuốn sách: đó là chuyện của ngày mai."
+},
+{
+"part": "u6-man10",
+"en": "The last ticket: the Firefly Night!",
+"vi": "Tấm vé cuối cùng: Đêm Đom Đóm!"
+},
+{
+"part": "u6-man10",
+"en": "Play time! Tap the sky, and the fireflies will light up!",
+"vi": "Giờ chơi rồi! Con chạm lên trời cho đom đóm sáng lên nhé!"
+},
+{
+"part": "u6-man10",
+"en": "So many lights! What a Firefly Night!",
+"vi": "Bao nhiêu là ánh sáng! Đêm Đom Đóm đẹp quá!"
+},
+{
+"part": "u6-man10",
+"en": "Good night, Fern Cove!",
+"vi": "Chúc Vịnh Dương Xỉ ngủ ngon!"
+}
+]

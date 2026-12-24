@@ -24,7 +24,7 @@ CHEP = {'u2': {'nen': ['san-choi', 'san-choi-tron', 'trang-so'],
 XE = {'o-to-nho-cam-phai': 'o-to', 'o-to-nho-cam-trai': 'o-to-trai', 'o-to-con-trang-phai': 'o-to-trang', 'xe-buyt-xanh-duong-phai': 'xe-buyt', 'xe-buyt-xanh-duong-trai': 'xe-buyt-trai', 'xe-buyt-dien-xanh-la-phai': 'xe-buyt-la',
       'xe-dap-phai': 'xe-dap', 'xe-dap-trai': 'xe-dap-trai', 'xe-may-thuong-phai': 'xe-may', 'xe-may-thuong-trai': 'xe-may-trai', 'taxi-xanh-ngoc-phai': 'taxi', 'xe-om-xanh-thung-phai': 'xe-giao-hang'}
 def eye(x, y, r=2.3): return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{PL}"/><circle cx="{x+r*.35:.1f}" cy="{y-r*.4:.1f}" r="{r*.38:.1f}" fill="#fff"/>'
-def cloud_tl(c='#fff'): return cloud(-16, 6, .8, c) + cloud(-130, 14, .8, c) + cloud(262, 10, .8, c)
+def cloud_tl(c='#fff'): return cloud(-21, 7, .62, c) + cloud(-130, 14, .8, c) + cloud(262, 10, .8, c)   # the corner cloud stays left of a row of four cards
 def ripple(x, y, op=.85): return f'<path d="M{x} {y} q5 -3 10 0 q5 3 10 0" stroke="#fff" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="{op}"/>'
 def wheel(x, y, r=5.6, hub='#C9CCD6'): return f'<circle cx="{x}" cy="{y}" r="{r}" fill="#2B2238" {S(1.3)}/><circle cx="{x}" cy="{y}" r="{r*.52:.1f}" fill="{hub}"/><circle cx="{x}" cy="{y}" r="{r*.18:.1f}" fill="#8E93A3"/>'
 # ================================================================== nền
@@ -87,7 +87,7 @@ def song(close=True, skyc=SKY_PM, warm=False):
     far = far_hills('#C9EBD3' if not warm else '#E8D9B0', '#B2E2C2' if not warm else '#D9C9A0', -6)
     water = '#7CCBEA' if not warm else '#8CC4E0'
     s = sky(skyc) + (cloud_tl() if not warm else cloud_tl('#FFF3E0')) + far
-    if warm: s += f'<circle cx="16" cy="20" r="9" fill="#FFB347" {S()}/>'
+    if warm: s += f'<circle cx="-9" cy="30" r="8" fill="#FFB347" {S()}/>'
     if close:
         return s + f'<rect x="-400" y="84" width="1000" height="240" fill="{water}"/><path d="M-400 84 H600" {S()}/>' + ''.join(ripple(x, y) for x, y in [(-60, 96), (30, 132), (150, 94), (240, 120), (96, 136)])
     # the bank on the left, the wooden landing, the river on the right
@@ -99,7 +99,7 @@ def ben_cang(plain=False):
         s += f'<g class="bg-far"><path d="M150 70 V40 h4 V70 M152 42 L176 50 M152 42 L140 48" fill="none" stroke="#C7B9D6" stroke-width="2.2" stroke-linecap="round"/><rect x="-20" y="56" width="34" height="14" fill="#F1ECE2" {FAR}/><path d="M-22 56 L-3 48 L16 56Z" fill="#E9A28E" {FAR}/><path d="M60 70 h30 l-4 -6 h-22z" fill="#E9EDF4" {FAR}/><rect x="70" y="58" width="10" height="6" fill="#F1ECE2" {FAR}/></g>'
     return s + ground(88, '#DAD5CD', '#CFC9BF')
 def duong_bien(plain=False):
-    s = sky('#FFC98F', '#FFE0B5') + cloud(-16, 8, .8, '#FFF3E0') + cloud(262, 12, .8, '#FFF3E0') + f'<circle cx="170" cy="56" r="10" fill="#FF9E5A" {S()}/>'
+    s = sky('#FFC98F', '#FFE0B5') + cloud(-21, 8, .62, '#FFF3E0') + cloud(262, 12, .8, '#FFF3E0') + f'<circle cx="170" cy="56" r="10" fill="#FF9E5A" {S()}/>'
     s += f'<rect x="-400" y="64" width="1000" height="26" fill="#6FA9DC"/><path d="M-400 64 H600" {FAR}/>' + ripple(20, 74, .6) + ripple(110, 80, .6) + ripple(-70, 78, .6) + ripple(220, 72, .6)
     if not plain: s += ''.join(f'<rect x="{x}" y="80" width="3" height="10" fill="#fff" {S(1)}/>' for x in range(-398, 600, 26)) + f'<path d="M-400 83 H600" stroke="#fff" stroke-width="2.2"/><path d="M-400 82 H600 M-400 84.2 H600" stroke="{PL}" stroke-width=".7"/>'
     return s + road(90, True)
@@ -107,7 +107,7 @@ def night(inner):
     """a place at night: the same picture under a dark blue veil, with stars and a moon"""
     body = re.sub(r'^<svg[^>]*>|</svg>$', '', inner)
     stars = ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#FFF3B0"/>' for x, y, r in [(-120, 20, 1), (-60, 34, .8), (58, 12, 1), (96, 30, .8), (128, 10, 1), (150, 26, .8), (240, 30, 1), (300, 12, .8), (-200, 34, 1), (40, 28, .7), (184, 8, .8)])
-    return body + f'<rect x="-400" y="-300" width="1000" height="700" fill="#0E1640" opacity=".7"/>' + stars + f'<circle cx="14" cy="18" r="9" fill="#FFF3B0" {S()}/><circle cx="10.5" cy="15" r="2" fill="#EBD98A"/><circle cx="17" cy="21" r="1.4" fill="#EBD98A"/>'
+    return body + f'<rect x="-400" y="-300" width="1000" height="700" fill="#0E1640" opacity=".7"/>' + stars + f'<circle cx="-8" cy="17" r="8" fill="#FFF3B0" {S()}/><circle cx="-11" cy="14.6" r="1.8" fill="#EBD98A"/><circle cx="-5.4" cy="19.6" r="1.3" fill="#EBD98A"/>'
 nen('pho', pho()); nen('pho-tron', pho(plain=True)); nen('nga-tu', pho(zebra=True)); nen('nga-tu-tron', pho(plain=True, zebra=True)); nen('tram-xe', pho(stop=True))
 nen('xe-buyt-trong', xe_buyt_trong())
 nen('nha-ga', nha_ga()); nen('san-ga-tron', nha_ga(plain=True)); nen('duong-ray', duong_ray())
@@ -118,7 +118,7 @@ nen('duong-bien', duong_bien()); nen('duong-bien-tron', duong_bien(plain=True))
 # inside the tunnel: dark, with the arches of the wall going by (the lamps are things of the page)
 nen('ham-trong', f'<rect x="-400" y="-300" width="1000" height="700" fill="#241E3D"/>' + ''.join(f'<path d="M{x} 104 V40 Q{x+30} 4 {x+60} 40 V104" fill="none" stroke="#3A3260" stroke-width="5"/>' for x in range(-400, 600, 66)) + f'<rect x="-400" y="104" width="1000" height="240" fill="#1B1630"/><path d="M-400 104 H600" stroke="#3A3260" stroke-width="2"/>' + ''.join(f'<rect x="{x}" y="118" width="5" height="9" fill="#3A3260"/>' for x in range(-396, 600, 14)) + f'<path d="M-400 120 H600 M-400 125 H600" stroke="#5B5670" stroke-width="1.5"/>')
 # three places in one picture: the sky above, a road on the left bank, the river on the right
-nen('ba-noi', sky(SKY_PM) + cloud(-16, 6, .8) + far_hills('#C9EBD3', '#B2E2C2', -6) + f'<rect x="-400" y="88" width="496" height="240" fill="{ROAD}"/>' + ''.join(f'<rect x="{x}" y="111" width="16" height="3.2" rx="1.4" fill="#fff" opacity=".9"/>' for x in range(-396, 80, 34))
+nen('ba-noi', sky(SKY_PM) + cloud(-21, 7, .62) + far_hills('#C9EBD3', '#B2E2C2', -6) + f'<rect x="-400" y="88" width="496" height="240" fill="{ROAD}"/>' + ''.join(f'<rect x="{x}" y="111" width="16" height="3.2" rx="1.4" fill="#fff" opacity=".9"/>' for x in range(-396, 80, 34))
     + f'<rect x="96" y="88" width="504" height="240" fill="#7CCBEA"/>' + ''.join(ripple(x, y) for x, y in [(120, 98), (160, 116), (132, 130), (176, 100)]) + f'<path d="M-400 88 H600" {S()}/><path d="M96 88 V140" {S()}/><rect x="92" y="88" width="8" height="60" fill="#EADFCB" {S(1.2)}/>')
 # the map on the table: a big sheet of paper, a dotted way from the playground gate to the bay
 nen('ban-do', f'<rect x="-400" y="-300" width="1000" height="700" fill="#E9C58E"/>' + ''.join(f'<path d="M-400 {y} H600" stroke="#D9AE72" stroke-width="1.4"/>' for y in (24, 58, 92, 126))

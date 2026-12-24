@@ -156,3 +156,7 @@ body.u6 .caption .u6who{display:inline-block;font:900 .62em Nunito,sans-serif;fo
 .u6signcard{position:absolute;translate:-50% -50%;width:34%;height:62%;background:#fff;border:4px solid var(--pl);border-radius:22px;box-shadow:5px 6px 0 var(--pl);z-index:3;pointer-events:none}
 .u6signcard b{position:absolute;left:0;right:0;bottom:4%;text-align:center;font:900 clamp(14px,4.4cqh,26px) Nunito,sans-serif;color:var(--pl);letter-spacing:.04em}.u6signcard b span{color:#C2315A;font-size:1.25em}
 .u6signcard~.u6trace,.u6signcard~.u6start{z-index:5}
+
+/* Unit 6 */
+.u6opt.wide{max-width:27cqw}.u6opt.wide>svg{width:auto;max-width:100%}
+.u6z[style*="border-radius:14px"].right{background:none;box-shadow:0 0 0 4px #58B592,0 0 0 7px rgba(255,255,255,.85)}
