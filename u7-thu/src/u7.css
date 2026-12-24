@@ -163,6 +163,7 @@ body.u7 .caption .u7who{display:inline-block;font:900 .62em Nunito,sans-serif;fo
 .u7ink{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .u7crayons{position:absolute;left:2.4%;top:50%;translate:0 -50%;display:flex;flex-direction:column;gap:1.7cqh;z-index:8}
 .u7cr{position:relative;width:max(10.2cqh,66px);height:max(10.2cqh,66px);border-radius:50%;background:var(--c);border:4px solid #fff;box-shadow:0 0 0 3px var(--pl);padding:0;-webkit-tap-highlight-color:transparent}
+.u7cr::after{content:'';position:absolute;inset:-5px;border-radius:12px}   /* a square touch area around the round crayon */
 .u7cr.on{scale:1.12;box-shadow:0 0 0 3px var(--pl),0 0 0 7px #FFD21F}
 .u7tray{position:absolute;right:2.2%;top:9%;width:27%;display:grid;grid-template-columns:1fr 1fr;gap:1.6cqh 1.4cqw;z-index:8}
 .u7stk{position:relative;aspect-ratio:1;min-width:66px;min-height:66px;border-radius:18px;background:#fff;border:4px solid var(--pl);box-shadow:4px 5px 0 var(--pl);padding:5px;display:grid;place-items:center;-webkit-tap-highlight-color:transparent}

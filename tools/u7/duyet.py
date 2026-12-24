@@ -8,9 +8,9 @@ css = re.search(r'<style>.*?</style>', open(os.path.join(ROOT, 'u2-thu', 'duyet.
 K = json.load(open(os.path.join(ROOT, 'docs', 'u7', 'kiem.json'), encoding='utf-8'))
 LV = [(0, 'Vịnh Dương Xỉ buổi sáng', 'mở đầu', 'bìa: màu, một hình, ký chữ đầu của tên', '–', 'bìa sách, đếm và xếp trang 1–6, thiếu số mấy, tên mình'),
       (1, 'Lên xe tải', 'Unit 1 · Me and My Feelings', 'trang 1 · “I feel ___.”', 'thấy bạn buồn thì giúp', '“I feel ___ when ___.”, in / on / under, xếp theo màu + 1 trạm Unit 1'),
-      (2, 'Thuyền trên sông', 'Unit 2 · My Body', 'trang 2 · “I see with my eyes.”', 'ghép âm thành từ: c-a-t', 'bộ phận cơ thể, thêm một, to / nhỏ + 1 trạm Unit 2'),
+      (2, 'Thuyền trên sông', 'Unit 2 · My Body', 'trang 2 · “I see / hear / smell with my ___.”', 'ghép âm thành từ: c-a-t', 'bộ phận cơ thể, thêm một, to / nhỏ + 1 trạm Unit 2'),
       (3, 'Bữa trưa ở nhà ga', 'Unit 3 · Food', 'trang 3 · “I like ___.”', 'món từ cây hay từ con vật · so hai nhóm đã xếp', '“Can I have ___, please?”, số 8, trái cây / thức uống + 1 trạm Unit 3'),
-      (4, 'Ga Nông Trại', 'Unit 4 · Animals', 'trang 4 · “The cow lives on the farm.”', 'con vật giúp gì cho người', 'tiếng kêu, nơi sống, “It has / It can” + 1 trạm Unit 4'),
+      (4, 'Ga Nông Trại', 'Unit 4 · Animals', 'trang 4 · “The ___ lives on the farm / in the pond / in the ocean.”', 'con vật giúp gì cho người', 'tiếng kêu, nơi sống, “It has / It can” + 1 trạm Unit 4'),
       (5, 'Khu vườn ở sân chơi', 'Unit 5 · Plants', 'trang 5 · “A plant needs ___.”', 'thời tiết giúp cây · mẫu ABC', 'hoa, lá, thân, rễ; hạt, mầm, cây; số nào nhiều hơn + 1 trạm Unit 5'),
       (6, 'Xe buýt tới nhà hát', 'Unit 6 · Transport', 'trang 6 · “I go to school by ___.”', 'đếm 14 đồ vật · phép cộng bằng lời', 'xe và bộ phận của xe, hình của bánh xe, gộp đến 10 + 1 trạm Unit 6'),
       (7, 'Tổng duyệt ở nhà hát', 'màn ôn theo dữ liệu', 'trang 7 · trang các bạn', '–', '3 trạm theo dữ liệu của bé, xếp khối, kể lại cả ngày, tả tranh bằng hai câu'),
@@ -20,8 +20,8 @@ def e(s): return html.escape(str(s))
 rows = ''.join(f'<tr><td class="n">{i}</td><td class="lv"><a href="index.html?man={i}">{e(n)}</a></td><td>{e(a)}</td><td>{e(b)}</td><td>{e(c)}</td><td>{e(d)}</td></tr>' for i, n, a, b, c, d in LV)
 vid = lambda f, t, d: f'<div class="vid{" wide" if f.endswith("a.mp4") else ""}"><h3>{e(t)}</h3><p>{e(d)}</p><video controls preload="metadata" playsinline src="video/{f}"></video></div>'
 img = lambda f, t: f'<figure><img loading="lazy" src="duyet/{f}" alt="{e(t)}"><figcaption>{e(t)}</figcaption></figure>'
-BOOK = [('sach-bia.png', 'Bìa: màu bé chọn, một hình, chữ N bé tô'), ('sach-1.png', 'Trang 1 · Unit 1 · “I feel ___.”'), ('sach-2.png', 'Trang 2 · Unit 2 · “I see with my eyes.”'), ('sach-3.png', 'Trang 3 · Unit 3 · “I like ___.”'),
-        ('sach-4.png', 'Trang 4 · Unit 4 · “The ___ lives ___.”'), ('sach-5.png', 'Trang 5 · Unit 5 · “A plant needs ___.”'), ('sach-6.png', 'Trang 6 · Unit 6 · “I go to school by ___.”'), ('sach-7.png', 'Trang 7 · trang các bạn (làm ở Màn 7)'), ('sach-sao.png', 'Tờ huy hiệu thử thách (không bắt buộc)')]
+BOOK = [('sach-bia.png', 'Bìa: màu bé chọn, một hình, chữ N bé tô'), ('sach-1.png', 'Trang 1 · Unit 1 · “I feel proud.”'), ('sach-2.png', 'Trang 2 · Unit 2 · “I hear with my ears.”'), ('sach-3.png', 'Trang 3 · Unit 3 · “I like bananas.”'),
+        ('sach-4.png', 'Trang 4 · Unit 4 · “The fish lives in the ocean.”'), ('sach-5.png', 'Trang 5 · Unit 5 · “A plant needs the sun.”'), ('sach-6.png', 'Trang 6 · Unit 6 · “I go to school by bus.”'), ('sach-7.png', 'Trang 7 · trang các bạn (làm ở Màn 7)'), ('sach-sao.png', 'Tờ huy hiệu thử thách (không bắt buộc)')]
 EXTRA = """<style>
 .book{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
 .book figure,.two figure{margin:0;background:#fff;border:2px solid #3A1B49;border-radius:14px;overflow:hidden;box-shadow:0 3px 0 #3A1B49}
