@@ -2,14 +2,14 @@
    ⭐ ball, box, can (khối cầu, khối hộp, khối trụ) · ➕ âm /c/, chữ c (cow, cat, can), tô chữ c
    🔁 đếm ra 8 · first, then, last · chữ d · hình quanh ta, góc (Unit 3, Unit 2) · bớt một (Unit 3) */
 (()=>{ const {A,KIDS,pip,SK}=U4.H, Y='san-kho', T='san-kho-tron', C0='co-tron', PL=['Polly',50,4,{w:8}], RX=[26,36.2,46.4,56.6,66.8];
- const MESS=[['bong','do/bong',58,5,9],['hop','do/hop',70,5,10],['lon','do/lon',81,5,7.5],['bong2','do/bong-xanh',91,5,8]];
+ const MESS=[['bong','do/bong',61,5,9],['hop','do/hop',72,5,10],['lon','do/lon',82.5,5,7.5],['bong2','do/bong-xanh',92.5,5,8]];
  const THREE=[['bong','do/bong',22,5,15],['hop','do/hop',50,5,17],['lon','do/lon',78,5,12]], THREE2=[['hop','do/hop-xanh',22,5,17],['lon','do/lon-xanh',50,5,12],['bong','do/bong-xanh',78,5,15]];
 U4.L[3]={key:'san-kho',en:'The Barnyard',vi:'Sân kho',bg0:'san-kho',
  clue:['do/meo','A friend card: the mummy cat!','Thẻ bạn thú: cô mèo mẹ!'],
  bye:[['C','Next, we walk down to the pond.','Tiếp theo, mình đi xuống cái ao nhé.']],
  pages:[
- {t:'doc',n:'Chú bê đá đổ hết đồ trong sân kho',bg:Y,go:1,cast:[...KIDS],props:[...MESS,A('be','bo',46,5,{w:10})],
-  say:[['C','The way to the pond goes through the barnyard.','Lối ra ao đi ngang qua sân kho.'],['C','Oh no! The little calf kicked everything over.','Ôi không! Chú bê con đá đổ hết mọi thứ rồi.']]},
+ {t:'doc',n:'Chú bê đá đổ hết đồ trong sân kho',bg:Y,go:1,cast:[...KIDS],props:[...MESS,A('be','bo',49.5,5,{w:10})],
+  say:[['C','The way to the pond goes through the barnyard.','Lối ra ao đi ngang qua sân kho.'],['C','Oh no, the little calf kicked everything over!','Ôi không, chú bê con đá đổ hết mọi thứ rồi!']]},
  {t:'lam',n:'Ôn: hình quanh ta (tròn, có góc)',bg:T,cast:[],props:THREE,
   do:{k:'pick',opts:['bong','hop','lon'],sk:'L2.M.SHAPE.04',lab:[['That one is round all over.','Thứ đó tròn khắp mọi phía.'],['That one has corners.','Thứ đó có góc.'],['That one is round on top, and tall.','Thứ đó tròn ở trên và cao.']],rounds:[
    {ok:'hop',c:'around:corners',ask:['Look at these three things. Which one has corners, like a square?','Con nhìn ba thứ này nhé. Thứ nào có góc, giống hình vuông?'],pr:['You found the one with corners!','Con tìm ra thứ có góc rồi!']},
@@ -22,9 +22,9 @@ U4.L[3]={key:'san-kho',en:'The Barnyard',vi:'Sân kho',bg0:'san-kho',
    {ok:'lon',c:'shape3:can',ask:['Here are three more. Tap the *can*!','Đây là ba thứ khác. Con chạm vào cái “can” nhé!'],pr:['You found the can!','Con tìm ra cái lon rồi!']},
    {ok:'bong',c:'shape3:ball',ask:['Tap the *ball*!','Con chạm vào quả “ball” nhé!'],pr:['You found the ball!','Con tìm ra quả bóng rồi!']},
    {ok:'hop',c:'shape3:box',ask:['And tap the *box*!','Con chạm vào cái “box” nữa nhé!'],pr:['You found the box!','Con tìm ra cái hộp rồi!']}]}},
- {t:'lam',n:'Mới: dọn sân, mỗi thứ về một chỗ',bg:T,guide:1,cast:[],props:[['ro','do/ro',54,4,16],['ke','do/ke',72,4,16],['xe','do/xe-day',90,4,17],
+ {t:'lam',n:'Mới: dọn sân, mỗi thứ về một chỗ',bg:T,guide:1,cast:[],props:[['ro','do/ro',54,4,16,{on:'*'}],['ke','do/ke',72,4,16,{on:'*'}],['xe','do/xe-day',90,4,17,{on:'*'}],
    ['b1','do/bong',8,4.4,8,{z:4}],['h1','do/hop',19,4.4,8.4,{z:4}],['l1','do/lon',30,4.4,6.4,{z:4}],['l2','do/lon-xanh',8,21,6.4,{z:4}],['b2','do/bong-xanh',19,21,8,{z:4}],['h2','do/hop-xanh',30,21,8.4,{z:4}]],
-  do:{k:'drag',items:[['b1','ro'],['h1','ke'],['l1','xe'],['l2','xe'],['b2','ro'],['h2','ke']],spread:4.4,lift:7,sk:SK.sh5,c:'shape3:sort',
+  do:{k:'drag',items:[['b1','ro'],['h1','ke'],['l1','xe'],['l2','xe'],['b2','ro'],['h2','ke']],at:{b1:[49.8,10],b2:[58.2,10],h1:[67.6,7.5],h2:[76.4,7.5],l1:[86.4,12],l2:[93.2,12]},sk:SK.sh5,c:'shape3:sort',
    cmd:['Let’s tidy up! Balls in the basket, boxes on the shelf, cans on the cart.','Mình dọn sân nào! Bóng vào rổ, hộp lên kệ, lon lên xe đẩy.'],
    bad:{b1:['A ball goes in the basket.','Quả bóng thì cho vào rổ.'],b2:['A ball goes in the basket.','Quả bóng thì cho vào rổ.'],h1:['A box goes on the shelf.','Cái hộp thì để lên kệ.'],h2:['A box goes on the shelf.','Cái hộp thì để lên kệ.'],l1:['A can goes on the cart.','Cái lon thì để lên xe đẩy.'],l2:['A can goes on the cart.','Cái lon thì để lên xe đẩy.']},
    pr:['You put away the balls, the boxes and the cans!','Con cất hết bóng, hộp và lon rồi!']}},
@@ -42,16 +42,16 @@ U4.L[3]={key:'san-kho',en:'The Barnyard',vi:'Sân kho',bg0:'san-kho',
    pr:['First, then, last: you did it in order!','Trước tiên, sau đó, cuối cùng: con làm đúng thứ tự rồi!']}},
  {t:'lam',n:'Ôn Unit 3: bớt một (năm cái lon, rơi một)',bg:T,cast:[],props:[['xe','do/xe-day',50,4,46,{on:'*'}],...[0,1,2,3,4].map(i=>['l'+(i+1),'do/lon'+(i%2?'-xanh':''),34+i*7.4,17.5,6,{z:3,on:'xe'}])],
   do:{k:'pick',cards:[['num:3'],['num:4'],['num:5']],rowAt:'top',sk:'L2.M.ADD.02',lab:[['That is three.','Đó là số ba.'],null,['That is five. One fell off!','Đó là số năm. Có một cái rơi mất rồi!']],rounds:[
-   {ok:1,c:'oneless',replay:0,pre:[['wait',500],['par',[['mv','l5',78,4,500,{arc:6}],['rot','l5',90,500],['sfx','thump']]]],ask:['Five cans on the cart. One falls off! How many are on the cart now?','Trên xe có năm cái lon. Một cái rơi xuống! Giờ trên xe còn mấy cái?'],pr:['Five, one less, is four!','Năm, bớt một, còn bốn!']}]}},
+   {ok:1,c:'oneless',replay:0,pre:[['wait',500],['par',[['mv','l5',78,4,500,{arc:6}],['rot','l5',90,500],['sfx','thump']]]],ask:['Five cans, and one falls off! How many are on the cart now?','Trên xe có năm cái lon, một cái rơi xuống! Giờ trên xe còn mấy cái?'],pr:['Five, one less, is four!','Năm, bớt một, còn bốn!']}]}},
  {t:'lam',n:'Mới phụ: âm đầu của cow, cat, can; chữ c',bg:C0,cast:[],props:[['bien','bien:c',50,4,15],A('be','bo',20,5,{w:20}),A('meo','meo',82,5,{w:14})],
   say:[['C','On the cow shed, there is a letter: *c*, for *cow*.','Trên chuồng bò có một chữ: chữ “c”, chữ đầu của “cow”.']],
-  do:[{k:'pick',cards:[['do/meo'],['do/ngua']],rowAt:'top',ok:0,sk:SK.ph8,c:'ltr:c',ask:['Which one starts like *cow*? *Cat*, or *horse*?','Từ nào bắt đầu giống “cow”? “Cat” hay “horse”?'],lab:[null,['Cow, horse: they do not start the same.','“Cow”, “horse”: hai từ này bắt đầu không giống nhau.']],pr:['Cow, cat: they start the same!','“Cow”, “cat”: hai từ bắt đầu giống nhau!']},
-   {k:'pick',cards:[['do/bong'],['do/lon']],rowAt:'top',ok:1,sk:SK.ph8,c:'ltr:c',ask:['Which one starts like *cat*? *Ball*, or *can*?','Từ nào bắt đầu giống “cat”? “Ball” hay “can”?'],lab:[['Cat, ball: they do not start the same.','“Cat”, “ball”: hai từ này bắt đầu không giống nhau.'],null],pr:['Cat, can: they start the same!','“Cat”, “can”: hai từ bắt đầu giống nhau!']},
+  do:[{k:'pick',cards:[['do/meo'],['do/ngua']],rowAt:'top',ok:0,sk:SK.ph8,c:'ltr:c',ask:['Which one starts like *cow*: *cat*, or *horse*?','Từ nào bắt đầu giống “cow”: “cat” hay “horse”?'],lab:[null,['Cow, horse: they do not start the same.','“Cow”, “horse”: hai từ này bắt đầu không giống nhau.']],pr:['Cow, cat: they start the same!','“Cow”, “cat”: hai từ bắt đầu giống nhau!']},
+   {k:'pick',cards:[['do/bong'],['do/lon']],rowAt:'top',ok:1,sk:SK.ph8,c:'ltr:c',ask:['Which one starts like *cat*: *ball*, or *can*?','Từ nào bắt đầu giống “cat”: “ball” hay “can”?'],lab:[['Cat, ball: they do not start the same.','“Cat”, “ball”: hai từ này bắt đầu không giống nhau.'],null],pr:['Cat, can: they start the same!','“Cat”, “can”: hai từ bắt đầu giống nhau!']},
    {k:'pick',cards:[['ltr:d'],['ltr:c'],['ltr:s']],rowAt:'top',ok:1,sk:SK.ph8,c:'ltr:c',ask:['Cow, cat and can start with *c*. Tap the letter *c*!','“Cow”, “cat” và “can” bắt đầu bằng chữ “c”. Con chạm vào chữ “c” nhé!'],lab:[['That letter is for duck.','Chữ đó là chữ đầu của “duck”.'],null,['That letter is for sun.','Chữ đó là chữ đầu của “sun”.']],pr:['You found the letter c!','Con tìm ra chữ “c” rồi!']}]},
  {t:'lam',n:'Mới phụ: tô chữ c cho ổ của mèo',bg:'bang-go',cast:[],props:[['bc','do/but-chi',68,62,5,{z:7,rot:20,on:'*'}]],
   do:{k:'trace',path:U4.glyPath('c',50,45,110),mover:'bc',dx:1.5,col:'#3A1B49',keepLine:1,sk:SK.wr8,c:'write:c',cmd:['Mummy cat’s basket needs a letter. Write *c* for cat!','Ổ của mèo mẹ cần một chữ. Con viết chữ “c” cho mèo nhé!'],pr:['You wrote the letter c!','Con viết được chữ “c” rồi!']}},
  {t:'xem',n:'Cảnh hài: cái hộp biết đi',funny:1,bg:T,de:'Pip chui trong cái hộp',cast:[['Na',14,4,{w:15}]],props:[pip(70,'pip-nup',{w:11,b:10,z:2}),['hop','do/hop',70,4,17,{z:3}]],
-  anim:[['par',[['mv','hop',40,4,1300],['mv','pip',40,10,1300],['sfx','tap']]],['face','na','surprised'],['pose','na','nhay',600],['say','Na','Help! The box is walking!','Cứu với! Cái hộp biết đi kìa!'],['mv','pip',40,19,350],['sfx','pip'],['wait',300],
+  anim:[['par',[['mv','hop',40,4,1300],['mv','pip',40,10,1300],['sfx','tap']]],['face','na','surprised'],['pose','na','nhay',600],['say','Na','Help, the box is walking!','Cứu với, cái hộp biết đi kìa!'],['mv','pip',40,19,350],['sfx','pip'],['wait',300],
    ['say','C','It is only Pip, hiding in the box.','Hoá ra là Pip trốn trong hộp.'],['par',[['sfx','giggle'],['face','na','happy']]]],end:[['hop',40,4],['pip',40,19]]},
  {t:'doc',n:'Mèo mẹ dẫn ra cổng sau',bg:Y,cast:[...KIDS,PL],props:[pip(64,'pip'),A('meo','meo',84,5,{w:12})],pre:[['sfx','meow']],
   say:[['C','The yard is tidy, and the way is free.','Sân đã gọn, lối đi đã thông.'],['P','Mummy cat says: this way to the pond!','Mèo mẹ bảo: ra ao thì đi lối này!']]},

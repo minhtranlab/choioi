@@ -2,8 +2,8 @@
    2 trạm chọn theo dữ liệu của bé (những điều bé chọn sai nhiều nhất trong Màn 0–9; chưa có dữ liệu: nơi sống + đếm ra). Cuối: hát, "I feel proud.", túi hạt giống. */
 (()=>{ const {A,pip,SK}=U4.H, N='vinh-chieu', T='chieu-tron', KIDS=[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',36,4,{w:15}]], PG=['Polly',48,4,{w:8}], TEAM=[...KIDS,PG], MUM=['me','do/me-pip-vui',82,4,30,{z:2}], PIP=pip(62,'pip-vui',{w:12}), R5=[18,34,50,66,82], RX=[26,36.2,46.4,56.6,66.8];
  const POOL={
-  home:{keys:['farm','pond','forest','ocean','home:'],page:()=>({t:'lam',n:'Trạm theo dữ liệu: bạn nào sống ở đâu',bg:T,cast:[],props:[['nt','do/nha-kho',12,4,17],['bi','do/the-bien',88,4,17],A('bo','bo',30,5,{w:10.5,z:4}),A('cua','cua',42,5,{w:9.6,z:4}),A('ngua','ngua',57,5,{w:11,z:4}),A('rua','rua',70,5,{w:10.4,z:4})],
-   do:{k:'drag',items:[['bo','nt'],['cua','bi'],['ngua','nt'],['rua','bi']],spread:5,lift:10,sk:SK.an3,c:'home:sort',cmd:['Party game: take each animal home. Farm, or ocean?','Trò của bữa tiệc: con đưa từng bạn về nhà. Nông trại hay biển?'],
+  home:{keys:['farm','pond','forest','ocean','home:'],page:()=>({t:'lam',n:'Trạm theo dữ liệu: bạn nào sống ở đâu',bg:T,cast:[],props:[['nt','do/nha-kho',11,9,17,{on:'*'}],['bi','do/the-bien',89,9,18,{on:'*'}],A('bo','bo',30,5,{w:10.5,z:4}),A('cua','cua',42,5,{w:9.6,z:4}),A('ngua','ngua',57,5,{w:11,z:4}),A('rua','rua',70,5,{w:10.4,z:4})],
+   do:{k:'drag',items:[['bo','nt'],['cua','bi'],['ngua','nt'],['rua','bi']],at:{bo:[6,2],ngua:[17.4,2],cua:[84,2],rua:[94.4,2]},sk:SK.an3,c:'home:sort',cmd:['Party game: take each animal home. Farm, or ocean?','Trò của bữa tiệc: con đưa từng bạn về nhà. Nông trại hay biển?'],
     bad:{bo:['The cow lives on the farm.','Cô bò sống ở nông trại.'],ngua:['The horse lives on the farm.','Chú ngựa sống ở nông trại.'],cua:['The crab lives in the ocean.','Chú cua sống ở biển.'],rua:['The turtle lives in the ocean.','Bà rùa sống ở biển.']},pr:['You took every animal home!','Con đưa bạn nào về nhà bạn nấy rồi!']}})},
   give:{keys:['give:'],page:()=>({t:'lam',n:'Trạm theo dữ liệu: đếm ra 8 quả chuối',bg:T,de:'chú khỉ ngồi sau cái rổ',cast:[],props:[A('khi','khi',86,18,{w:13,z:1}),['ro','do/ro',86,3,24,{z:2,on:'*'}],['chuong','do/chuong',9,4,11,{z:3}],...[...Array(10).keys()].map(i=>['c'+(i+1),'do/chuoi',RX[i%5],i<5?4.4:19,7.4,{z:4,on:'*'}])],
    do:{k:'give',items:[...Array(10).keys()].map(i=>'c'+(i+1)),zone:'ro',bell:'chuong',n:8,per:5,spread:4,lift:9,rowUp:3.6,sk:SK.n10,c:'give:8',cmd:['The monkey wants *eight* bananas for the party. Give eight, then ring the bell!','Chú khỉ muốn *tám* quả chuối cho bữa tiệc. Con đưa tám quả, xong thì rung chuông nhé!'],
@@ -30,7 +30,7 @@
     {ok:1,c:'ltr:c',pre:[['art','vit','do/bo']],ask:['And which letter does *cow* start with?','Còn “cow” bắt đầu bằng chữ nào?'],pr:['Cow starts with c!','“Cow” bắt đầu bằng chữ “c”!']}]}})},
   hascan:{keys:['has','can','riddle'],page:()=>({t:'lam',n:'Trạm theo dữ liệu: It has… It can…',bg:T,cast:[],props:[A('chim','chim',20,5,{w:14}),A('ca','ca',50,5,{w:15}),A('ech','ech',80,5,{w:13})],
    do:{k:'pick',opts:['chim','ca','ech'],sk:SK.an4,lab:[['The bird has wings, and it can fly.','Con chim có cánh và biết bay.'],['The fish has no legs, and it can swim.','Con cá không có chân và biết bơi.'],['The frog has four legs, and it can hop.','Chú ếch có bốn chân và biết nhảy.']],rounds:[
-    {ok:'ech',c:'riddle',ask:['A riddle! It has four legs. It can hop. Who is it?','Đố vui nào! Nó có bốn chân. Nó biết nhảy. Đó là ai?'],pr:['The frog has four legs, and it can hop!','Chú ếch có bốn chân và biết nhảy!']},
+    {ok:'ech',c:'riddle',ask:['It has four legs, and it can hop. Who is it?','Nó có bốn chân và biết nhảy. Đó là ai?'],pr:['The frog has four legs, and it can hop!','Chú ếch có bốn chân và biết nhảy!']},
     {ok:'chim',c:'riddle',ask:['It has wings. It can fly. Who is it?','Nó có cánh. Nó biết bay. Đó là ai?'],pr:['The bird has wings, and it can fly!','Con chim có cánh và biết bay!']}]}})},
   order:{keys:['order'],page:()=>({t:'lam',n:'Trạm theo dữ liệu: chạm số theo thứ tự 1–5',bg:T,cast:[],props:[3,1,5,2,4].map((n,i)=>['s'+n,'da:'+n,R5[i],5,12,{z:3}]),
    do:{k:'order',ids:[1,2,3,4,5].map(n=>'s'+n),keepMark:1,sk:SK.n12,c:'order:1-5',cmd:['The number stones! Tap them in order, from one to five.','Đá số đây! Con chạm theo thứ tự, từ một tới năm nhé.'],bad:['Look for the next number.','Con tìm số tiếp theo nhé.'],each:Object.fromEntries([1,2,3,4,5].map(n=>['s'+n,[cap(W[n])+'.',cap(VI_N[n])+'.']])),pr:['From one to five: in order!','Từ một tới năm: đúng thứ tự rồi!']}})},
@@ -49,7 +49,7 @@
   say:[['C','Evening at Fern Cove: a party for Pip!','Buổi chiều ở Vịnh Dương Xỉ: mở tiệc mừng Pip!'],['Lam','All our animal friends are here.','Các bạn thú của tụi mình tới đủ cả rồi.']]},
  {t:'lam',n:'Trạm 1 · lượt lời: từng bạn chào mẹ Pip',bg:N,cast:TEAM,props:[PIP,MUM],
   do:[{k:'tap',ids:['lam','na','ben'],sk:SK.ls6,c:'turn',cmd:['Say hello to Pip’s mum, one at a time. Tap a friend!','Từng bạn chào mẹ Pip nhé. Con chạm vào một bạn!'],
-    each:{lam:['My turn. Hello! I am Lam.','Tới lượt cháu. Cháu chào cô! Cháu là Lam.','Lam'],na:['My turn. Hello! I am Na.','Tới lượt cháu. Cháu chào cô! Cháu là Na.','Na'],ben:['My turn. Hello! I am Ben.','Tới lượt cháu. Cháu chào cô! Cháu là Ben.','Ben']}},
+    each:{lam:['My turn: hello, I am Lam.','Tới lượt cháu: cháu chào cô, cháu là Lam.','Lam'],na:['My turn: hello, I am Na.','Tới lượt cháu: cháu chào cô, cháu là Na.','Na'],ben:['My turn: hello, I am Ben.','Tới lượt cháu: cháu chào cô, cháu là Ben.','Ben']}},
    {k:'mic',who:'Na',model:['Hello, Pip’s mum!','Cháu chào mẹ của Pip ạ!'],kws:['hello','mum','pip'],x:60,b:87,sk:SK.ls6}]},
  {t:'lam',n:'Trạm 2 · hình và chữ đầu: thẻ tên cho khách',bg:T,cast:[],props:[A('khi','khi',50,5,{w:16})],
   do:{k:'pick',cards:[['ltr:d'],['ltr:m'],['ltr:g']],rowAt:'top',sk:SK.ph9,lab:[['That letter is for duck.','Chữ đó là chữ đầu của “duck”.'],['That letter is for monkey.','Chữ đó là chữ đầu của “monkey”.'],['That letter is for goat.','Chữ đó là chữ đầu của “goat”.']],rounds:[
@@ -71,17 +71,17 @@
   do:{k:'body',ms:12500,cmd:['Sing and dance with us!','Con hát và nhảy cùng cả đội nhé!'],
    anim:[['par',[['seq',[['say','C','Old MacDonald had a farm, E-I-E-I-O!','“Old MacDonald had a farm, E-I-E-I-O!”',{gap:0}],['say','C','And on that farm he had a cow: moo, moo!','“And on that farm he had a cow: moo, moo!”',{gap:0}]]],
      ['seq',[1,2,3,4,5,6].map(i=>['seq',[['par',[['cls','lam','u4hop',500],['cls','na','u4hop',500],['cls','ben','u4hop',500],['cls','pip','u4hop',500]]],['wait',900],...(i===5?[['sfx','moo']]:[])]])]]]],
-   end:[['C','You sang and danced with everyone!','Con hát và nhảy cùng mọi người rồi!']]}},
+   pr:['You sang and danced with everyone!','Con hát và nhảy cùng mọi người rồi!']}},
  {t:'lam',n:'Nói: I feel proud.',bg:N,cast:[['Lam',14,4,{w:18,f:'proud'}],['Na',32,4,{w:15}]],props:[PIP,MUM],
-  say:[['Lam','We took Pip home. I feel proud.','Tụi mình đưa được Pip về nhà. Mình thấy tự hào.']],
+  say:[['Lam','We took Pip home, and I feel proud.','Tụi mình đưa được Pip về nhà, mình thấy tự hào.']],
   do:{k:'mic',who:'Lam',model:['I feel proud.','Mình thấy tự hào.'],kws:['proud','feel'],x:50,b:87,sk:'L2.E.LS.03'}},
- {t:'doc',n:'Mẹ Pip tặng một túi hạt giống',bg:N,cast:TEAM,props:[PIP,MUM,['hat','do/hat',58,22,7,{z:4,on:'*'}]],
+ {t:'doc',n:'Mẹ Pip tặng một túi hạt giống',bg:N,cast:TEAM,props:[PIP,MUM,['hat','do/hat',22,12,6.4,{z:4,on:'na'}]],
   say:[['C','Pip’s mum gives the team a bag of seeds from the cove.','Mẹ Pip tặng cả đội một túi hạt giống của vịnh.'],['Na','We will plant them at the Playground!','Tụi mình sẽ gieo ở Sân chơi!']]},
  {t:'lam',n:'Ảnh cả nhà Pip vào sổ, bé tìm tên mình',bg:N,cast:[['Ben',10,4,{w:15,pose:'cam-do'}],['Na',25,4,{w:15}],['Lam',40,4,{w:15}]],props:[['so','do/so-manh-moi',10,14,7.5,{z:4,on:'ben'}],PIP,MUM],
   say:[['C','Ben puts a photo of Pip’s family in the Friends Book.','Ben dán ảnh cả nhà Pip vào Sổ Bạn Thú.']],do:{k:'name'}},
  {t:'xem',n:'Đom đóm bay lên, Pip ngủ bên mẹ',bg:N,cast:TEAM,props:[['pip','do/pip-vui',62,4,12,{z:3}],MUM,['f1','do/phao-hoa',24,74,10,{hide:1,z:1}],['f2','do/phao-hoa',50,72,13,{hide:1,z:1}],['f3','do/phao-hoa',74,76,9,{hide:1,z:1}]],
   anim:[['par',[['sfx','firework'],['show','f1']]],['wait',500],['par',[['sfx','firework'],['show','f2']]],['wait',500],['par',[['sfx','firework'],['show','f3']]],['wait',700],['say','C','Pip yawns, and curls up next to mum.','Pip ngáp rồi cuộn mình nằm cạnh mẹ.'],
-   ['par',[['hide','f1'],['hide','f2'],['hide','f3'],['art','pip','do/pip-ngu']]],['sfx','snore'],['wait',800],['say','C','Good night, Pip. You are home.','Chúc Pip ngủ ngon. Pip về nhà rồi.']],end:[['pip',null,null,{art:'do/pip-ngu'}]]},
+   ['par',[['hide','f1'],['hide','f2'],['hide','f3'],['art','pip','do/pip-ngu']]],['sfx','snore'],['wait',800],['say','C','Good night, Pip: you are home.','Chúc Pip ngủ ngon: Pip về nhà rồi.']],end:[['pip',null,null,{art:'do/pip-ngu'}]]},
  {t:'doc',n:'Hẹn gặp lại',bg:N,cast:TEAM,props:[['pip','do/pip-ngu',62,4,12,{z:3}],MUM],
   say:[['Ben','Pip will come and play again soon.','Pip sẽ sớm quay lại chơi với tụi mình.'],['C','And what will grow from the seeds?','Còn túi hạt giống kia sẽ mọc lên cây gì nhỉ?']]},
  ];

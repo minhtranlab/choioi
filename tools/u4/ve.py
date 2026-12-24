@@ -55,10 +55,10 @@ def bo_lau(plain_=False):
     return sky() + cloud_tl() + far_hills('#C9EBD3', '#B2E2C2', -8) + river + lawn(88) + reeds
 def rung_gia(plain_=False, path=False):
     s = f'<rect x="-400" y="-300" width="1000" height="700" fill="#BFE8CF"/>'
-    s += '<path d="M-400 -300 H600 V20 ' + ' '.join(f'q-12 14 -25 0' for _ in range(40)) + f'Z" fill="#2E9C74" {S(1.4)}/>'
+    s += '<path d="M-400 -300 H600 V40 ' + ' '.join(f'q-12 12 -25 0' for _ in range(40)) + f'Z" fill="#2E9C74" {S(1.4)}/>'
     if not plain_:
-        s += '<g class="bg-far">' + ''.join(f'<rect x="{x}" y="14" width="{w}" height="76" fill="#A9C9A4" {FAR}/>' for x, w in [(-70, 9), (-24, 7), (46, 8), (96, 6), (140, 9), (200, 7), (246, 9)]) + '</g>'
-        s += ''.join(f'<path d="M{x} 20 q6 22 -2 40" stroke="#4FAE7F" stroke-width="1.6" fill="none" stroke-linecap="round"/>' for x in (-40, 70, 170, 226))
+        s += '<g class="bg-far">' + ''.join(f'<rect x="{x}" y="36" width="{w}" height="54" fill="#A9C9A4" {FAR}/>' for x, w in [(-70, 9), (-24, 7), (46, 8), (96, 6), (140, 9), (200, 7), (246, 9)]) + '</g>'
+        s += ''.join(f'<path d="M{x} 44 q6 16 -2 30" stroke="#4FAE7F" stroke-width="1.6" fill="none" stroke-linecap="round"/>' for x in (-40, 70, 170, 226))
         s += f'<path d="M-56 88 V10 H-34 V88Z" fill="#9B6A45" {S()}/><path d="M236 88 V10 H258 V88Z" fill="#9B6A45" {S()}/>'
     s += ground(88, '#7BCB8E', '#6CBF82')
     if path: s += '<path d="M70 140 Q90 112 60 90 H84 Q110 110 104 140Z M104 140 Q112 112 150 90 H172 Q140 112 136 140Z" fill="#E7D3A6" opacity=".9"/>'
@@ -67,14 +67,14 @@ def bai_bien(plain_=False, pool=False, dusk=False):
     sk = '#FFC9A3' if dusk else '#7FD0F5'
     s = sky(sk) + (cloud_tl('#FFE9DA' if dusk else '#fff')) + f'<rect x="-400" y="58" width="1000" height="32" fill="{"#5AA6D6" if dusk else "#4DB7E8"}"/><path d="M-400 58 H600" {FAR}/>' + ''.join(ripple(x, y, .8) for x, y in [(-60, 66), (10, 74), (90, 64), (150, 76), (220, 68), (60, 82), (180, 84)])
     s += ground(88, '#F6E3B4', '#F0D79C')
-    if pool: s += f'<path d="M-400 100 Q-100 94 100 100 T600 100 V124 Q300 130 100 124 T-400 124Z" fill="#9AD9F0" {S(1.4)}/>' + ripple(-20, 112, .9) + ripple(100, 118, .9) + ripple(190, 108, .9)
+    if pool: s += f'<path d="M18 100 Q84 94 150 100 Q162 112 150 124 Q84 130 18 124 Q6 112 18 100Z" fill="#9AD9F0" {S(1.4)}/>' + ripple(22, 119, .9) + ripple(128, 103, .9)
     return s
 def vinh(plain_=False, dusk=False):
     sk = '#FFC9A3' if dusk else '#7FD0F5'
     s = sky(sk) + cloud_tl('#FFE9DA' if dusk else '#fff') + f'<rect x="-400" y="62" width="1000" height="28" fill="{"#5AA6D6" if dusk else "#4DB7E8"}"/>' + ripple(70, 70, .8) + ripple(110, 80, .8) + ripple(20, 78, .8)
     if not plain_:
-        s += f'<g class="bg-far"><path d="M-400 88 V34 Q-60 30 -30 50 Q-8 62 -14 88Z" fill="#D9D2C2" {FAR}/><path d="M600 88 V30 Q250 28 226 52 Q208 66 214 88Z" fill="#D9D2C2" {FAR}/>'
-        for x, f in [(-28, 1), (-52, -1), (226, -1), (250, 1)]:
+        s += f'<g class="bg-far"><path d="M-400 88 V34 Q-20 26 2 48 Q16 64 10 88Z" fill="#D9D2C2" {FAR}/><path d="M600 88 V30 Q220 24 198 50 Q184 66 190 88Z" fill="#D9D2C2" {FAR}/>'
+        for x, f in [(8, 1), (-16, -1), (192, -1), (216, 1)]:
             s += f'<g transform="translate({x} 88) scale({f} 1)">' + ''.join(f'<path d="M0 0 q{6+k*3} -{16+k*5} {14+k*4} -{20+k*4}" stroke="#6DBB86" stroke-width="2.4" fill="none" stroke-linecap="round"/>' for k in range(3)) + '</g>'
         s += '</g>'
     return s + ground(88, '#CDE8A8', '#BFDD96')
