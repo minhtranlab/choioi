@@ -106,8 +106,9 @@ Chất keo chạy suốt chương, không tính là điều mới:
 
 ## Unit 5 kết thúc ở đâu (để Unit 6 nối tiếp)
 
-Viết theo Hướng A (`docs/u5/ba-huong/huong-a-hat-to-bi-an.md`). Chi tiết có thể đổi khi dựng, ba điều dưới đây tớ giữ nguyên:
+Viết theo Hướng A (`docs/u5/ba-huong/huong-a-hat-to-bi-an.md`). Đã đọc `docs/u6/ba-huong/` (bản 24/12, 20 giờ): Hướng A của Unit 6 mở ở Sân chơi, bên chậu cây, **Pip đang ở cùng cả đội**, mẹ Pip ở vịnh. Unit 5 kết thúc đúng như thế. Chi tiết trang có thể đổi khi dựng, bốn điều dưới đây tớ giữ nguyên:
 
-1. **Nơi và lúc kết thúc:** buổi chiều ở góc vườn của Sân chơi (thành phố), sau bữa tiệc vườn. Pip và mẹ Pip đã lên thăm vườn từ Màn 6 và **đi bộ về Vịnh Dương Xỉ** ở cuối Màn 9. Ba bạn Lam, Na, Ben, Chồi và Polly ở lại Sân chơi.
-2. **Thứ cả đội đang có:** cây hướng dương lớn (mọc từ hạt to trong túi của mẹ Pip) đã cho một đĩa hạt mới; cả đội gieo hạt đó được **sáu chậu hướng dương con** để tặng nhà Pip, và cuốn Nhật ký cây đã đủ trang.
-3. **Chỗ để ngỏ cho Unit 6:** Vịnh Dương Xỉ ở rất xa (Unit 4 đi bộ mất cả ngày, qua nông trại, ao, rừng, bãi biển), sáu chậu cây thì nặng, không bê đi bộ được. Câu cuối của Unit 5: Na: "Fern Cove is far away, and the pots are heavy." Chồi: "How will we get there?" Unit 5 không nhắc tên chiếc xe nào và không chọn đường đi: Unit 6 tự quyết.
+1. **Nơi và lúc kết thúc:** buổi chiều ở góc vườn của Sân chơi (thành phố), sau bữa tiệc vườn.
+2. **Ai ở đâu:** Pip **vẫn ở Sân chơi với cả đội** (Lam, Na, Ben, Chồi, Polly). Mẹ Pip đưa Pip lên thăm ở Màn 6 rồi về Vịnh Dương Xỉ ngay trong màn đó; từ đó tới hết Unit 5 mẹ Pip ở vịnh. Chim sẻ (bạn cũ từ Unit 4) làm tổ trên cây của Sân chơi.
+3. **Thứ cả đội đang có:** cây hướng dương lớn trong chậu to (mọc từ hạt to trong túi của mẹ Pip), cao hơn Lam, đã cho một đĩa hạt mới; **sáu chậu hướng dương con** gieo từ hạt đó, để tặng mẹ Pip; cuốn Nhật ký cây đã đủ trang, bìa có tên bé.
+4. **Chỗ để ngỏ cho Unit 6:** Pip sắp phải về nhà, sáu chậu cây muốn mang theo, mà Vịnh Dương Xỉ ở rất xa (Unit 4 đi bộ mất cả ngày, qua nông trại, ao, rừng, bãi biển) và chậu thì nặng. Hai câu cuối của Unit 5: Na: "Fern Cove is far away, and the pots are heavy." Chồi: "How will we get there?" Unit 5 không nhắc tên chiếc xe nào, không chọn đường đi và không hẹn giờ: Unit 6 tự quyết (thư lá của mẹ Pip, Đêm Đom Đóm… đều còn nguyên chỗ).
