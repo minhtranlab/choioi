@@ -22,7 +22,7 @@ Object.assign(SFX,{
   roar(){ tone(60,1,'sawtooth',.2,0,40); noise(.9,.3,0,400) }, giggle(){ [900,1100,900,1100].forEach((f,i)=>tone(f,.07,'triangle',.05,i*.09)) }, tap(){ tone(700,.05,'sine',.05) },
   rumble(){ tone(62,.55,'sawtooth',.16,0,44); tone(80,.4,'sawtooth',.1,.3,52); noise(.5,.08,.05,220) }, slurp(){ tone(300,.5,'sine',.07,0,900); noise(.45,.06,0,1800) }, munch(){ noise(.06,.26,0,1500); noise(.06,.22,.14,1300); noise(.06,.2,.28,1500) },
   bleh(){ tone(420,.35,'sawtooth',.06,0,180) }, cart(){ tone(1760,.25,'sine',.06); tone(2217,.3,'sine',.05,.16); tone(1760,.3,'sine',.05,.34) }, sizzle(){ for(let i=0;i<4;i++) noise(.3,.07,i*.22,5200) }, ovend(){ tone(1319,.5,'sine',.09); tone(1976,.7,'sine',.05,.02) },
-  pour(){ tone(500,.5,'sine',.04,0,900); noise(.45,.05,0,2600) }, whisk(){ for(let i=0;i<5;i++) noise(.07,.12,i*.11,3600) }, wind(){ noise(.9,.12,0,500); noise(.7,.08,.2,800) }, burp(){ tone(130,.28,'sawtooth',.12,0,70) }, softbite(){ noise(.1,.05,0,420); noise(.1,.04,.2,380) }, bigcrunch(){ noise(.09,.5,0,3200); noise(.09,.45,.13,2800); noise(.09,.42,.27,3000) }, squeak(){ tone(1300,.16,'sine',.09,0,2300) }, bite(){ noise(.09,.32,0,2200) },
+  pour(){ tone(500,.5,'sine',.04,0,900); noise(.45,.05,0,2600) }, whisk(){ for(let i=0;i<5;i++) noise(.07,.12,i*.11,3600) }, wind(){ noise(.9,.12,0,500); noise(.7,.08,.2,800) }, burp(){ tone(130,.28,'sawtooth',.12,0,70) }, clap(){ noise(.05,.32,0,1900); noise(.04,.2,.02,2600) }, softbite(){ noise(.1,.05,0,420); noise(.1,.04,.2,380) }, bigcrunch(){ noise(.09,.5,0,3200); noise(.09,.45,.13,2800); noise(.09,.42,.27,3000) }, squeak(){ tone(1300,.16,'sine',.09,0,2300) }, bite(){ noise(.09,.32,0,2200) },
   tweet(){ tone(2300,.05,'sine',.022,0,2700); tone(2500,.06,'sine',.022,.11,2900) }, drip(){ tone(1250,.05,'sine',.03,0,700) }, firework(){ noise(.25,.2,0,900); [988,1319,1568,2093].forEach((f,i)=>tone(f,.25,'sine',.04,.2+i*.05)) } });
 const u3sfx=k=>{ u3log({ev:'sfx',k}); try{ (SFX[k]||SFX.pop)() }catch(e){} };
 
@@ -346,12 +346,12 @@ const U3DO={
     await say(en,vi,{who:D.who||'C',q:false}); await U3DO.mic(sc,{who:D.who&&D.who!=='C'?D.who:null,model:[en,vi],kws:[...(D.kw||[]),it[1].split(' ').pop()],x:D.x,b:D.b,sk:D.sk||'L2.W.FOOD.04'}); e.classList.remove('right') },
   /* hold: press and hold one thing. {id, ms} */
   async hold(sc,D){ const t=sc.ids[D.id]; t.classList.add('zoomme'); const a=AUTO; if(a) setTimeout(()=>{},0); await holdOn(t,D.ms||1500); t.classList.remove('zoomme') },
-  /* mic: say it like a friend; the app plays the child's voice back. {who, model:[en,vi], kws, x, b} */
+  /* mic: say it like a friend; the app plays the child's voice back. {who, model:[en,vi], kws, x, b, ask:[en,vi] in place of 'Tap the microphone, and say it!'} */
   async mic(sc,D){ const spoken=u3clean(isVi()?D.model[1]:D.model[0]).replace(/[“”]/g,''), x=D.x||50, b=D.b||56;
     const words=el(`<div class="u3words" style="left:${x}%;bottom:${b}%">${spoken.split(' ').map(w=>`<span>${esc(w)}</span>`).join(' ')}</div>`); sc.box.append(words);
     const lightUp=()=>{ const sp=[...words.children]; sp.forEach(s=>s.classList.remove('on')); const per=u3estMs(spoken,isVi()?'vi':'en',1)/sp.length; sp.forEach((s,i)=>setTimeout(()=>s.classList.add('on'),(150+i*per)*SPEED)) };
     const mic=el(`<button class="mic u3mic tp-mic" style="left:${x}%;bottom:${Math.max(3,b-26)}%" aria-label="Micro">${ICON.mic}</button>`); sc.box.append(mic);
-    await say('Tap the microphone, and say it!','Con chạm vào micro rồi nói nhé!',{q:true}); const a=AUTO; if(a) setTimeout(()=>{ if(mic.dataset.live) mic.click() },u3kidMs()+200);
+    if(D.ask) await say(D.ask[0],D.ask[1],{q:true}); else await say('Tap the microphone, and say it!','Con chạm vào micro rồi nói nhé!',{q:true}); const a=AUTO; if(a) setTimeout(()=>{ if(mic.dataset.live) mic.click() },u3kidMs()+200);
     AUTO=false; let T={}; try{ T=await micTurn(mic,D.ms||3600) }finally{ AUTO=a } mic.classList.add('idle');
     const r=T.r||null, heard=T.heard||null;
     if(!(r&&r.voiced)){ await say('Let’s say it together!','Mình cùng nói nhé!',{gap:150}); lightUp(); await say(D.model[0],D.model[1],{q:false,who:D.who||'C'}) }
@@ -450,7 +450,7 @@ function u3walk(L,all){ if(L.build) L.build(L,all); const pages=[];
     for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ ops(d.pre); pair('cmd',d.cmd);
       if(d.k==='tap'){ for(const id of d.ids){ act('chạm'); if(d.then&&d.then[id]) ops(d.then[id]); const e=d.each&&d.each[id]; if(e) add('story',e[2],e[0],e[1]) } }
       else if(d.k==='pick'){ for(const R of d.rounds||[{...d,pre:null}]){ ops(R.pre); pair('cmd',R.ask||d.ask); (R.lab||d.lab||[]).forEach(x=>pair('react',x)); act('chọn'); pair('praise',R.pr); ops(R.then) } }
-      else if(d.k==='mic'){ pair('cmd',U3.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U3.COMMON[5].slice(1)) }
+      else if(d.k==='mic'){ pair('cmd',d.ask||U3.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U3.COMMON[5].slice(1)) }
       else if(d.k==='sign'){ pair('cmd',U3.SIGN[1]); act('tô chữ đầu của tên mình'); pair('praise',U3.SIGN[2]) }
       else if(d.k==='like'){ act('chọn một món (món nào cũng đúng)'); const it=d.items[0]; add('story',d.who,d.frame[0].replace('{x}',it[1]),d.frame[1].replace('{x}',it[2])); pair('cmd',U3.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U3.COMMON[5].slice(1)) }
       else if(d.k==='name'){ pair('cmd',U3.NAMEASK); act('chọn tên'); pair('praise',['You found your name!','Con tìm ra tên mình rồi!']) }

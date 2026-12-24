@@ -20,4 +20,10 @@ U3.RW={
     cmd:['Play time! Tap the bowls, and make music!','Giờ chơi rồi! Con gõ vào những cái tô để chơi nhạc nhé!'],pr:['You played a song on the bowls!','Con chơi được một bài nhạc bằng những cái tô!']},
  7:{k:'pop',n:'Bắt bánh quy',bg:'sieu-thi-tron',cast:[['Pip',10,4,{w:17,art:'do/pip-ha'}]],art:['do/banh-quy','do/banh-quy-vuong','do/pho-mai'],w:9.6,dir:'across',b0:8,b1:36,ms:6400,goal:8,sfx:'crunch',
     cmd:['Play time! Catch the snacks for the party!','Giờ chơi rồi! Con bắt đồ ăn vặt cho bữa tiệc nhé!'],pr:['You caught eight snacks for the party!','Con bắt được tám món cho bữa tiệc rồi!']},
+ 8:{k:'music',n:'Bài nhạc nhà bếp',bg:'bep-ban',props:[['l1','do/chao',14,8,20,{on:'nen',z:4}],['l2','do/to-bot',34,8,14,{on:'nen',z:4}],['l3','do/am-tra',52,8,15,{on:'nen',z:4}],['l4','do/to',70,8,14,{on:'nen',z:4}],['l5','do/ly-nuoc',87,8,8,{on:'nen',z:4}]],keys:K(5).map(i=>'l'+(i+1)),notes:[330,392,494,587,784],goal:8,
+    cmd:['Play time! Tap the pots and bowls, and make music!','Giờ chơi rồi! Con gõ vào nồi và tô để chơi nhạc nhé!'],pr:['You played a kitchen song!','Con chơi được một bài nhạc nhà bếp!']},
+ 9:{k:'pop',n:'Bắt bóng bay',bg:'san-choi-chieu-tron',cast:[['Pip',10,4,{w:17,art:'do/pip-vui'}]],art:['do/bong-bay'],w:9.6,dir:'across',b0:30,b1:70,ms:7000,goal:10,sfx:'pop',
+    cmd:['Play time! Catch the balloons for the party!','Giờ chơi rồi! Con bắt bóng bay cho bữa tiệc nhé!'],pr:['You caught ten balloons for the party!','Con bắt được mười quả bóng bay cho bữa tiệc rồi!']},
+ 10:{k:'fire',n:'Bắn pháo hoa',bg:'san-choi-toi-tron',cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',92,4,{w:15,dir:'trai'}],['Polly',46,4,{w:8}]],props:[['pip','do/pip-tiec',70,4,20,{z:3}]],goal:8,
+    cmd:['Play time! Tap the sky, and make fireworks!','Giờ chơi rồi! Con chạm lên trời để bắn pháo hoa nhé!'],pr:['You lit up the sky for Pip’s party!','Con thắp sáng cả bầu trời cho bữa tiệc của Pip rồi!']},
 }; })();

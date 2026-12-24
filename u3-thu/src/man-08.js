@@ -1,0 +1,61 @@
+/* MÀN 8 · Bếp nhà Na (Na's Kitchen)
+   ⭐ "Can I have ___, please?" · ➕ chữ p: âm đầu và nét viết (vè Pat-a-cake: "mark it with p") · 🟡 cake · 🔁 ghép số với nhóm · bớt một · hình quanh ta · "What is this?" · lệnh 2 bước (U2) · nóng/lạnh (U2) */
+/* Bố cục: bếp có tủ và cửa sổ ở dải giữa. Cái bàn gỗ là đồ vật của trang; mẹ Na đứng bên trái bàn, bạn đang xin đứng bên phải. Trang nhìn gần dùng mặt bếp (bep-ban):
+   đồ nằm thành một hàng, cách nhau từ 20%. Trang chữ p dùng nền trơn (bep-tron) với cái bảng đen. */
+(()=>{ const PIP=(art,x=50,w=16,o={})=>['Pip',x,4,{w,art:'do/'+art,...o}], ME=(art='me-na',x=16,o={})=>['Me',x,4,{w:16,art:'do/'+art,...o}], TEAM=[['Lam',8,4,{w:15}],['Na',21.5,4,{w:15}],['Ben',35,4,{w:15}]];
+ const BAN=['ban','do/ban-go',48,4,34], TOP=21;
+U3.L[8]={key:'bep-nha-na',en:'Na’s Kitchen',vi:'Bếp nhà Na',bg0:'bep',
+ clue:['do/banh-kem','Card nine: Pip likes cake!','Thẻ số chín: Pip thích bánh kem!'],
+ bye:[['C','The party is at the Playground: let’s carry the cake there!','Bữa tiệc ở Sân chơi: mình mang bánh ra đó nào!']],
+ pages:[
+ {t:'doc',n:'Mẹ Na đang làm bánh cho bữa tiệc',bg:'bep',go:1,cast:[...TEAM,PIP('pip-ha'),ME('me-na-vay',86)],
+  say:[['C','Na’s mum is baking a cake for the party.','Mẹ Na đang làm bánh cho bữa tiệc.'],['Me','Come in, little cooks!','Vào đây nào, các đầu bếp nhí!']]},
+ {t:'lam',n:'Mầm: cake (và flour)',bg:'bep-ban',cast:[],props:[['bot','do/bot',28,8,16,{on:'nen'}],['bk','do/banh-kem-tron',68,8,26,{on:'nen'}]],
+  do:{k:'tap',ids:['bot','bk'],cmd:['Look at the kitchen table. Tap each thing, and hear its name!','Con nhìn lên bàn bếp nhé. Con chạm vào từng thứ để nghe tên!'],each:{bot:['Flour.','Bột mì: “flour”.'],bk:['A cake.','Cái bánh kem: “cake”.']}}},
+ {t:'lam',n:'Ôn: hỏi "What is this?" (cái phới đánh trứng)',cast:[],props:[['lh','head:Lam',16,8,15,{on:'nen'}],['phoi','do/phoi',56,7,9,{on:'nen'}]],
+  say:[['Lam','What is this?','Cái gì đây: “What is this?”']],
+  do:{k:'mic',who:'Lam',model:['What is this?','“What is this?”'],kws:['what','this'],x:80,b:40,sk:'L2.W.FOOD.01',end:[['Me','It is a whisk!','Đó là cái phới đánh trứng: “whisk”!']]}},
+ {t:'xem',n:'Mới: Ben xin một quả trứng, có "please"',bg:'bep-tron',cast:[ME('me-na-dua'),['Ben',80,4,{w:16,dir:'trai'}]],props:[BAN,['tr','do/trung',42,TOP,6,{on:'ban',z:4}],['to','do/to-bot',55,TOP,13,{on:'ban',z:4}]],
+  anim:[['say','Ben','*Can I have* an egg, *please*?','Cho con xin một quả trứng ạ: “Can I have an egg, please?”'],['par',[['mv','tr',72,12,500,{arc:10}],['sfx','pop']]],['say','Me','Here you are, Ben!','Của con đây, Ben!'],['pose','ben','nhay',700]]},
+ {t:'lam',n:'Mới: bé nói "Can I have the flour, please?"',cast:[ME('me-na'),['Lam',80,4,{w:16,dir:'trai'}]],props:[BAN,['bot','do/bot',42,TOP,9,{on:'*',z:4}],['to','do/to-bot',56,TOP,13,{on:'ban',z:4}]],
+  say:[['Lam','Can I have the flour, please?','“Can I have the flour, please?”']],
+  do:{k:'mic',who:'Lam',model:['Can I have the flour, please?','“Can I have the flour, please?”'],kws:['can','have','please'],x:50,b:66,sk:'L2.W.FOOD.05',then:[['art','me','do/me-na-dua'],['mv','bot',71,12,500,{arc:10}],['sfx','pop']],end:[['Me','Here you are, Lam!','Của con đây, Lam!']]}},
+ {t:'lam',n:'Mới: ai xin có "please"',cast:[ME('me-na'),['Na',73,4,{w:15,dir:'trai'}],PIP('pip-ha',90,16,{flip:1})],props:[BAN,['dau','do/dau',48,TOP,8,{on:'ban',z:4}]],
+  do:{k:'pick',cards:[['head:Na'],['do/pip-dau']],rowAt:'top',optCls:'big',sk:'L2.E.LS.05',rounds:[
+   {ok:0,c:'please',replay:1,pre:[['par',[['sfx','pip'],['cls','pip','u3hop',700]]],['say','Na','Can I have a strawberry, please?','“Can I have a strawberry, please?”']],ask:['Who asked nicely?','Ai xin lịch sự nhỉ?'],lab:[null,['Pip just hopped. Na said please!','Pip chỉ nhảy lên thôi. Na có nói “please”!']],pr:['You found it: Na asked nicely, with please!','Con tìm ra rồi: Na xin lịch sự, có nói “please”!']}],
+   then:[['art','me','do/me-na-dua'],['mv','dau',66,11,500,{arc:10}],['sfx','pop']],end:[['Me','Here you are, Na!','Của con đây, Na!'],['P','Please! Please!','“Please”! “Please”!']]}},
+ {t:'lam',n:'Mới: bé tự chọn món rồi xin mẹ Na',bg:'bep-ban',cast:[],props:[['sua','do/sua',24,8,11,{on:'nen'}],['tr','do/trung',50,8,10,{on:'nen'}],['dau','do/dau',76,8,13,{on:'nen'}]],
+  do:{k:'like',items:[['sua','some milk','some milk'],['tr','an egg','an egg'],['dau','a strawberry','a strawberry']],frame:['Can I have {x}, please?','“Can I have {x}, please?”'],who:'Na',kw:['have','please'],x:50,b:62,sk:'L2.W.FOOD.05',auto:2,
+   cmd:['Your turn to ask Mum! Tap what you want.','Tới lượt con xin mẹ Na! Con chạm vào món con muốn nhé.'],end:[['Me','Here you are!','Của con đây!']]}},
+ {t:'xem',n:'Mới phụ: vè Pat-a-cake, đánh dấu chữ p lên bánh',bg:'bep-tron',cast:[ME('me-na',18),['Na',82,4,{w:15,dir:'trai',pose:'vo-tay'}]],props:[BAN,['bk','do/banh-kem-tron',48,TOP,22,{on:'ban',z:4}],['p','chu:p',48,38,9,{on:'*',z:5,hide:1}]],
+  anim:[['par',[['say','Me','Pat-a-cake, pat-a-cake, baker’s man, bake me a cake as fast as you can!','Mẹ Na đọc vè làm bánh: “Pat-a-cake, pat-a-cake, baker’s man, bake me a cake as fast as you can!”'],['seq',[['wait',500],['sfx','clap'],['wait',600],['sfx','clap'],['wait',900],['sfx','clap'],['wait',600],['sfx','clap']]]]],
+   ['par',[['show','p'],['sfx','ding'],['say','Me','Pat it, and prick it, and mark it with *p*, and put it in the oven for Pip and me!','“Pat it, and prick it, and mark it with p, and put it in the oven for Pip and me!”']]],['cls','p','u3hop',700]]},
+ {t:'lam',n:'Mới phụ: Pip bắt đầu bằng chữ p; bốn chữ s a t p',cast:[['Polly',10,4,{w:8,dir:'phai'}]],props:[['bd','do/bang-den',76,4,34],['p','chu:p',76,15,11,{z:4,on:'bd',cls:'u3phan'}]],
+  do:[{k:'pick',cards:[['do/pip-dau'],['do/the-mat-troi']],rowAt:'top',ok:0,sk:'L2.E.PH.07',c:'p',pre:[['say','C','Pip starts with this letter, *p*.','“Pip” bắt đầu bằng chữ này, chữ “p”.']],ask:['Which one starts with p: Pip, or sun?','Từ nào bắt đầu bằng chữ “p”: “Pip”, hay “sun”?'],lab:[null,['Sun starts with s.','“Sun” bắt đầu bằng chữ “s”.']],pr:['You found it: Pip starts with p!','Con tìm ra rồi: “Pip” bắt đầu bằng chữ “p”!']},
+   {k:'pick',cards:[['do/tra-da'],['do/chao']],rowAt:'top',ok:1,sk:'L2.E.PH.07',c:'p',ask:['And now: tea, or pan?','Còn bây giờ: “tea”, hay “pan”?'],lab:[['Tea starts with t.','“Tea” bắt đầu bằng chữ “t”.'],null],pr:['You found it: pan starts with p!','Con tìm ra rồi: “pan” bắt đầu bằng chữ “p”!']},
+   {k:'pick',cards:[['chu:s'],['chu:a'],['chu:p'],['chu:t']],rowAt:'top',ok:2,sk:'L2.E.PH.07',c:'p:letter',ask:['Please, pan, Pip: which letter do they start with?','“Please”, “pan”, “Pip”: các từ này bắt đầu bằng chữ nào?'],lab:[['That is the letter s, like sun.','Đó là chữ “s” của “sun”.'],['That is the letter a, like apple.','Đó là chữ “a” của “apple”.'],null,['That is the letter t, like table.','Đó là chữ “t” của “table”.']],pr:['You found it: they all start with p!','Con tìm ra rồi: các từ đó đều bắt đầu bằng chữ “p”!']}]},
+ {t:'lam',n:'Mới phụ: viết chữ p',cast:[['Polly',93,4,{w:8,dir:'trai'}]],props:[['bd','do/bang-den',48,3,64]],
+  do:{k:'write',ch:'p',at:[48,46],size:.78,sk:'L2.E.WR.06',c:'write:p',cmd:['Now the letter p: down, up, and round. Start at the green dot!','Giờ là chữ “p”: kéo xuống, đi lên, rồi vòng tròn. Con bắt đầu từ chấm xanh nhé!'],pr:['You wrote the letter p!','Con viết được chữ “p” rồi!'],
+   end:[['P','P for Pip! P for please!','“P” của “Pip”! “P” của “please”!']]}},
+ {t:'lam',n:'Ôn: ghép số với nhóm (sáu quả dâu), bớt một',bg:'bep-ban',cast:[],props:[['k1','nhom:9:do/dau',26,6,40,{on:'nen'}],['k2','nhom:6:do/dau',74,6,40,{on:'nen'}],['b','bang:6',50,40,12,{on:'nen'}]],
+  do:[{k:'pick',opts:['k1','k2'],ok:'k2',sk:'L2.M.NUM.08',c:'match:6',ask:['The cake needs six strawberries. Which tray has six?','Cái bánh cần sáu quả dâu. Khay nào có sáu quả?'],lab:[['That tray has nine strawberries. Count them!','Khay đó có chín quả dâu. Con đếm thử nhé!'],null],pr:['You found the tray with six strawberries!','Con tìm ra khay có sáu quả dâu rồi!']},
+   {k:'pick',cards:[['num:6'],['num:4'],['num:5']],rowAt:'top',ok:2,sk:'L2.M.ADD.02',c:'oneless:6',pre:[['hide','k1'],['hide','b'],['mv','k2',50,6,500],['wait',300],['par',[['sfx','munch'],['art','k2','nhom:5:do/dau']]]],ask:['Pip eats one strawberry. Six, and one less: how many now?','Pip ăn mất một quả dâu. Sáu bớt một còn mấy?'],
+    lab:[['That is six. One strawberry is gone now.','Đó là số sáu. Giờ đã mất một quả rồi.'],['That is four. Count the strawberries!','Đó là số bốn. Con đếm lại số quả dâu nhé!'],null],pr:['You found it: six, and one less, is five!','Con tìm ra rồi: sáu bớt một còn năm!']}]},
+ {t:'lam',n:'Ôn: hình quanh ta trong bếp',cast:[],props:[],
+  do:{k:'pick',cards:[['do/dia-tron'],['do/thot'],['do/khan-vuong']],rowAt:'top',optCls:'big',sk:'L2.M.SHAPE.04',lab:[['The plate is a circle.','Cái đĩa có hình tròn.'],['The cutting board is a rectangle.','Cái thớt có hình chữ nhật.'],['The napkin is a square.','Cái khăn ăn có hình vuông.']],rounds:[
+   {ok:0,c:'circle',ask:['The kitchen has shapes too. Which one is a circle?','Trong bếp cũng có nhiều hình. Cái nào có hình tròn?'],pr:['You found the circle: the plate!','Con tìm ra hình tròn rồi: cái đĩa!']},
+   {ok:2,c:'square',ask:['And which one is a square?','Còn cái nào có hình vuông?'],pr:['You found the square: the napkin!','Con tìm ra hình vuông rồi: cái khăn ăn!']},
+   {ok:1,c:'rectangle',ask:['Now, the rectangle!','Giờ tới hình chữ nhật!'],pr:['You found the rectangle: the cutting board!','Con tìm ra hình chữ nhật rồi: cái thớt!']}]}},
+ {t:'lam',n:'Ôn: lệnh hai bước (bánh vào lò), nóng và lạnh',bg:'bep-tron',cast:[],props:[['lo','do/lo-nuong',20,4,24],['bk','do/banh-kem-tron',52,4,17],['da','do/thung-da',82,4,20]],
+  do:[{k:'seq',steps:['bk','lo'],all:['bk','lo','da'],sk:'L2.E.LS.04',c:'twostep',cmd:['Time to bake. Tap the cake, then tap the oven!','Tới giờ nướng bánh rồi. Con chạm vào cái bánh, rồi chạm vào lò nướng nhé!'],first:['First, the cake.','Trước tiên là cái bánh.'],second:['Then, the oven.','Sau đó là lò nướng.'],
+    thenStep:[[['cls','bk','u3hop',500]],[['mv','bk',20,9,600,{arc:10}],['par',[['hide','bk'],['art','lo','do/lo-nuong-banh'],['sfx','ovend']]]]],pr:['You did both: first the cake, then the oven!','Con làm đủ hai bước: cái bánh trước, lò nướng sau!']},
+   {k:'pick',opts:['lo','da'],sk:'L2.W.BODY.05',lab:[['The oven is hot.','Lò nướng thì nóng.'],['The ice box is cold.','Thùng đá thì lạnh.']],rounds:[
+    {ok:'lo',c:'hot',ask:['The oven is on. Which one is hot?','Lò nướng đang bật. Cái nào nóng?'],pr:['You found the hot one: the oven!','Con tìm ra thứ nóng rồi: lò nướng!']},
+    {ok:'da',c:'cold',ask:['And which one is cold?','Còn cái nào lạnh?'],pr:['You found the cold one: the ice box!','Con tìm ra thứ lạnh rồi: thùng đá!']}]}]},
+ {t:'xem',n:'Cảnh hài: Polly đáp vào tô bột',funny:1,cast:[['Na',12,4,{w:15}],['Lam',88,4,{w:15,dir:'trai'}],['Polly',50,70,{w:8,on:'*',z:5}]],props:[BAN,['to','do/to-bot',48,TOP,17,{on:'ban',z:4}],['bb','do/bot-bay',48,30,26,{on:'*',z:6,hide:1}]],
+  anim:[['say','C','Polly wants to help with the flour…','Polly cũng muốn phụ một tay với tô bột…'],['fly','polly',48,TOP+8,700],['par',[['sfx','pop'],['show','bb'],['cls','polly','u3trang'],['face','na','surprised'],['face','lam','surprised']]],['wait',500],['op','bb',0,700],
+   ['say','Na','Polly is a white parrot now!','Giờ Polly thành con vẹt trắng rồi!'],['par',[['sfx','squeak'],['cls','polly','u3shake',600]]],['say','P','A-choo!','Hắt xì!'],['par',[['sfx','giggle'],['pose','na','nhay',900],['pose','lam','nhay',900]]]]},
+ {t:'doc',n:'Bánh chín, Pip được miếng đầu tiên',bg:'bep',cast:[...TEAM,PIP('pip-yum'),ME('me-na',86)],props:[['mb','do/mieng-banh',50,8.6,8,{on:'pip',z:4}]],
+  say:[['C','The cake is ready, and Pip gets the first slice.','Bánh chín rồi, và Pip được ăn miếng đầu tiên.'],['Ben','Pip likes cake: that goes on the menu!','Pip thích bánh kem: món này được ghi vào thực đơn!']]},
+ U3.signPage([['Ben',9,4,{w:15}],['Na',23,4,{w:15}],PIP('pip-yum',82,17)],{bg:'bep-tron'}),
+]}; })();

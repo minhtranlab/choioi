@@ -35,5 +35,8 @@ Các file trong thư mục này do `tools/u3/xuat.py` viết ra từ chính dữ
 | 5 | Ghế đá công viên · The Park Bench | 14 (3 / 1 / 10) | ⭐ kết cấu: crunchy, soft, juicy · ➕ bớt một (one less) · 🔁 nhiều hơn/ít hơn · tên bread, egg · mặt số 9 · bước tiếp: mặt số 10 · thêm một (U2) · nghe to/khẽ (U2) | [man-05-ghe-da.md](man-05-ghe-da.md) |
 | 6 | Quán phở · The Noodle Shop | 16 (3 / 1 / 12) | ⭐ "I like ___." / "I don't like ___." · ➕ chữ t: âm đầu và nét viết · 🟡 rice, fish, chicken · 🔁 kết cấu · bớt một · vị · mặt số 10 · "I feel ___" (U1) · kẻ đường thẳng (U2) | [man-06-quan-pho.md](man-06-quan-pho.md) |
 | 7 | Siêu thị · The Supermarket | 14 (3 / 1 / 10) | ⭐ ghép mặt số với nhóm đồ vật, 1–10 · ➕ hình quanh ta trong đồ ăn: tròn, vuông, tam giác, chữ nhật · 🔁 "I like ___" · chữ t (lẫn s, a) · tên rice, fish, chicken · cạnh của hình (U2) · vuông khác chữ nhật | [man-07-sieu-thi.md](man-07-sieu-thi.md) |
+| 8 | Bếp nhà Na · Na’s Kitchen | 16 (2 / 3 / 11) | ⭐ "Can I have ___, please?" · ➕ chữ p: âm đầu và nét viết (vè Pat-a-cake: "mark it with p") · 🟡 cake · 🔁 ghép số với nhóm · bớt một · hình quanh ta · "What is this?" · lệnh 2 bước (U2) · nóng/lạnh (U2) | [man-08-bep-nha-na.md](man-08-bep-nha-na.md) |
+| 9 | Dọn tiệc ở Sân chơi · Setting Up the Party | 16 (2 / 1 / 13) | ⭐ số liền trước, số liền sau (before, after) · ➕ vẽ rồi kể về tranh · 🔁 "Can I have ___, please?" · chữ p (lẫn s, a, t) · bằng nhau/ít hơn · xếp nhóm · nói vật ở đâu · vần (U2) · "I feel proud" | [man-09-don-tiec.md](man-09-don-tiec.md) |
+| 10 | Tiệc tối ở Sân chơi · Pip’s Party | 11 trang cố định + 2 trong 9 trạm theo dữ liệu | 4 trạm luôn có: số liền trước/liền sau · vẽ rồi kể · "Can I have ___, please?" · bốn chữ s a t p lẫn nhau. | [man-10-tiec-picnic.md](man-10-tiec-picnic.md) |
 
-Màn 0–9 cộng lại: 121 trang (23 Đọc, 14 Xem, 84 Làm).
+Màn 0–9 cộng lại: 153 trang (27 Đọc, 18 Xem, 108 Làm).

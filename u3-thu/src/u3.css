@@ -180,3 +180,5 @@ body.u3 .caption .u3who{display:inline-block;font:900 .62em Nunito,sans-serif;fo
 
 /* chữ viết bằng phấn trên bảng đen */
 .u3phan svg polyline{stroke:#fff}
+/* Unit 3: Polly dusted with flour (the comedy scene of Màn 8) */
+.u3trang{filter:grayscale(1) brightness(1.75) contrast(.9)}
