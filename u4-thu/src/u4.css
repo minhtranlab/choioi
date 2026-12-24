@@ -151,3 +151,8 @@ body.u4 .caption .u4who{display:inline-block;font:900 .62em Nunito,sans-serif;fo
 .u4p.lit{filter:drop-shadow(0 0 10px #FFD21F) brightness(1.18)}
 .u4p.lit2{filter:drop-shadow(0 0 12px #FFF3A8) brightness(1.3)}
 .u4z.u4sky{z-index:3}
+
+/* Unit 4: the card the child signs with the first letter of their name */
+.u4signcard{position:absolute;translate:-50% -50%;width:34%;height:62%;background:#fff;border:4px solid var(--pl);border-radius:22px;box-shadow:5px 6px 0 var(--pl);z-index:3;pointer-events:none}
+.u4signcard b{position:absolute;left:0;right:0;bottom:4%;text-align:center;font:900 clamp(14px,4.4cqh,26px) Nunito,sans-serif;color:var(--pl);letter-spacing:.04em}.u4signcard b span{color:#C2315A;font-size:1.25em}
+.u4signcard~.u4trace,.u4signcard~.u4start{z-index:5}

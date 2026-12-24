@@ -38,6 +38,7 @@ for p in sorted(glob.glob(os.path.join(ROOT, 'art', 'u4', '**', '*.svg'), recurs
     art[k] = v
 css = open(os.path.join(SRC, 'u4.css'), encoding='utf-8').read()
 js = [open(os.path.join(SRC, 'u4-may.js'), encoding='utf-8').read()]
+js.append(open(os.path.join(SRC, 'chu.js'), encoding='utf-8').read())   # the letters to trace: a copy of Unit 3's (s, a, t, p and the capitals for the first letter of the child's name)
 js.append(open(os.path.join(SRC, 'chung.js'), encoding='utf-8').read())   # shared places and sizes of the chapters
 for p in sorted(glob.glob(os.path.join(SRC, 'man-*.js'))): js.append(open(p, encoding='utf-8').read())
 js.append(open(os.path.join(SRC, 'tro-thuong.js'), encoding='utf-8').read())   # the reward game of each chapter
@@ -49,4 +50,4 @@ i = s.rindex('</body>')
 s = s[:i] + add + s[i:]
 out = os.path.join(ROOT, 'u4-thu', 'index.html')
 open(out, 'w', encoding='utf-8').write(s)
-print(f'u4-thu/index.html: {len(s)/1e6:.2f} MB, {len(art)} hình, {len(js)-4} file màn')
+print(f'u4-thu/index.html: {len(s)/1e6:.2f} MB, {len(art)} hình, {len(js)-5} file màn')

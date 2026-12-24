@@ -52,6 +52,6 @@ U4.L[6]={key:'rung',en:'The Forest',vi:'Khu rừng',bg0:'rung-gia',
    ['say','P','Rain! Rain!','Mưa! Mưa!'],['say','Lam','No, Polly: it is an elephant shower!','Không phải đâu Polly: voi tắm cho bạn đấy!'],['par',[['sfx','giggle'],['pose','lam','nhay',900]]]]},
  {t:'doc',n:'Chú khỉ con dẫn đường',bg:F,cast:[...KIDS,PL],props:[pip(64,'pip'),A('khi','khi',84,5,{w:13})],pre:[['sfx','ooh']],
   say:[['C','The little monkey swings ahead.','Chú khỉ con đu cành đi trước.'],['P','It says: come and meet the old elephant!','Bạn ấy bảo: tới gặp bà voi già đi!']]},
- {t:'lam',n:'Thẻ bạn thú: chú khỉ con, bé tìm tên mình',bg:F,cast:[['Ben',14,4,{w:15,pose:'cam-do'}],['Na',30,4,{w:15}],['Lam',46,4,{w:15}]],props:[['so','do/so-manh-moi',14,14,7.5,{z:4,on:'ben'}],pip(64,'pip-vui'),A('khi','khi',84,5,{w:13})],
-  say:[['C','The little monkey gives Ben a card for the Friends Book.','Chú khỉ con tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'name'}},
+ {t:'lam',n:'Thẻ bạn thú: chú khỉ con, bé ký chữ đầu của tên',bg:F,cast:[['Ben',14,4,{w:15,pose:'cam-do'}],['Na',30,4,{w:15}],['Lam',46,4,{w:15}]],props:[['so','do/so-manh-moi',14,14,7.5,{z:4,on:'ben'}],pip(64,'pip-vui'),A('khi','khi',84,5,{w:13})],
+  say:[['C','The little monkey gives Ben a card for the Friends Book.','Chú khỉ con tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'sign'}},
 ]}; })();

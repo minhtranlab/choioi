@@ -55,6 +55,6 @@ U4.L[3]={key:'san-kho',en:'The Barnyard',vi:'Sân kho',bg0:'san-kho',
    ['say','C','It is only Pip, hiding in the box.','Hoá ra là Pip trốn trong hộp.'],['par',[['sfx','giggle'],['face','na','happy']]]],end:[['hop',40,4],['pip',40,19]]},
  {t:'doc',n:'Mèo mẹ dẫn ra cổng sau',bg:Y,cast:[...KIDS,PL],props:[pip(64,'pip'),A('meo','meo',84,5,{w:12})],pre:[['sfx','meow']],
   say:[['C','The yard is tidy, and the way is free.','Sân đã gọn, lối đi đã thông.'],['P','Mummy cat says: this way to the pond!','Mèo mẹ bảo: ra ao thì đi lối này!']]},
- {t:'lam',n:'Thẻ bạn thú: cô mèo mẹ, bé tìm tên mình',bg:Y,cast:[['Ben',14,4,{w:15,pose:'cam-do'}],['Na',30,4,{w:15}],['Lam',46,4,{w:15}]],props:[['so','do/so-manh-moi',14,14,7.5,{z:4,on:'ben'}],pip(64,'pip-vui'),A('meo','meo',84,5,{w:12})],
-  say:[['C','Mummy cat gives Ben a card for the Friends Book.','Mèo mẹ tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'name'}},
+ {t:'lam',n:'Thẻ bạn thú: cô mèo mẹ, bé ký chữ đầu của tên',bg:Y,cast:[['Ben',14,4,{w:15,pose:'cam-do'}],['Na',30,4,{w:15}],['Lam',46,4,{w:15}]],props:[['so','do/so-manh-moi',14,14,7.5,{z:4,on:'ben'}],pip(64,'pip-vui'),A('meo','meo',84,5,{w:12})],
+  say:[['C','Mummy cat gives Ben a card for the Friends Book.','Mèo mẹ tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'sign'}},
 ]}; })();

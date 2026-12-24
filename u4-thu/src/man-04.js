@@ -57,6 +57,6 @@ U4.L[4]={key:'ao',en:'The Pond',vi:'Cái ao',bg0:'ao',
    {ok:0,c:'ltr:c',pre:[['cls','meo','u4hop',600],['sfx','meow']],ask:['Mummy cat came to wave, too. Which letter does *cat* start with?','Mèo mẹ cũng ra vẫy chào. “Cat” bắt đầu bằng chữ nào?'],pr:['You found the letter for cat!','Con tìm ra chữ đầu của “cat” rồi!']}]}},
  {t:'doc',n:'Chú ếch chỉ đường',bg:P,cast:[...KIDS],props:[pip(47,'pip',{w:12}),['ls','do/la-sung',74,10,18,{on:'nen'}],A('ech','ech',74,13.5,{w:11,on:'ls',z:2})],pre:[['sfx','ribbit']],
   say:[['C','Across the pond, the water runs on, through the reeds.','Qua khỏi ao, dòng nước chảy tiếp vào đám lau.'],['Ben','The frog points that way: let’s go!','Chú ếch chỉ lối kia kìa: mình đi thôi!']]},
- {t:'lam',n:'Thẻ bạn thú: chú ếch, bé tìm tên mình',bg:P,cast:[['Ben',10,4,{w:15,pose:'cam-do'}],['Na',25,4,{w:15}],['Lam',40,4,{w:15}]],props:[['so','do/so-manh-moi',10,14,7.5,{z:4,on:'ben'}],['ls','do/la-sung',74,10,18,{on:'nen'}],A('ech','ech',74,13.5,{w:11,on:'ls',z:2})],
-  say:[['C','The frog gives Ben a card for the Friends Book.','Chú ếch tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'name'}},
+ {t:'lam',n:'Thẻ bạn thú: chú ếch, bé ký chữ đầu của tên',bg:P,cast:[['Ben',10,4,{w:15,pose:'cam-do'}],['Na',25,4,{w:15}],['Lam',40,4,{w:15}]],props:[['so','do/so-manh-moi',10,14,7.5,{z:4,on:'ben'}],['ls','do/la-sung',74,10,18,{on:'nen'}],A('ech','ech',74,13.5,{w:11,on:'ls',z:2})],
+  say:[['C','The frog gives Ben a card for the Friends Book.','Chú ếch tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'sign'}},
 ]}; })();

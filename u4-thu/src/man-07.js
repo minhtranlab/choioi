@@ -58,6 +58,6 @@ U4.L[7]={key:'nga-ba',en:'The Crossroads',vi:'Ngã ba trong rừng',bg0:'nga-ba'
  {t:'xem',n:'Cảnh hài: chú khỉ lộn ngược tấm biển',funny:1,bg:X,cast:[['Ben',12,4,{w:15}],['Na',30,4,{w:15}]],props:[['b3','bien:s',62,4,15],A('khi','khi',84,5,{w:13})],
   anim:[['mv','khi',72,5,500,{arc:10}],['sfx','ooh'],['par',[['rot','b3',180,500],['sfx','creak']]],['face','ben','surprised'],['par',[['rot','ben',-18,400],['rot','na',-18,400]]],
    ['say','Na','It is still an s, upside down!','Lộn ngược lại vẫn là chữ “s” kìa!'],['par',[['sfx','giggle'],['cls','khi','u4hop',900]]],['par',[['rot','b3',0,400],['rot','ben',0,400],['rot','na',0,400]]],['face','ben','happy']],end:[['khi',72,5]]},
- {t:'lam',n:'Thẻ bạn thú: bà voi già, bé tìm tên mình',bg:T,cast:[['Ben',12,4,{w:15,pose:'cam-do'}],['Na',27,4,{w:15}],['Lam',42,4,{w:15}]],props:[['so','do/so-manh-moi',12,14,7.5,{z:4,on:'ben'}],ELE],
-  say:[['C','The old elephant gives Ben a card for the Friends Book.','Bà voi già tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'name'}},
+ {t:'lam',n:'Thẻ bạn thú: bà voi già, bé ký chữ đầu của tên',bg:T,cast:[['Ben',12,4,{w:15,pose:'cam-do'}],['Na',27,4,{w:15}],['Lam',42,4,{w:15}]],props:[['so','do/so-manh-moi',12,14,7.5,{z:4,on:'ben'}],ELE],
+  say:[['C','The old elephant gives Ben a card for the Friends Book.','Bà voi già tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'sign'}},
 ]}; })();

@@ -49,6 +49,6 @@ U4.L[5]={key:'bo-lau',en:'The Reeds',vi:'Bờ lau',bg0:'bo-lau',
    ['say','Ben','Stop, goat: that is not grass, it is a g!','Dừng lại, dê ơi: đó không phải cỏ, đó là chữ “g”!'],['rot','bien',0,300],['par',[['sfx','baa'],['cls','de','u4hop',800],['sfx','giggle']]],['face','ben','happy']],end:[['de',58,5],['ben',30,4]]},
  {t:'doc',n:'Ngỗng mẹ chỉ đường',bg:R,cast:[...KIDS,PL],props:[pip(63,'pip',{w:13}),A('ngong','ngong',82,5,{w:14})],pre:[['sfx','honk']],
   say:[['C','Mother goose points with her wing.','Ngỗng mẹ giơ cánh chỉ đường.'],['P','She says: follow the river into the forest!','Cô ấy bảo: cứ theo con sông mà vào rừng!']]},
- {t:'lam',n:'Thẻ bạn thú: cô ngỗng mẹ, bé tìm tên mình',bg:R,cast:[['Ben',14,4,{w:15,pose:'cam-do'}],['Na',30,4,{w:15}],['Lam',46,4,{w:15}]],props:[['so','do/so-manh-moi',14,14,7.5,{z:4,on:'ben'}],pip(64,'pip-vui',{w:13}),A('ngong','ngong',82,5,{w:14})],
-  say:[['C','Mother goose gives Ben a card for the Friends Book.','Ngỗng mẹ tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'name'}},
+ {t:'lam',n:'Thẻ bạn thú: cô ngỗng mẹ, bé ký chữ đầu của tên',bg:R,cast:[['Ben',14,4,{w:15,pose:'cam-do'}],['Na',30,4,{w:15}],['Lam',46,4,{w:15}]],props:[['so','do/so-manh-moi',14,14,7.5,{z:4,on:'ben'}],pip(64,'pip-vui',{w:13}),A('ngong','ngong',82,5,{w:14})],
+  say:[['C','Mother goose gives Ben a card for the Friends Book.','Ngỗng mẹ tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'sign'}},
 ]}; })();

@@ -110,7 +110,7 @@ function u4rec(sk,c,ok){ if(!RUN||RUN.dev||!sk) return; const a=u4S().att; a.pus
 
 /* ---------------- art ---------------- */
 const u4arc=(cx,cy,r,a0,a1,n=10)=>[...Array(n+1).keys()].map(i=>{ const a=(a0+(a1-a0)*i/n)*Math.PI/180; return [+(cx+r*Math.cos(a)).toFixed(1),+(cy+r*Math.sin(a)).toFixed(1)] });
-U4.GLY={ c:[u4arc(31,34,10,-45,-315,12)], d:[[...u4arc(28,34,10,-35,-325,12),[38,6],[38,44]]], g:[[...u4arc(28,32,10,-35,-325,12),[38,22],[38,50],[35,56],[29,58],[22,55]]],
+U4.GLY={ c:[u4arc(31,34,10,-45,-315,12)], d:[[...u4arc(28,34,10,-35,-325,12),[38,10],[38,44]]], g:[[...u4arc(28,32,10,-35,-325,12),[38,22],[38,50],[35,56],[29,58],[22,55]]],
   m:[[[12,24],[12,44],[12,30],...u4arc(21,32,9,-170,-10,6),[30,44],[30,30],...u4arc(39,32,9,-170,-10,6),[48,44]]], s:[[[39,27],[34,24],[28,24],[23,27],[24,32],[30,34],[36,37],[38,42],[33,45],[27,45],[21,42]]],
   a:[[...u4arc(28,34,10,-35,-325,12),[38,24],[38,44]]], t:[[[30,10],[30,40],[33,44],[38,43]],[[22,24],[39,24]]], p:[[[22,24],[22,58]],[[22,30],...u4arc(31,34,10,-155,155,12),[22,38]]] };
 U4.glyPath=(ch,cx,cy,size)=>U4.GLY[ch][0].map(([x,y])=>[+(cx+(x-30)/60*size).toFixed(1),+(cy+(y-32)/60*size*200/140).toFixed(1)]);
@@ -247,12 +247,15 @@ async function u4tapAll(els,onTap,{inOrder=false,kind='tap',think=false}={}){ co
 U4.lastW=-1e9; const u4burstW=()=>{ const now=performance.now(); if(now-U4.lastW<1500*Math.max(.05,SPEED)) return true; U4.lastW=now; return false };
 const u4lab=(m,id)=>m?(Array.isArray(m)?m:m[id]):null;
 /* lines the frame itself says (for voice/pending-unit4.json) */
+U4.SIGN_T=[['Trace the first letter of your name, from the green dot!','Con tô chữ đầu của tên mình nhé, bắt đầu từ chấm xanh!'],['Sign the friend card: trace your letter!','Con ký tên lên thẻ bạn thú nhé: tô chữ của con!'],['You wrote the first letter of your name!','Con viết được chữ đầu của tên mình rồi!']];
 U4.COMMON=[['C','Listen!','Con nghe nhé!'],['C','Try again!','Con thử lại nhé!'],['C','Turn the page!','Con lật trang nhé!'],['C','Tap the microphone, and say it!','Con chạm vào micro rồi nói nhé!'],['C','Let’s say it together!','Mình cùng nói nhé!'],['C','Listen! That’s you!','Nghe này, giọng của con đấy!'],
   ['C','This is your name! Tap your name.','Đây là tên của con! Con chạm vào tên mình nhé.'],['C','Now tap your name!','Giờ con chạm vào tên mình nhé!'],['C','That is a friend’s name.','Đó là tên của một bạn khác.'],['C','You found your name!','Con tìm ra tên mình rồi!'],['C','You looked again, and found your name!','Con nhìn lại và tìm ra tên mình rồi!'],
   ['P','Hello! Hello!','Xin chào! Xin chào!'],['Lam','Hi! I’m Lam!','Chào bạn! Mình là Lam!'],['Na','Hi! I’m Na!','Chào bạn! Mình là Na!'],['Ben','Hi! I’m Ben!','Chào bạn! Mình là Ben!'],['C','Keep your finger on it. Hold, hold, hold!','Con giữ ngón tay thật lâu nhé. Giữ, giữ, giữ!'],
   ...[1,2,3,4,5,6,7,8,9,10].map(n=>['C',cap(W[n])+'.',cap(VI_N[n])+'.'])];
+U4.COMMON.push(...[0,1,2].map(i=>['C',U4.SIGN_T[i][0],U4.SIGN_T[i][1]]));
 
 U4.NAMEASK=['Now tap your name!','Giờ con chạm vào tên mình nhé!'];
+U4.SIGN=U4.SIGN_T;
 /* ---------------- the tasks of a Làm page ---------------- */
 const U4DO={
   /* tap one thing (or each of a few): {ids, each:{id:[en,vi]}, then:{id:[ops]}} */
@@ -362,6 +365,12 @@ const U4DO={
     els.forEach(e=>e.addEventListener('click',h));
     if(AUTO) (async()=>{ await u4wait(u4kidMs()); if(u4wrongNow()&&els.length>1){ els[els.length-1].click(); await u4wait(u4kidMs()+1700*SPEED) } for(let q=0;q<400&&k<els.length;q++){ if(!RUN||RUN.aborted) return; els[k].click(); await u4wait(u4kidMs()) } })();
     try{ await g.p }finally{ stop(); unpinHand(); els.forEach(e=>{ e.removeEventListener('click',h); delete e.dataset.live; if(!D.keepMark) e.classList.remove('counted') }) } if(wrong===0) u4rec(D.sk,D.c||'order',true); RUN.u4.first=wrong===0 },
+  /* sign: the first letter of the child's own name (WR.05, the same habit as Unit 3), on a card. Chồi never reads the name. {at, size} */
+  async sign(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), ch=u4initial(me), G=u4chu(ch)||u4chu('B'), n=u4S().signs||0, k=D.size||.56, [cx,cy]=D.at||[50,34], M=p=>[cx+(p[0]-50)*k/2,cy+(p[1]-58)*k/1.4];
+    const card=el(`<div class="u4signcard" style="left:${cx}%;top:${cy}%"><b><span>${esc(me.slice(0,1))}</span>${esc(me.slice(1))}</b></div>`); card.dataset.on='*'; sc.box.append(card);
+    const ask=n===0?U4.SIGN[0]:U4.SIGN[1]; RUN.qfn=()=>say(ask[0],ask[1],{replay:true}); await say(ask[0],ask[1],{q:true});
+    for(const st of G){ chk(); await U4DO.trace(sc,{path:st.p.map(M),smooth:!!st.s,col:'#C2315A',keepLine:1}); await sleep(160) }
+    u4rec('L2.E.WR.05','sign',true); u4S().signs=n+1; save() ; await u4praise(U4.SIGN[2],true) },
   /* name: find your own name in print (PH.04). Chồi never reads the name. {others:[names]} */
   async name(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), first=!u4S().names, pool=(D.others||['Lam','Polly','Ben','Na']).filter(n=>n.toLowerCase()!==me.toLowerCase()), names=first?[me]:shuffle([me,...shuffle(pool).slice(0,2)]);
     const row=el('<div class="u4row top"></div>'); const opts=names.map(n=>{ const b=el(`<button class="u4opt wide u4name">${esc(n)}</button>`); row.append(b); return b }); sc.pg.append(row);
@@ -427,6 +436,7 @@ function u4walk(L,all){ if(L.build) L.build(L,all); const pages=[];
       if(d.k==='tap'||d.k==='order'){ if(d.bad) pair('react',d.bad); for(const id of d.ids){ act(d.k==='order'?'chạm theo thứ tự':'chạm'); if(d.then&&d.then[id]) ops(d.then[id]); const e=d.each&&d.each[id]; if(e) add('story',e[2],e[0],e[1]) } }
       else if(d.k==='pick'){ for(const R of d.rounds||[d]){ ops(R.pre); pair('cmd',R.ask||d.ask); (R.lab||d.lab||[]).forEach(x=>pair('react',x)); act('chọn'); pair('praise',R.pr); ops(R.then) } }
       else if(d.k==='mic'){ pair('cmd',U4.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U4.COMMON[5].slice(1)) }
+      else if(d.k==='sign'){ pair('cmd',U4.SIGN[1]); act('tô chữ đầu của tên mình'); pair('praise',U4.SIGN[2]) }
       else if(d.k==='name'){ pair('cmd',U4.NAMEASK); act('chọn tên'); pair('praise',['You found your name!','Con tìm ra tên mình rồi!']) }
       else { if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair('react',x)); pair('react',d.first); pair('react',d.second); pair('react',d.third); pair('react',d.few); pair('react',d.many);
         act({count:'chạm và đếm',drag:'kéo thả',share:'chia',trace:'di ngón tay',hold:'nhấn giữ',seq:'chạm theo các bước',body:'làm ngoài màn hình',give:'đếm ra rồi rung chuông'}[d.k]||d.k); Object.values(d.onPut||{}).forEach(o=>ops(o)); (d.thenStep||[]).forEach(o=>ops(o)); if(d.anim) ops(d.anim) }

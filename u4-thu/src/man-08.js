@@ -54,6 +54,6 @@ U4.L[8]={key:'bai-bien',en:'The Beach',vi:'Bãi biển',bg0:'bai-bien',
    {ok:0,c:'pic2ltr',pre:[['art','cua','do/rua']],ask:['Turtle starts like ten. Which letter does *turtle* start with?','“Turtle” bắt đầu giống “ten”. “Turtle” bắt đầu bằng chữ nào?'],pr:['Turtle starts with t!','“Turtle” bắt đầu bằng chữ “t”!']}]}},
  {t:'doc',n:'Bà rùa chỉ đường tới Vịnh Dương Xỉ',bg:S,cast:[...KIDS,PL],props:[pip(63,'pip'),A('rua','rua',84,5,{w:17})],
   say:[['C','The old turtle lifts her head, slowly.','Bà rùa già từ từ ngẩng đầu lên.'],['P','She says: your family lives in Fern Cove, just past the rocks!','Bà bảo: nhà cháu ở Vịnh Dương Xỉ, ngay sau mỏm đá kia!']]},
- {t:'lam',n:'Thẻ bạn thú: bà rùa già, bé tìm tên mình',bg:S,cast:[['Ben',14,4,{w:15,pose:'cam-do'}],['Na',30,4,{w:15}],['Lam',46,4,{w:15}]],props:[['so','do/so-manh-moi',14,14,7.5,{z:4,on:'ben'}],pip(64,'pip-vui'),A('rua','rua',84,5,{w:17})],
-  say:[['C','The old turtle gives Ben a card for the Friends Book.','Bà rùa già tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'name'}},
+ {t:'lam',n:'Thẻ bạn thú: bà rùa già, bé ký chữ đầu của tên',bg:S,cast:[['Ben',14,4,{w:15,pose:'cam-do'}],['Na',30,4,{w:15}],['Lam',46,4,{w:15}]],props:[['so','do/so-manh-moi',14,14,7.5,{z:4,on:'ben'}],pip(64,'pip-vui'),A('rua','rua',84,5,{w:17})],
+  say:[['C','The old turtle gives Ben a card for the Friends Book.','Bà rùa già tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'sign'}},
 ]}; })();

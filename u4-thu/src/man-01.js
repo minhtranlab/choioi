@@ -50,6 +50,6 @@ U4.L[1]={key:'nong-trai',en:'The Farm Gate',vi:'Cổng nông trại',bg0:'nong-t
    ['say','Ben','Oops! Now I am a muddy pig, too!','Ối! Giờ mình cũng thành lợn lấm bùn rồi!'],['par',[['sfx','giggle'],['cls','heo','u4hop',900],['cls','pip','u4hop',900]]],['rot','ben',0,400],['face','ben','happy']]},
  {t:'doc',n:'Cô bò chỉ đường',bg:F,cast:[...KIDS,PL],props:[pip(64,'pip'),A('bo','bo',86,5,{w:20})],pre:[['sfx','moo']],
   say:[['C','The cow points with her nose: the water runs past the barn.','Cô bò hất mũi chỉ đường: dòng nước chảy ngang qua cái chuồng.'],['P','She says: the horse knows the way!','Cô ấy bảo: chú ngựa biết đường đấy!']]},
- {t:'lam',n:'Thẻ bạn thú: cô bò, bé tìm tên mình',bg:F,cast:[['Ben',14,4,{w:15,pose:'cam-do'}],['Na',30,4,{w:15}],['Lam',46,4,{w:15}]],props:[['so','do/so-manh-moi',14,14,7.5,{z:4,on:'ben'}],pip(64,'pip-vui'),A('bo','bo',86,5,{w:20})],
-  say:[['C','The cow gives Ben a card for the Friends Book.','Cô bò tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'name'}},
+ {t:'lam',n:'Thẻ bạn thú: cô bò, bé ký chữ đầu của tên',bg:F,cast:[['Ben',14,4,{w:15,pose:'cam-do'}],['Na',30,4,{w:15}],['Lam',46,4,{w:15}]],props:[['so','do/so-manh-moi',14,14,7.5,{z:4,on:'ben'}],pip(64,'pip-vui'),A('bo','bo',86,5,{w:20})],
+  say:[['C','The cow gives Ben a card for the Friends Book.','Cô bò tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'sign'}},
 ]}; })();

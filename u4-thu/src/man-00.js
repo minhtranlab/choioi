@@ -1,14 +1,15 @@
 /* MÀN 0 · Sân chơi lúc sáng sớm (The Playground at Dawn)
    ⭐ tiếng kêu của con vật quen: dog (woof), cat (meow), bird (tweet) · ➕ lượt lời · 🟡 tên dog, cat, bird, fish
-   🔁 nghe, to tiếng/khẽ (Unit 2) · buồn (Unit 1) · mặt số 6 (Unit 3) */
+   🔁 nghe, to tiếng/khẽ (Unit 2) · buồn (Unit 1) · mặt số 6 (Unit 3)
+   Nối Unit 3 (Hướng A · Thực đơn của Pip): cuối Unit 3 Pip no bụng và gói một miếng bánh "cho mẹ"; Unit 4 mở đầu sáng hôm sau với miếng bánh đó. */
 (()=>{ const {A,KIDS,pip,SK}=U4.H, N='san-choi', T='san-choi-tron', PL=['Polly',50,4,{w:8}];
  const MUMS=[A('cho','cho',16,5,{w:18}),A('meo','meo',49,5,{w:14}),A('chim','chim',79,5,{w:12})], BABY=[A('cho2','cho',31,5,{w:9,hide:1}),A('meo2','meo',61.5,5,{w:7.5,hide:1}),A('chim2','chim',90.5,5,{w:6.5,hide:1})];
 U4.L[0]={key:'san-choi',en:'The Playground at Dawn',vi:'Sân chơi lúc sáng sớm',bg0:'san-choi',
  clue:['do/chim','A friend card: the little bird!','Thẻ bạn thú: chú chim nhỏ!'],
  bye:[['C','Next, we follow the water down to the farm.','Tiếp theo, mình đi theo dòng nước xuống nông trại nhé.']],
  pages:[
- {t:'doc',n:'Pip dậy sớm và nhìn về phía đồi',bg:N,go:1,cast:[...KIDS,PL],props:[pip(78,'pip-so')],
-  say:[['C','This morning, Pip is not hungry.','Sáng nay Pip hết đói rồi.'],['C','But Pip looks at the hill, and looks, and looks.','Nhưng Pip cứ nhìn mãi về phía ngọn đồi.']]},
+ {t:'doc',n:'Pip dậy sớm, ôm miếng bánh để dành và nhìn về phía đồi',bg:N,go:1,cast:[...KIDS,PL],props:[pip(78,'pip-so'),['banh','do/banh',84.5,9,4.6,{z:4,on:'pip'}]],
+  say:[['C','This morning, Pip is not hungry.','Sáng nay Pip hết đói rồi.'],['C','But Pip holds a piece of cake, and looks at the hill.','Nhưng Pip ôm một miếng bánh và cứ nhìn về phía ngọn đồi.']]},
  {t:'lam',n:'Ôn: Pip thấy thế nào?',bg:T,cast:[],props:[pip(50,'pip-so',{w:26})],
   do:{k:'pick',cards:[['face:happy'],['face:sad'],['face:angry']],rowAt:'top',sk:'L2.W.FEEL.01',lab:[['That face is happy.','Khuôn mặt đó đang vui.'],null,['That face is angry.','Khuôn mặt đó đang giận.']],rounds:[
    {ok:1,c:'sad',ask:['Look at Pip’s face. How does Pip feel?','Con nhìn mặt Pip nhé. Pip đang thấy thế nào?'],pr:['You found it: Pip feels sad.','Con tìm ra rồi: Pip đang buồn.']}]}},
@@ -23,7 +24,7 @@ U4.L[0]={key:'san-choi',en:'The Playground at Dawn',vi:'Sân chơi lúc sáng s�
   say:[['C','Now it is your *turn*.','Giờ tới *lượt* của con.']],
   do:{k:'mic',who:'Lam',model:['What is wrong, Pip?','Pip ơi, bạn sao thế?'],kws:['wrong','pip','what'],x:57,b:87,sk:SK.ls6}},
  {t:'doc',n:'Pip vẽ lên cát',bg:'ho-cat-tron',cast:[],props:[pip(22,'pip',{w:18}),['ve','do/ve-cat',62,8,44,{on:'nen'}]],
-  say:[['C','Pip draws in the sand: a big one, two small ones, and big, big water.','Pip vẽ lên cát: một con to, hai con nhỏ, và nước thật là to.'],['Na','It is Pip’s family, and Pip misses home.','Đó là gia đình của Pip, và Pip nhớ nhà.']]},
+  say:[['C','Pip draws in the sand: a big one, two small ones, and big, big water.','Pip vẽ lên cát: một con to, hai con nhỏ, và nước thật là to.'],['Na','It is Pip’s family: the cake is for mum!','Đó là gia đình của Pip: miếng bánh là để dành cho mẹ!']]},
  {t:'lam',n:'Mầm: tên con vật quen (dog, cat, bird, fish)',bg:'co-tron',cast:[['Ben',14,4,{w:15,pose:'cam-do'}]],props:[['so','do/so-manh-moi',14,14,7.5,{z:4,on:'ben'}],pip(84,'pip')],
   do:{k:'pick',cards:[['do/cho'],['do/ca'],['do/meo'],['do/chim']],rowAt:'top',sk:SK.an1,lab:[['That is a dog.','Đó là con chó.'],['That is a fish.','Đó là con cá.'],['That is a cat.','Đó là con mèo.'],['That is a bird.','Đó là con chim.']],rounds:[
    {ok:0,c:'name:dog',ask:['Ben shows Pip some animals. Tap the dog!','Ben cho Pip xem hình các con vật. Con chạm vào con chó nhé!'],pr:['You found the dog!','Con tìm ra con chó rồi!']},
@@ -55,6 +56,6 @@ U4.L[0]={key:'san-choi',en:'The Playground at Dawn',vi:'Sân chơi lúc sáng s�
  {t:'lam',n:'Ôn: đếm 6 bạn lên đường, tìm số 6',bg:T,cast:[['Lam',10,4,{w:14}],['Na',25,4,{w:14}],['Ben',40,4,{w:14}],['Polly',54,4,{w:8}]],props:[pip(69,'pip-vui',{w:13}),A('chim','chim',86,5,{w:9})],
   do:[{k:'count',ids:['lam','na','ben','polly','pip','chim'],sk:'L2.M.NUM.06',c:'count:6',cmd:['How many friends go to find Pip’s home? Tap each one, and count!','Có mấy bạn đi tìm nhà cho Pip? Con chạm vào từng bạn và đếm nhé!'],pr:['You counted six friends!','Con đếm được sáu bạn!']},
    {k:'pick',cards:[['num:9'],['num:6'],['num:7']],rowAt:'top',ok:1,sk:'L2.M.NUM.07',c:'numeral:6',ask:['Which one is the number six?','Số nào là số sáu?'],lab:[['That is nine.','Đó là số chín.'],null,['That is seven.','Đó là số bảy.']],pr:['You found the number six!','Con tìm ra số sáu rồi!']}]},
- {t:'lam',n:'Thẻ bạn thú đầu tiên, bé tìm tên mình',bg:N,cast:[['Ben',14,4,{w:15,pose:'cam-do'}],['Na',30,4,{w:15}],['Lam',46,4,{w:15}]],props:[['so','do/so-manh-moi',14,14,7.5,{z:4,on:'ben'}],pip(80,'pip-vui'),A('chim','chim',64,5,{w:8})],
-  say:[['C','The little bird gives Ben a card for the Friends Book.','Chú chim nhỏ tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'name'}},
+ {t:'lam',n:'Thẻ bạn thú đầu tiên, bé ký chữ đầu của tên',bg:N,cast:[['Ben',14,4,{w:15,pose:'cam-do'}],['Na',30,4,{w:15}],['Lam',46,4,{w:15}]],props:[['so','do/so-manh-moi',14,14,7.5,{z:4,on:'ben'}],pip(80,'pip-vui'),A('chim','chim',64,5,{w:8})],
+  say:[['C','The little bird gives Ben a card for the Friends Book.','Chú chim nhỏ tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'sign'}},
 ]}; })();
