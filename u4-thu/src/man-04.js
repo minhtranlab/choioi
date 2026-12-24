@@ -1,0 +1,62 @@
+/* MÀN 4 · Cái ao (The Pond)
+   ⭐ con vật ở ao: frog, fish, duck; "It lives in the pond."; nông trại hay ao · ➕ đếm lùi từ 5
+   🔁 ball, box, can · chữ c, d · con vật nông trại · số liền trước (Unit 3) · in/on (Unit 1) */
+(()=>{ const {A,KIDS,pip,SK}=U4.H, P='ao', G='ao-gan', T='ao-tron', FX=[18,34,50,66,82];
+ const LOG=['go','do/khuc-go',50,20,92,{on:'nen',z:1}], frog=(i,o)=>A('e'+(i+1),'ech',FX[i],24.5,{w:9.5,z:2,on:'go',...(o||{})}), tag=i=>['t'+(i+1),'txt:'+(i+1),FX[i],43,0,{on:'*'}];
+ const POND=[['ls','do/la-sung',20,10,18,{on:'nen'}],A('ech','ech',20,13.5,{w:11,on:'ls',z:2}),A('ca','ca',52,8,{w:13,on:'nen'}),A('vit','vit-me',82,12,{w:15,on:'nen'})];
+U4.L[4]={key:'ao',en:'The Pond',vi:'Cái ao',bg0:'ao',
+ clue:['do/ech','A friend card: the frog!','Thẻ bạn thú: chú ếch!'],
+ bye:[['C','Next, we walk along the reeds.','Tiếp theo, mình đi dọc bờ lau nhé.']],
+ pages:[
+ {t:'doc',n:'Dòng nước chảy vào một cái ao',bg:P,go:1,cast:[...KIDS],props:[pip(47,'pip-vui',{w:12})],
+  say:[['C','The water runs into a pond.','Dòng nước chảy vào một cái ao.'],['Lam','Big water! Is this your home, Pip?','Nước to chưa này! Đây có phải nhà của bạn không, Pip?']]},
+ {t:'doc',n:'Pip lắc đầu: nhà còn nhiều nước hơn',bg:P,cast:[...KIDS],props:[pip(47,'pip-so',{w:12})],
+  say:[['C','Pip shakes its head: home has more water, much more.','Pip lắc đầu: nhà Pip còn nhiều nước hơn thế, nhiều hơn nhiều.'],['Na','Then we must cross the pond.','Vậy thì mình phải sang bên kia ao.']]},
+ {t:'lam',n:'Mới: con vật ở ao (frog, fish, duck)',bg:G,cast:[],props:POND,
+  do:{k:'tap',ids:['ech','ca','vit'],sk:SK.an2,c:'sound',cmd:['Who lives in the pond? Tap each animal, and listen!','Ai sống ở ao thế nhỉ? Con chạm vào từng con vật rồi nghe nhé!'],
+   then:{ech:[['sfx','ribbit'],['cls','ech','u4hop',600]],ca:[['sfx','splash'],['cls','ca','u4hop',600]],vit:[['sfx','quack'],['cls','vit','u4hop',600]]},
+   each:{ech:['This is a *frog*: ribbit, ribbit!','Đây là “frog”, chú ếch: ộp, ộp!'],ca:['This is a *fish*.','Đây là “fish”, con cá.'],vit:['The *duck* swims in the pond.','“Duck”, cô vịt, đang bơi trong ao.']}}},
+ {t:'lam',n:'Mới: tìm frog, fish, duck',bg:G,cast:[],props:POND,
+  do:{k:'pick',opts:['ech','ca','vit'],sk:SK.an2,lab:[['That is the frog.','Đó là chú ếch.'],['That is the fish.','Đó là con cá.'],['That is the duck.','Đó là cô vịt.']],rounds:[
+   {ok:'ech',c:'sound:frog',replay:1,pre:[['sfx','ribbit'],['wait',300],['sfx','ribbit']],ask:['Listen! Who says ribbit?','Con nghe nhé! Con gì kêu “ộp ộp”?'],pr:['You found the frog!','Con tìm ra chú ếch rồi!']},
+   {ok:'ca',c:'name:fish',ask:['Tap the fish!','Con chạm vào con cá nhé!'],pr:['You found the fish!','Con tìm ra con cá rồi!']},
+   {ok:'vit',c:'sound:duck',replay:1,pre:[['sfx','quack']],ask:['And who says quack?','Còn con gì kêu “quack”?'],pr:['You found the duck!','Con tìm ra cô vịt rồi!']}]}},
+ {t:'lam',n:'Mới: It lives in the pond (lượt của Ben, lượt của bé)',bg:P,cast:[['Ben',14,4,{w:15}]],props:[['ls','do/la-sung',78,10,18,{on:'nen'}],A('ech','ech',78,13.5,{w:11,on:'ls',z:2})],
+  say:[['Ben','My turn. The frog lives in the *pond*.','Tới lượt mình. Chú ếch sống ở *ao*.']],
+  do:{k:'mic',who:'Ben',model:['It lives in the pond.','Nó sống ở ao.'],kws:['pond','lives'],x:44,b:87,sk:SK.an3}},
+ {t:'lam',n:'Mới: nông trại hay ao?',bg:T,guide:1,cast:[],props:[['nt','do/nha-kho',12,4,20],['ao','do/ao-nho',88,4,22],A('bo','bo',33.5,5,{w:10.5,z:4}),A('ech','ech',45,5,{w:9,z:4}),A('heo','heo',56.5,5,{w:9.6,z:4}),A('ca','ca',68,5,{w:9.6,z:4})],
+  do:{k:'drag',items:[['bo','nt'],['ech','ao'],['heo','nt'],['ca','ao']],spread:5,lift:9,sk:SK.an3,c:'home:sort',
+   cmd:['Where do they live? Put each animal on the farm, or in the pond.','Các bạn ấy sống ở đâu? Con đưa từng bạn về nông trại hoặc về ao nhé.'],
+   bad:{bo:['The cow lives on the farm.','Cô bò sống ở nông trại.'],heo:['The pig lives on the farm.','Chú lợn sống ở nông trại.'],ech:['The frog lives in the pond.','Chú ếch sống ở ao.'],ca:['The fish lives in the pond.','Con cá sống ở ao.']},
+   pr:['You took every animal home!','Con đưa bạn nào về nhà bạn nấy rồi!']}},
+ {t:'doc',n:'Khúc gỗ bắc qua ao, năm chú ếch ngồi kín',bg:G,cast:[],props:[LOG,...[0,1,2,3,4].map(i=>frog(i)),...[0,1,2,3,4].map(tag)],
+  say:[['C','A log goes across the pond, but five frogs sit on it.','Có một khúc gỗ bắc qua ao, nhưng năm chú ếch đang ngồi kín.'],['Lam','Excuse me, frogs! Can we cross?','Các bạn ếch ơi! Cho tụi mình qua với nhé?']]},
+ {t:'lam',n:'Ôn Unit 3: số liền trước số 5',bg:G,cast:[],
+  do:{k:'pick',cards:[['num:3'],['num:4'],['num:2']],rowAt:'top',ok:1,sk:'L2.M.NUM.09',c:'before',ask:['Look at the numbers on the log. Which number comes just before five?','Con nhìn các số trên khúc gỗ nhé. Số nào đứng ngay trước số năm?'],lab:[['That is three.','Đó là số ba.'],null,['That is two.','Đó là số hai.']],pr:['Four comes just before five!','Số bốn đứng ngay trước số năm!']}},
+ {t:'lam',n:'Mới phụ: đếm lùi từ 5, mỗi số một chú ếch nhảy',bg:G,cast:[],
+  do:{k:'order',ids:['e5','e4','e3','e2','e1'],sk:SK.n11,c:'back:5',cmd:['Count back from five! Tap frog five, then four, three, two, one.','Mình đếm lùi từ năm nhé! Con chạm chú ếch số năm, rồi bốn, ba, hai, một.'],
+   bad:['Count back: five, four, three, two, one.','Đếm lùi nhé: năm, bốn, ba, hai, một.'],
+   each:{e5:['Five!','Năm!'],e4:['Four!','Bốn!'],e3:['Three!','Ba!'],e2:['Two!','Hai!'],e1:['One!','Một!']},
+   then:Object.fromEntries([0,1,2,3,4].map(i=>['e'+(i+1),[['hide','t'+(i+1)],['mv','e'+(i+1),FX[i],36,180],['par',[['mv','e'+(i+1),FX[i],4,300],['sfx','splash']]],['hide','e'+(i+1)]]])),
+   pr:['Five, four, three, two, one: the log is free!','Năm, bốn, ba, hai, một: khúc gỗ trống rồi!']}},
+ {t:'lam',n:'Mới phụ: đếm lùi thành tiếng rồi nhảy',bg:P,cast:[...KIDS],props:[pip(47,'pip-vui',{w:12})],
+  do:{k:'body',ms:7600,cmd:['Now count back with us, and jump at the end!','Giờ con đếm lùi cùng cả đội, đếm xong thì nhảy nhé!'],
+   anim:[['par',[['say','C','Five, four, three, two, one. Jump!','Năm, bốn, ba, hai, một. Nhảy!',{gap:0}],['seq',[...[5,4,3,2,1].map(n=>['seq',[['num',n],['wait',760]]]),['num',null],['par',[['cls','lam','u4hop',600],['cls','na','u4hop',600],['cls','ben','u4hop',600],['cls','pip','u4hop',600],['sfx','hop']]]]]]]],
+   end:[['C','You counted back from five!','Con đếm lùi từ năm rồi đấy!']]}},
+ {t:'xem',n:'Cảnh hài: Na nhảy theo ếch, ếch đậu lên đầu Polly',funny:1,bg:P,cast:[['Lam',8,4,{w:15}],['Na',24,4,{w:15}],['Polly',42,4,{w:9}]],props:[A('ech','ech',80,12,{w:9,on:'nen'}),['bun','do/vung-bun',52,3,18,{on:'*'}]],
+  anim:[['say','Na','Five, four, three, two, one. Jump!','Năm, bốn, ba, hai, một. Nhảy!'],['mv','na',52,5,600,{arc:22}],['par',[['sfx','splash'],['face','na','surprised'],['cls','bun','u4pop',500]]],['wait',400],
+   ['mv','ech',42,13.5,600,{arc:20}],['sfx','ribbit'],['say','P','Ribbit! Ribbit!','Ộp! Ộp!'],['par',[['sfx','giggle'],['pose','lam','nhay',900],['face','na','happy']]]],end:[['na',52,5],['ech',42,13.5]]},
+ {t:'lam',n:'Ôn: ball, box, can trôi trên ao; cái gì ở trên khúc gỗ',bg:G,cast:[],props:[LOG,['hop','do/hop',22,6,12,{on:'nen'}],['bong','do/bong',78,6,11,{on:'nen'}],['lon','do/lon',50,24.5,8.4,{z:2,on:'go'}]],
+  do:{k:'pick',opts:['hop','bong','lon'],sk:SK.sh5,lab:[['That is a box.','Đó là cái hộp.'],['That is a ball.','Đó là quả bóng.'],['That is a can.','Đó là cái lon.']],rounds:[
+   {ok:'bong',c:'shape3:ball',ask:['Things from the barnyard float by. Tap the ball!','Đồ ở sân kho trôi ra ao rồi. Con chạm vào quả bóng nhé!'],pr:['You found the ball!','Con tìm ra quả bóng rồi!']},
+   {ok:'hop',c:'shape3:box',ask:['Tap the box!','Con chạm vào cái hộp nhé!'],pr:['You found the box!','Con tìm ra cái hộp rồi!']},
+   {ok:'lon',c:'on',sk:'L2.M.POS.01',ask:['What is *on* the log? Tap it!','Cái gì ở *trên* khúc gỗ? Con chạm vào nó nhé!'],pr:['The can is on the log!','Cái lon ở trên khúc gỗ!']}]}},
+ {t:'lam',n:'Ôn: chữ d và chữ c',bg:'co-tron',cast:[],props:[A('vit','vit-me',24,5,{w:15}),A('meo','meo',78,5,{w:14})],
+  do:{k:'pick',cards:[['ltr:c'],['ltr:s'],['ltr:d']],rowAt:'top',sk:SK.ph8,lab:[['That letter is for cat.','Chữ đó là chữ đầu của “cat”.'],['That letter is for sun.','Chữ đó là chữ đầu của “sun”.'],['That letter is for duck.','Chữ đó là chữ đầu của “duck”.']],rounds:[
+   {ok:2,c:'ltr:d',pre:[['cls','vit','u4hop',600],['sfx','quack']],ask:['The duck waves goodbye. Which letter does *duck* start with?','Cô vịt vẫy chào tạm biệt. “Duck” bắt đầu bằng chữ nào?'],pr:['You found the letter for duck!','Con tìm ra chữ đầu của “duck” rồi!']},
+   {ok:0,c:'ltr:c',pre:[['cls','meo','u4hop',600],['sfx','meow']],ask:['Mummy cat came to wave, too. Which letter does *cat* start with?','Mèo mẹ cũng ra vẫy chào. “Cat” bắt đầu bằng chữ nào?'],pr:['You found the letter for cat!','Con tìm ra chữ đầu của “cat” rồi!']}]}},
+ {t:'doc',n:'Chú ếch chỉ đường',bg:P,cast:[...KIDS],props:[pip(47,'pip',{w:12}),['ls','do/la-sung',74,10,18,{on:'nen'}],A('ech','ech',74,13.5,{w:11,on:'ls',z:2})],pre:[['sfx','ribbit']],
+  say:[['C','Across the pond, the water runs on, through the reeds.','Qua khỏi ao, dòng nước chảy tiếp vào đám lau.'],['Ben','The frog points that way: let’s go!','Chú ếch chỉ lối kia kìa: mình đi thôi!']]},
+ {t:'lam',n:'Thẻ bạn thú: chú ếch, bé tìm tên mình',bg:P,cast:[['Ben',10,4,{w:15,pose:'cam-do'}],['Na',25,4,{w:15}],['Lam',40,4,{w:15}]],props:[['so','do/so-manh-moi',10,14,7.5,{z:4,on:'ben'}],['ls','do/la-sung',74,10,18,{on:'nen'}],A('ech','ech',74,13.5,{w:11,on:'ls',z:2})],
+  say:[['C','The frog gives Ben a card for the Friends Book.','Chú ếch tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.']],do:{k:'name'}},
+]}; })();
