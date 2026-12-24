@@ -15,7 +15,7 @@ body.u2 #card{padding:0;gap:0;background:#FFF8E6;perspective:2200px}
 .u2p[data-live]::before,.u2z[data-live]::before,.u2opt::before,.u2p[data-zone]::before,.u2zone[data-zone]::before{content:'';position:absolute;left:50%;top:50%;translate:-50% -50%;width:max(100%,var(--hit,64px));height:max(100%,var(--hit,64px));border-radius:16px}
 .u2z{position:absolute;translate:-50% -50%;border:0;background:none;padding:0;z-index:6;border-radius:50%;-webkit-tap-highlight-color:transparent}
 .u2z.show{background:radial-gradient(circle,rgba(255,210,31,.75) 0 42%,rgba(255,210,31,0) 70%);animation:u2pulse 1s ease-in-out infinite}
-.u2z.ring{box-shadow:0 0 0 3px rgba(255,255,255,.95),0 0 0 5px rgba(58,27,73,.35)}
+.u2guide .u2z.ring,.u2z.hint{box-shadow:0 0 0 3px rgba(255,255,255,.95),0 0 0 5px rgba(58,27,73,.35)}
 .u2z.hide{display:none}
 .u2z.counted{background:radial-gradient(circle,rgba(255,210,31,.85) 0 45%,rgba(255,210,31,0) 72%)}
 .u2z.right{background:radial-gradient(circle,rgba(88,181,146,.8) 0 42%,rgba(88,181,146,0) 70%)}
@@ -34,9 +34,11 @@ body.u2 #card{padding:0;gap:0;background:#FFF8E6;perspective:2200px}
 .u2p.held{opacity:.25}
 .u2p.snapnear,.u2zone.snapnear{filter:drop-shadow(0 0 6px #FFD21F)}
 .u2zone{position:absolute;translate:-50% 0;z-index:1;border:0;background:none;padding:0}
-.u2zone.dash{border:3px dashed #fff;border-radius:14px;box-shadow:0 0 0 2px rgba(58,27,73,.35);animation:dzpulse 1.2s ease-in-out infinite}
+.u2zone.dash{border:3px dashed transparent;border-radius:14px}
+.u2guide .u2zone.dash,.u2zone.dash.hint{border-color:#fff;box-shadow:0 0 0 2px rgba(58,27,73,.35);animation:dzpulse 1.2s ease-in-out infinite}
+.u2zone.snapnear{border:3px solid #FFD21F;background:rgba(255,210,31,.2)}
 .u2zone>svg{width:100%;height:auto;display:block}
-.u2box.zhold .u2zone.dash{border-color:#FFD21F}
+.u2box.u2guide.zhold .u2zone.dash{border-color:#FFD21F}
 /* little moves */
 .u2hop{animation:hop .5s 2}.u2shake{animation:shake .4s 2}.u2spin{animation:u2spin .7s ease}.u2wig{animation:wiggle .8s ease-in-out 2}.u2pop{animation:pop .45s}
 .u2bob>svg{animation:cbob 1.8s ease-in-out infinite}.u2float>svg{animation:floatUp 2.8s ease-in-out infinite alternate}
@@ -53,9 +55,9 @@ body.u2 #card{padding:0;gap:0;background:#FFF8E6;perspective:2200px}
 .u2tag{position:absolute;translate:-50% 0;z-index:7;background:#FFE066;border:3px solid var(--pl);box-shadow:3px 4px 0 var(--pl);border-radius:12px;padding:0 10px;font:900 clamp(14px,4.6cqh,26px) Nunito,sans-serif;color:var(--pl);white-space:nowrap;animation:pop .35s;pointer-events:none}
 .u2row{position:absolute;left:50%;translate:-50% 0;bottom:3cqh;z-index:8;display:flex;gap:3cqw;align-items:flex-end}
 .u2row.top{bottom:auto;top:3cqh}.u2row.right{left:auto;right:2.5cqw;translate:none;top:50%;bottom:auto;translate:0 -50%;flex-direction:column}
-.u2opt{position:relative;width:min(24cqh,17cqw,150px);aspect-ratio:1;border-radius:22px;background:#fff;border:4px solid var(--pl);box-shadow:5px 6px 0 var(--pl);display:grid;place-items:center;padding:6px;-webkit-tap-highlight-color:transparent}
-.u2opt>svg{width:100%;height:100%}.u2opt.wide{aspect-ratio:auto;width:auto;min-width:min(26cqh,150px);height:min(15cqh,96px);padding:0 18px;font:900 clamp(20px,6.5cqh,40px) Nunito,sans-serif;color:var(--pl)}
-.u2opt.big{width:min(34cqh,24cqw,220px)}
+.u2opt{position:relative;width:min(24cqh,17cqw,150px);height:min(24cqh,17cqw,150px);flex:none;border-radius:22px;background:#fff;border:4px solid var(--pl);box-shadow:5px 6px 0 var(--pl);display:grid;place-items:center;padding:6px;-webkit-tap-highlight-color:transparent}
+.u2opt>svg{width:100%;height:100%;min-height:0;max-height:100%}.u2opt.wide{width:auto;min-width:min(26cqh,150px);height:min(15cqh,96px);padding:0 18px;font:900 clamp(20px,6.5cqh,40px) Nunito,sans-serif;color:var(--pl)}
+.u2opt.big{width:min(34cqh,24cqw,220px);height:min(34cqh,24cqw,220px)}
 .u2opt.right{background:#D8F7E6}.u2opt.hint{border-color:#9B6BD0;animation:wiggle .8s ease-in-out 3}
 .u2opt:active{transform:translate(3px,4px);box-shadow:2px 2px 0 var(--pl)}
 .u2opt.playing{animation:u2pulse .6s ease-in-out infinite}
@@ -135,3 +137,10 @@ body.u2 .caption .u2who{display:inline-block;font:900 .62em Nunito,sans-serif;fo
 /* Polly is a thing of the scene (Unit 1: not touchable); in the book she answers a tap and can be picked up */
 .u2box .sthing.u2c{pointer-events:auto}
 .u2box .u2z[data-live]{pointer-events:auto!important}
+
+/* 24/12 · cạnh và đỉnh của một hình: chạm vào thì chính cạnh, chính đỉnh đó sáng vàng (không còn ô vuông) */
+.u2p .hl0{fill:none;stroke:transparent;stroke-linecap:round}.u2p .hl{fill:none;stroke:transparent;stroke-linecap:round}
+.u2p.counted .hl0,.u2p.right .hl0,.u2p.hint .hl0,.u2p.lit .hl0{stroke:var(--pl)}.u2p.counted .hl,.u2p.right .hl,.u2p.lit .hl{stroke:#FFD21F}.u2p.hint .hl{stroke:#fff}
+.u2p circle.hl0,.u2p circle.hl{fill:transparent;stroke:none}
+.u2p.counted circle.hl0,.u2p.right circle.hl0,.u2p.lit circle.hl0{fill:var(--pl)}.u2p.counted circle.hl,.u2p.right circle.hl,.u2p.lit circle.hl{fill:#FFD21F}
+.u2zone.tron{border-radius:50%}

@@ -115,13 +115,13 @@ const U2KID={Lam:1,Na:1,Ben:1};
 function u2scene(P){
   const pg=el(`<div class="u2pg t-${P.t}"><div class="u2box"></div><i class="u2no"></i></div>`), box=$('.u2box',pg), ids={};
   if(P.bg){ const s=u2art('nen/'+P.bg); box.insertAdjacentHTML('afterbegin',s.replace(/^<svg/,'<svg class="u2bg"')) }
-  if(P.dark) box.classList.add('u2dark');
+  if(P.dark) box.classList.add('u2dark'); if(P.guide) box.classList.add('u2guide'); if(P.de||P.funny) box.dataset.de=P.de||'cảnh hài';
   for(const c of P.cast||[]){ const [who,x,b,o={}]=c, id=o.id||who.toLowerCase(); let e;
-    if(U2KID[who]) e=el(`<div class="skid stk u2c u2p" data-who="${who}" style="left:${x}%;bottom:${b}%;width:${o.w||13}%">${kidSVG(who,o.f||'happy',4.5,o.pose||'dung',o.dir||'phai')}${o.name===0?'':`<b>${who}</b>`}<span class="u2zs"></span></div>`);
+    if(U2KID[who]) e=el(`<div class="skid stk u2c u2p" data-who="${who}" style="left:${x}%;bottom:${b}%;width:${o.w||13}%">${kidSVG(who,o.f||'happy',4.5,o.pose||'dung',o.dir||'phai')}${o.name===1?`<b>${who}</b>`:''}<span class="u2zs"></span></div>`);
     else if(who==='Polly') e=el(`<div class="sthing stk tpolly u2c u2p" data-who="Polly" style="left:${x}%;bottom:${b}%;width:${o.w||8}%">${pollySVG(false,{dir:o.dir||'trai',pose:o.pose})}</div>`);
     else if(who==='Choi') e=el(`<div class="sthing stk u2c u2p" data-who="Chồi" style="left:${x}%;bottom:${b}%;width:${o.w||10}%">${choiSVG(o.pose||'dung',o.dir||'phai')}</div>`);
     else e=el(`<div class="sthing stk u2c u2p" data-who="${who}" style="left:${x}%;bottom:${b}%;width:${o.w||14}%">${u2art(o.art||who.toLowerCase())}</div>`);
-    if(o.z!=null) e.style.zIndex=o.z; if(o.hide) e.classList.add('hide'); if(o.cls) e.className+=' '+o.cls; if(o.flip) e.style.scale='-1 1'; e.dataset.id=id; box.append(e); ids[id]=e }
+    if(o.z!=null) e.style.zIndex=o.z; if(o.hide) e.classList.add('hide'); if(o.cls) e.className+=' '+o.cls; if(o.flip) e.style.scale='-1 1'; if(o.on) e.dataset.on=o.on; e.dataset.id=id; box.append(e); ids[id]=e }
   for(const p of P.props||[]){ const [id,art,x,b,w,o={}]=p; let e;
     if(art[0]==='@'&&art.length>1){ const host=ids[art.slice(1)]; e=el(`<button class="u2z" style="left:${x/2}%;top:${b/2.6}%;width:${(w||26)/2}%;aspect-ratio:1"></button>`); if(host) $('.u2zs',host).append(e); else box.append(e) }   // a spot on a friend: (x, y) and size in the friend's 200 × 260 frame
     else if(art==='@') { e=el(`<button class="u2z" style="left:${x}%;bottom:${b}%;width:${w}%;aspect-ratio:${o.ar||1};translate:-50% 0;border-radius:14px"></button>`); box.append(e) }
@@ -129,7 +129,7 @@ function u2scene(P){
     else if(art.startsWith('txt:')){ e=el(`<div class="u2tag" style="left:${x}%;bottom:${b}%">${esc(art.slice(4))}</div>`); box.append(e) }
     else { e=el(`<div class="u2p ${o.stk?'stk':''}" style="left:${x}%;bottom:${b}%;width:${w}%">${u2art(art)}</div>`); box.append(e) }
     if(o.z!=null) e.style.zIndex=o.z; if(o.hide) e.classList.add('hide'); if(o.cls) e.className+=' '+o.cls; if(o.rot) e.style.rotate=o.rot+'deg'; if(o.flip) e.style.scale='-1 1'; if(o.op!=null) e.style.opacity=o.op;
-    e.dataset.id=id; e.dataset.art=art; ids[id]=e }
+    if(o.on) e.dataset.on=o.on; e.dataset.id=id; e.dataset.art=art; ids[id]=e }
   // every friend and thing answers a tap (a little hop and a sound); never a wrong answer
   box.addEventListener('click',e=>{ if(!RUN||RUN.aborted||e.target.closest('[data-live],.u2opt,.u2turn,.mic,[data-hold],[data-zone]')) return; const t=e.target.closest('.u2c,.u2p'); if(!t||t.classList.contains('hide')) return;
     t.classList.remove('u2hop'); void t.offsetWidth; t.classList.add('u2hop'); setTimeout(()=>t.classList.remove('u2hop'),1100); const w=t.dataset.who;
@@ -172,6 +172,7 @@ async function u2op(sc,op){ const [k,a,b,c,d,f]=op, e=typeof a==='string'?sc.ids
     case 'num': u2num(sc,a); break;
     case 'bg': { const s=u2art('nen/'+a); const old=$('.u2bg',sc.box); if(old) old.outerHTML=s.replace(/^<svg/,'<svg class="u2bg"'); break }
     case 'dark': sc.box.classList.toggle('u2dark',!!a); break;
+    case 'unguide': sc.box.classList.remove('u2guide'); break;   // the guided rounds are over: the outlines of the places go away
   } }
 function u2num(sc,n){ let b=$('.u2num',sc.box); if(n==null){ if(b) b.remove(); return } if(!b){ b=el('<div class="u2num"></div>'); sc.box.append(b) } b.textContent=n; b.classList.remove('beat'); void b.offsetWidth; b.classList.add('beat') }
 
@@ -205,13 +206,14 @@ const u2wrongNow=()=>AUTO&&window.__autoWrong&&Math.random()<window.__autoWrong;
 /** a question with choices (the rule of phiếu #6): the choices can be tapped at once. Right before the question ends: the question
  *  stops, praise. Wrong before the question ends: not a wrong answer: "Listen!", and the question again. Wrong twice: the hand goes
  *  to the answer and stays. Returns true when right at the first counted try. */
-async function u2pick(sc,opts,ok,ask,{lab=null,sk=null,c='',pr=null,again=null,retry=['Try again!','Con thử lại nhé!']}={}){
-  opts.forEach((o,i)=>{ delete o.dataset.ok; o.classList.remove('hint','nope','right'); if(i===ok) o.dataset.ok='1' });
+async function u2pick(sc,opts,ok,ask,{lab=null,sk=null,c='',pr=null,again=null,retry=['Try again!','Con thử lại nhé!'],oks=null}={}){
+  const OK=oks&&oks.length?oks:[ok]; ok=OK[0];
+  opts.forEach((o,i)=>{ delete o.dataset.ok; o.classList.remove('hint','nope','right'); if(OK.includes(i)) o.dataset.ok='1' });
   let wrong=0, phase='ask', gen=0; const asking=()=>{ const my=++gen; phase='ask'; return say(ask[0],ask[1],{q:true}).then(()=>{ if(my===gen) phase='wait' }) };
   RUN.qfn=()=>say(ask[0],ask[1],{replay:true}); let tapP=u2tapOnce(opts), askP=asking().catch(e=>{ if(e===ABORT) throw e });
-  let over=false; const auto=async()=>{ if(!AUTO) return; try{ await askP }catch(e){} for(let k=0;k<60&&!over;k++){ await u2wait(u2kidMs()); if(!RUN||RUN.aborted||over) return; if(k<2&&u2wrongNow()){ const w=opts.findIndex((o,i)=>i!==ok); if(w>=0){ opts[w].click(); await u2wait(u2kidMs()*2+400*SPEED); continue } } opts[ok].click(); await u2wait(600*SPEED+60) } }; auto();
+  let over=false; const auto=async()=>{ if(!AUTO) return; try{ await askP }catch(e){} for(let k=0;k<60&&!over;k++){ await u2wait(u2kidMs()); if(!RUN||RUN.aborted||over) return; if(k<2&&u2wrongNow()){ const w=opts.findIndex((o,i)=>!OK.includes(i)); if(w>=0){ opts[w].click(); await u2wait(u2kidMs()*2+400*SPEED); continue } } opts[ok].click(); await u2wait(600*SPEED+60) } }; auto();
   for(;;){ const i=await tapP; unpinHand();
-    if(i===ok){ over=true; const early=phase==='ask'; if(early) u2stop(); SFX.chime(); burst(center(opts[i])); opts[i].classList.add('right'); if(wrong===0) u2rec(sk,c,true); try{ await askP }catch(e){ if(e===ABORT) throw e } if(pr) await u2praise(pr,wrong===0); return wrong===0 }
+    if(OK.includes(i)){ over=true; const early=phase==='ask'; if(early) u2stop(); SFX.chime(); burst(center(opts[i])); opts[i].classList.add('right'); sc.box.classList.remove('u2guide'); if(wrong===0) u2rec(sk,c,true); try{ await askP }catch(e){ if(e===ABORT) throw e } if(pr) await u2praise(pr,wrong===0); return wrong===0 }
     opts[i].classList.remove('nope'); void opts[i].offsetWidth; opts[i].classList.add('nope'); tapP=u2tapOnce(opts);
     if(phase==='ask'){ u2stop(); try{ await askP }catch(e){ if(e===ABORT) throw e } tone(520,.12,'triangle',.08,0,700); await say('Listen!','Con nghe nhé!',{gap:120}); askP=asking().catch(e=>{ if(e===ABORT) throw e }); continue }
     if(phase==='fb') continue;   // a tap while Chồi is answering the last one: not counted
@@ -248,16 +250,16 @@ const U2DO={
   /* pick: one right answer. {opts:[ids] | cards:[[art,label]…], ok, ask, lab, rounds:[{ok,ask,lab,pr,then}]} */
   async pick(sc,D){ let opts; if(D.cards){ const row=el(`<div class="u2row ${D.rowAt||''}"></div>`); opts=D.cards.map(([art,lb],i)=>{ const b=el(`<button class="u2opt ${D.optCls||''}" data-id="k${i}">${u2art(art)}</button>`); row.append(b); sc.ids['k'+i]=b; return b }); sc.pg.append(row) } else opts=D.opts.map(i=>sc.ids[i]);
     const rounds=D.rounds||[D];
-    opts.forEach(o=>{ delete o.dataset.used; o.classList.remove('counted','used','zoomme') }); if(D.ring) opts.forEach(o=>o.classList.add('ring'));
+    opts.forEach(o=>{ delete o.dataset.used; o.classList.remove('counted','used','zoomme') }); if(D.ring) opts.forEach(o=>{ if(!/^zm/.test(o.dataset.id||'')) o.classList.add('ring') });
     for(const R of rounds){ if(R.pre) await u2anim(sc,R.pre);
-      const ok=typeof R.ok==='number'?R.ok:(D.opts||[]).indexOf(R.ok); const first=await u2pick(sc,opts,ok,R.ask,{lab:R.lab||D.lab,sk:R.sk||D.sk,c:R.c||D.c,pr:R.pr,again:R.replay&&R.pre?()=>u2anim(sc,R.pre):null});
+      const ok=typeof R.ok==='number'?R.ok:(D.opts||[]).indexOf(R.ok); const first=await u2pick(sc,opts,ok,R.ask,{lab:R.lab||D.lab,sk:R.sk||D.sk,c:R.c||D.c,pr:R.pr,again:R.replay&&R.pre?()=>u2anim(sc,R.pre):null,oks:R.oks?R.oks.map(x=>(D.opts||[]).indexOf(x)):null});
       if(R.then) await u2anim(sc,R.then); if(rounds.length>1){ await sleep(350); opts.forEach(o=>o.classList.remove('right','hint')) } }
     if(D.cards&&!D.keep) sc.pg.querySelector('.u2row').remove() },
   /* drag: each thing to its place. {items:[[id,zoneId]…], bad:[en,vi] | {id:[en,vi]}, snapTo:{zoneId:[x,b]}} */
   async drag(sc,D){ const items=D.items.map(([i])=>sc.ids[i]), want=t=>sc.ids[D.items.find(([i])=>i===t.dataset.id)[1]], zones=[...new Set(D.items.map(([,z])=>z).concat(D.zones||[]))].map(z=>sc.ids[z]);
     let wrong=0, left=items.length; const g=gate(), cnt={};
-    const put=async(t,z)=>{ if(z!==want(t)){ wrong++; if(wrong===1) u2rec(D.sk,D.c,false); t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); boing(); const L=u2lab(D.bad,t.dataset.id); if(L) say(L[0],L[1],{gap:0,q:false,react:true}).catch(()=>{}); return false }
-      t.dataset.used='1'; const zi=z.dataset.id, k=cnt[zi]=(cnt[zi]||0)+1, sp=D.spread==null?4:D.spread, zp=u2pos(z), zw=parseFloat(z.style.width)||10, tw=parseFloat(t.style.width)||6;
+    const put=async(t,z)=>{ if(z!==want(t)){ wrong++; if(wrong===1) u2rec(D.sk,D.c,false); if(wrong>=2) want(t).classList.add('hint'); t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); boing(); const L=u2lab(D.bad,t.dataset.id); if(L) say(L[0],L[1],{gap:0,q:false,react:true}).catch(()=>{}); return false }
+      t.dataset.used='1'; sc.box.classList.remove('u2guide'); z.classList.remove('hint'); const zi=z.dataset.id, k=cnt[zi]=(cnt[zi]||0)+1, sp=D.spread==null?4:D.spread, zp=u2pos(z), zw=parseFloat(z.style.width)||10, tw=parseFloat(t.style.width)||6;
       const at=D.at&&D.at[t.dataset.id]; setOff(t,0,0); await u2mv(t,at?at[0]:zp.x+(D.stack?0:((k-1)%3-1)*sp),at?at[1]:zp.b+(D.lift==null?zw*.18:D.lift)+(D.stack?(k-1)*D.stack:Math.floor((k-1)/3)*sp*.9),320,{arc:4}); t.style.zIndex=3; SFX.pop(); if(D.onPut&&D.onPut[t.dataset.id]) await u2anim(sc,D.onPut[t.dataset.id]); left--; if(!left) g.done(); return true };
     holdPlace(sc.box,items,()=>zones,{put,want}); items.forEach(t=>{ t.dataset.live='1' });
     const hh=u2hint(()=>items.find(x=>!x.dataset.used),{kind:'place',zones:D.think?()=>zones:null,to:t=>want(t)});
@@ -325,7 +327,7 @@ const U2DO={
     try{ await g.p }finally{ hh(); unpinHand(); all.forEach(e=>{ e.removeEventListener('click',h); delete e.dataset.live }) } if(wrong===0) u2rec(D.sk,D.c||'twostep',true); RUN.u2.first=wrong===0 },
   /* name: find your own name in print (PH.04). Chồi never reads the name. {others:[names]} */
   async name(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), first=!u2S().names, pool=(D.others||['Lam','Polly','Ben','Na']).filter(n=>n.toLowerCase()!==me.toLowerCase()), names=first?[me]:shuffle([me,...shuffle(pool).slice(0,2)]);
-    const row=el('<div class="u2row"></div>'); const opts=names.map(n=>{ const b=el(`<button class="u2opt wide u2name">${esc(n)}</button>`); row.append(b); return b }); sc.pg.append(row);
+    const row=el('<div class="u2row top"></div>'); const opts=names.map(n=>{ const b=el(`<button class="u2opt wide u2name">${esc(n)}</button>`); row.append(b); return b }); sc.pg.append(row);
     const ok=names.indexOf(me); if(first) opts[ok].classList.add('zoomme');
     const ask=first?['This is your name! Tap your name.','Đây là tên của con! Con chạm vào tên mình nhé.']:U2.NAMEASK;
     await u2pick(sc,opts,ok,ask,{sk:'L2.E.PH.04',c:'name',lab:names.map(()=>['That is a friend’s name.','Đó là tên của một bạn khác.']),pr:['You found your name!','Con tìm ra tên mình rồi!']});

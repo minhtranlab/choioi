@@ -67,27 +67,37 @@ SAND, SAND2 = '#F3DFA8', '#E9CF8E'
 WOOD, WOOD2, WOOD3 = '#C98F56', '#B5733E', '#E2B27C'
 
 # ================================================================== PIP, the baby dinosaur (the unit's own character; not a known one)
-PB, PB2, PBL, PT = '#FF9F5A', '#F08A40', '#FFE7C2', '#2BB6A3'   # body, darker body, belly, teal
+PB, PB2, PBL, PT, PT2 = '#FFA35C', '#F28A42', '#FFEBCB', '#2BB6A3', '#8DE3D3'   # body, shaded side, belly, teal plates, pale teal spots
+def _plate(x, y, s=1, r=0):   # a soft round back plate
+    return f'<path transform="translate({x} {y}) rotate({r}) scale({s})" d="M-5 2 Q-5 -8 1 -10 Q7 -7 6 2Z" fill="{PT}" {S(1.9)}/><path transform="translate({x} {y}) rotate({r}) scale({s})" d="M-1.6 -1 Q-1.6 -5 .6 -6.4" stroke="{PT2}" stroke-width="1.4" fill="none" stroke-linecap="round"/>'
+def _hand(x, y, c):           # three little fingers
+    return ''.join(f'<circle cx="{x+dx}" cy="{y+dy}" r="2" fill="{c}" stroke="{PL}" stroke-width="1.2"/>' for dx, dy in [(-2.9, .2), (0, 1.5), (2.9, .2)])
 def pip_parts(eyes='open', mouth='smile', arms='down', shell=True, blush=True):
+    """Pip, bản vẽ lại 24/12: đầu to, mắt to có ánh sáng, má hồng, bụng kem có vân, gai lưng tròn, đuôi mập cong lên, ba ngón ở mỗi bàn chân và bàn tay."""
     P = {}
-    P['tail'] = f'<path d="M36 80 Q12 86 6 66 Q20 76 40 68Z" fill="{PB}" {S(2.2)}/>' + ''.join(f'<path d="M{x} {y} l-7 -7 l9 1z" fill="{PT}" {S(1.8)}/>' for x, y in [(30, 62), (22, 70)]) + f'<path d="M40 56 l-6 -9 l10 3z" fill="{PT}" {S(1.8)}/>'
-    P['legs'] = limb('M48 94 V106', 11, PB2) + limb('M68 94 V106', 11, PB)
-    P['feet'] = ''.join(f'<path d="M{x} 113 q-1 -9 10 -9 q11 0 10 9z" fill="{c}" {S(2.2)}/>' + ''.join(f'<ellipse cx="{x+12+i*3.6}" cy="{112.2-abs(i-1)*.2}" rx="1.9" ry="1.5" fill="#fff" stroke="{PL}" stroke-width=".9"/>' for i in range(3)) for x, c in [(38, PB2), (58, PB)])
-    P['body'] = f'<ellipse cx="56" cy="78" rx="25" ry="23" fill="{PB}" {S(2.2)}/><ellipse cx="62" cy="84" rx="14" ry="14" fill="{PBL}"/>' + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{PT}"/>' for x, y, r in [(41, 72, 3), (38, 82, 2.2), (46, 63, 2.4)])
-    if arms == 'up': P['arms'] = limb('M72 72 Q84 64 86 54', 5.5, PB) + ''.join(f'<circle cx="{86+dx}" cy="{52+dy}" r="1.7" fill="{PB}" stroke="{PL}" stroke-width="1.1"/>' for dx, dy in [(-2.6, -1), (0, -2.4), (2.6, -1)]) + limb('M46 70 Q36 60 36 50', 5.5, PB2)
-    elif arms == 'wave': P['arms'] = limb('M72 72 Q86 66 92 54', 5.5, PB) + ''.join(f'<circle cx="{92+dx}" cy="{52+dy}" r="1.7" fill="{PB}" stroke="{PL}" stroke-width="1.1"/>' for dx, dy in [(-2.6, -1), (0, -2.4), (2.6, -1)])
-    else: P['arms'] = limb('M72 74 Q80 78 82 86', 5.5, PB) + ''.join(f'<circle cx="{82+dx}" cy="{88+dy}" r="1.7" fill="{PB}" stroke="{PL}" stroke-width="1.1"/>' for dx, dy in [(-2.4, .4), (0, 1.8), (2.4, .4)])
-    P['head'] = f'<circle cx="72" cy="44" r="24" fill="{PB}" {S(2.2)}/>' + (f'<ellipse cx="57" cy="54" rx="5" ry="3.2" fill="#FF7E8E" opacity=".55"/>' if blush else '')
-    P['nose'] = f'<ellipse cx="93" cy="52" rx="12" ry="9.5" fill="{PB}" {S(2.2)}/><path d="M82 44 Q86 50 82 60" fill="none" stroke="{PB}" stroke-width="3.4"/><ellipse cx="99" cy="48" rx="1.4" ry="2" fill="{PL}"/><ellipse cx="94" cy="47" rx="1.2" ry="1.7" fill="{PL}"/>'
-    if mouth == 'open': P['mouth'] = f'<path d="M86 56 Q94 68 102 55 Q94 58 86 56Z" fill="#C2315A" {S(1.8)}/>'
-    elif mouth == 'o': P['mouth'] = f'<ellipse cx="94" cy="58" rx="3" ry="3.6" fill="#C2315A" {S(1.6)}/>'
-    elif mouth == 'sad': P['mouth'] = f'<path d="M87 59 q7 -4 14 0" fill="none" {S(2)}/>'
-    else: P['mouth'] = f'<path d="M86 56 q8 6 16 -1" fill="none" {S(2)}/>'
-    if eyes == 'closed': e = f'<path d="M62 42 q5 4 10 0 M78 41 q5 4 10 0" fill="none" {S(2.2)}/>'
-    elif eyes == 'wide': e = ''.join(f'<circle cx="{x}" cy="40" r="{r}" fill="#fff" {S(1.8)}/><circle cx="{x+1}" cy="41" r="{r*.42:.1f}" fill="{PL}"/>' for x, r in [(67, 7.4), (84, 8.2)])
-    else: e = ''.join(f'<circle cx="{x}" cy="40" r="{r}" fill="#fff" {S(1.8)}/><circle cx="{x+1.4}" cy="41" r="{r*.6:.1f}" fill="{PL}"/><circle cx="{x+2.8}" cy="39" r="1.5" fill="#fff"/>' for x, r in [(67, 6.6), (84, 7.4)])
+    P['tail'] = f'<path d="M44 70 Q26 80 13 66 Q8 59 4.6 64 Q3 88 27 99 Q37 103 47 101Z" fill="{PB}" {S(2.2)}/><path d="M9 70 Q13 86 28 94" stroke="{PB2}" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>' + _plate(24, 73, .82, -38) + _plate(13.5, 64.5, .62, -62)
+    P['legs'] = limb('M49 95 V106', 12.5, PB2) + limb('M68 95 V106', 12.5, PB)
+    P['feet'] = ''.join(f'<path d="M{x} 114 Q{x-2} 103.6 {x+11} 103.6 Q{x+24.5} 103.6 {x+22.5} 114Z" fill="{c}" {S(2.2)}/>' + ''.join(f'<ellipse cx="{x+12.6+i*4.3}" cy="{112.2-(1-abs(i-1))*.7:.1f}" rx="2.3" ry="1.9" fill="#fff" stroke="{PL}" stroke-width="1"/>' for i in range(3)) for x, c in [(37.5, PB2), (56.5, PB)])
+    P['body'] = (f'<path d="M36 81 Q34 58 56 57 Q79 57 81 82 Q82 104 59 105 Q37 105 36 81Z" fill="{PB}" {S(2.2)}/>'
+                 f'<path d="M52 75 Q66 68 75 81 Q78 98 63 101 Q50 100 49.6 87 Q49.6 80 52 75Z" fill="{PBL}"/><path d="M55 83 q8.5 -3.4 16 0 M54.6 90.5 q9 -3.4 17 0" stroke="#F2CFA0" stroke-width="1.7" fill="none" stroke-linecap="round"/>'
+                 + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{PT2}"/>' for x, y, r in [(43, 70, 2.5), (40.6, 80, 1.9), (44.6, 90, 2.2)]) + _plate(36.5, 66, 1, -24))
+    up = limb('M45 70 Q35 61 34.6 51', 6.2, PB2) + ''.join(f'<circle cx="{34.6+dx}" cy="{48.6+dy}" r="2" fill="{PB2}" stroke="{PL}" stroke-width="1.2"/>' for dx, dy in [(-2.9, 1), (0, -.6), (2.9, 1)])
+    if arms == 'up': P['arms'] = limb('M73 75 Q84 76 90.6 71', 6.2, PB) + ''.join(f'<circle cx="{92.6+dx}" cy="{69.6+dy}" r="2" fill="{PB}" stroke="{PL}" stroke-width="1.2"/>' for dx, dy in [(-1, -2.6), (1.5, -.4), (.4, 2.4)]) + up
+    elif arms == 'wave': P['arms'] = limb('M73 74 Q82 78 84.4 86', 6.2, PB) + _hand(84.6, 88, PB) + up
+    else: P['arms'] = limb('M73 74 Q82 78 84.4 86', 6.2, PB) + _hand(84.6, 88, PB)
+    P['head'] = (f'<path d="M43 42 Q43 15 70 15 Q96 15 98.6 40 Q99 53 92 59 Q82 67 67 67 Q43 67 43 42Z" fill="{PB}" {S(2.2)}/>'
+                 + (f'<ellipse cx="56.4" cy="55.6" rx="5.6" ry="3.6" fill="#FF7E8E" opacity=".6"/>' if blush else ''))
+    P['nose'] = f'<path d="M96.4 41.6 Q109 40.6 108.8 51.4 Q108.4 62.6 91.6 60.2" fill="{PB}" {S(2.2)}/><ellipse cx="102.6" cy="46.8" rx="1.5" ry="2.1" fill="{PL}"/><ellipse cx="97.6" cy="45.8" rx="1.3" ry="1.8" fill="{PL}"/>'
+    if mouth == 'open': P['mouth'] = f'<path d="M88 56 Q96 68.6 105 54.6 Q96 58.2 88 56Z" fill="#B92B55" {S(1.8)}/><ellipse cx="96.6" cy="61" rx="3.3" ry="2" fill="#FF8FA8"/>'
+    elif mouth == 'o': P['mouth'] = f'<ellipse cx="98" cy="57" rx="3" ry="3.6" fill="#B92B55" {S(1.6)}/>'
+    elif mouth == 'sad': P['mouth'] = f'<path d="M91 58.6 q7 -4.4 13.6 0" fill="none" {S(2)}/>'
+    else: P['mouth'] = f'<path d="M89 55.6 q8 6.4 16 -1" fill="none" {S(2)}/>'
+    if eyes == 'closed': e = f'<path d="M56 43 q6 4.6 12.4 0 M73.6 42 q6.4 4.6 13 0" fill="none" {S(2.2)}/>'
+    else:
+        k = .44 if eyes == 'wide' else .68
+        e = ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" {S(1.9)}/><circle cx="{x+1.3}" cy="{y+.9}" r="{r*k:.1f}" fill="{PL}"/>' + (f'<circle cx="{x+3.2}" cy="{y-1.4}" r="{r*.27:.1f}" fill="#fff"/><circle cx="{x-.6}" cy="{y+3.2}" r="{r*.13:.1f}" fill="#fff"/>' if eyes != 'wide' else f'<circle cx="{x+2}" cy="{y}" r="1.1" fill="#fff"/>') for x, y, r in [(62, 42.6, 7.4), (80.4, 41.6, 8.2)])
     P['eyes'] = e
-    P['shell'] = (f'<path d="M51 33 Q56 13 73 12 Q91 13 95 31 L89 27 L84 33 L78 26 L72 33 L66 27 L60 34 L56 29Z" fill="#FFF6E0" {S(2.2)}/>' + ''.join(f'<circle cx="{x}" cy="{y}" r="1.9" fill="{PT}"/>' for x, y in [(64, 20), (76, 18), (85, 23)])) if shell else ''
+    P['shell'] = (f'<path d="M48.4 31.6 Q51 11.4 71 9.6 Q92 10.6 95.8 29.6 L89.6 25 L84.4 30.6 L78 24.4 L72 30.8 L66 25 L60 31.4 L54.6 26.6Z" fill="#FFF6E0" {S(2.2)}/><path d="M56.4 22 q4 -7.4 11.6 -8.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/>' + ''.join(f'<circle cx="{x}" cy="{y}" r="2" fill="{PT}"/>' for x, y in [(64, 19.4), (76, 16.4), (86, 21)])) if shell else ''
     return P
 ORDER = ['tail', 'legs', 'feet', 'body', 'arms', 'head', 'nose', 'mouth', 'eyes', 'shell']
 def pip(**kw):
@@ -128,30 +138,31 @@ do('hoi-nong', 26, 40, f'<path d="M6 38 q-6 -8 2 -14 q8 -6 0 -14 M16 38 q-6 -8 2
 do('bong-tuyet', 24, 24, ''.join(f'<path d="M12 12 L{12+math.cos(a)*10:.1f} {12+math.sin(a)*10:.1f}" stroke="#4A9BDB" stroke-width="2.4" stroke-linecap="round"/>' for a in [k*math.pi/3 for k in range(6)]) + '<circle cx="12" cy="12" r="2.4" fill="#fff" stroke="#4A9BDB" stroke-width="1.6"/>')
 
 # ================================================================== MÀN 0 · Sân chơi
-def san_choi(sand=False, evening=False):
+def san_choi(sand=False, evening=False, gap=None, plain=False):
+    """Luật nền (24/12): dải trên (y < 40) chỉ có trời và một đám mây ở góc trái, để dành cho thẻ chọn, nhãn từ, ô số;
+    dải giữa (y 40–88) là cảnh xa; dải dưới (y 88–140) là chỗ chơi, không vẽ đồ vật nào. Không thứ gì vẽ đè lên thứ khác."""
     skyc = '#2E3A73' if evening else '#7FD0F5'
     b = sky(skyc)
-    if evening: b += ''.join(f'<circle cx="{x}" cy="{y}" r=".9" fill="#FFF3B0"/>' for x, y in [(-120, 20), (-60, 40), (10, 14), (52, 30), (96, 10), (140, 34), (188, 16), (240, 30), (300, 12), (-200, 34)]) + f'<circle cx="168" cy="22" r="9" fill="#FFF3B0" {S()}/>'
-    else: b += cloud(18, 8, .8) + cloud(140, 14, .7) + cloud(-110, 16, .8) + cloud(240, 8, .8)
-    b += far_city() if not evening else '<g class="bg-far" opacity=".5">' + far_city()[18:]
-    hc = ('#3F6F78', '#356470') if evening else ('#BFE8CF', '#A5DDBB')
-    b += f'<g class="bg-far"><path d="M60 88 Q110 34 168 52 Q214 62 250 88Z" fill="{hc[0]}" {FAR}/><path d="M-30 88 Q20 60 78 88Z" fill="{hc[1]}" {FAR}/>' + ''.join(pine(x, y, sc, '#7CC9A4' if not evening else '#2F5A60', True) for x, y, sc in [(120, 52, .5), (136, 50, .42), (152, 54, .5), (174, 60, .4), (100, 62, .4), (196, 68, .42)]) + '</g>'
-    b += tree(-46, 90, 1.25) + tree(246, 90, 1.2) + tree(-140, 92, 1.1) + tree(330, 92, 1.1)
-    b += fence(88, gap=(92, 104))
-    # far playthings on the horizon, small and pale
-    b += f'<g class="bg-far"><path d="M150 88 V66 H166 V88 M166 70 Q180 76 188 88" fill="none" stroke="#C9A6B8" stroke-width="2.2" stroke-linecap="round"/><rect x="150" y="62" width="16" height="5" rx="2" fill="#F3C2CF" {FAR}/><path d="M20 88 L28 62 L36 88 M24 66 H52 M48 88 L52 62 M30 66 V80 M44 66 V80" fill="none" stroke="#B7C7DC" stroke-width="2" stroke-linecap="round"/><rect x="27" y="80" width="6" height="2.4" fill="#F6D58A"/><rect x="41" y="80" width="6" height="2.4" fill="#F6D58A"/></g>'
+    if evening: b += ''.join(f'<circle cx="{x}" cy="{y}" r=".9" fill="#FFF3B0"/>' for x, y in [(-120, 20), (-60, 34), (58, 12), (96, 30), (128, 10), (150, 26), (240, 30), (300, 12), (-200, 34)]) + f'<circle cx="14" cy="18" r="9" fill="#FFF3B0" {S()}/>'
+    else: b += cloud(-16, 6, .8) + cloud(-130, 14, .8) + cloud(262, 10, .8)
+    if not plain:
+        hc = ('#3F6F78', '#356470') if evening else ('#BFE8CF', '#A5DDBB')
+        b += f'<g class="bg-far"><path d="M104 88 Q150 50 196 62 Q236 70 268 88Z" fill="{hc[0]}" {FAR}/>' + ''.join(pine(x, y, sc, '#7CC9A4' if not evening else '#2F5A60', True) for x, y, sc in [(124, 76, .36), (140, 66, .4), (156, 61, .36), (216, 74, .36)]) + '</g>'
+        b += tree(-150, 90, 1.2) + tree(352, 90, 1.2)
+        b += fence(88, gap=gap)
     if sand:
-        b += f'<rect x="-400" y="88" width="1000" height="240" fill="{"#C9B98A" if evening else SAND}"/><path d="M-400 112 Q-200 104 0 112 T400 110 T600 112 V330 H-400Z" fill="{SAND2}" opacity=".7"/>'
-        b += f'<path d="M-400 88 H600" {S()}/><rect x="-400" y="88" width="1000" height="5" fill="{WOOD}" {S(1.3)}/>'
-        b += ''.join(f'<ellipse cx="{x}" cy="{y}" rx="5" ry="1.4" fill="#E0C27C"/>' for x, y in [(-30, 104), (228, 110), (10, 132), (196, 136), (-80, 124)])
+        b += f'<rect x="-400" y="88" width="1000" height="240" fill="{"#C9B98A" if evening else SAND}"/><path d="M-400 116 Q-200 108 0 116 T400 114 T600 116 V330 H-400Z" fill="{SAND2}" opacity=".7"/>'
+        b += f'<path d="M-400 88 H600" {S()}/>' + ('' if plain else f'<rect x="-400" y="88" width="1000" height="4" fill="{WOOD}" {S(1.3)}/>')
     else:
         b += lawn(88, '#4A7F6B', '#447462') if evening else lawn(88)
-    if evening:  # string lights for the party
-        b += f'<path d="M-200 40 Q-100 62 0 44 Q100 62 200 44 Q300 62 400 40" fill="none" stroke="{PL}" stroke-width="1"/>' + ''.join(f'<circle cx="{x}" cy="{y}" r="3" fill="{c}" {S(1)}/>' for x, y, c in [(-150, 51, '#FFD21F'), (-100, 55, '#FF8FB1'), (-50, 51, '#7FE6B4'), (0, 45, '#FFD21F'), (50, 52, '#6CC7F2'), (100, 56, '#FF8FB1'), (150, 51, '#FFD21F'), (200, 45, '#7FE6B4'), (250, 51, '#6CC7F2'), (300, 55, '#FFD21F'), (350, 50, '#FF8FB1')])
     return b
 nen('san-choi', san_choi())
-nen('ho-cat', san_choi(sand=True))
+nen('san-choi-cong', san_choi(gap=(60, 140)))          # trang đầu: hàng rào hở đúng chỗ cái cổng
+nen('san-choi-tron', san_choi(plain=True))             # cảnh cận: chỉ trời và cỏ
+nen('ho-cat', san_choi(sand=True, gap=(170, 196)))      # hàng rào hở đúng chỗ cổng nhỏ phía sau
+nen('ho-cat-tron', san_choi(sand=True, plain=True))
 nen('san-choi-toi', san_choi(evening=True))
+nen('san-choi-toi-tron', san_choi(evening=True, plain=True))
 nen('cat-can', f'<rect x="-400" y="-300" width="1000" height="700" fill="{SAND}"/><path d="M-400 60 Q-100 40 100 62 T600 56 V400 H-400Z" fill="{SAND2}" opacity=".6"/>' + ''.join(f'<ellipse cx="{x}" cy="{y}" rx="6" ry="1.6" fill="#E0C27C"/>' for x, y in [(-60, 30), (30, 18), (150, 26), (240, 44), (10, 120), (188, 112), (96, 132), (-90, 96), (270, 100)]))
 # the gate of the playground (the yellow key opens it) and the little back gate to the hill
 def gate(open_=False):
