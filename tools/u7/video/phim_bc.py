@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Video B và C: truyện tranh động của Hướng B (Hội diễn Thú Tài Năng) và Hướng C (Đêm cắm trại), mỗi video khoảng 3 phút.
+"""Video B và C: truyện tranh động của Hướng B (Bảo tàng tí hon ở Sân chơi) và Hướng C (Vở kịch sáu màn), mỗi video khoảng 3 phút.
 Dùng lại khung sách truyện của bản thử (trang Xem có chuyển động, 3 trang Làm chơi thật mỗi hướng), hình phác trong art/u7/phac/,
 truyện trong tools/u7/video/huong-bc.js. Lời kể tiếng Việt bằng giọng máy Piper (vais1000), từ tiếng Anh bằng Kokoro; tiếng động của app
 được ghi lại lúc quay và dựng lại. Quay trong Chromium 1280×720, tốc độ thật.
@@ -15,6 +15,8 @@ os.makedirs(A.tmp, exist_ok=True); OUTDIR = os.path.join(ROOT, 'u7-thu', 'video'
 ART = {}
 for f in glob.glob(os.path.join(ROOT, 'art', 'u7', 'phac', '*.svg')):
     n = os.path.basename(f)[:-4]; ART[('nen/phac-' + n[4:]) if n.startswith('nen-') else ('do/phac-' + n)] = open(f, encoding='utf-8').read().replace(' xmlns="http://www.w3.org/2000/svg"', '')
+for k, f in {'nen/san-choi-toi': 'art/u2/nen/san-choi-toi.svg'}.items():   # one more picture, only for the films: read from Unit 2's art, not copied
+    ART[k] = open(os.path.join(ROOT, f), encoding='utf-8').read().replace(' xmlns="http://www.w3.org/2000/svg"', '')
 JS = open(os.path.join(HERE, 'huong-bc.js'), encoding='utf-8').read()
 INJ = 'Object.assign(U7.ART,' + json.dumps(ART, ensure_ascii=False) + ');\n' + JS
 s = socket.socket(); s.bind(('127.0.0.1', 0)); port = s.getsockname()[1]; s.close()
@@ -38,7 +40,7 @@ TITLE = """([a,b,c])=>{ const d=document.createElement('div'); d.id='vtitle'; d.
   d.innerHTML=`<div style="position:absolute;left:0;top:0;width:28px;height:28px;background:#FF00FF" id="vmark"></div><div style="font-size:30px;font-weight:800;opacity:.7">${c}</div><div style="font-size:72px;font-weight:900">${a}</div><div style="font-size:36px;font-weight:800;opacity:.85">${b}</div>`;
   document.body.append(d); setTimeout(()=>{ const m=document.getElementById('vmark'); if(m) m.remove() },400); return performance.now() }"""
 from playwright.sync_api import sync_playwright
-FILM = {'b': (20, 'Hướng B · Hội diễn Thú Tài Năng', 'The Animal Talent Show', 'video-b.mp4'), 'c': (21, 'Hướng C · Đêm cắm trại: Ai kêu đó?', 'Camp Night: Who Said That?', 'video-c.mp4')}
+FILM = {'b': (20, 'Hướng B · Bảo tàng tí hon ở Sân chơi', 'The Tiny Museum', 'video-b.mp4'), 'c': (21, 'Hướng C · Vở kịch sáu màn', 'A Play in Six Acts', 'video-c.mp4')}
 try:
     with sync_playwright() as p:
         br = p.chromium.launch(args=['--autoplay-policy=no-user-gesture-required'])
@@ -59,7 +61,7 @@ try:
             ctx = br.new_context(viewport={'width': W, 'height': H}, device_scale_factor=1, has_touch=True, record_video_dir=rawdir, record_video_size={'width': W, 'height': H})
             ctx.add_init_script('window.__u7dur=' + json.dumps(DUR, ensure_ascii=False) + '; window.__u7nomusic=1;')
             pg = ctx.new_page(); pg.goto(f'http://127.0.0.1:{port}/u7-thu/index.html?ten=Na&lang=vi&moi=1&be=1000&lat=1000&nhan=0#time'); pg.wait_for_function('()=>!!(window.__u7&&window.__u7.level)'); pg.add_script_tag(content=INJ); pg.wait_for_timeout(600); pg.evaluate(am.HOOK)
-            t0 = pg.evaluate(TITLE, [vi, en, 'Phương án so sánh · truyện tranh động · Phiếu #6']); pg.wait_for_timeout(2600)
+            t0 = pg.evaluate(TITLE, [vi, en, 'Phương án so sánh · truyện tranh động · Phiếu #15']); pg.wait_for_timeout(2600)
             pg.evaluate("([li,a,b])=>{ window.__u7done=0; const t=document.getElementById('vtitle'); window.__u7.level(li,a,b); setTimeout(()=>t&&t.remove(),60) }", [li, a, b])
             pg.wait_for_function('()=>window.__u7done', timeout=900000, polling=200); tend = pg.evaluate('()=>performance.now()')
             log = pg.evaluate("()=>(window.__u7log||[]).filter(e=>e.ev==='say')"); snd = pg.evaluate('()=>window.__snd'); vid = pg.video.path(); ctx.close()

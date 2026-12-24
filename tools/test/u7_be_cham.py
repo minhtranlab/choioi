@@ -39,6 +39,7 @@ try:
                     else: pg.mouse.click(x0 + w * random.random(), y0 + h * random.random()); taps += 1
                 time.sleep(max(.05, random.uniform(.6, 1.4) * A.toc))
             done = bool(pg.evaluate("()=>window.__u7done||0")); L = pg.evaluate("()=>(window.__u7log||[]).filter(e=>e.ev==='say')"); pg.close()
+            if done: L = [e for e in L if e.get('li') in (None, li)]   # the chapter is over and the last random tap opened another chapter from the home page: those lines are not this chapter's
             cut = []
             for e in L[:-1] if not done else L:
                 if e.get('end') is None: cut.append({**e, 'vi_sao': 'không hết câu'}); continue

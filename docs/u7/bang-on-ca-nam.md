@@ -7,7 +7,7 @@ File này do `tools/u7/bang_on.py` viết ra từ `tools/u7/ky_nang.py`. Sửa t
 ## Nguồn của cột "dạy ở unit nào"
 
 - Unit 1: `claude/bang-8-man-xoan-oc.md` (Project). Unit 2, 3, 4: `docs/u2..u4/bang-man-xoan-oc.md` trong repo (Unit 2: `claude/u2-bang-man-xoan-oc.md`).
-- **Unit 5 và Unit 6 chưa có bảng trên `main` lúc viết bản này** (19 giờ 30 ngày 24/12). Kỹ năng của hai chương đó lấy theo cột `ch` của giáo trình (`giao-trinh/curriculum_handoff_for_app_chat.md`, mục 5). Khi `docs/u5/bang-man-xoan-oc.md` và `docs/u6/bang-man-xoan-oc.md` lên `main`, cần khớp lại ba thứ: từ vựng Unit 5, 6 đã thật sự dạy (Unit 7 chỉ được hỏi từ đã dạy), nét chữ i, n, o, k, và cách Unit 6 dạy đếm miệng 11–20.
+- **Đã khớp với bảng của Unit 5 và Unit 6** (`docs/u5/bang-man-xoan-oc.md`, `docs/u6/bang-man-xoan-oc.md`, có trên `main` từ tối 24/12). Ba thứ đã soát: (1) từ vựng: Màn 5 chỉ hỏi flower, leaf, stem, root, seed, sprout, plant, soil, water, sun; Màn 6 chỉ hỏi car, bus, bike, motorbike, truck, train, boat, plane, helicopter, wheels, wings, engine, đường / nước / trời, và khung câu "I go to ___ by ___." của Unit 6 Màn 9; (2) chữ i, n, o, k tô đúng nét như Unit 5 (i và k hai nét); (3) đếm miệng tới 20 đã dạy ở Unit 6 Màn 4, nên đếm đồ vật 11–14 (NUM.17) là bậc kế tiếp và nằm ở trang thử thách. Mẫu ABC (SORT.08) và thời tiết giúp cây (PLANT.06) là điều mới của Chương 7, chỉ có ở trang thử thách.
 - Số đếm: giáo trình ghi 115 kỹ năng = 16 Mầm + 88 chính + 11 thử thách. Trong 11 kỹ năng thử thách, đếm miệng 11–20 (NUM.15) thuộc Chương 6; 10 kỹ năng còn lại thuộc Chương 7.
 
 ## Vì sao 9 màn

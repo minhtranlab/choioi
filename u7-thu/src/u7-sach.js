@@ -134,7 +134,7 @@ Object.assign(U7DO,{
     for(let k=0;k<list.length;k++){ chk(); const n=list[k], p=B.p[n]; holder.innerHTML=u7bookArt(n); holder.classList.remove('flip'); void holder.offsetWidth; holder.classList.add('flip'); [...dots.children].forEach((d,j)=>d.classList.toggle('on',j<=k)); if(k) noise(.22,.07,0,2400);
       u7log({ev:'show',n,clip:!!(p&&p.clip)}); await sleep(450);
       if(n==='bia') await say(...(D.open||['This is your book. Show it to your family!','Đây là cuốn sách của con. Con cho cả nhà xem nhé!']),{q:false});
-      else if(p&&p.clip){ const blob=await getClip(p.clip); if(blob&&!AUTO){ try{ Music.level(.15) }catch(e){} await playBlob(blob); try{ Music.level(1) }catch(e){} } else if(p.en) await say(p.en,p.vi,{who:p.who||'C',q:false}) }
+      else if(p&&p.clip){ const blob=await getClip(p.clip); if(blob&&(!AUTO||window.__u7kid)){ try{ Music.level(.15) }catch(e){} await playBlob(blob);   /* __u7kid: only the film recorder sets it (tools/u7/video/quay_a.py) */ try{ Music.level(1) }catch(e){} } else if(p.en) await say(p.en,p.vi,{who:p.who||'C',q:false}) }
       else if(p&&p.en) await say(p.en,p.vi,{who:p.who||'C',q:false});
       else await sleep(500);
       nx.dataset.live='1'; nx.dataset.ok='1'; nx.classList.add('show'); const hh=u7hint(()=>nx,{kind:'tap'}); if(AUTO) setTimeout(()=>{ if(nx.dataset.live) nx.click() },u7kidMs()+80);

@@ -6,7 +6,8 @@ import os, hashlib, subprocess, sys, json
 import numpy as np, soundfile as sf
 MODELS = os.environ.get('CHOI_MODELS', '/home/claude/models'); CACHE = os.environ.get('U7_VIDEO_CACHE', '/tmp/va/giong'); os.makedirs(CACHE, exist_ok=True)
 SR = 24000
-VOICE = {'C': ('af_heart', .86, 1.0), 'Lam': ('am_puck', 1.0, 1.2), 'Na': ('af_nova', 1.0, 1.22), 'Ben': ('am_adam', .98, 1.26), 'P': ('af_bella', 1.12, 1.5), 'Bac': ('am_michael', .9, .95), 'Mum': ('af_heart', .8, .82), 'Pip': ('af_bella', 1.2, 1.6), 'Dog': ('am_adam', 1.1, .9), 'Cat': ('af_nova', .9, 1.4), 'Bird': ('af_bella', 1.2, 1.6), 'Cow': ('am_michael', .75, .7), 'Pig': ('am_puck', 1.1, .85), 'Horse': ('am_adam', 1, .8), 'Duck': ('af_bella', 1.15, 1.3)}
+VOICE = {'C': ('af_heart', .86, 1.0), 'Kid': ('af_sky', .9, 1.38),   # 'Kid': the child who plays (the voice the microphone 'hears' in the film)
+          'Lam': ('am_puck', 1.0, 1.2), 'Na': ('af_nova', 1.0, 1.22), 'Ben': ('am_adam', .98, 1.26), 'P': ('af_bella', 1.12, 1.5), 'Bac': ('am_michael', .9, .95), 'Mum': ('af_heart', .8, .82), 'Pip': ('af_bella', 1.2, 1.6), 'Dog': ('am_adam', 1.1, .9), 'Cat': ('af_nova', .9, 1.4), 'Bird': ('af_bella', 1.2, 1.6), 'Cow': ('am_michael', .75, .7), 'Pig': ('am_puck', 1.1, .85), 'Horse': ('am_adam', 1, .8), 'Duck': ('af_bella', 1.15, 1.3)}
 _k = None
 def _kokoro():
     global _k

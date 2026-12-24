@@ -30,7 +30,8 @@ U7.L[2]=U7.withTram({key:'thuyen',en:'A Boat on the River',vi:'Thuyền trên s�
  {t:'xem',n:'Cảnh hài: Pip cúi nhìn cá, cả thuyền ướt',funny:1,bg:D,cast:[['Ben',30,4,{w:15}],PL(12)],props:[pip(56,'pip-o'),A('ca','ca',80,48,{w:10,on:'nen',hide:1})],
   anim:[['say','C','Pip leans out to see one more fish.','Pip nhoài người ra xem thêm một con cá.'],['mv','pip',66,4,500],['par',[['rot','pip',30,400],['show','ca'],['sfx','splash']]],['par',[['cls','ca','u7hop',500],['rot','pip',0,300],['mv','pip',52,4,400,{arc:8}]]],['sfx','splash'],['hide','ca'],
    ['par',[['face','ben','surprised'],['cls','ben','u7hop',500]]],['say','Ben','Brr, the water is cold!','Brr, nước lạnh quá!'],['say','P','Cold! Cold!','Lạnh! Lạnh!'],['face','ben','happy'],['sfx','giggle']]},
- {t:'lam',n:'Thử thách: ghép âm thành từ',opt:'L2.E.PH.12',bg:T,cast:[PL(50,4,{w:9})],props:[A('meo','meo',16,5,{w:13}),A('cho','cho',34,5,{w:14}),A('heo','heo',84,5,{w:14})],
+ {t:'lam',n:'Thử thách: ghép âm thành từ',opt:'L2.E.PH.12',bg:T,cast:[PL(9,4,{w:9})],props:[A('meo','meo',34,5,{w:13}),A('cho','cho',58,5,{w:14}),A('heo','heo',82,5,{w:14})],   // Polly says the sounds from the side: she is not one of the three to choose from
+
   do:{k:'pick',opts:['meo','cho','heo'],sk:SK('E.PH.12'),lab:[['That is a cat.','Đó là con mèo.'],['That is a dog.','Đó là con chó.'],['That is a pig.','Đó là con lợn.']],rounds:[
    {ok:'meo',c:'blend:cat',replay:1,pre:[['cls','polly','u7hop',500],['say','P','c… a… t.','“c… a… t.”']],ask:['Put the sounds together: which animal is it?','Con ghép các âm lại nhé: đó là con gì?'],pr:['You did it: c, a, t makes cat!','Con làm được rồi: “c, a, t” ghép lại là “cat”!']},
    {ok:'cho',c:'blend:dog',replay:1,pre:[['cls','polly','u7hop',500],['say','P','d… o… g.','“d… o… g.”']],ask:['And which animal is this?','Còn đây là con gì?'],pr:['You did it: d, o, g makes dog!','Con làm được rồi: “d, o, g” ghép lại là “dog”!']},
