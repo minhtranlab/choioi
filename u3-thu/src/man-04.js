@@ -19,7 +19,7 @@ U3.L[4]={key:'xe-banh-mi',en:'The Bread Cart',vi:'Xe bánh mì của cô Năm',b
   do:{k:'pick',cards:[['dots:2'],['dots:3'],['dots:1']],rowAt:'top',ok:1,sk:'L2.M.NUM.05',c:'subitise:3',cmd:['Miss Nam lifts the lid: look quickly!','Cô Năm mở nắp chảo: con nhìn thật nhanh nhé!'],
    rounds:[{ok:1,replay:1,pre:[['hide','nap'],['show','e1'],['show','e2'],['show','e3'],['sfx','sizzle'],['wait',1700],['hide','e1'],['hide','e2'],['hide','e3'],['show','nap'],['sfx','tap']],ask:['How many eggs were in the pan?','Trong chảo có mấy quả trứng?'],pr:['You saw three eggs, quick as a wink!','Con nhìn ra ba quả trứng thật nhanh!']}],
    lab:[['That card has two dots.','Thẻ đó có hai chấm.'],null,['That card has one dot.','Thẻ đó có một chấm.']]}},
- {t:'lam',n:'Ôn: chia đều sáu ổ bánh mì',bg:'xe-ban',props:[['pa','do/khay-inox',11,3,20,{z:2,on:'nen'}],['pb','do/khay-inox',89,3,20,{z:2,on:'nen'}],...[0,1,2,3,4,5].map(i=>['l'+(i+1),'do/banh-mi',[34,50,66][i%3],i<3?4.4:17,11.6,{z:4,on:'*'}])],
+ {t:'lam',n:'Ôn: chia đều sáu ổ bánh mì',bg:'xe-ban',props:[['pa','do/khay-inox',11,3,20,{z:2,on:'nen'}],['pb','do/khay-inox',89,3,20,{z:2,on:'nen'}],...[0,1,2,3,4,5].map(i=>['l'+(i+1),'do/banh-mi',[34,50,66][i%3],i<3?7.4:21,11.6,{z:4,on:'*'}])],
   cast:[['Lam',11,22,{w:12}],['Na',89,22,{w:12,dir:'trai'}]],
   do:{k:'share',items:[1,2,3,4,5,6].map(i=>'l'+i),plates:['pa','pb'],names:[['Lam','Lam'],['Na','Na']],numUp:43,lift:3.4,spread:1.2,sk:'L2.M.GRP.01',cmd:['Six loaves, for Lam and Na. Put the same on each tray!','Sáu ổ bánh mì cho Lam và Na. Con đặt lên mỗi khay số bánh bằng nhau nhé!'],
    pr:['You shared them fairly: three for Lam, and three for Na!','Con chia đều rồi: Lam ba ổ, Na ba ổ!']}},

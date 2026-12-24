@@ -1,0 +1,43 @@
+{
+ "ngay": "24/12/2026",
+ "so_cau": 855,
+ "kiem": {
+  "tu_choi": "CHỜ",
+  "hai_cau": "CHỜ",
+  "giong": "CHỜ",
+  "cham": "CHỜ",
+  "vung": "CHỜ",
+  "anh": "CHỜ",
+  "nguyen": "CHỜ",
+  "diem": "CHỜ"
+ },
+ "quyet_dinh": [
+  "Chương có 11 màn (0–9 và một màn ôn), như Unit 2.",
+  "Chọn Hướng A “Thực đơn của Pip” (tự chấm 19/20; B 17, C 13).",
+  "Thứ thu thập là thẻ món ăn trong “Thực đơn của Pip”; thẻ thứ mười là bức tranh bé tự vẽ.",
+  "Một ngày đi một vòng: Sân chơi → sạp trái cây → chợ → xe trái cây → xe bánh mì → công viên → quán phở → siêu thị → bếp nhà Na → Sân chơi dọn tiệc → tiệc tối.",
+  "Năm người lớn mới, mỗi người một giọng: cô Ba, dì Sáu, bác Tư, cô Năm, mẹ Na (tiếng Anh: Miss Ba, Auntie Sau, Uncle Tu, Miss Nam, Mum). Mỗi người chỉ nói một câu mỗi trang.",
+  "Chữ dạy qua từ neo (sun, apple, table, Pip), không cho giọng máy đọc âm rời; thứ tự s (Màn 1), a (Màn 3), t (Màn 6), p (Màn 8).",
+  "Viết tên (WR.05): Màn 0 bé tìm tên mình; từ Màn 1 bé ký mỗi thẻ bằng cách tô chữ đầu của tên; ba lần đầu có đường chấm, sau đó chỉ còn chữ mờ.",
+  "Mặt số đi từng bậc: 6–7 (Màn 1), 8 (Màn 2), 9 (Màn 4), 10 (Màn 5); ngay sau khi đếm, biển số hiện cạnh nhóm đồ rồi bé mới tìm mặt số.",
+  "“Nói vật ở đâu”: bé chọn thẻ vị trí (trên, dưới, bên cạnh) rồi nói cả câu vào micro.",
+  "“I like / I don’t like”: bé tự chọn món (món nào cũng đúng) rồi nói; món để chê là hành tây, chanh, cà chua, không phải rau bé cần ăn.",
+  "So sánh nhóm bằng ghép một–một: bé chạm món nào, món đó bay tới tay một bạn; thẻ “các bạn” có bốn cái đầu (ba bạn và Pip).",
+  "Bớt một: Pip ăn mất một miếng, bé chọn mặt số còn lại; có một lượt “thêm một” ngay sau để so.",
+  "Ghép mặt số với nhóm dùng khay mười ô (hai hàng năm), cả hai chiều: từ số tìm khay, từ khay tìm số, rồi kéo biển số về đúng khay.",
+  "Số liền trước, liền sau: mười biển số chỗ ngồi xếp một hàng; bạn nào ngồi chỗ nào thì đứng ngay sau biển đó.",
+  "Vẽ rồi kể: bé vẽ bằng năm màu sáp, rồi kể bằng micro (nói gì cũng được, app phát lại giọng bé).",
+  "Vè dân gian “Pat-a-cake” ở Màn 8 và Màn 10; chữ p được “đánh dấu” lên bánh.",
+  "Chế độ tiếng Việt: từ mới và mẫu câu tiếng Anh nằm trong “ ” và do giọng Anh đọc.",
+  "Luật chạm sai dồn dập (việc còn mở của Unit 2): các cú chạm sai cách nhau dưới 1,5 giây tính một lần sai và nghe một câu; cú chạm đúng trong 0,7 giây ngay sau một cú sai không tính khi bé chưa sai đủ hai lần.",
+  "Sửa trong bản chép của Unit 3 một lỗi ngủ của khung sách truyện: phần mở đầu (pre) của một lượt chọn không có vòng bị chạy hai lần. Unit 2 chưa trang nào dính, tớ không đụng file Unit 2.",
+  "Màn 10 có 4 trạm luôn có và 2 trạm theo dữ liệu, chọn trong 9 nhóm (vị, ghép số với nhóm, kết cấu, xếp nhóm, so sánh nhóm, bớt một, hình, “I like”, tên món); chưa có dữ liệu thì lấy “vị” và “ghép số với nhóm”.",
+  "Kết chương: Pip để dành miếng bánh cuối (“Maybe Pip has a family somewhere.”), mở sang Unit 4.",
+  "Hình Unit 2 dùng lại (Pip dự tiệc, Sân chơi, đèn lồng…) được đọc thẳng từ art/u2, không chép; Pip có 9 bộ mặt mới (đói, nhai, ngọt, chua, mặn, khóc, ria sữa, no, há miệng) vẽ ở art/u3.",
+  "Bỏ ba ý ôn để mỗi màn giữ 14–16 trang: sần/trơn (Màn 5), sáng/chiều/tối (Màn 7), “I like” (Màn 8); “They are all ___” dời từ Màn 1 sang Màn 2.",
+  "Cảnh hài Màn 0 đổi so với dàn ý: Pip tưởng quả bóng đỏ của Lam là quả táo.",
+  "Trò thưởng cuối mỗi màn dùng bốn kiểu của Unit 2 với đồ vật của màn đó (bắt trái cây, đàn ly nước, gõ tô, pháo hoa…).",
+  "Giọng thật: tớ không sửa voice/tools (config.json, tao_giong.py) để khỏi đụng chat Giọng; pending-unit3.json đã có đủ câu và người nói.",
+  "Video B và C kể bằng tiếng Việt, dùng hình phác vẽ thêm (16 hình) cùng hình đã có, phủ lớp gạch chéo để dễ phân biệt với bản thật."
+ ]
+}

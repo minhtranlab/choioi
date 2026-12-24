@@ -4,7 +4,7 @@
    giữa, trái cây nằm trên thảm, cách nhau hơn 10,2% bề ngang. Thẻ chọn nằm ở dải trời phía trên. */
 (()=>{ const KIDS=[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',92,4,{w:15,dir:'trai'}]], PO=['Polly',77,4,{w:8}], PIP=(art,x=50,w=19,o={})=>['Pip',x,4,{w,art:'do/'+art,...o}];
  const MAT=['tham','do/tham',56,2,62], FR=[['tao','do/tao',36,8,8.4,{on:'tham',z:4}],['chuoi','do/chuoi',49.6,8.6,10.6,{on:'tham',z:4}],['cam','do/cam',63.2,8,8.2,{on:'tham',z:4}],['nho','do/nho',76.8,8,8,{on:'tham',z:4}]];
- const GX=[35.6,45.8,56,66.2,76.4], grape=i=>['g'+(i+1),'do/nho-1',GX[i%5],i<5?19:6.6,5.2,{z:4,on:'tham'}];
+ const GX=[35.6,45.8,56,66.2,76.4], grape=i=>['g'+(i+1),'do/nho-1',GX[i%5],i<5?21:7.6,5.4,{z:4,on:'tham'}];
 U3.L[0]={key:'san-choi',en:'Good Morning, Pip!',vi:'Sân chơi, buổi sáng',bg0:'ho-cat',
  clue:['do/chuoi','Card one for Pip’s Menu: bananas!','Thẻ số một của thực đơn: chuối!'],
  bye:[['C','Come on, Pip! The fruit stall is just outside the gate.','Đi nào, Pip! Sạp trái cây ở ngay ngoài cổng thôi.']],

@@ -12718,7 +12718,7 @@ function u3chuSVG(ch){ const G=u3chu(ch); if(!G) return `<svg viewBox="0 0 60 60
    giữa, trái cây nằm trên thảm, cách nhau hơn 10,2% bề ngang. Thẻ chọn nằm ở dải trời phía trên. */
 (()=>{ const KIDS=[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',92,4,{w:15,dir:'trai'}]], PO=['Polly',77,4,{w:8}], PIP=(art,x=50,w=19,o={})=>['Pip',x,4,{w,art:'do/'+art,...o}];
  const MAT=['tham','do/tham',56,2,62], FR=[['tao','do/tao',36,8,8.4,{on:'tham',z:4}],['chuoi','do/chuoi',49.6,8.6,10.6,{on:'tham',z:4}],['cam','do/cam',63.2,8,8.2,{on:'tham',z:4}],['nho','do/nho',76.8,8,8,{on:'tham',z:4}]];
- const GX=[35.6,45.8,56,66.2,76.4], grape=i=>['g'+(i+1),'do/nho-1',GX[i%5],i<5?19:6.6,5.2,{z:4,on:'tham'}];
+ const GX=[35.6,45.8,56,66.2,76.4], grape=i=>['g'+(i+1),'do/nho-1',GX[i%5],i<5?21:7.6,5.4,{z:4,on:'tham'}];
 U3.L[0]={key:'san-choi',en:'Good Morning, Pip!',vi:'Sân chơi, buổi sáng',bg0:'ho-cat',
  clue:['do/chuoi','Card one for Pip’s Menu: bananas!','Thẻ số một của thực đơn: chuối!'],
  bye:[['C','Come on, Pip! The fruit stall is just outside the gate.','Đi nào, Pip! Sạp trái cây ở ngay ngoài cổng thôi.']],
@@ -12983,7 +12983,7 @@ U3.L[4]={key:'xe-banh-mi',en:'The Bread Cart',vi:'Xe bánh mì của cô Năm',b
   do:{k:'pick',cards:[['dots:2'],['dots:3'],['dots:1']],rowAt:'top',ok:1,sk:'L2.M.NUM.05',c:'subitise:3',cmd:['Miss Nam lifts the lid: look quickly!','Cô Năm mở nắp chảo: con nhìn thật nhanh nhé!'],
    rounds:[{ok:1,replay:1,pre:[['hide','nap'],['show','e1'],['show','e2'],['show','e3'],['sfx','sizzle'],['wait',1700],['hide','e1'],['hide','e2'],['hide','e3'],['show','nap'],['sfx','tap']],ask:['How many eggs were in the pan?','Trong chảo có mấy quả trứng?'],pr:['You saw three eggs, quick as a wink!','Con nhìn ra ba quả trứng thật nhanh!']}],
    lab:[['That card has two dots.','Thẻ đó có hai chấm.'],null,['That card has one dot.','Thẻ đó có một chấm.']]}},
- {t:'lam',n:'Ôn: chia đều sáu ổ bánh mì',bg:'xe-ban',props:[['pa','do/khay-inox',11,3,20,{z:2,on:'nen'}],['pb','do/khay-inox',89,3,20,{z:2,on:'nen'}],...[0,1,2,3,4,5].map(i=>['l'+(i+1),'do/banh-mi',[34,50,66][i%3],i<3?4.4:17,11.6,{z:4,on:'*'}])],
+ {t:'lam',n:'Ôn: chia đều sáu ổ bánh mì',bg:'xe-ban',props:[['pa','do/khay-inox',11,3,20,{z:2,on:'nen'}],['pb','do/khay-inox',89,3,20,{z:2,on:'nen'}],...[0,1,2,3,4,5].map(i=>['l'+(i+1),'do/banh-mi',[34,50,66][i%3],i<3?7.4:21,11.6,{z:4,on:'*'}])],
   cast:[['Lam',11,22,{w:12}],['Na',89,22,{w:12,dir:'trai'}]],
   do:{k:'share',items:[1,2,3,4,5,6].map(i=>'l'+i),plates:['pa','pb'],names:[['Lam','Lam'],['Na','Na']],numUp:43,lift:3.4,spread:1.2,sk:'L2.M.GRP.01',cmd:['Six loaves, for Lam and Na. Put the same on each tray!','Sáu ổ bánh mì cho Lam và Na. Con đặt lên mỗi khay số bánh bằng nhau nhé!'],
    pr:['You shared them fairly: three for Lam, and three for Na!','Con chia đều rồi: Lam ba ổ, Na ba ổ!']}},

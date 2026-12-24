@@ -16,15 +16,15 @@ Chất keo chạy suốt chương, không tính là điều mới của màn:
 | Màn | ⭐ Mới chính | ➕ Mới phụ | 🟡 Mầm (tên món, FOOD.01) | 🔁 Ôn |
 |---|---|---|---|---|
 | 0 | hỏi "What is this?" (LS.05) | – | apple, banana, orange, grapes | đếm 10 đồ vật (U2) · nếm bằng lưỡi (U2, nền cho bài vị) · *mặt số 1–5 (nền cho mặt số 6–10)* · *vui/buồn* · tìm tên mình (U2) |
-| 1 | mặt số 6, 7 (NUM.07) | chữ **s**: âm đầu và nét viết (PH.07, WR.06) | – | "What is this?" · tên trái cây · đếm 6–7 đồ vật (U2, nền) · âm đầu của từ (U2, nền cho chữ) · nét cong, zigzag (U2, nền cho nét chữ s) · *"They are all ___"* |
+| 1 | mặt số 6, 7 (NUM.07) | chữ **s**: âm đầu và nét viết (PH.07, WR.06) | – | "What is this?" · tên trái cây · đếm 6–7 đồ vật (U2, nền) · âm đầu của từ (U2, nền cho chữ) · nét cong (U2, nền cho nét chữ s) |
 | 2 | xếp nhóm: fruit, vegetable, drinks (FOOD.02) | nói vật ở đâu: "It is next to / behind / between…" (POS.04) | carrot, milk, water, juice | mặt số 6–7, ↑ mặt số 8 · chữ s · bên cạnh, ở giữa, phía trước, phía sau (U2, nền) · *xếp theo màu (nền cho xếp nhóm)* · *in/on/under* |
 | 3 | vị: sweet, sour, salty (FOOD.03) | chữ **a**: âm đầu và nét viết | – | xếp nhóm · nói vật ở đâu · mặt số 8 · chữ s · việc nào dùng giác quan nào: nếm, ngửi (U2) · nét tròn (U2, nền cho chữ a) |
 | 4 | nhiều hơn, ít hơn, bằng nhau, bằng cách ghép một–một (SORT.05) | – | bread, egg | vị · chữ a · ↑ mặt số 9 · chia đều (U2, nền cho so sánh nhóm) · *nhìn nhanh 1–3* · *"I feel ___"* |
-| 5 | kết cấu: crunchy, soft, juicy (FOOD.03) | bớt một, one less (ADD.02) | – | nhiều hơn/ít hơn/bằng nhau · tên bread, egg · mặt số 9, ↑ mặt số 10 · thêm một (U2, nền cho bớt một) · nghe to/khẽ (U2: tiếng giòn) · sần/trơn (U2) |
+| 5 | kết cấu: crunchy, soft, juicy (FOOD.03) | bớt một, one less (ADD.02) | – | nhiều hơn/ít hơn/bằng nhau · tên bread, egg · mặt số 9, ↑ mặt số 10 · thêm một (U2, nền cho bớt một) · nghe to/khẽ (U2: tiếng giòn) |
 | 6 | "I like ___." / "I don't like ___." (FOOD.04) | chữ **t**: âm đầu và nét viết | rice, fish, chicken | kết cấu · bớt một · vị · mặt số 10 · *"I feel ___" (nền cho nói cả câu)* · *kẻ đường thẳng dọc, ngang (nền cho chữ t)* |
-| 7 | ghép mặt số với nhóm đồ vật, 1–10 (NUM.08) | hình quanh ta: tròn, vuông, tam giác, chữ nhật trong đồ ăn (SHAPE.04) | – | "I like / I don't like" · chữ t (lẫn s, a) · mặt số 6–10 · tên rice, fish, chicken · cạnh và góc (U2, nền) · *vuông khác chữ nhật (nền)* · *sáng/chiều/tối* |
-| 8 | "Can I have ___, please?" (FOOD.05, LS.05) | chữ **p**: âm đầu và nét viết | cake | ghép số với nhóm · hình quanh ta · "I like" · "What is this?" · bớt một · lệnh 2 bước (U2) · nóng/lạnh (U2) |
-| 9 | số liền trước, số liền sau (NUM.09) | vẽ rồi kể về tranh (WR.04) | – | "Can I have ___, please?" · chữ p (lẫn s, a, t) · tên cake · nhiều hơn/ít hơn/bằng nhau · xếp nhóm · nói vật ở đâu · vần (U2) · *"I feel proud"* |
+| 7 | ghép mặt số với nhóm đồ vật, 1–10 (NUM.08) | hình quanh ta: tròn, vuông, tam giác, chữ nhật trong đồ ăn (SHAPE.04) | – | "I like / I don't like" · chữ t (lẫn s, a) · mặt số 6–10 · tên rice, fish, chicken · cạnh của hình (U2, nền) · *vuông khác chữ nhật (nền)* |
+| 8 | "Can I have ___, please?" (FOOD.05, LS.05) | chữ **p**: âm đầu và nét viết | cake | ghép số với nhóm · hình quanh ta · "What is this?" · bớt một · lệnh 2 bước (U2) · nóng/lạnh (U2) |
+| 9 | số liền trước, số liền sau (NUM.09) | vẽ rồi kể về tranh (WR.04) | – | "Can I have ___, please?" · chữ p (lẫn s, a, t) · bằng nhau/ít hơn · xếp nhóm · nói vật ở đâu · vần (U2) · *"I feel proud"* |
 | 10 Ôn | – | – | – | 6 trạm. Luôn có 4 trạm: số liền trước/liền sau, vẽ rồi kể, "Can I have ___, please?", bốn chữ s a t p lẫn nhau. Thêm 2 trạm theo dữ liệu bé (những điều bé chọn sai nhiều nhất ở Màn 0–9; chưa có dữ liệu thì lấy "vị" và "ghép số với nhóm"). Kết: vè "Pat-a-cake", "I feel proud". |
 
 ## Kiểm luật
@@ -53,9 +53,9 @@ Chất keo chạy suốt chương, không tính là điều mới của màn:
   - bên cạnh/ở giữa/trước/sau (U2) trước "nói vật ở đâu"; tên hình và cạnh/góc trước hình quanh ta.
 - **Mầm (FOOD.01, tên món):** 14 từ của giáo trình chia thành 5 phần, mỗi màn tối đa một phần, đặt ngay trước bài cần nó: trái cây (Màn 0) → carrot và đồ uống, vừa kịp cho bài xếp nhóm (Màn 2) → bread, egg (Màn 4) → rice, fish, chicken, vừa kịp cho "I like" (Màn 6) → cake (Màn 8). Lần đầu gặp trong năm học thì giảng ngắn như mới; chơi lại thì chỉ hỏi.
 - **Ôn Unit 1 và Unit 2 theo độ khó:**
-  - Khó, và là nền của Unit 4: đếm 6–10 (Màn 0, 1), chia đều (Màn 4), thêm một (Màn 5), âm đầu (Màn 1), lệnh 2 bước (Màn 8), *nói cả câu "I feel ___"* (Màn 4, 6, 9), *sáng/chiều/tối* (Màn 7).
+  - Khó, và là nền của Unit 4: đếm 6–10 (Màn 0, 1), chia đều (Màn 4), thêm một (Màn 5), âm đầu (Màn 1), lệnh 2 bước (Màn 8), *nói cả câu "I feel ___"* (Màn 4, 6, 9).
   - Vừa, đặt ngay trước bài cần nó: nếm bằng lưỡi (Màn 0, trước bài vị), *mặt số 1–5* (Màn 0), nét cong (Màn 1), vị trí (Màn 2), *xếp theo màu* (Màn 2), nét tròn (Màn 3), *đường thẳng* (Màn 6), cạnh và góc, *vuông/chữ nhật* (Màn 7).
-  - Dễ: *nhìn nhanh 1–3* (Màn 4), *in/on/under* (Màn 2), *"They are all ___"* (Màn 1), nóng/lạnh, sần/trơn, to/khẽ (Màn 5, 8), vần (Màn 9). Màu và vỗ tay theo tiếng chỉ ôn trong Fun Mix, như Unit 2.
+  - Dễ: *nhìn nhanh 1–3* (Màn 4), *in/on/under* (Màn 2), *"They are all ___"* (Màn 2), to/khẽ (Màn 5), nóng/lạnh (Màn 8), vần (Màn 9). Màu và vỗ tay theo tiếng chỉ ôn trong Fun Mix, như Unit 2.
 - **Ôn chỉ hỏi**, không nói "Remember".
 - **Màn cuối** là màn ôn theo dữ liệu bé.
 
@@ -95,3 +95,12 @@ Chất keo chạy suốt chương, không tính là điều mới của màn:
 - **Từ ngoài 14 từ của giáo trình** (mango, lemon, cucumber, phở…) chỉ là thứ bé được gặp: Chồi gọi tên khi bé chạm, không hỏi lại, không chấm.
 - **Lớp văn hoá, mỗi màn tối đa một khoảnh khắc:** vè "Pat-a-cake" (Màn 8, 10), trái cây miền Nam, bánh mì, phở, chè.
 - **Phụ đề tiếng Việt:** sweet = "ngọt", sour = "chua", salty = "mặn", crunchy = "giòn", soft = "mềm", juicy = "mọng nước"; more = "nhiều hơn", fewer = "ít hơn", the same = "bằng nhau".
+
+## Bản đã dựng khác bảng lúc đầu ở đâu (cập nhật sau khi dựng xong 11 màn)
+
+- *"They are all ___"* ôn ở Màn 2 (trước bài xếp nhóm, "They are all green."), không ở Màn 1: Màn 1 đã có 16 trang.
+- Bỏ ba ý ôn không dựng: sần/trơn (Màn 5), sáng/chiều/tối (Màn 7), "I like" (Màn 8; đã ôn ở Màn 7 và có trạm ôn ở Màn 10). Lý do: mỗi màn giữ 14–16 trang.
+- Tên *cake* không có trang hỏi riêng ở Màn 9; từ này được nghe lại ở Màn 9 (trang "The cake is on the table.") và Màn 10.
+- Màn 7 ghép số với nhóm bằng **khay mười ô** (hai hàng năm): bé thấy ngay "năm là đầy một hàng, sáu là thêm một".
+- Màn 10: nhóm trạm theo dữ liệu gồm vị, ghép số với nhóm, kết cấu, xếp nhóm, so sánh nhóm, bớt một, hình, "I like", tên món.
+

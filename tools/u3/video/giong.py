@@ -6,7 +6,7 @@ import os, hashlib, subprocess, sys, json
 import numpy as np, soundfile as sf
 MODELS = os.environ.get('CHOI_MODELS', '/home/claude/models'); CACHE = os.environ.get('U3_VIDEO_CACHE', '/tmp/va/giong'); os.makedirs(CACHE, exist_ok=True)
 SR = 24000
-VOICE = {'C': ('af_heart', .86, 1.0), 'Lam': ('am_puck', 1.0, 1.2), 'Na': ('af_nova', 1.0, 1.22), 'Ben': ('am_adam', .98, 1.26), 'P': ('af_bella', 1.12, 1.5), 'Bac': ('am_michael', .9, .95)}
+VOICE = {'C': ('af_heart', .86, 1.0), 'Lam': ('am_puck', 1.0, 1.2), 'Na': ('af_nova', 1.0, 1.22), 'Ben': ('am_adam', .98, 1.26), 'P': ('af_bella', 1.12, 1.5), 'Bac': ('am_michael', .9, .95), 'BacTu': ('am_michael', .9, .95), 'CoBa': ('af_sarah', .95, 1.04), 'DiSau': ('af_alloy', .92, .98), 'CoNam': ('af_sky', 1.0, 1.08), 'Me': ('af_jessica', .95, 1.0)}
 _k = None
 def _kokoro():
     global _k

@@ -53,3 +53,16 @@
 - Khoảng 110 đồ vật: 14 món của giáo trình, trái cây miền Nam, đồ uống, rổ có bảng số, sọt có hình nhóm, xe đẩy hàng, bộ thẻ vị trí, chữ s a t p và 26 chữ hoa để tô.
 
 Tất cả ở `art/u3/`, vẽ bằng `tools/u3/ve*.py`.
+
+## Bản đã dựng khác dàn ý ở đâu (cập nhật sau khi dựng xong 11 màn)
+
+Truyện chia trang đúng như bản thử nằm ở `docs/u3/huong-a-trang/` (máy xuất từ dữ liệu màn). So với dàn ý ở trên:
+
+- **Màn 0:** cảnh hài là Pip tưởng quả bóng đỏ của Lam là quả táo ("That is my ball, Pip!"), không phải cái mũ rơm. Quả bóng trông giống quả táo thật, bé hiểu ngay vì sao Pip nhầm.
+- **Màn 5:** cả đội ăn ngay trên bãi cỏ cạnh ghế đá (tấm thảm picnic), để ba món nằm thành một hàng cho bé chạm.
+- **Màn 6:** quán phở không có người bán nói; các bạn tự nói "I like / I don't like". Món bị chê là hành tây, chanh, cà chua; bé tự chọn món mình không thích.
+- **Màn 7:** không có cảnh xếp hàng tính tiền. Cảnh hài: xe đẩy đầy quá, Pip chui ra từ trong xe ("Pip is not on the list!").
+- **Màn 8:** vè "Pat-a-cake" (vè dân gian Anh, không còn bản quyền) được mẹ Na đọc trong hai câu dài, câu thứ hai là lúc chữ p hiện trên bánh.
+- **Màn 9:** thẻ thứ mười là bức tranh bé tự vẽ; bé kể về tranh bằng micro, nói gì cũng được, app phát lại giọng bé.
+- **Màn 10:** kết bằng miếng bánh Pip để dành ("Maybe Pip has a family somewhere."), mở sang Unit 4.
+
