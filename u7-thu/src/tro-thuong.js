@@ -13,7 +13,7 @@ U7.RW={
     cmd:['Play time! Catch seven fruits for lunch!','Giờ chơi rồi! Con bắt bảy quả cho bữa trưa nhé!'],pr:['Yum! You caught seven!','Ngon quá! Con bắt được bảy quả!']},
  4:{k:'peek',n:'Ai trốn sau bụi cây?',bg:'co-tron',props:[['a1','do/vit-me',14,7,8,{hide:1,z:1}],['a2','do/ech',38,7,8,{hide:1,z:1}],['a3','do/tho',62,7,7.4,{hide:1,z:1}],['a4','do/meo',86,7,7.4,{hide:1,z:1}],...X4.map((x,i)=>['b'+(i+1),'do/bui',x,5,18,{z:3}])],
     hides:[['b1','a1','quack',11],['b2','a2','ribbit',11],['b3','a3','hop',11],['b4','a4','meow',11]],
-    cmd:['Play time! Who is hiding? Tap the bushes!','Giờ chơi rồi! Ai đang trốn thế? Con chạm vào các bụi cây nhé!'],pr:['Peekaboo! You found everyone!','Ú oà! Con tìm ra hết các bạn rồi!']},
+    cmd:['Who is hiding? Tap the bushes!','Ai đang trốn thế? Con chạm vào các bụi cây nhé!'],pr:['Peekaboo! You found everyone!','Ú oà! Con tìm ra hết các bạn rồi!']},
  5:{k:'music',n:'Đàn hoa hướng dương',bg:'co-tron',props:K(6).map(i=>['c'+(i+1),'do/chau-cay',X6[i],5,9,{}]),keys:K(6).map(i=>'c'+(i+1)),notes:[523,659,784,880,1047,1319],goal:8,
     cmd:['Play time! Tap the sunflowers, and make music!','Giờ chơi rồi! Con chạm vào các bông hướng dương để chơi nhạc nhé!'],pr:['La, la! The flowers sing for you!','La, la! Những bông hoa hát cho con nghe!']},
  6:{k:'pop',n:'Chạm xe chạy qua phố',bg:'pho-tron',art:['do/o-to','do/xe-may','do/xe-dap'],w:15,dir:'across',b0:5,b1:16,ms:6000,goal:6,sfx:'beep',

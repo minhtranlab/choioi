@@ -8,11 +8,11 @@ U7.L[4]=U7.withTram({key:'ga-nong-trai',en:'Farm Station',vi:'Ga Nông Trại',b
  bye:[['C','Next: the garden at the playground.','Tiếp theo: khu vườn ở sân chơi.']],
  pages:[
  {t:'doc',n:'Cô bò đứng chắn trước đầu tàu',bg:F,cast:[PL(31,34,{on:'tau'})],props:[A('tau','dau-tau',22,5,{w:34}),A('bo','bo',66,5,{w:22,flip:1})],pre:[['sfx','toot'],['sfx','moo']],
-  say:[['C','Moo! A cow stands in front of the train, so the train stops at the farm.','Moo! Một cô bò đứng chắn trước đầu tàu, nên tàu dừng lại ở nông trại.'],['P','It is our friend, the cow!','Cô bò bạn của tụi mình kìa!']]},
+  say:[['C','A cow stands in front of the train, so the train stops at the farm.','Một cô bò đứng chắn trước đầu tàu, nên tàu dừng lại ở nông trại.'],['P','It is our friend, the cow!','Cô bò bạn của tụi mình kìa!']]},
  {t:'doc',n:'Các bạn thú ra chào',bg:F,cast:[['Na',10,4,{w:15}]],props:[A('bo','bo',32,5,{w:19}),A('ngua','ngua',56,5,{w:19}),A('vit','vit-me',76,5,{w:11}),A('ech','ech',90,5,{w:10})],pre:[['sfx','neigh'],['sfx','quack']],
   say:[['C','The horse, the duck and the frog come to say hello.','Chú ngựa, cô vịt và chú ếch cũng ra chào.'],['Na','We have a leaf letter for each of you!','Tụi mình có thư lá cho từng bạn đây!']]},
  {t:'lam',n:'Ôn: tiếng kêu, It has, It can',bg:T,cast:[],props:FR,
-  do:{k:'pick',opts:['bo','ngua','vit','ech'],sk:SK('W.ANIM.04'),lab:[['That is the cow.','Đó là cô bò.'],['That is the horse.','Đó là chú ngựa.'],['That is the duck.','Đó là cô vịt.'],['That is the frog.','Đó là chú ếch.']],rounds:[
+  do:{k:'pick',opts:['bo','ngua','vit','ech'],sk:SK('W.ANIM.04'),sks:[SK('W.ANIM.01'),SK('W.ANIM.05'),SK('E.LS.02')],lab:[['That is the cow.','Đó là cô bò.'],['That is the horse.','Đó là chú ngựa.'],['That is the duck.','Đó là cô vịt.'],['That is the frog.','Đó là chú ếch.']],rounds:[
    {ok:'vit',c:'sound:duck',sk:SK('W.ANIM.02'),replay:1,pre:[['sfx','quack']],ask:['Listen! Who says quack?','Con nghe nhé! Ai kêu “quack”?'],pr:['You found the duck!','Con tìm ra cô vịt rồi!']},
    {ok:'ngua',c:'has:horse',ask:['It has four legs and a long tail, and it can run fast. Who is it?','Nó có bốn chân và cái đuôi dài, và nó chạy rất nhanh. Đó là ai?'],pr:['You found the horse: it can run fast!','Con tìm ra chú ngựa rồi: nó chạy rất nhanh!']},
    {ok:'ech',c:'can:frog',ask:['It has no tail, and it can hop. Who is it?','Nó không có đuôi, và nó biết nhảy. Đó là ai?'],pr:['You found the frog: it can hop!','Con tìm ra chú ếch rồi: nó biết nhảy!']}]}},
@@ -23,13 +23,13 @@ U7.L[4]=U7.withTram({key:'ga-nong-trai',en:'Farm Station',vi:'Ga Nông Trại',b
   do:{k:'give',items:[...Array(10).keys()].map(i=>'c'+(i+1)),zone:'mang',bell:'chuong',n:9,per:5,spread:4,lift:6,rowUp:3.6,sk:SK('M.NUM.10'),c:'give:9',cmd:['The horse is hungry before the trip. Give the horse nine carrots, then ring the bell!','Chú ngựa đói bụng trước chuyến đi. Con cho chú ngựa chín củ cà rốt, xong thì rung chuông nhé!'],
    few:['Not nine yet! Count, and give some more.','Chưa đủ chín đâu! Con đếm rồi cho thêm nhé.'],many:['Nine is enough! Now ring the bell.','Chín củ là đủ rồi! Giờ con rung chuông nhé.'],then:[['sfx','crunch'],['cls','ngua','u7hop',700]],pr:['You gave the horse nine carrots!','Con cho chú ngựa đúng chín củ cà rốt!']}},
  {t:'doc',n:'Tàu sắp chạy tiếp',bg:F,cast:[...KIDS,PL(48)],props:[pip(62,'pip-vui')],pre:[['sfx','toot']],
-  say:[['C','Toot, toot! The train is ready to go again.','Tu tu! Tàu sắp chạy tiếp rồi.'],['Ben','Hold on tight, friends!','Các bạn bám chắc nhé!']]},
+  say:[['C','Toot, toot: the train is ready to go again.','Tu tu: tàu sắp chạy tiếp rồi.'],['Ben','Hold on tight, friends!','Các bạn bám chắc nhé!']]},
  {tram:{u:4,bg:T}},
  bookDoc(4,F,[...KIDS,PL(48)],[pip(62,'pip')],[['C','Now, page four of My Book: a page about animals and their homes.','Giờ làm trang bốn của “My Book”: trang nói về con vật và nơi chúng sống.'],['Lam','Where does your animal live?','Con vật của bạn sống ở đâu?']]),
  bookPic(4,T,['do/bo','do/ech','do/ca','do/khi','do/vit-me','do/cho']),
  bookSay(4,T,'Lam',[['do/bo','The cow lives on the farm.','Cô bò sống ở nông trại.',['cow','farm']],['do/ech','The frog lives in the pond.','Chú ếch sống ở ao.',['frog','pond']],['do/ca','The fish lives in the ocean.','Chú cá sống ở biển.',['fish','ocean']]],['Which animal is on your page? Choose one!','Trang của con có con vật nào? Con chọn một câu nhé!'],['Page four tells where an animal lives!','Trang bốn đã kể con vật sống ở đâu rồi!']),
  {t:'xem',n:'Cảnh hài: cô bò ăn mất tấm vé',funny:1,bg:F,cast:[['Na',12,4,{w:15,pose:'cam-do'}]],props:[['ve','do/ve',12,15,8,{z:4,on:'na'}],A('bo','bo',44,5,{w:22})],
-  anim:[['say','Na','Tickets, please! One ticket for the cow.','Xin mời soát vé! Một tấm vé cho cô bò.'],['walk','na',26,4,600],['mv','ve',30,15,10],['mv','ve',38,16,400],['par',[['hide','ve'],['sfx','crunch'],['cls','bo','u7hop',600]]],['face','na','surprised'],['sfx','moo'],
+  anim:[['say','Na','Tickets, please: one ticket for the cow!','Xin mời soát vé: một tấm vé cho cô bò!'],['walk','na',26,4,600],['mv','ve',30,15,10],['mv','ve',38,16,400],['par',[['hide','ve'],['sfx','crunch'],['cls','bo','u7hop',600]]],['face','na','surprised'],['sfx','moo'],
    ['say','P','Yum! Ticket!','Ngon! Vé!'],['say','C','The cow eats her ticket.','Cô bò ăn luôn tấm vé.'],['face','na','happy'],['sfx','giggle']]},
  {t:'lam',n:'Thử thách: lông mao, lông vũ, vảy',opt:'L2.W.ANIM.06',bg:T,cast:[],props:[A('meo','meo',20,5,{w:15}),A('vit','vit-me',50,5,{w:14}),A('ca','ca',80,5,{w:15})],
   do:{k:'pick',opts:['meo','vit','ca'],sk:SK('W.ANIM.06'),lab:[['A cat has fur.','Con mèo có lông mao.'],['A duck has feathers.','Con vịt có lông vũ.'],['A fish has scales.','Con cá có vảy.']],rounds:[

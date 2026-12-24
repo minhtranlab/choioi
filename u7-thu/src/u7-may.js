@@ -329,7 +329,7 @@ const U7DO={
     const words=el(`<div class="u7words" style="left:${x}%;bottom:${b}%">${spoken.split(' ').map(w=>`<span>${esc(w)}</span>`).join(' ')}</div>`); sc.box.append(words);
     const lightUp=()=>{ const sp=[...words.children]; sp.forEach(s=>s.classList.remove('on')); const per=u7estMs(spoken,isVi()?'vi':'en',1)/sp.length; sp.forEach((s,i)=>setTimeout(()=>s.classList.add('on'),(150+i*per)*SPEED)) };
     const mic=el(`<button class="mic u7mic tp-mic" style="left:${x}%;bottom:${Math.max(3,b-26)}%" aria-label="Micro">${ICON.mic}</button>`); sc.box.append(mic);
-    await say('Tap the microphone, and say it!','Con chạm vào micro rồi nói nhé!',{q:true}); const a=AUTO; if(a) setTimeout(()=>{ if(mic.dataset.live) mic.click() },u7kidMs()+200);
+    if(!D.quiet) await say('Tap the microphone, and say it!','Con chạm vào micro rồi nói nhé!',{q:true}); const a=AUTO; if(a) setTimeout(()=>{ if(mic.dataset.live) mic.click() },u7kidMs()+200);
     AUTO=false; let T={}; try{ T=await micTurn(mic,D.ms||3600) }finally{ AUTO=a } mic.classList.add('idle');
     const r=T.r||null, heard=T.heard||null;
     if(!(r&&r.voiced)){ await say('Let’s say it together!','Mình cùng nói nhé!',{gap:150}); lightUp(); await say(D.model[0],D.model[1],{q:false,who:D.who||'C'}) }
@@ -449,14 +449,14 @@ function u7walk(L,all){ if(L.build) L.build(L,all); const pages=[];
     for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ ops(d.pre); pair('cmd',d.cmd);
       if(d.k==='tap'||d.k==='order'){ if(d.bad) pair('react',d.bad); for(const id of d.ids){ act(d.k==='order'?'chạm theo thứ tự':'chạm'); if(d.then&&d.then[id]) ops(d.then[id]); const e=d.each&&d.each[id]; if(e) add('story',e[2],e[0],e[1]) } }
       else if(d.k==='pick'){ for(const R of d.rounds||[d]){ ops(R.pre); pair('cmd',R.ask||d.ask); (R.lab||d.lab||[]).forEach(x=>pair('react',x)); act('chọn'); pair('praise',R.pr); ops(R.then) } }
-      else if(d.k==='mic'){ pair('cmd',U7.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U7.COMMON[5].slice(1)) }
+      else if(d.k==='mic'){ if(!d.quiet) pair('cmd',U7.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U7.COMMON[5].slice(1)) }
       else if(d.k==='sign'){ pair('cmd',U7.SIGN[1]); act('tô chữ đầu của tên mình'); pair('praise',U7.SIGN[2]) }
       else if(U7X[d.k]&&U7X[d.k].walk){ U7X[d.k].walk(d,{pair,act,add,ops}) }
       else if(d.k==='name'){ pair('cmd',U7.NAMEASK); act('chọn tên'); pair('praise',['You found your name!','Con tìm ra tên mình rồi!']) }
       else { if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair('react',x)); pair('react',d.first); pair('react',d.second); pair('react',d.third); pair('react',d.few); pair('react',d.many);
         act({count:'chạm và đếm',drag:'kéo thả',share:'chia',trace:'di ngón tay',hold:'nhấn giữ',seq:'chạm theo các bước',body:'làm ngoài màn hình',give:'đếm ra rồi rung chuông'}[d.k]||d.k); Object.values(d.onPut||{}).forEach(o=>ops(o)); (d.thenStep||[]).forEach(o=>ops(o)); if(d.anim) ops(d.anim) }
       if(Array.isArray(d.then)&&d.k!=='pick') ops(d.then); ops(d.done); if(d.k!=='pick') pair('praise',d.pr); (d.end||[]).forEach(l=>add('story',l[0],l[1],l[2])) }
-    if(P.opt&&P.do) pair('praise',U7.STAR[1]); ops(P.after); act('lật trang'); pages.push({t:P.t,n:P.n||'',funny:!!P.funny,opt:P.opt||null,station:P.station||null,ev,kinds:(P.do?(Array.isArray(P.do)?P.do:[P.do]):[]).map(d=>d.k),sk:[...new Set((P.do?(Array.isArray(P.do)?P.do:[P.do]):[]).flatMap(d=>[d.sk,...(d.rounds||[]).map(R=>R.sk)]).filter(Boolean))]}) });
+    if(P.opt&&P.do) pair('praise',U7.STAR[1]); ops(P.after); act('lật trang'); pages.push({t:P.t,n:P.n||'',funny:!!P.funny,opt:P.opt||null,station:P.station||null,ev,kinds:(P.do?(Array.isArray(P.do)?P.do:[P.do]):[]).map(d=>d.k),sk:[...new Set((P.do?(Array.isArray(P.do)?P.do:[P.do]):[]).flatMap(d=>[d.sk||{name:'L2.E.PH.04',sign:'L2.E.WR.05'}[d.k],...(d.sks||[]),...(d.rounds||[]).map(R=>R.sk)]).filter(Boolean))]}) });
   const ev=[], R=U7.RW&&U7.RW[U7.L.indexOf(L)], bye=e=>(L.bye||[]).forEach(l=>e.push({k:'say',role:l[0]==='P'&&u7clean(l[1]).split(/\s+/).length<=4?'echo':'story',who:l[0],en:u7clean(l[1]),vi:u7clean(l[2])}));
   if(L.build&&all) L.build(L); if(L.clue) ev.push({k:'say',role:'story',who:'C',en:u7clean(L.clue[1]),vi:u7clean(L.clue[2])}); if(!R) bye(ev); ev.push({k:'act',what:'lật trang'});
   pages.push({t:'the',n:'Thẻ bạn thú vào sổ',ev,kinds:[],sk:[]});

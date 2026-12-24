@@ -23,7 +23,7 @@ from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ap = argparse.ArgumentParser(description='Kiểm giọng thật Unit 7: báo mọi câu chỉ hiện chữ hoặc về giọng máy')
 ap.add_argument('--name', default='Na'); ap.add_argument('--browser', default='chromium', choices=['chromium', 'webkit'])
-ap.add_argument('--levels', default='0,1,2,3,4,5,6,7,8,9,10'); ap.add_argument('--lang', default='en', choices=['en', 'vi'])
+ap.add_argument('--levels', default='0,1,2,3,4,5,6,7,8,9'); ap.add_argument('--lang', default='en', choices=['en', 'vi'])
 ap.add_argument('--speed', type=float, default=0.3, help='hệ số chờ của app (1 = thật)'); ap.add_argument('--vrate', type=float, default=2.5, help='tốc độ phát tiếng (1 = thật)')
 ap.add_argument('--url', default='', help='địa chỉ u7-thu/ có sẵn; bỏ trống thì tự mở một máy chủ ở thư mục repo')
 ap.add_argument('--out', default=''); ap.add_argument('--net', type=int, default=0, help='thêm độ trễ (ms) cho mỗi file giọng: mạng chậm')

@@ -5,12 +5,12 @@ Không đếm: câu khen đầu tiên ngay sau việc bé vừa làm, tiếng Po
 Chạy: python3 tools/u7/kiem_cau.py   (cần máy chủ tĩnh ở gốc repo: python3 -m http.server 8766)"""
 import re, sys, json, argparse
 from playwright.sync_api import sync_playwright
-ap = argparse.ArgumentParser(); ap.add_argument('--url', default='http://127.0.0.1:8766/u7-thu/index.html'); ap.add_argument('--json'); A = ap.parse_args()
+ap = argparse.ArgumentParser(); ap.add_argument('--url', default='http://127.0.0.1:8766/u7-thu/index.html'); ap.add_argument('--json'); ap.add_argument('--them', default='tram=all', help='thêm vào địa chỉ; mặc định mở mọi trạm ôn để kiểm cả 26 trạm'); A = ap.parse_args()
 def n_sent(t):
     t = re.sub(r'[“”"*]', '', t).strip()
     return len([x for x in re.split(r'(?<=[.!?…])\s+', t) if re.search(r'\w', x)])
 with sync_playwright() as p:
-    b = p.chromium.launch(); pg = b.new_page(); pg.goto(A.url + '?ngay=0'); pg.wait_for_function('()=>!!(window.__u7&&window.__u7.walk)')
+    b = p.chromium.launch(); pg = b.new_page(); pg.goto(A.url + '?ngay=0' + ('&' + A.them if A.them else '')); pg.wait_for_function('()=>!!(window.__u7&&window.__u7.walk)')
     data = pg.evaluate('()=>window.__u7.L.map((L,i)=>({i,en:L.en,vi:L.vi,pages:window.__u7.walk(L)}))'); b.close()
 if A.json: json.dump(data, open(A.json, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 bad = 0; tot = 0; mx = 0

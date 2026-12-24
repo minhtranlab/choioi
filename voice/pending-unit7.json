@@ -1,0 +1,4201 @@
+[
+{
+"part": "u7-chung",
+"en": "Listen!",
+"vi": "Con nghe nhé!"
+},
+{
+"part": "u7-chung",
+"en": "Try again!",
+"vi": "Con thử lại nhé!"
+},
+{
+"part": "u7-chung",
+"en": "Turn the page!",
+"vi": "Con lật trang nhé!"
+},
+{
+"part": "u7-chung",
+"en": "Tap the microphone, and say it!",
+"vi": "Con chạm vào micro rồi nói nhé!"
+},
+{
+"part": "u7-chung",
+"en": "Let’s say it together!",
+"vi": "Mình cùng nói nhé!"
+},
+{
+"part": "u7-chung",
+"en": "Listen! That’s you!",
+"vi": "Nghe này, giọng của con đấy!"
+},
+{
+"part": "u7-chung",
+"en": "This is your name! Tap your name.",
+"vi": "Đây là tên của con! Con chạm vào tên mình nhé."
+},
+{
+"part": "u7-chung",
+"en": "Now tap your name!",
+"vi": "Giờ con chạm vào tên mình nhé!"
+},
+{
+"part": "u7-chung",
+"en": "That is a friend’s name.",
+"vi": "Đó là tên của một bạn khác."
+},
+{
+"part": "u7-chung",
+"en": "You found your name!",
+"vi": "Con tìm ra tên mình rồi!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found your name!",
+"vi": "Con nhìn lại và tìm ra tên mình rồi!"
+},
+{
+"part": "u7-chung",
+"en": "Hello! Hello!",
+"vi": "Xin chào! Xin chào!",
+"polly": true
+},
+{
+"part": "u7-chung",
+"en": "Hi! I’m Lam!",
+"vi": "Chào bạn! Mình là Lam!",
+"who": "Lam"
+},
+{
+"part": "u7-chung",
+"en": "Hi! I’m Na!",
+"vi": "Chào bạn! Mình là Na!",
+"who": "Na"
+},
+{
+"part": "u7-chung",
+"en": "Hi! I’m Ben!",
+"vi": "Chào bạn! Mình là Ben!",
+"who": "Ben"
+},
+{
+"part": "u7-chung",
+"en": "Keep your finger on it. Hold, hold, hold!",
+"vi": "Con giữ ngón tay thật lâu nhé. Giữ, giữ, giữ!"
+},
+{
+"part": "u7-chung",
+"en": "One.",
+"vi": "Một."
+},
+{
+"part": "u7-chung",
+"en": "Two.",
+"vi": "Hai."
+},
+{
+"part": "u7-chung",
+"en": "Three.",
+"vi": "Ba."
+},
+{
+"part": "u7-chung",
+"en": "Four.",
+"vi": "Bốn."
+},
+{
+"part": "u7-chung",
+"en": "Five.",
+"vi": "Năm."
+},
+{
+"part": "u7-chung",
+"en": "Six.",
+"vi": "Sáu."
+},
+{
+"part": "u7-chung",
+"en": "Seven.",
+"vi": "Bảy."
+},
+{
+"part": "u7-chung",
+"en": "Eight.",
+"vi": "Tám."
+},
+{
+"part": "u7-chung",
+"en": "Nine.",
+"vi": "Chín."
+},
+{
+"part": "u7-chung",
+"en": "Ten.",
+"vi": "Mười."
+},
+{
+"part": "u7-chung",
+"en": "Trace the first letter of your name, from the green dot!",
+"vi": "Con tô chữ đầu của tên mình nhé, bắt đầu từ chấm xanh!"
+},
+{
+"part": "u7-chung",
+"en": "Sign the friend card: trace your letter!",
+"vi": "Con ký tên lên thẻ bạn thú nhé: tô chữ của con!"
+},
+{
+"part": "u7-chung",
+"en": "You wrote the first letter of your name!",
+"vi": "Con viết được chữ đầu của tên mình rồi!"
+},
+{
+"part": "u7-chung",
+"en": "Eleven.",
+"vi": "Mười một."
+},
+{
+"part": "u7-chung",
+"en": "Twelve.",
+"vi": "Mười hai."
+},
+{
+"part": "u7-chung",
+"en": "Thirteen.",
+"vi": "Mười ba."
+},
+{
+"part": "u7-chung",
+"en": "Fourteen.",
+"vi": "Mười bốn."
+},
+{
+"part": "u7-chung",
+"en": "Fifteen.",
+"vi": "Mười lăm."
+},
+{
+"part": "u7-chung",
+"en": "Sixteen.",
+"vi": "Mười sáu."
+},
+{
+"part": "u7-chung",
+"en": "Seventeen.",
+"vi": "Mười bảy."
+},
+{
+"part": "u7-chung",
+"en": "Eighteen.",
+"vi": "Mười tám."
+},
+{
+"part": "u7-chung",
+"en": "Nineteen.",
+"vi": "Mười chín."
+},
+{
+"part": "u7-chung",
+"en": "Twenty.",
+"vi": "Hai mươi."
+},
+{
+"part": "u7-chung",
+"en": "A star challenge! Tap the star to try it, or turn the page.",
+"vi": "Thử thách ngôi sao đây! Con chạm vào ngôi sao để thử, hoặc lật trang."
+},
+{
+"part": "u7-chung",
+"en": "You got a challenge star!",
+"vi": "Con được một ngôi sao thử thách!"
+},
+{
+"part": "u7-chung",
+"en": "The end. What a wonderful book!",
+"vi": "Hết rồi. Cuốn sách tuyệt quá!"
+},
+{
+"part": "u7-chung",
+"en": "Tap the arrow to turn the page!",
+"vi": "Con chạm vào mũi tên để lật trang nhé!"
+},
+{
+"part": "u7-chung",
+"en": "Sign your book: trace your letter!",
+"vi": "Con ký tên lên cuốn sách nhé: tô chữ của con!"
+},
+{
+"part": "u7-chung",
+"en": "Pip has more. That is not fair! Move one to Pip’s sister.",
+"vi": "Pip có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Em gái của Pip nhé."
+},
+{
+"part": "u7-chung",
+"en": "Pip’s sister has more. That is not fair! Move one to Pip.",
+"vi": "Em gái của Pip có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Pip nhé."
+},
+{
+"part": "u7-chung",
+"en": "Lam has more. That is not fair! Move one to Na.",
+"vi": "Lam có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Na nhé."
+},
+{
+"part": "u7-chung",
+"en": "Na has more. That is not fair! Move one to Lam.",
+"vi": "Na có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Lam nhé."
+},
+{
+"part": "u7-man0",
+"en": "Good morning, Fern Bay!",
+"vi": "Chào buổi sáng, Vịnh Dương Xỉ!"
+},
+{
+"part": "u7-man0",
+"en": "The Firefly Night was so much fun!",
+"vi": "Đêm Đom Đóm vui quá là vui!",
+"who": "Lam"
+},
+{
+"part": "u7-man0",
+"en": "Look, the Ticket Book still has empty pages.",
+"vi": "Nhìn này, Sổ Vé vẫn còn mấy trang trắng.",
+"who": "Ben"
+},
+{
+"part": "u7-man0",
+"en": "Then make a book about your year!",
+"vi": "Vậy các con làm một cuốn sách về cả năm đi!",
+"nguoiNoi": "mẹ Pip"
+},
+{
+"part": "u7-man0",
+"en": "A show! A show!",
+"vi": "Diễn thôi! Diễn thôi!",
+"polly": true
+},
+{
+"part": "u7-man0",
+"en": "Tonight we can show it, at the theatre in the city!",
+"vi": "Tối nay mình mang ra diễn, ở nhà hát trong thành phố!",
+"who": "Na"
+},
+{
+"part": "u7-man0",
+"en": "So the team goes home today, and makes My Book on the way.",
+"vi": "Vậy là hôm nay cả đội lên đường về, vừa đi vừa làm cuốn “My Book”.",
+"tiengAnhTrongCauViet": [
+"My Book"
+]
+},
+{
+"part": "u7-man0",
+"en": "You found the front cover!",
+"vi": "Con tìm ra bìa trước rồi!"
+},
+{
+"part": "u7-man0",
+"en": "You looked again, and found the front cover!",
+"vi": "Con nhìn lại và tìm ra bìa trước rồi!"
+},
+{
+"part": "u7-man0",
+"en": "A book starts at the front cover. Tap the front cover!",
+"vi": "Sách bắt đầu từ bìa trước. Con chạm vào bìa trước nhé!"
+},
+{
+"part": "u7-man0",
+"en": "That is the back of the book.",
+"vi": "Đó là bìa sau của sách."
+},
+{
+"part": "u7-man0",
+"en": "Now open the book: tap it!",
+"vi": "Giờ con mở sách ra nhé: chạm vào sách đi!"
+},
+{
+"part": "u7-man0",
+"en": "We turn the pages one by one, from left to right.",
+"vi": "Mình lật từng trang một, từ trái sang phải."
+},
+{
+"part": "u7-man0",
+"en": "One page for each adventure of the year. Tap each page, and count!",
+"vi": "Mỗi chuyến phiêu lưu trong năm một trang. Con chạm vào từng trang và đếm nhé!"
+},
+{
+"part": "u7-man0",
+"en": "You counted six pages!",
+"vi": "Con đếm được sáu trang!"
+},
+{
+"part": "u7-man0",
+"en": "You looked again, and counted six pages!",
+"vi": "Con nhìn lại và đếm được sáu trang!"
+},
+{
+"part": "u7-man0",
+"en": "Ben writes a number on every page.",
+"vi": "Ben viết số lên từng trang."
+},
+{
+"part": "u7-man0",
+"en": "Whoosh, the wind mixes them all up!",
+"vi": "Vù, gió thổi các trang lộn xộn hết cả!"
+},
+{
+"part": "u7-man0",
+"en": "Put the pages back in order: tap one, two, three, up to six!",
+"vi": "Con xếp lại các trang cho đúng thứ tự nhé: chạm một, hai, ba, cho tới sáu!"
+},
+{
+"part": "u7-man0",
+"en": "One to six: the pages are in order!",
+"vi": "Từ một tới sáu: các trang đã đúng thứ tự rồi!"
+},
+{
+"part": "u7-man0",
+"en": "Not yet! Find the next number.",
+"vi": "Chưa đúng! Con tìm số tiếp theo nhé."
+},
+{
+"part": "u7-man0",
+"en": "Pip had page four all along!",
+"vi": "Hoá ra Pip cầm trang số bốn từ nãy tới giờ!"
+},
+{
+"part": "u7-man0",
+"en": "You found it: four is missing!",
+"vi": "Con tìm ra rồi: thiếu số bốn!"
+},
+{
+"part": "u7-man0",
+"en": "You looked again, and found it: four is missing!",
+"vi": "Con nhìn lại và tìm ra rồi: thiếu số bốn!"
+},
+{
+"part": "u7-man0",
+"en": "Oh no, one page is gone! Which number is missing?",
+"vi": "Ôi, mất một trang rồi! Thiếu số mấy?"
+},
+{
+"part": "u7-man0",
+"en": "That is two. Two is here.",
+"vi": "Đó là số hai. Số hai có ở đây rồi."
+},
+{
+"part": "u7-man0",
+"en": "That is seven. The pages stop at six.",
+"vi": "Đó là số bảy. Các trang chỉ tới số sáu."
+},
+{
+"part": "u7-man0",
+"en": "Now the book needs a cover.",
+"vi": "Giờ cuốn sách cần một cái bìa."
+},
+{
+"part": "u7-man0",
+"en": "And the name of the writer: you!",
+"vi": "Và tên của người viết sách nữa: chính là con!",
+"who": "Ben"
+},
+{
+"part": "u7-man0",
+"en": "Which colour do you like? Choose one for your cover!",
+"vi": "Con thích màu nào? Con chọn một màu cho bìa nhé!"
+},
+{
+"part": "u7-man0",
+"en": "Now choose a picture for it!",
+"vi": "Giờ con chọn một hình cho bìa nhé!"
+},
+{
+"part": "u7-man0",
+"en": "What a beautiful cover!",
+"vi": "Bìa sách đẹp quá!"
+},
+{
+"part": "u7-man0",
+"en": "Pip wants to sign, too.",
+"vi": "Pip cũng muốn ký tên."
+},
+{
+"part": "u7-man0",
+"en": "Foot! Foot!",
+"vi": "Chân! Chân!",
+"polly": true
+},
+{
+"part": "u7-man0",
+"en": "Pip signs with a muddy foot!",
+"vi": "Pip ký tên bằng bàn chân lấm bùn kìa!",
+"who": "Na"
+},
+{
+"part": "u7-man0",
+"en": "Mum writes leaf letters for all the friends: come to the show tonight!",
+"vi": "Mẹ Pip viết thư lá gửi tất cả các bạn: tối nay tới xem diễn nhé!"
+},
+{
+"part": "u7-man0",
+"en": "I will bring them!",
+"vi": "Để tớ mang đi!",
+"polly": true
+},
+{
+"part": "u7-man0",
+"en": "How many leaf letters? Tap each one, and count!",
+"vi": "Có mấy lá thư? Con chạm vào từng lá và đếm nhé!"
+},
+{
+"part": "u7-man0",
+"en": "You counted seven leaf letters!",
+"vi": "Con đếm được bảy lá thư!"
+},
+{
+"part": "u7-man0",
+"en": "You looked again, and counted seven leaf letters!",
+"vi": "Con nhìn lại và đếm được bảy lá thư!"
+},
+{
+"part": "u7-man0",
+"en": "You found the number seven!",
+"vi": "Con tìm ra số bảy rồi!"
+},
+{
+"part": "u7-man0",
+"en": "You looked again, and found the number seven!",
+"vi": "Con nhìn lại và tìm ra số bảy rồi!"
+},
+{
+"part": "u7-man0",
+"en": "Seven letters. Which number is seven?",
+"vi": "Bảy lá thư. Số nào là số bảy?"
+},
+{
+"part": "u7-chung",
+"en": "That is six.",
+"vi": "Đó là số sáu."
+},
+{
+"part": "u7-chung",
+"en": "That is nine.",
+"vi": "Đó là số chín."
+},
+{
+"part": "u7-man0",
+"en": "Beep, beep: the truck is here to take the team down the hill.",
+"vi": "Bíp, bíp: xe tải tới đón cả đội xuống đồi rồi."
+},
+{
+"part": "u7-man0",
+"en": "First stop: the port!",
+"vi": "Chặng đầu tiên: ra bến cảng!",
+"who": "Lam"
+},
+{
+"part": "u7-man0",
+"en": "The cover of My Book!",
+"vi": "Bìa cuốn sách của con!"
+},
+{
+"part": "u7-man0",
+"en": "Play time! Catch the leaf letters in the wind!",
+"vi": "Giờ chơi rồi! Con bắt những lá thư đang bay trong gió nhé!"
+},
+{
+"part": "u7-man0",
+"en": "Whoosh! You caught five leaf letters!",
+"vi": "Vù! Con bắt được năm lá thư!"
+},
+{
+"part": "u7-man0",
+"en": "Next: all aboard the truck!",
+"vi": "Tiếp theo: lên xe tải nào!"
+},
+{
+"part": "u7-man1",
+"en": "The truck waits on the road by the bay.",
+"vi": "Xe tải chờ trên con đường bên vịnh."
+},
+{
+"part": "u7-man1",
+"en": "Time to say goodbye, Fern Bay!",
+"vi": "Tới lúc tạm biệt Vịnh Dương Xỉ rồi!",
+"who": "Lam"
+},
+{
+"part": "u7-man1",
+"en": "Pip is coming to the city, too!",
+"vi": "Pip cũng được đi thành phố!"
+},
+{
+"part": "u7-man1",
+"en": "Look, Pip feels excited!",
+"vi": "Nhìn kìa, Pip thấy hào hứng lắm!",
+"who": "Na"
+},
+{
+"part": "u7-man1",
+"en": "Pip says goodbye to Mum. How does Pip feel?",
+"vi": "Pip chào tạm biệt mẹ. Pip cảm thấy thế nào?"
+},
+{
+"part": "u7-man1",
+"en": "You know it: Pip feels sad when Pip says goodbye.",
+"vi": "Con biết rồi: Pip thấy buồn khi phải chào tạm biệt."
+},
+{
+"part": "u7-man1",
+"en": "You looked again, and know it: Pip feels sad when Pip says goodbye.",
+"vi": "Con nhìn lại và biết rồi: Pip thấy buồn khi phải chào tạm biệt."
+},
+{
+"part": "u7-man1",
+"en": "The truck goes beep, very loud. How does Ben feel?",
+"vi": "Xe tải kêu bíp thật to. Ben cảm thấy thế nào?"
+},
+{
+"part": "u7-man1",
+"en": "You know it: Ben feels scared when it is too loud.",
+"vi": "Con biết rồi: Ben thấy sợ khi tiếng động to quá."
+},
+{
+"part": "u7-man1",
+"en": "You looked again, and know it: Ben feels scared when it is too loud.",
+"vi": "Con nhìn lại và biết rồi: Ben thấy sợ khi tiếng động to quá."
+},
+{
+"part": "u7-man1",
+"en": "Tonight is the big show! How does Na feel?",
+"vi": "Tối nay là buổi diễn lớn! Na cảm thấy thế nào?"
+},
+{
+"part": "u7-man1",
+"en": "You know it: Na feels excited when a show is coming.",
+"vi": "Con biết rồi: Na thấy hào hứng khi sắp có buổi diễn."
+},
+{
+"part": "u7-man1",
+"en": "You looked again, and know it: Na feels excited when a show is coming.",
+"vi": "Con nhìn lại và biết rồi: Na thấy hào hứng khi sắp có buổi diễn."
+},
+{
+"part": "u7-man1",
+"en": "That face is happy.",
+"vi": "Đó là khuôn mặt vui."
+},
+{
+"part": "u7-man1",
+"en": "That face is sad.",
+"vi": "Đó là khuôn mặt buồn."
+},
+{
+"part": "u7-man1",
+"en": "That face is scared.",
+"vi": "Đó là khuôn mặt sợ."
+},
+{
+"part": "u7-man1",
+"en": "That face is excited.",
+"vi": "Đó là khuôn mặt hào hứng."
+},
+{
+"part": "u7-man1",
+"en": "Lam brings the box of toys to the truck.",
+"vi": "Lam mang hộp đồ chơi ra xe."
+},
+{
+"part": "u7-man1",
+"en": "Oops, everything fell out!",
+"vi": "Ối, đồ rơi ra hết rồi!",
+"who": "Lam"
+},
+{
+"part": "u7-man1",
+"en": "Help Lam pack. Put the ball in the box!",
+"vi": "Con giúp Lam xếp đồ nhé. Con bỏ quả bóng vào trong hộp!"
+},
+{
+"part": "u7-man1",
+"en": "In the box: inside it.",
+"vi": "Vào trong hộp: ở bên trong cái hộp."
+},
+{
+"part": "u7-man1",
+"en": "Put the hat on the table!",
+"vi": "Con đặt cái mũ lên trên bàn!"
+},
+{
+"part": "u7-man1",
+"en": "On the table: on top of it.",
+"vi": "Lên trên bàn: ở phía trên mặt bàn."
+},
+{
+"part": "u7-man1",
+"en": "Put the bag under the table!",
+"vi": "Con để cái túi xuống dưới bàn!"
+},
+{
+"part": "u7-man1",
+"en": "In, on, under: all packed!",
+"vi": "Trong, trên, dưới: xếp xong hết rồi!"
+},
+{
+"part": "u7-man1",
+"en": "Under the table: down below it.",
+"vi": "Dưới bàn: ở bên dưới mặt bàn."
+},
+{
+"part": "u7-man1",
+"en": "In the box, Ben finds the old treasure map.",
+"vi": "Trong hộp, Ben thấy lại tấm bản đồ kho báu ngày nào."
+},
+{
+"part": "u7-man1",
+"en": "Our first adventure: I feel proud!",
+"vi": "Chuyến phiêu lưu đầu tiên của tụi mình: mình thấy tự hào ghê!",
+"who": "Ben"
+},
+{
+"part": "u7-chung",
+"en": "Look at the faces. Who is surprised?",
+"vi": "Con nhìn các khuôn mặt nhé. Ai đang ngạc nhiên?"
+},
+{
+"part": "u7-chung",
+"en": "You found the surprised face!",
+"vi": "Con tìm ra khuôn mặt ngạc nhiên rồi!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found the surprised face!",
+"vi": "Con nhìn lại và tìm ra khuôn mặt ngạc nhiên rồi!"
+},
+{
+"part": "u7-chung",
+"en": "Who is angry?",
+"vi": "Ai đang giận?"
+},
+{
+"part": "u7-chung",
+"en": "You found the angry face!",
+"vi": "Con tìm ra khuôn mặt giận rồi!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found the angry face!",
+"vi": "Con nhìn lại và tìm ra khuôn mặt giận rồi!"
+},
+{
+"part": "u7-chung",
+"en": "And who is tired?",
+"vi": "Còn ai đang mệt?"
+},
+{
+"part": "u7-chung",
+"en": "You found the tired face!",
+"vi": "Con tìm ra khuôn mặt mệt rồi!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found the tired face!",
+"vi": "Con nhìn lại và tìm ra khuôn mặt mệt rồi!"
+},
+{
+"part": "u7-chung",
+"en": "Lam is surprised.",
+"vi": "Lam đang ngạc nhiên."
+},
+{
+"part": "u7-chung",
+"en": "Na is tired.",
+"vi": "Na đang mệt."
+},
+{
+"part": "u7-chung",
+"en": "Ben is angry.",
+"vi": "Ben đang giận."
+},
+{
+"part": "u7-chung",
+"en": "Quick eyes! How many dots?",
+"vi": "Mắt tinh nào! Có mấy chấm?"
+},
+{
+"part": "u7-chung",
+"en": "You saw three, without counting!",
+"vi": "Con nhìn ra ba mà không cần đếm!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and saw three, without counting!",
+"vi": "Con nhìn lại và nhìn ra ba mà không cần đếm!"
+},
+{
+"part": "u7-chung",
+"en": "And now, how many dots?",
+"vi": "Còn bây giờ, có mấy chấm?"
+},
+{
+"part": "u7-chung",
+"en": "You saw two, without counting!",
+"vi": "Con nhìn ra hai mà không cần đếm!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and saw two, without counting!",
+"vi": "Con nhìn lại và nhìn ra hai mà không cần đếm!"
+},
+{
+"part": "u7-chung",
+"en": "That is one.",
+"vi": "Đó là một."
+},
+{
+"part": "u7-chung",
+"en": "That is two.",
+"vi": "Đó là hai."
+},
+{
+"part": "u7-chung",
+"en": "That is three.",
+"vi": "Đó là ba."
+},
+{
+"part": "u7-chung",
+"en": "Tap the rectangle!",
+"vi": "Con chạm vào hình chữ nhật nhé!"
+},
+{
+"part": "u7-chung",
+"en": "You found the rectangle!",
+"vi": "Con tìm ra hình chữ nhật rồi!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found the rectangle!",
+"vi": "Con nhìn lại và tìm ra hình chữ nhật rồi!"
+},
+{
+"part": "u7-chung",
+"en": "Which shape has no corners?",
+"vi": "Hình nào không có góc?"
+},
+{
+"part": "u7-chung",
+"en": "You found it: a circle has no corners!",
+"vi": "Con tìm ra rồi: hình tròn không có góc!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found it: a circle has no corners!",
+"vi": "Con nhìn lại và tìm ra rồi: hình tròn không có góc!"
+},
+{
+"part": "u7-chung",
+"en": "Which shape has three corners?",
+"vi": "Hình nào có ba góc?"
+},
+{
+"part": "u7-chung",
+"en": "You found it: a triangle has three corners!",
+"vi": "Con tìm ra rồi: hình tam giác có ba góc!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found it: a triangle has three corners!",
+"vi": "Con nhìn lại và tìm ra rồi: hình tam giác có ba góc!"
+},
+{
+"part": "u7-chung",
+"en": "That is a circle.",
+"vi": "Đó là hình tròn."
+},
+{
+"part": "u7-chung",
+"en": "That is a square.",
+"vi": "Đó là hình vuông."
+},
+{
+"part": "u7-chung",
+"en": "That is a rectangle.",
+"vi": "Đó là hình chữ nhật."
+},
+{
+"part": "u7-chung",
+"en": "That is a triangle.",
+"vi": "Đó là hình tam giác."
+},
+{
+"part": "u7-chung",
+"en": "Listen! What makes this sound?",
+"vi": "Con nghe nhé! Cái gì kêu thế?"
+},
+{
+"part": "u7-chung",
+"en": "You heard it: a drum!",
+"vi": "Con nghe ra rồi: cái trống!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and heard it: a drum!",
+"vi": "Con nhìn lại và nghe ra rồi: cái trống!"
+},
+{
+"part": "u7-chung",
+"en": "And this sound?",
+"vi": "Còn tiếng này?"
+},
+{
+"part": "u7-chung",
+"en": "You heard it: a bell!",
+"vi": "Con nghe ra rồi: cái chuông!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and heard it: a bell!",
+"vi": "Con nhìn lại và nghe ra rồi: cái chuông!"
+},
+{
+"part": "u7-chung",
+"en": "And who is this?",
+"vi": "Còn đây là ai?"
+},
+{
+"part": "u7-chung",
+"en": "You heard it: a cat!",
+"vi": "Con nghe ra rồi: con mèo!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and heard it: a cat!",
+"vi": "Con nhìn lại và nghe ra rồi: con mèo!"
+},
+{
+"part": "u7-chung",
+"en": "That is a bell.",
+"vi": "Đó là cái chuông."
+},
+{
+"part": "u7-chung",
+"en": "That is a drum.",
+"vi": "Đó là cái trống."
+},
+{
+"part": "u7-chung",
+"en": "That is a dog.",
+"vi": "Đó là con chó."
+},
+{
+"part": "u7-chung",
+"en": "That is a cat.",
+"vi": "Đó là con mèo."
+},
+{
+"part": "u7-man1",
+"en": "Now, page one of My Book: a page about feelings.",
+"vi": "Giờ làm trang một của “My Book”: trang nói về cảm xúc.",
+"tiengAnhTrongCauViet": [
+"My Book"
+]
+},
+{
+"part": "u7-man1",
+"en": "How do you feel today?",
+"vi": "Hôm nay bạn cảm thấy thế nào?",
+"who": "Na"
+},
+{
+"part": "u7-chung",
+"en": "Tap a sticker, or draw with the crayons. Then tap the green tick!",
+"vi": "Con chạm vào hình dán, hoặc vẽ bằng bút màu. Xong thì chạm dấu tích xanh nhé!"
+},
+{
+"part": "u7-chung",
+"en": "What a lovely picture!",
+"vi": "Bức tranh đẹp quá!"
+},
+{
+"part": "u7-man1",
+"en": "How do you feel? Choose one for your page!",
+"vi": "Con cảm thấy thế nào? Con chọn một câu cho trang của mình nhé!"
+},
+{
+"part": "u7-man1",
+"en": "Page one says how you feel!",
+"vi": "Trang một đã nói con cảm thấy thế nào rồi!"
+},
+{
+"part": "u7-man1",
+"en": "I feel happy.",
+"vi": "Con thấy vui.",
+"who": "Na"
+},
+{
+"part": "u7-man1",
+"en": "I feel excited.",
+"vi": "Con thấy hào hứng.",
+"who": "Na"
+},
+{
+"part": "u7-chung",
+"en": "I feel proud.",
+"vi": "Con thấy tự hào.",
+"who": "Na"
+},
+{
+"part": "u7-man1",
+"en": "Pip climbs into the truck.",
+"vi": "Pip leo lên thùng xe."
+},
+{
+"part": "u7-man1",
+"en": "I will push: one, two, whoa!",
+"vi": "Để mình đẩy: một, hai, ối!",
+"who": "Lam"
+},
+{
+"part": "u7-man1",
+"en": "Beep! Beep!",
+"vi": "Bíp! Bíp!",
+"polly": true
+},
+{
+"part": "u7-man1",
+"en": "You helped a sad friend!",
+"vi": "Con đã giúp một bạn đang buồn!"
+},
+{
+"part": "u7-man1",
+"en": "You looked again, and helped a sad friend!",
+"vi": "Con nhìn lại và đã giúp một bạn đang buồn!"
+},
+{
+"part": "u7-man1",
+"en": "Pip’s little sister is sad: Pip is going away. What can we do to help?",
+"vi": "Em gái của Pip đang buồn: Pip sắp đi xa. Mình làm gì để giúp em?"
+},
+{
+"part": "u7-man1",
+"en": "Walking away does not help a sad friend.",
+"vi": "Bỏ đi thì không giúp được bạn đang buồn."
+},
+{
+"part": "u7-man1",
+"en": "Red boxes on the red mat, blue boxes on the blue mat!",
+"vi": "Hộp đỏ lên thảm đỏ, hộp xanh lên thảm xanh nhé!"
+},
+{
+"part": "u7-man1",
+"en": "You sorted by colour!",
+"vi": "Con xếp theo màu rồi!"
+},
+{
+"part": "u7-man1",
+"en": "You looked again, and sorted by colour!",
+"vi": "Con nhìn lại và xếp theo màu rồi!"
+},
+{
+"part": "u7-chung",
+"en": "Look at the colour.",
+"vi": "Con nhìn màu nhé."
+},
+{
+"part": "u7-man1",
+"en": "Look at this mat: They are all red.",
+"vi": "Nhìn tấm thảm này xem: Tất cả đều màu đỏ.",
+"who": "Lam"
+},
+{
+"part": "u7-man1",
+"en": "They are all red.",
+"vi": "Tất cả đều màu đỏ.",
+"who": "Lam"
+},
+{
+"part": "u7-man1",
+"en": "See you tonight, at the show!",
+"vi": "Hẹn tối nay gặp ở buổi diễn nhé!",
+"nguoiNoi": "mẹ Pip"
+},
+{
+"part": "u7-man1",
+"en": "Everyone waves, and the truck rolls down to the port.",
+"vi": "Ai cũng vẫy tay, rồi xe tải lăn bánh xuống bến cảng."
+},
+{
+"part": "u7-chung",
+"en": "Put your page in the book!",
+"vi": "Con đặt trang của mình vào sách nhé!"
+},
+{
+"part": "u7-man1",
+"en": "Page one is in your book!",
+"vi": "Trang một đã nằm trong sách rồi!"
+},
+{
+"part": "u7-man1",
+"en": "Page one: how you feel!",
+"vi": "Trang một: con cảm thấy thế nào!"
+},
+{
+"part": "u7-man1",
+"en": "Play time! Send hearts to Pip’s little sister!",
+"vi": "Giờ chơi rồi! Con gửi những trái tim cho em gái của Pip nhé!"
+},
+{
+"part": "u7-man1",
+"en": "So many hearts! She feels happy now.",
+"vi": "Nhiều trái tim quá! Giờ em ấy vui rồi."
+},
+{
+"part": "u7-man1",
+"en": "Next: a boat on the river.",
+"vi": "Tiếp theo: một chiếc thuyền trên sông."
+},
+{
+"part": "u7-man2",
+"en": "At the port, the team gets on a boat.",
+"vi": "Ở bến cảng, cả đội xuống một chiếc thuyền."
+},
+{
+"part": "u7-man2",
+"en": "Putt, putt: the river takes us to the train!",
+"vi": "Phành phạch: con sông đưa mình tới chỗ tàu hoả!",
+"who": "Na"
+},
+{
+"part": "u7-man2",
+"en": "Look, the green hill where we found Pip!",
+"vi": "Nhìn kìa, ngọn đồi xanh nơi tụi mình gặp Pip!",
+"who": "Ben"
+},
+{
+"part": "u7-man2",
+"en": "Pip waves at the hill.",
+"vi": "Pip vẫy tay chào ngọn đồi."
+},
+{
+"part": "u7-man2",
+"en": "The boat rocks, and Lam stretches. Tap Lam’s shoulder, then tap his knee!",
+"vi": "Thuyền lắc lư, Lam vươn vai. Con chạm vào vai của Lam, rồi chạm vào đầu gối nhé!"
+},
+{
+"part": "u7-man2",
+"en": "Shoulder, then knee: two steps!",
+"vi": "Vai, rồi đầu gối: con làm đủ hai bước!"
+},
+{
+"part": "u7-man2",
+"en": "First, his shoulder.",
+"vi": "Trước tiên là vai."
+},
+{
+"part": "u7-man2",
+"en": "Then, his knee.",
+"vi": "Sau đó là đầu gối."
+},
+{
+"part": "u7-man2",
+"en": "You found Lam’s toes!",
+"vi": "Con tìm ra ngón chân của Lam rồi!"
+},
+{
+"part": "u7-man2",
+"en": "You looked again, and found Lam’s toes!",
+"vi": "Con nhìn lại và tìm ra ngón chân của Lam rồi!"
+},
+{
+"part": "u7-man2",
+"en": "And where are Lam’s toes?",
+"vi": "Còn ngón chân của Lam ở đâu?"
+},
+{
+"part": "u7-man2",
+"en": "That is his shoulder.",
+"vi": "Đó là vai."
+},
+{
+"part": "u7-man2",
+"en": "That is his knee.",
+"vi": "Đó là đầu gối."
+},
+{
+"part": "u7-man2",
+"en": "Splash, fish jump up from the river!",
+"vi": "Tõm, mấy con cá nhảy lên khỏi mặt sông!"
+},
+{
+"part": "u7-man2",
+"en": "One, two, three fish!",
+"vi": "Một, hai, ba con cá!",
+"who": "Na"
+},
+{
+"part": "u7-man2",
+"en": "You know it: three and one more is four!",
+"vi": "Con biết rồi: ba thêm một là bốn!"
+},
+{
+"part": "u7-man2",
+"en": "You looked again, and know it: three and one more is four!",
+"vi": "Con nhìn lại và biết rồi: ba thêm một là bốn!"
+},
+{
+"part": "u7-man2",
+"en": "Three fish, and one more jumps up. How many fish now?",
+"vi": "Ba con cá, thêm một con nữa nhảy lên. Giờ có mấy con cá?"
+},
+{
+"part": "u7-man2",
+"en": "Three was before. Now there is one more.",
+"vi": "Ba là lúc nãy. Giờ có thêm một con."
+},
+{
+"part": "u7-man2",
+"en": "Count again: one, two, three, four.",
+"vi": "Con đếm lại nhé: một, hai, ba, bốn."
+},
+{
+"part": "u7-man2",
+"en": "Tap the big fish!",
+"vi": "Con chạm vào con cá to nhé!"
+},
+{
+"part": "u7-man2",
+"en": "You found the big fish!",
+"vi": "Con tìm ra con cá to rồi!"
+},
+{
+"part": "u7-man2",
+"en": "You looked again, and found the big fish!",
+"vi": "Con nhìn lại và tìm ra con cá to rồi!"
+},
+{
+"part": "u7-man2",
+"en": "Now tap a small fish!",
+"vi": "Giờ con chạm vào một con cá nhỏ nhé!"
+},
+{
+"part": "u7-man2",
+"en": "You found a small fish!",
+"vi": "Con tìm ra một con cá nhỏ rồi!"
+},
+{
+"part": "u7-man2",
+"en": "You looked again, and found a small fish!",
+"vi": "Con nhìn lại và tìm ra một con cá nhỏ rồi!"
+},
+{
+"part": "u7-man2",
+"en": "That fish is small.",
+"vi": "Con cá đó nhỏ."
+},
+{
+"part": "u7-man2",
+"en": "That fish is big.",
+"vi": "Con cá đó to."
+},
+{
+"part": "u7-man2",
+"en": "Pip looks and looks at the fish in the water.",
+"vi": "Pip cứ nhìn mãi mấy con cá dưới nước."
+},
+{
+"part": "u7-man2",
+"en": "Careful, Pip: do not fall in!",
+"vi": "Cẩn thận đó Pip: kẻo ngã xuống sông!",
+"who": "Ben"
+},
+{
+"part": "u7-chung",
+"en": "How many shells? Tap each shell, and count!",
+"vi": "Có mấy cái vỏ sò? Con chạm vào từng cái và đếm nhé!"
+},
+{
+"part": "u7-chung",
+"en": "You counted eight shells!",
+"vi": "Con đếm được tám cái vỏ sò!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and counted eight shells!",
+"vi": "Con nhìn lại và đếm được tám cái vỏ sò!"
+},
+{
+"part": "u7-chung",
+"en": "We smell the flower. Which part of the body do we use?",
+"vi": "Mình ngửi bông hoa. Mình dùng bộ phận nào?"
+},
+{
+"part": "u7-chung",
+"en": "You know it: we smell with our nose!",
+"vi": "Con biết rồi: mình ngửi bằng mũi!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and know it: we smell with our nose!",
+"vi": "Con nhìn lại và biết rồi: mình ngửi bằng mũi!"
+},
+{
+"part": "u7-chung",
+"en": "We hear the drum. Which part do we use?",
+"vi": "Mình nghe tiếng trống. Mình dùng bộ phận nào?"
+},
+{
+"part": "u7-chung",
+"en": "You know it: we hear with our ears!",
+"vi": "Con biết rồi: mình nghe bằng tai!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and know it: we hear with our ears!",
+"vi": "Con nhìn lại và biết rồi: mình nghe bằng tai!"
+},
+{
+"part": "u7-chung",
+"en": "We taste the cake. Which part do we use?",
+"vi": "Mình nếm cái bánh. Mình dùng bộ phận nào?"
+},
+{
+"part": "u7-chung",
+"en": "You know it: we taste with our tongue!",
+"vi": "Con biết rồi: mình nếm bằng lưỡi!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and know it: we taste with our tongue!",
+"vi": "Con nhìn lại và biết rồi: mình nếm bằng lưỡi!"
+},
+{
+"part": "u7-chung",
+"en": "Those are eyes: we see with our eyes.",
+"vi": "Đó là mắt: mình nhìn bằng mắt."
+},
+{
+"part": "u7-chung",
+"en": "Those are ears: we hear with our ears.",
+"vi": "Đó là tai: mình nghe bằng tai."
+},
+{
+"part": "u7-chung",
+"en": "That is a nose: we smell with our nose.",
+"vi": "Đó là mũi: mình ngửi bằng mũi."
+},
+{
+"part": "u7-chung",
+"en": "That is a tongue: we taste with our tongue.",
+"vi": "Đó là lưỡi: mình nếm bằng lưỡi."
+},
+{
+"part": "u7-chung",
+"en": "Cat, hat: they rhyme!",
+"vi": "“Cat”, “hat”: hai từ vần với nhau!",
+"tiengAnhTrongCauViet": [
+"Cat",
+"hat"
+]
+},
+{
+"part": "u7-chung",
+"en": "Cat. Which one rhymes with cat: hat, or dog?",
+"vi": "“Cat”. Từ nào vần với “cat”: “hat” hay “dog”?",
+"tiengAnhTrongCauViet": [
+"Cat",
+"cat",
+"hat",
+"dog"
+]
+},
+{
+"part": "u7-chung",
+"en": "Cat, dog: they do not rhyme.",
+"vi": "“Cat”, “dog”: hai từ này không vần với nhau.",
+"tiengAnhTrongCauViet": [
+"Cat",
+"dog"
+]
+},
+{
+"part": "u7-chung",
+"en": "Fish, dish: they rhyme!",
+"vi": "“Fish”, “dish”: hai từ vần với nhau!",
+"tiengAnhTrongCauViet": [
+"Fish",
+"dish"
+]
+},
+{
+"part": "u7-chung",
+"en": "Fish. Which one rhymes with fish: cake, or dish?",
+"vi": "“Fish”. Từ nào vần với “fish”: “cake” hay “dish”?",
+"tiengAnhTrongCauViet": [
+"Fish",
+"fish",
+"cake",
+"dish"
+]
+},
+{
+"part": "u7-chung",
+"en": "Fish, cake: they do not rhyme.",
+"vi": "“Fish”, “cake”: hai từ này không vần với nhau.",
+"tiengAnhTrongCauViet": [
+"Fish",
+"cake"
+]
+},
+{
+"part": "u7-chung",
+"en": "Sun, sock: they start the same!",
+"vi": "“Sun”, “sock”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Sun",
+"sock"
+]
+},
+{
+"part": "u7-chung",
+"en": "Sun. Which one starts like sun: sock, or ball?",
+"vi": "“Sun”. Từ nào bắt đầu giống “sun”: “sock” hay “ball”?",
+"tiengAnhTrongCauViet": [
+"Sun",
+"sun",
+"sock",
+"ball"
+]
+},
+{
+"part": "u7-chung",
+"en": "Sun, ball: they do not start the same.",
+"vi": "“Sun”, “ball”: hai từ này bắt đầu không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Sun",
+"ball"
+]
+},
+{
+"part": "u7-chung",
+"en": "Pig, pan: they start the same!",
+"vi": "“Pig”, “pan”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Pig",
+"pan"
+]
+},
+{
+"part": "u7-chung",
+"en": "Pig. Which one starts like pig: dog, or pan?",
+"vi": "“Pig”. Từ nào bắt đầu giống “pig”: “dog” hay “pan”?",
+"tiengAnhTrongCauViet": [
+"Pig",
+"pig",
+"dog",
+"pan"
+]
+},
+{
+"part": "u7-chung",
+"en": "Pig, dog: they do not start the same.",
+"vi": "“Pig”, “dog”: hai từ này bắt đầu không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Pig",
+"dog"
+]
+},
+{
+"part": "u7-man2",
+"en": "Now, page two of My Book: a page about your body and your senses.",
+"vi": "Giờ làm trang hai của “My Book”: trang nói về cơ thể và các giác quan.",
+"tiengAnhTrongCauViet": [
+"My Book"
+]
+},
+{
+"part": "u7-man2",
+"en": "What can you see, hear and smell on the river?",
+"vi": "Trên sông, bạn nhìn thấy gì, nghe thấy gì, ngửi thấy gì?",
+"who": "Lam"
+},
+{
+"part": "u7-man2",
+"en": "What does your page say? Choose one!",
+"vi": "Trang của con nói gì? Con chọn một câu nhé!"
+},
+{
+"part": "u7-man2",
+"en": "Page two tells about your senses!",
+"vi": "Trang hai đã kể về giác quan của con rồi!"
+},
+{
+"part": "u7-man2",
+"en": "I see with my eyes.",
+"vi": "Con nhìn bằng mắt.",
+"who": "Lam"
+},
+{
+"part": "u7-man2",
+"en": "I hear with my ears.",
+"vi": "Con nghe bằng tai.",
+"who": "Lam"
+},
+{
+"part": "u7-man2",
+"en": "I smell with my nose.",
+"vi": "Con ngửi bằng mũi.",
+"who": "Lam"
+},
+{
+"part": "u7-man2",
+"en": "Pip leans out to see one more fish.",
+"vi": "Pip nhoài người ra xem thêm một con cá."
+},
+{
+"part": "u7-man2",
+"en": "Brr, the water is cold!",
+"vi": "Brr, nước lạnh quá!",
+"who": "Ben"
+},
+{
+"part": "u7-man2",
+"en": "Cold! Cold!",
+"vi": "Lạnh! Lạnh!",
+"polly": true
+},
+{
+"part": "u7-man2",
+"en": "Put the sounds together: which animal is it?",
+"vi": "Con ghép các âm lại nhé: đó là con gì?"
+},
+{
+"part": "u7-man2",
+"en": "You did it: c, a, t makes cat!",
+"vi": "Con làm được rồi: “c, a, t” ghép lại là “cat”!",
+"tiengAnhTrongCauViet": [
+"c, a, t",
+"cat"
+]
+},
+{
+"part": "u7-man2",
+"en": "You looked again, and did it: c, a, t makes cat!",
+"vi": "Con nhìn lại và làm được rồi: “c, a, t” ghép lại là “cat”!",
+"tiengAnhTrongCauViet": [
+"c, a, t",
+"cat"
+]
+},
+{
+"part": "u7-man2",
+"en": "c… a… t.",
+"vi": "“c… a… t.”",
+"polly": true,
+"ghiChu": "ghép âm: đọc từng ÂM rời (ví dụ /k/ /æ/ /t/), không đọc tên chữ",
+"tiengAnhTrongCauViet": [
+"c… a… t."
+]
+},
+{
+"part": "u7-man2",
+"en": "And which animal is this?",
+"vi": "Còn đây là con gì?"
+},
+{
+"part": "u7-man2",
+"en": "You did it: d, o, g makes dog!",
+"vi": "Con làm được rồi: “d, o, g” ghép lại là “dog”!",
+"tiengAnhTrongCauViet": [
+"d, o, g",
+"dog"
+]
+},
+{
+"part": "u7-man2",
+"en": "You looked again, and did it: d, o, g makes dog!",
+"vi": "Con nhìn lại và làm được rồi: “d, o, g” ghép lại là “dog”!",
+"tiengAnhTrongCauViet": [
+"d, o, g",
+"dog"
+]
+},
+{
+"part": "u7-man2",
+"en": "d… o… g.",
+"vi": "“d… o… g.”",
+"polly": true,
+"ghiChu": "ghép âm: đọc từng ÂM rời (ví dụ /k/ /æ/ /t/), không đọc tên chữ",
+"tiengAnhTrongCauViet": [
+"d… o… g."
+]
+},
+{
+"part": "u7-man2",
+"en": "And this one?",
+"vi": "Còn con này?"
+},
+{
+"part": "u7-man2",
+"en": "You did it: p, i, g makes pig!",
+"vi": "Con làm được rồi: “p, i, g” ghép lại là “pig”!",
+"tiengAnhTrongCauViet": [
+"p, i, g",
+"pig"
+]
+},
+{
+"part": "u7-man2",
+"en": "You looked again, and did it: p, i, g makes pig!",
+"vi": "Con nhìn lại và làm được rồi: “p, i, g” ghép lại là “pig”!",
+"tiengAnhTrongCauViet": [
+"p, i, g",
+"pig"
+]
+},
+{
+"part": "u7-man2",
+"en": "p… i… g.",
+"vi": "“p… i… g.”",
+"polly": true,
+"ghiChu": "ghép âm: đọc từng ÂM rời (ví dụ /k/ /æ/ /t/), không đọc tên chữ",
+"tiengAnhTrongCauViet": [
+"p… i… g."
+]
+},
+{
+"part": "u7-man2",
+"en": "That is a pig.",
+"vi": "Đó là con lợn."
+},
+{
+"part": "u7-man2",
+"en": "You know it: the ice cream feels cold!",
+"vi": "Con biết rồi: que kem thì lạnh!"
+},
+{
+"part": "u7-man2",
+"en": "You looked again, and know it: the ice cream feels cold!",
+"vi": "Con nhìn lại và biết rồi: que kem thì lạnh!"
+},
+{
+"part": "u7-man2",
+"en": "Touch with your hands. Which one feels cold?",
+"vi": "Con sờ bằng tay nhé. Thứ nào lạnh?"
+},
+{
+"part": "u7-man2",
+"en": "The cup feels hot.",
+"vi": "Cái cốc thì nóng."
+},
+{
+"part": "u7-man2",
+"en": "You know it: the tree bark feels rough!",
+"vi": "Con biết rồi: vỏ cây thì sần sùi!"
+},
+{
+"part": "u7-man2",
+"en": "You looked again, and know it: the tree bark feels rough!",
+"vi": "Con nhìn lại và biết rồi: vỏ cây thì sần sùi!"
+},
+{
+"part": "u7-man2",
+"en": "Which one feels rough?",
+"vi": "Thứ nào sần sùi?"
+},
+{
+"part": "u7-man2",
+"en": "The stone feels smooth.",
+"vi": "Viên sỏi thì trơn nhẵn."
+},
+{
+"part": "u7-man2",
+"en": "You know it: the drum is loud!",
+"vi": "Con biết rồi: cái trống kêu to!"
+},
+{
+"part": "u7-man2",
+"en": "You looked again, and know it: the drum is loud!",
+"vi": "Con nhìn lại và biết rồi: cái trống kêu to!"
+},
+{
+"part": "u7-man2",
+"en": "Listen with your ears. Which one is loud?",
+"vi": "Con nghe bằng tai nhé. Thứ nào kêu to?"
+},
+{
+"part": "u7-man2",
+"en": "A feather is very quiet.",
+"vi": "Chiếc lông vũ thì khẽ lắm."
+},
+{
+"part": "u7-man2",
+"en": "Polly flies a leaf letter up to the friends on the green hill.",
+"vi": "Polly bay mang một lá thư lên cho các bạn trên ngọn đồi xanh."
+},
+{
+"part": "u7-man2",
+"en": "And here is the train station!",
+"vi": "Còn đây là nhà ga rồi!",
+"who": "Na"
+},
+{
+"part": "u7-man2",
+"en": "Page two is in your book!",
+"vi": "Trang hai đã nằm trong sách rồi!"
+},
+{
+"part": "u7-man2",
+"en": "Page two: your body and your senses!",
+"vi": "Trang hai: cơ thể và các giác quan!"
+},
+{
+"part": "u7-man2",
+"en": "Play time! Tap the shells, and make music!",
+"vi": "Giờ chơi rồi! Con chạm vào các vỏ sò để chơi nhạc nhé!"
+},
+{
+"part": "u7-man2",
+"en": "Ting, ting! What a happy river song!",
+"vi": "Tinh, tinh! Bài nhạc trên sông vui quá!"
+},
+{
+"part": "u7-man2",
+"en": "Next: lunch at the train station.",
+"vi": "Tiếp theo: ăn trưa ở nhà ga."
+},
+{
+"part": "u7-man3",
+"en": "At the station, the train is not here yet.",
+"vi": "Ở nhà ga, tàu vẫn chưa tới."
+},
+{
+"part": "u7-man3",
+"en": "I am so hungry: let’s buy lunch!",
+"vi": "Mình đói quá: mình mua đồ ăn trưa đi!",
+"who": "Lam"
+},
+{
+"part": "u7-man3",
+"en": "At the food stand, there is an old friend: the fruit seller!",
+"vi": "Ở quầy đồ ăn có một người quen cũ: cô bán trái cây!"
+},
+{
+"part": "u7-man3",
+"en": "Hello, please come to our show tonight!",
+"vi": "Con chào cô, tối nay cô tới xem tụi con diễn nhé!",
+"who": "Na"
+},
+{
+"part": "u7-man3",
+"en": "My turn: Can I have eight bananas, please?",
+"vi": "Tới lượt mình: Cho con xin tám quả chuối ạ?",
+"who": "Na"
+},
+{
+"part": "u7-man3",
+"en": "Can I have eight bananas, please?",
+"vi": "Cho con xin tám quả chuối ạ?",
+"who": "Na"
+},
+{
+"part": "u7-man3",
+"en": "You matched them: eight bananas, number eight!",
+"vi": "Con ghép đúng rồi: tám quả chuối, số tám!"
+},
+{
+"part": "u7-man3",
+"en": "You looked again, and matched them: eight bananas, number eight!",
+"vi": "Con nhìn lại và ghép đúng rồi: tám quả chuối, số tám!"
+},
+{
+"part": "u7-man3",
+"en": "Which number goes with these bananas?",
+"vi": "Số nào đi với chỗ chuối này?"
+},
+{
+"part": "u7-man3",
+"en": "That is six. Count the bananas again.",
+"vi": "Đó là số sáu. Con đếm lại chuối nhé."
+},
+{
+"part": "u7-man3",
+"en": "That is nine. Count the bananas again.",
+"vi": "Đó là số chín. Con đếm lại chuối nhé."
+},
+{
+"part": "u7-man3",
+"en": "Toot, toot! Here comes the train.",
+"vi": "Tu tu! Tàu tới rồi."
+},
+{
+"part": "u7-man3",
+"en": "All aboard!",
+"vi": "Mời lên tàu!",
+"polly": true
+},
+{
+"part": "u7-man3",
+"en": "Pack the lunch. Fruit goes here, drinks go there!",
+"vi": "Con xếp bữa trưa nhé. Trái cây để bên này, thức uống để bên kia!"
+},
+{
+"part": "u7-man3",
+"en": "Fruit and drinks: all packed!",
+"vi": "Trái cây và thức uống: xếp xong cả rồi!"
+},
+{
+"part": "u7-man3",
+"en": "An apple is a fruit.",
+"vi": "Táo là trái cây."
+},
+{
+"part": "u7-man3",
+"en": "A banana is a fruit.",
+"vi": "Chuối là trái cây."
+},
+{
+"part": "u7-man3",
+"en": "Milk is a drink.",
+"vi": "Sữa là thức uống."
+},
+{
+"part": "u7-man3",
+"en": "Orange juice is a drink.",
+"vi": "Nước cam là thức uống."
+},
+{
+"part": "u7-man3",
+"en": "Which one is sour?",
+"vi": "Món nào chua?"
+},
+{
+"part": "u7-man3",
+"en": "You know it: a lemon is sour!",
+"vi": "Con biết rồi: quả chanh thì chua!"
+},
+{
+"part": "u7-man3",
+"en": "You looked again, and know it: a lemon is sour!",
+"vi": "Con nhìn lại và biết rồi: quả chanh thì chua!"
+},
+{
+"part": "u7-man3",
+"en": "And which one is sweet?",
+"vi": "Còn món nào ngọt?"
+},
+{
+"part": "u7-man3",
+"en": "You know it: cake is sweet!",
+"vi": "Con biết rồi: bánh kem thì ngọt!"
+},
+{
+"part": "u7-man3",
+"en": "You looked again, and know it: cake is sweet!",
+"vi": "Con nhìn lại và biết rồi: bánh kem thì ngọt!"
+},
+{
+"part": "u7-man3",
+"en": "A lemon is sour.",
+"vi": "Quả chanh thì chua."
+},
+{
+"part": "u7-man3",
+"en": "Cake is sweet.",
+"vi": "Bánh kem thì ngọt."
+},
+{
+"part": "u7-man3",
+"en": "That is bread.",
+"vi": "Đó là bánh mì."
+},
+{
+"part": "u7-man3",
+"en": "Everyone gets on the train, with lunch for the trip.",
+"vi": "Cả đội lên tàu, mang theo bữa trưa để ăn dọc đường."
+},
+{
+"part": "u7-man3",
+"en": "Pip, do not eat it all now!",
+"vi": "Pip ơi, đừng ăn hết bây giờ nha!",
+"who": "Ben"
+},
+{
+"part": "u7-chung",
+"en": "You know it: seven comes after six!",
+"vi": "Con biết rồi: bảy đứng liền sau sáu!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and know it: seven comes after six!",
+"vi": "Con nhìn lại và biết rồi: bảy đứng liền sau sáu!"
+},
+{
+"part": "u7-chung",
+"en": "Five, six… which number comes after six?",
+"vi": "Năm, sáu… Số nào đứng liền sau số sáu?"
+},
+{
+"part": "u7-chung",
+"en": "That is four.",
+"vi": "Đó là số bốn."
+},
+{
+"part": "u7-chung",
+"en": "You know it: three comes before four!",
+"vi": "Con biết rồi: ba đứng liền trước bốn!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and know it: three comes before four!",
+"vi": "Con nhìn lại và biết rồi: ba đứng liền trước bốn!"
+},
+{
+"part": "u7-chung",
+"en": "Which number comes before four?",
+"vi": "Số nào đứng liền trước số bốn?"
+},
+{
+"part": "u7-chung",
+"en": "That is five.",
+"vi": "Đó là số năm."
+},
+{
+"part": "u7-chung",
+"en": "That is eight.",
+"vi": "Đó là số tám."
+},
+{
+"part": "u7-chung",
+"en": "Apples and oranges. Which plate has more?",
+"vi": "Táo và cam. Đĩa nào có nhiều hơn?"
+},
+{
+"part": "u7-chung",
+"en": "You found it: five is more than three!",
+"vi": "Con tìm ra rồi: năm nhiều hơn ba!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found it: five is more than three!",
+"vi": "Con nhìn lại và tìm ra rồi: năm nhiều hơn ba!"
+},
+{
+"part": "u7-chung",
+"en": "And which plate has fewer?",
+"vi": "Còn đĩa nào có ít hơn?"
+},
+{
+"part": "u7-chung",
+"en": "You found it: three is fewer than five!",
+"vi": "Con tìm ra rồi: ba ít hơn năm!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found it: three is fewer than five!",
+"vi": "Con nhìn lại và tìm ra rồi: ba ít hơn năm!"
+},
+{
+"part": "u7-chung",
+"en": "That plate has five apples.",
+"vi": "Đĩa đó có năm quả táo."
+},
+{
+"part": "u7-chung",
+"en": "That plate has three oranges.",
+"vi": "Đĩa đó có ba quả cam."
+},
+{
+"part": "u7-chung",
+"en": "You know it: one less than six is five!",
+"vi": "Con biết rồi: sáu bớt một còn năm!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and know it: one less than six is five!",
+"vi": "Con nhìn lại và biết rồi: sáu bớt một còn năm!"
+},
+{
+"part": "u7-chung",
+"en": "Six bananas, and Pip eats one. How many are left?",
+"vi": "Có sáu quả chuối, Pip ăn mất một quả. Còn lại mấy quả?"
+},
+{
+"part": "u7-chung",
+"en": "Count again: one is gone.",
+"vi": "Con đếm lại nhé: mất một quả rồi."
+},
+{
+"part": "u7-chung",
+"en": "Six was before Pip ate one.",
+"vi": "Sáu là lúc Pip chưa ăn."
+},
+{
+"part": "u7-chung",
+"en": "Which letter does apple start with?",
+"vi": "“Apple” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Apple"
+]
+},
+{
+"part": "u7-chung",
+"en": "You found the letter for apple!",
+"vi": "Con tìm ra chữ đầu của “apple” rồi!",
+"tiengAnhTrongCauViet": [
+"apple"
+]
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found the letter for apple!",
+"vi": "Con nhìn lại và tìm ra chữ đầu của “apple” rồi!",
+"tiengAnhTrongCauViet": [
+"apple"
+]
+},
+{
+"part": "u7-chung",
+"en": "And which letter does sun start with?",
+"vi": "Còn “sun” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"sun"
+]
+},
+{
+"part": "u7-chung",
+"en": "You found the letter for sun!",
+"vi": "Con tìm ra chữ đầu của “sun” rồi!",
+"tiengAnhTrongCauViet": [
+"sun"
+]
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found the letter for sun!",
+"vi": "Con nhìn lại và tìm ra chữ đầu của “sun” rồi!",
+"tiengAnhTrongCauViet": [
+"sun"
+]
+},
+{
+"part": "u7-chung",
+"en": "That letter is for sun.",
+"vi": "Chữ đó là chữ đầu của “sun”.",
+"tiengAnhTrongCauViet": [
+"sun"
+]
+},
+{
+"part": "u7-chung",
+"en": "That letter is for apple.",
+"vi": "Chữ đó là chữ đầu của “apple”.",
+"tiengAnhTrongCauViet": [
+"apple"
+]
+},
+{
+"part": "u7-chung",
+"en": "That letter is for ten.",
+"vi": "Chữ đó là chữ đầu của “ten”.",
+"tiengAnhTrongCauViet": [
+"ten"
+]
+},
+{
+"part": "u7-chung",
+"en": "That letter is for pig.",
+"vi": "Chữ đó là chữ đầu của “pig”.",
+"tiengAnhTrongCauViet": [
+"pig"
+]
+},
+{
+"part": "u7-chung",
+"en": "Now write s for sun!",
+"vi": "Giờ con viết chữ “s” của “sun” nhé!",
+"tiengAnhTrongCauViet": [
+"s",
+"sun"
+]
+},
+{
+"part": "u7-chung",
+"en": "You wrote the letter s!",
+"vi": "Con viết được chữ “s” rồi!",
+"tiengAnhTrongCauViet": [
+"s"
+]
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and wrote the letter s!",
+"vi": "Con nhìn lại và viết được chữ “s” rồi!",
+"tiengAnhTrongCauViet": [
+"s"
+]
+},
+{
+"part": "u7-man3",
+"en": "Now, page three of My Book: a page about food.",
+"vi": "Giờ làm trang ba của “My Book”: trang nói về đồ ăn.",
+"tiengAnhTrongCauViet": [
+"My Book"
+]
+},
+{
+"part": "u7-man3",
+"en": "What do you like to eat?",
+"vi": "Bạn thích ăn món gì?",
+"who": "Ben"
+},
+{
+"part": "u7-man3",
+"en": "What do you like? Choose one for your page!",
+"vi": "Con thích món gì? Con chọn một câu cho trang của mình nhé!"
+},
+{
+"part": "u7-man3",
+"en": "Page three says what you like!",
+"vi": "Trang ba đã nói con thích món gì rồi!"
+},
+{
+"part": "u7-man3",
+"en": "I like bananas.",
+"vi": "Con thích chuối.",
+"who": "Ben"
+},
+{
+"part": "u7-man3",
+"en": "I like apples.",
+"vi": "Con thích táo.",
+"who": "Ben"
+},
+{
+"part": "u7-man3",
+"en": "I like cake.",
+"vi": "Con thích bánh kem.",
+"who": "Ben"
+},
+{
+"part": "u7-man3",
+"en": "Pip eats one banana, and one more, and one more.",
+"vi": "Pip ăn một quả chuối, rồi một quả nữa, rồi một quả nữa."
+},
+{
+"part": "u7-man3",
+"en": "One less!",
+"vi": "Bớt một!",
+"polly": true
+},
+{
+"part": "u7-man3",
+"en": "Pip, that was lunch for everyone!",
+"vi": "Pip ơi, đó là bữa trưa của cả đội mà!",
+"who": "Ben"
+},
+{
+"part": "u7-man3",
+"en": "Where does our food come from? From a plant, or from an animal?",
+"vi": "Đồ ăn của mình từ đâu ra? Từ cây, hay từ con vật?"
+},
+{
+"part": "u7-man3",
+"en": "Plants and animals give us food!",
+"vi": "Cây và con vật cho mình đồ ăn!"
+},
+{
+"part": "u7-man3",
+"en": "An apple grows on a tree.",
+"vi": "Táo mọc trên cây."
+},
+{
+"part": "u7-man3",
+"en": "A carrot grows in the soil.",
+"vi": "Cà rốt mọc dưới đất."
+},
+{
+"part": "u7-man3",
+"en": "A hen lays the egg.",
+"vi": "Trứng do gà mái đẻ ra."
+},
+{
+"part": "u7-man3",
+"en": "Milk comes from a cow.",
+"vi": "Sữa là của con bò."
+},
+{
+"part": "u7-man3",
+"en": "Red fruit on the red mat, yellow fruit on the yellow mat!",
+"vi": "Trái cây đỏ lên thảm đỏ, trái cây vàng lên thảm vàng nhé!"
+},
+{
+"part": "u7-man3",
+"en": "You found it: three is more than two!",
+"vi": "Con tìm ra rồi: ba nhiều hơn hai!"
+},
+{
+"part": "u7-man3",
+"en": "You looked again, and found it: three is more than two!",
+"vi": "Con nhìn lại và tìm ra rồi: ba nhiều hơn hai!"
+},
+{
+"part": "u7-man3",
+"en": "Two groups. Which group has more?",
+"vi": "Có hai nhóm. Nhóm nào nhiều hơn?"
+},
+{
+"part": "u7-man3",
+"en": "The yellow group has two. The red group has three.",
+"vi": "Nhóm vàng có hai. Nhóm đỏ có ba."
+},
+{
+"part": "u7-man3",
+"en": "The train rolls past rivers and fields.",
+"vi": "Tàu chạy qua những con sông và cánh đồng."
+},
+{
+"part": "u7-man3",
+"en": "Look out of the window: a farm!",
+"vi": "Nhìn ra cửa sổ kìa: một nông trại!",
+"who": "Lam"
+},
+{
+"part": "u7-man3",
+"en": "Page three is in your book!",
+"vi": "Trang ba đã nằm trong sách rồi!"
+},
+{
+"part": "u7-man3",
+"en": "Page three: what you like to eat!",
+"vi": "Trang ba: món con thích ăn!"
+},
+{
+"part": "u7-man3",
+"en": "Play time! Catch seven fruits for lunch!",
+"vi": "Giờ chơi rồi! Con bắt bảy quả cho bữa trưa nhé!"
+},
+{
+"part": "u7-man3",
+"en": "Yum! You caught seven!",
+"vi": "Ngon quá! Con bắt được bảy quả!"
+},
+{
+"part": "u7-man3",
+"en": "Next: a farm outside the window.",
+"vi": "Tiếp theo: một nông trại ngoài cửa sổ."
+},
+{
+"part": "u7-man4",
+"en": "A cow stands in front of the train, so the train stops at the farm.",
+"vi": "Một cô bò đứng chắn trước đầu tàu, nên tàu dừng lại ở nông trại."
+},
+{
+"part": "u7-man4",
+"en": "It is our friend, the cow!",
+"vi": "Cô bò bạn của tụi mình kìa!",
+"polly": true
+},
+{
+"part": "u7-man4",
+"en": "The horse, the duck and the frog come to say hello.",
+"vi": "Chú ngựa, cô vịt và chú ếch cũng ra chào."
+},
+{
+"part": "u7-man4",
+"en": "We have a leaf letter for each of you!",
+"vi": "Tụi mình có thư lá cho từng bạn đây!",
+"who": "Na"
+},
+{
+"part": "u7-man4",
+"en": "Listen! Who says quack?",
+"vi": "Con nghe nhé! Ai kêu “quack”?",
+"tiengAnhTrongCauViet": [
+"quack"
+]
+},
+{
+"part": "u7-man4",
+"en": "You found the duck!",
+"vi": "Con tìm ra cô vịt rồi!"
+},
+{
+"part": "u7-man4",
+"en": "You looked again, and found the duck!",
+"vi": "Con nhìn lại và tìm ra cô vịt rồi!"
+},
+{
+"part": "u7-man4",
+"en": "It has four legs and a long tail, and it can run fast. Who is it?",
+"vi": "Nó có bốn chân và cái đuôi dài, và nó chạy rất nhanh. Đó là ai?"
+},
+{
+"part": "u7-man4",
+"en": "You found the horse: it can run fast!",
+"vi": "Con tìm ra chú ngựa rồi: nó chạy rất nhanh!"
+},
+{
+"part": "u7-man4",
+"en": "You looked again, and found the horse: it can run fast!",
+"vi": "Con nhìn lại và tìm ra chú ngựa rồi: nó chạy rất nhanh!"
+},
+{
+"part": "u7-man4",
+"en": "It has no tail, and it can hop. Who is it?",
+"vi": "Nó không có đuôi, và nó biết nhảy. Đó là ai?"
+},
+{
+"part": "u7-man4",
+"en": "You found the frog: it can hop!",
+"vi": "Con tìm ra chú ếch rồi: nó biết nhảy!"
+},
+{
+"part": "u7-man4",
+"en": "You looked again, and found the frog: it can hop!",
+"vi": "Con nhìn lại và tìm ra chú ếch rồi: nó biết nhảy!"
+},
+{
+"part": "u7-man4",
+"en": "That is the cow.",
+"vi": "Đó là cô bò."
+},
+{
+"part": "u7-man4",
+"en": "That is the horse.",
+"vi": "Đó là chú ngựa."
+},
+{
+"part": "u7-man4",
+"en": "That is the duck.",
+"vi": "Đó là cô vịt."
+},
+{
+"part": "u7-man4",
+"en": "That is the frog.",
+"vi": "Đó là chú ếch."
+},
+{
+"part": "u7-man4",
+"en": "The friends want to see the show, too.",
+"vi": "Các bạn thú cũng muốn đi xem diễn."
+},
+{
+"part": "u7-man4",
+"en": "All aboard, the last wagon!",
+"vi": "Mời lên toa cuối!",
+"polly": true
+},
+{
+"part": "u7-man4",
+"en": "The horse is hungry before the trip. Give the horse nine carrots, then ring the bell!",
+"vi": "Chú ngựa đói bụng trước chuyến đi. Con cho chú ngựa chín củ cà rốt, xong thì rung chuông nhé!"
+},
+{
+"part": "u7-man4",
+"en": "You gave the horse nine carrots!",
+"vi": "Con cho chú ngựa đúng chín củ cà rốt!"
+},
+{
+"part": "u7-man4",
+"en": "You looked again, and gave the horse nine carrots!",
+"vi": "Con nhìn lại và cho chú ngựa đúng chín củ cà rốt!"
+},
+{
+"part": "u7-man4",
+"en": "Not nine yet! Count, and give some more.",
+"vi": "Chưa đủ chín đâu! Con đếm rồi cho thêm nhé."
+},
+{
+"part": "u7-man4",
+"en": "Nine is enough! Now ring the bell.",
+"vi": "Chín củ là đủ rồi! Giờ con rung chuông nhé."
+},
+{
+"part": "u7-man4",
+"en": "Toot, toot: the train is ready to go again.",
+"vi": "Tu tu: tàu sắp chạy tiếp rồi."
+},
+{
+"part": "u7-man4",
+"en": "Hold on tight, friends!",
+"vi": "Các bạn bám chắc nhé!",
+"who": "Ben"
+},
+{
+"part": "u7-chung",
+"en": "Take each animal home. Farm, or ocean?",
+"vi": "Con đưa từng bạn về nhà nhé. Nông trại hay biển?"
+},
+{
+"part": "u7-chung",
+"en": "You took every animal home!",
+"vi": "Con đưa bạn nào về nhà bạn nấy rồi!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and took every animal home!",
+"vi": "Con nhìn lại và đưa bạn nào về nhà bạn nấy rồi!"
+},
+{
+"part": "u7-chung",
+"en": "The cow lives on the farm.",
+"vi": "Cô bò sống ở nông trại."
+},
+{
+"part": "u7-chung",
+"en": "The horse lives on the farm.",
+"vi": "Chú ngựa sống ở nông trại."
+},
+{
+"part": "u7-chung",
+"en": "The crab lives in the ocean.",
+"vi": "Chú cua sống ở biển."
+},
+{
+"part": "u7-chung",
+"en": "The turtle lives in the ocean.",
+"vi": "Bà rùa sống ở biển."
+},
+{
+"part": "u7-chung",
+"en": "Count down from ten: tap ten, nine, eight, down to one!",
+"vi": "Đếm lùi từ mười nào: con chạm mười, chín, tám, cho tới một nhé!"
+},
+{
+"part": "u7-chung",
+"en": "You counted down from ten to one!",
+"vi": "Con đếm lùi được từ mười về một rồi!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and counted down from ten to one!",
+"vi": "Con nhìn lại và đếm lùi được từ mười về một rồi!"
+},
+{
+"part": "u7-chung",
+"en": "Not yet! Find the next number down.",
+"vi": "Chưa đúng! Con tìm số nhỏ hơn liền kề nhé."
+},
+{
+"part": "u7-chung",
+"en": "Two frogs and three frogs. Tap each frog, and count them all!",
+"vi": "Hai chú ếch và ba chú ếch. Con chạm vào từng chú và đếm hết nhé!"
+},
+{
+"part": "u7-chung",
+"en": "You counted five frogs in all!",
+"vi": "Con đếm được tất cả năm chú ếch!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and counted five frogs in all!",
+"vi": "Con nhìn lại và đếm được tất cả năm chú ếch!"
+},
+{
+"part": "u7-chung",
+"en": "You know it: two and three make five!",
+"vi": "Con biết rồi: hai và ba là năm!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and know it: two and three make five!",
+"vi": "Con nhìn lại và biết rồi: hai và ba là năm!"
+},
+{
+"part": "u7-chung",
+"en": "Two and three make…?",
+"vi": "Hai và ba là…?"
+},
+{
+"part": "u7-chung",
+"en": "That is three.",
+"vi": "Đó là số ba."
+},
+{
+"part": "u7-chung",
+"en": "Which letter does dog start with?",
+"vi": "“Dog” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Dog"
+]
+},
+{
+"part": "u7-chung",
+"en": "You found the letter for dog!",
+"vi": "Con tìm ra chữ đầu của “dog” rồi!",
+"tiengAnhTrongCauViet": [
+"dog"
+]
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found the letter for dog!",
+"vi": "Con nhìn lại và tìm ra chữ đầu của “dog” rồi!",
+"tiengAnhTrongCauViet": [
+"dog"
+]
+},
+{
+"part": "u7-chung",
+"en": "Which letter does monkey start with?",
+"vi": "“Monkey” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Monkey"
+]
+},
+{
+"part": "u7-chung",
+"en": "You found the letter for monkey!",
+"vi": "Con tìm ra chữ đầu của “monkey” rồi!",
+"tiengAnhTrongCauViet": [
+"monkey"
+]
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found the letter for monkey!",
+"vi": "Con nhìn lại và tìm ra chữ đầu của “monkey” rồi!",
+"tiengAnhTrongCauViet": [
+"monkey"
+]
+},
+{
+"part": "u7-chung",
+"en": "And which letter does cat start with?",
+"vi": "Còn “cat” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"cat"
+]
+},
+{
+"part": "u7-chung",
+"en": "You found the letter for cat!",
+"vi": "Con tìm ra chữ đầu của “cat” rồi!",
+"tiengAnhTrongCauViet": [
+"cat"
+]
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found the letter for cat!",
+"vi": "Con nhìn lại và tìm ra chữ đầu của “cat” rồi!",
+"tiengAnhTrongCauViet": [
+"cat"
+]
+},
+{
+"part": "u7-chung",
+"en": "That letter is for dog.",
+"vi": "Chữ đó là chữ đầu của “dog”.",
+"tiengAnhTrongCauViet": [
+"dog"
+]
+},
+{
+"part": "u7-chung",
+"en": "That letter is for goat.",
+"vi": "Chữ đó là chữ đầu của “goat”.",
+"tiengAnhTrongCauViet": [
+"goat"
+]
+},
+{
+"part": "u7-chung",
+"en": "That letter is for cat.",
+"vi": "Chữ đó là chữ đầu của “cat”.",
+"tiengAnhTrongCauViet": [
+"cat"
+]
+},
+{
+"part": "u7-chung",
+"en": "That letter is for monkey.",
+"vi": "Chữ đó là chữ đầu của “monkey”.",
+"tiengAnhTrongCauViet": [
+"monkey"
+]
+},
+{
+"part": "u7-man4",
+"en": "Now, page four of My Book: a page about animals and their homes.",
+"vi": "Giờ làm trang bốn của “My Book”: trang nói về con vật và nơi chúng sống.",
+"tiengAnhTrongCauViet": [
+"My Book"
+]
+},
+{
+"part": "u7-man4",
+"en": "Where does your animal live?",
+"vi": "Con vật của bạn sống ở đâu?",
+"who": "Lam"
+},
+{
+"part": "u7-man4",
+"en": "Which animal is on your page? Choose one!",
+"vi": "Trang của con có con vật nào? Con chọn một câu nhé!"
+},
+{
+"part": "u7-man4",
+"en": "Page four tells where an animal lives!",
+"vi": "Trang bốn đã kể con vật sống ở đâu rồi!"
+},
+{
+"part": "u7-man4",
+"en": "The cow lives on the farm.",
+"vi": "Cô bò sống ở nông trại.",
+"who": "Lam"
+},
+{
+"part": "u7-man4",
+"en": "The frog lives in the pond.",
+"vi": "Chú ếch sống ở ao.",
+"who": "Lam"
+},
+{
+"part": "u7-man4",
+"en": "The fish lives in the ocean.",
+"vi": "Chú cá sống ở biển.",
+"who": "Lam"
+},
+{
+"part": "u7-man4",
+"en": "Tickets, please: one ticket for the cow!",
+"vi": "Xin mời soát vé: một tấm vé cho cô bò!",
+"who": "Na"
+},
+{
+"part": "u7-man4",
+"en": "Yum! Ticket!",
+"vi": "Ngon! Vé!",
+"polly": true
+},
+{
+"part": "u7-man4",
+"en": "The cow eats her ticket.",
+"vi": "Cô bò ăn luôn tấm vé."
+},
+{
+"part": "u7-man4",
+"en": "Feathers are soft and light. Which animal has feathers?",
+"vi": "Lông vũ thì mềm và nhẹ. Con vật nào có lông vũ?"
+},
+{
+"part": "u7-man4",
+"en": "You know it: a duck has feathers!",
+"vi": "Con biết rồi: con vịt có lông vũ!"
+},
+{
+"part": "u7-man4",
+"en": "You looked again, and know it: a duck has feathers!",
+"vi": "Con nhìn lại và biết rồi: con vịt có lông vũ!"
+},
+{
+"part": "u7-man4",
+"en": "Scales are small and shiny. Which animal has scales?",
+"vi": "Vảy thì nhỏ và lấp lánh. Con vật nào có vảy?"
+},
+{
+"part": "u7-man4",
+"en": "You know it: a fish has scales!",
+"vi": "Con biết rồi: con cá có vảy!"
+},
+{
+"part": "u7-man4",
+"en": "You looked again, and know it: a fish has scales!",
+"vi": "Con nhìn lại và biết rồi: con cá có vảy!"
+},
+{
+"part": "u7-man4",
+"en": "And which animal has fur?",
+"vi": "Còn con vật nào có lông mao?"
+},
+{
+"part": "u7-man4",
+"en": "You know it: a cat has fur!",
+"vi": "Con biết rồi: con mèo có lông mao!"
+},
+{
+"part": "u7-man4",
+"en": "You looked again, and know it: a cat has fur!",
+"vi": "Con nhìn lại và biết rồi: con mèo có lông mao!"
+},
+{
+"part": "u7-man4",
+"en": "A cat has fur.",
+"vi": "Con mèo có lông mao."
+},
+{
+"part": "u7-man4",
+"en": "A duck has feathers.",
+"vi": "Con vịt có lông vũ."
+},
+{
+"part": "u7-man4",
+"en": "A fish has scales.",
+"vi": "Con cá có vảy."
+},
+{
+"part": "u7-man4",
+"en": "Six ducklings ride with Lam and Na. Make two equal groups!",
+"vi": "Sáu chú vịt con đi cùng Lam và Na. Con chia thành hai nhóm bằng nhau nhé!"
+},
+{
+"part": "u7-man4",
+"en": "Two equal groups: three and three!",
+"vi": "Hai nhóm bằng nhau: ba và ba!"
+},
+{
+"part": "u7-man4",
+"en": "Now the whole farm is on the train.",
+"vi": "Giờ thì cả nông trại đã ở trên tàu."
+},
+{
+"part": "u7-man4",
+"en": "Next stop: our playground!",
+"vi": "Ga tiếp theo: sân chơi của tụi mình!",
+"who": "Na"
+},
+{
+"part": "u7-man4",
+"en": "Page four is in your book!",
+"vi": "Trang bốn đã nằm trong sách rồi!"
+},
+{
+"part": "u7-man4",
+"en": "Page four: an animal and its home!",
+"vi": "Trang bốn: một con vật và nhà của nó!"
+},
+{
+"part": "u7-man4",
+"en": "Who is hiding? Tap the bushes!",
+"vi": "Ai đang trốn thế? Con chạm vào các bụi cây nhé!"
+},
+{
+"part": "u7-man4",
+"en": "Peekaboo! You found everyone!",
+"vi": "Ú oà! Con tìm ra hết các bạn rồi!"
+},
+{
+"part": "u7-man4",
+"en": "Next: the garden at the playground.",
+"vi": "Tiếp theo: khu vườn ở sân chơi."
+},
+{
+"part": "u7-man5",
+"en": "The train stops in the city, near the playground.",
+"vi": "Tàu dừng trong thành phố, gần sân chơi."
+},
+{
+"part": "u7-man5",
+"en": "Our garden: the big sunflower is taller than me!",
+"vi": "Khu vườn của tụi mình: bông hướng dương to còn cao hơn cả mình!",
+"who": "Lam"
+},
+{
+"part": "u7-man5",
+"en": "It grew from one of the big seeds from Pip’s mum.",
+"vi": "Nó mọc lên từ một hạt to mà mẹ Pip tặng."
+},
+{
+"part": "u7-man5",
+"en": "But one little plant hangs down: it is so dry.",
+"vi": "Nhưng có một cây con rũ xuống: nó khô quá.",
+"who": "Na"
+},
+{
+"part": "u7-man5",
+"en": "Here is a plant, above and under the ground. Tap the root!",
+"vi": "Đây là một cái cây, cả phần trên và dưới mặt đất. Con chạm vào rễ nhé!"
+},
+{
+"part": "u7-man5",
+"en": "You found the root!",
+"vi": "Con tìm ra rễ cây rồi!"
+},
+{
+"part": "u7-man5",
+"en": "You looked again, and found the root!",
+"vi": "Con nhìn lại và tìm ra rễ cây rồi!"
+},
+{
+"part": "u7-man5",
+"en": "Tap the leaf!",
+"vi": "Con chạm vào chiếc lá nhé!"
+},
+{
+"part": "u7-man5",
+"en": "You found the leaf!",
+"vi": "Con tìm ra chiếc lá rồi!"
+},
+{
+"part": "u7-man5",
+"en": "You looked again, and found the leaf!",
+"vi": "Con nhìn lại và tìm ra chiếc lá rồi!"
+},
+{
+"part": "u7-man5",
+"en": "And tap the stem!",
+"vi": "Con chạm vào thân cây nữa nhé!"
+},
+{
+"part": "u7-man5",
+"en": "You found the stem!",
+"vi": "Con tìm ra thân cây rồi!"
+},
+{
+"part": "u7-man5",
+"en": "You looked again, and found the stem!",
+"vi": "Con nhìn lại và tìm ra thân cây rồi!"
+},
+{
+"part": "u7-man5",
+"en": "That is the flower.",
+"vi": "Đó là bông hoa."
+},
+{
+"part": "u7-man5",
+"en": "That is a leaf.",
+"vi": "Đó là chiếc lá."
+},
+{
+"part": "u7-man5",
+"en": "That is the stem.",
+"vi": "Đó là thân cây."
+},
+{
+"part": "u7-man5",
+"en": "That is the root.",
+"vi": "Đó là rễ cây."
+},
+{
+"part": "u7-man5",
+"en": "Ben gives the dry plant some water.",
+"vi": "Ben tưới nước cho cái cây bị khô."
+},
+{
+"part": "u7-man5",
+"en": "Look, it stands up again!",
+"vi": "Nhìn kìa, nó lại đứng thẳng lên rồi!",
+"who": "Ben"
+},
+{
+"part": "u7-man5",
+"en": "How does a plant grow? Tap what comes first, then, and last!",
+"vi": "Cây lớn lên thế nào? Con chạm cái nào trước tiên, sau đó, rồi cuối cùng nhé!"
+},
+{
+"part": "u7-man5",
+"en": "Seed, sprout, plant: you know how it grows!",
+"vi": "Hạt, mầm, cây: con biết cây lớn lên thế nào rồi!"
+},
+{
+"part": "u7-man5",
+"en": "Not yet! First the seed, then the sprout, last the plant.",
+"vi": "Chưa đúng! Trước tiên là hạt, sau đó là mầm, cuối cùng là cây."
+},
+{
+"part": "u7-man5",
+"en": "First, a seed.",
+"vi": "Trước tiên là hạt."
+},
+{
+"part": "u7-man5",
+"en": "Then, a sprout.",
+"vi": "Sau đó là mầm."
+},
+{
+"part": "u7-man5",
+"en": "Last, a plant.",
+"vi": "Cuối cùng là cây."
+},
+{
+"part": "u7-man5",
+"en": "You know it: six is more than four!",
+"vi": "Con biết rồi: sáu nhiều hơn bốn!"
+},
+{
+"part": "u7-man5",
+"en": "You looked again, and know it: six is more than four!",
+"vi": "Con nhìn lại và biết rồi: sáu nhiều hơn bốn!"
+},
+{
+"part": "u7-man5",
+"en": "Lam picks four flowers and Na picks six: which number is more?",
+"vi": "Lam hái bốn bông hoa, Na hái sáu bông: số nào nhiều hơn?"
+},
+{
+"part": "u7-man5",
+"en": "Four is less than six.",
+"vi": "Bốn ít hơn sáu."
+},
+{
+"part": "u7-man5",
+"en": "Pip wants to plant something, too: a banana!",
+"vi": "Pip cũng muốn trồng một thứ: một quả chuối!"
+},
+{
+"part": "u7-man5",
+"en": "Bananas do not grow like that, Pip.",
+"vi": "Chuối không mọc kiểu đó đâu, Pip ơi.",
+"who": "Lam"
+},
+{
+"part": "u7-chung",
+"en": "This plant hangs down: it is so dry. What does it need?",
+"vi": "Cây này rũ xuống: nó khô quá. Nó cần gì?"
+},
+{
+"part": "u7-chung",
+"en": "You know it: a plant needs water!",
+"vi": "Con biết rồi: cây cần nước!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and know it: a plant needs water!",
+"vi": "Con nhìn lại và biết rồi: cây cần nước!"
+},
+{
+"part": "u7-chung",
+"en": "This plant is in a dark box: it is so pale. What does it need?",
+"vi": "Cây này nằm trong hộp tối: nó nhạt màu quá. Nó cần gì?"
+},
+{
+"part": "u7-chung",
+"en": "You know it: a plant needs the sun!",
+"vi": "Con biết rồi: cây cần nắng!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and know it: a plant needs the sun!",
+"vi": "Con nhìn lại và biết rồi: cây cần nắng!"
+},
+{
+"part": "u7-chung",
+"en": "That is water.",
+"vi": "Đó là nước."
+},
+{
+"part": "u7-chung",
+"en": "That is the sun.",
+"vi": "Đó là mặt trời."
+},
+{
+"part": "u7-chung",
+"en": "Plants do not eat cake!",
+"vi": "Cây không ăn bánh đâu!"
+},
+{
+"part": "u7-chung",
+"en": "You found the missing number: seven!",
+"vi": "Con tìm ra số bị thiếu rồi: số bảy!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found the missing number: seven!",
+"vi": "Con nhìn lại và tìm ra số bị thiếu rồi: số bảy!"
+},
+{
+"part": "u7-chung",
+"en": "Five, six, hmm, eight. Which number is missing?",
+"vi": "Năm, sáu, ừm, tám. Thiếu số nào?"
+},
+{
+"part": "u7-chung",
+"en": "You found the missing number: two!",
+"vi": "Con tìm ra số bị thiếu rồi: số hai!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found the missing number: two!",
+"vi": "Con nhìn lại và tìm ra số bị thiếu rồi: số hai!"
+},
+{
+"part": "u7-chung",
+"en": "One, hmm, three, four. Which number is missing now?",
+"vi": "Một, ừm, ba, bốn. Giờ thiếu số nào?"
+},
+{
+"part": "u7-chung",
+"en": "You found the pattern: yellow comes next!",
+"vi": "Con tìm ra mẫu rồi: tiếp theo là màu vàng!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found the pattern: yellow comes next!",
+"vi": "Con nhìn lại và tìm ra mẫu rồi: tiếp theo là màu vàng!"
+},
+{
+"part": "u7-chung",
+"en": "Red, yellow, red, yellow, red… Which lantern comes next?",
+"vi": "Đỏ, vàng, đỏ, vàng, đỏ… Chiếc đèn nào tiếp theo?"
+},
+{
+"part": "u7-chung",
+"en": "Look again: red, yellow, red, yellow.",
+"vi": "Con nhìn lại nhé: đỏ, vàng, đỏ, vàng."
+},
+{
+"part": "u7-chung",
+"en": "Pink is not in this pattern.",
+"vi": "Màu hồng không có trong mẫu này."
+},
+{
+"part": "u7-chung",
+"en": "You found it: four and one make five, too!",
+"vi": "Con tìm ra rồi: bốn và một cũng là năm!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found it: four and one make five, too!",
+"vi": "Con nhìn lại và tìm ra rồi: bốn và một cũng là năm!"
+},
+{
+"part": "u7-chung",
+"en": "Five seeds: two here and three there. Which card makes five, too?",
+"vi": "Năm hạt: hai hạt ở đây và ba hạt ở kia. Thẻ nào cũng là năm?"
+},
+{
+"part": "u7-chung",
+"en": "Two and two make four.",
+"vi": "Hai và hai là bốn."
+},
+{
+"part": "u7-chung",
+"en": "Three and three make six.",
+"vi": "Ba và ba là sáu."
+},
+{
+"part": "u7-chung",
+"en": "Which letter does kite start with?",
+"vi": "“Kite” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Kite"
+]
+},
+{
+"part": "u7-chung",
+"en": "You found the letter for kite!",
+"vi": "Con tìm ra chữ đầu của “kite” rồi!",
+"tiengAnhTrongCauViet": [
+"kite"
+]
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found the letter for kite!",
+"vi": "Con nhìn lại và tìm ra chữ đầu của “kite” rồi!",
+"tiengAnhTrongCauViet": [
+"kite"
+]
+},
+{
+"part": "u7-chung",
+"en": "And which letter does orange start with?",
+"vi": "Còn “orange” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"orange"
+]
+},
+{
+"part": "u7-chung",
+"en": "You found the letter for orange!",
+"vi": "Con tìm ra chữ đầu của “orange” rồi!",
+"tiengAnhTrongCauViet": [
+"orange"
+]
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found the letter for orange!",
+"vi": "Con nhìn lại và tìm ra chữ đầu của “orange” rồi!",
+"tiengAnhTrongCauViet": [
+"orange"
+]
+},
+{
+"part": "u7-chung",
+"en": "That letter is for insect.",
+"vi": "Chữ đó là chữ đầu của “insect”.",
+"tiengAnhTrongCauViet": [
+"insect"
+]
+},
+{
+"part": "u7-chung",
+"en": "That letter is for nose.",
+"vi": "Chữ đó là chữ đầu của “nose”.",
+"tiengAnhTrongCauViet": [
+"nose"
+]
+},
+{
+"part": "u7-chung",
+"en": "That letter is for orange.",
+"vi": "Chữ đó là chữ đầu của “orange”.",
+"tiengAnhTrongCauViet": [
+"orange"
+]
+},
+{
+"part": "u7-chung",
+"en": "That letter is for kite.",
+"vi": "Chữ đó là chữ đầu của “kite”.",
+"tiengAnhTrongCauViet": [
+"kite"
+]
+},
+{
+"part": "u7-chung",
+"en": "Now write o for orange!",
+"vi": "Giờ con viết chữ “o” của “orange” nhé!",
+"tiengAnhTrongCauViet": [
+"o",
+"orange"
+]
+},
+{
+"part": "u7-chung",
+"en": "You wrote the letter o!",
+"vi": "Con viết được chữ “o” rồi!",
+"tiengAnhTrongCauViet": [
+"o"
+]
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and wrote the letter o!",
+"vi": "Con nhìn lại và viết được chữ “o” rồi!",
+"tiengAnhTrongCauViet": [
+"o"
+]
+},
+{
+"part": "u7-chung",
+"en": "Make a house from shapes. Put the triangle on top of the square!",
+"vi": "Con ghép một ngôi nhà từ các hình nhé. Con đặt hình tam giác lên trên hình vuông!"
+},
+{
+"part": "u7-chung",
+"en": "On top of the square: a roof.",
+"vi": "Lên trên hình vuông: làm mái nhà."
+},
+{
+"part": "u7-chung",
+"en": "Now put the circle up in the sky: a sun!",
+"vi": "Giờ con đặt hình tròn lên trời: làm mặt trời nhé!"
+},
+{
+"part": "u7-chung",
+"en": "A square, a triangle and a circle: a house in the sun!",
+"vi": "Hình vuông, hình tam giác và hình tròn: thành ngôi nhà dưới nắng!"
+},
+{
+"part": "u7-man5",
+"en": "Now, page five of My Book: a page about plants.",
+"vi": "Giờ làm trang năm của “My Book”: trang nói về cây.",
+"tiengAnhTrongCauViet": [
+"My Book"
+]
+},
+{
+"part": "u7-man5",
+"en": "What does a plant need?",
+"vi": "Cây cần những gì?",
+"who": "Na"
+},
+{
+"part": "u7-man5",
+"en": "What does a plant need? Choose one for your page!",
+"vi": "Cây cần gì? Con chọn một câu cho trang của mình nhé!"
+},
+{
+"part": "u7-man5",
+"en": "Page five says what a plant needs!",
+"vi": "Trang năm đã nói cây cần gì rồi!"
+},
+{
+"part": "u7-man5",
+"en": "A plant needs water.",
+"vi": "Cây cần nước.",
+"who": "Na"
+},
+{
+"part": "u7-man5",
+"en": "A plant needs the sun.",
+"vi": "Cây cần nắng.",
+"who": "Na"
+},
+{
+"part": "u7-man5",
+"en": "A plant needs soil.",
+"vi": "Cây cần đất.",
+"who": "Na"
+},
+{
+"part": "u7-man5",
+"en": "Maybe water makes Pip grow, too!",
+"vi": "Biết đâu tưới nước thì Pip cũng lớn nhanh!",
+"who": "Lam"
+},
+{
+"part": "u7-man5",
+"en": "Rain! Rain!",
+"vi": "Mưa! Mưa!",
+"polly": true
+},
+{
+"part": "u7-man5",
+"en": "Pip shakes, and now everyone is wet.",
+"vi": "Pip lắc người, thế là ai cũng ướt."
+},
+{
+"part": "u7-man5",
+"en": "Listen! Which weather is this?",
+"vi": "Con nghe nhé! Đây là thời tiết gì?"
+},
+{
+"part": "u7-man5",
+"en": "You heard it: windy!",
+"vi": "Con nghe ra rồi: trời gió!"
+},
+{
+"part": "u7-man5",
+"en": "You looked again, and heard it: windy!",
+"vi": "Con nhìn lại và nghe ra rồi: trời gió!"
+},
+{
+"part": "u7-man5",
+"en": "And which weather is this?",
+"vi": "Còn đây là thời tiết gì?"
+},
+{
+"part": "u7-man5",
+"en": "You heard it: rainy!",
+"vi": "Con nghe ra rồi: trời mưa!"
+},
+{
+"part": "u7-man5",
+"en": "You looked again, and heard it: rainy!",
+"vi": "Con nhìn lại và nghe ra rồi: trời mưa!"
+},
+{
+"part": "u7-man5",
+"en": "This plant is thirsty. Which weather gives it a drink?",
+"vi": "Cái cây này đang khát. Thời tiết nào cho nó uống nước?"
+},
+{
+"part": "u7-man5",
+"en": "You know it: rain gives plants water!",
+"vi": "Con biết rồi: mưa cho cây nước uống!"
+},
+{
+"part": "u7-man5",
+"en": "You looked again, and know it: rain gives plants water!",
+"vi": "Con nhìn lại và biết rồi: mưa cho cây nước uống!"
+},
+{
+"part": "u7-man5",
+"en": "That is sunny.",
+"vi": "Đó là trời nắng."
+},
+{
+"part": "u7-man5",
+"en": "That is rainy.",
+"vi": "Đó là trời mưa."
+},
+{
+"part": "u7-man5",
+"en": "That is windy.",
+"vi": "Đó là trời gió."
+},
+{
+"part": "u7-man5",
+"en": "That is cloudy.",
+"vi": "Đó là trời nhiều mây."
+},
+{
+"part": "u7-man5",
+"en": "You found the pattern: pink comes next!",
+"vi": "Con tìm ra mẫu rồi: tiếp theo là màu hồng!"
+},
+{
+"part": "u7-man5",
+"en": "You looked again, and found the pattern: pink comes next!",
+"vi": "Con nhìn lại và tìm ra mẫu rồi: tiếp theo là màu hồng!"
+},
+{
+"part": "u7-man5",
+"en": "Lanterns for the show: red, yellow, pink, red, yellow, pink, red, yellow… Which one comes next?",
+"vi": "Đèn lồng cho buổi diễn: đỏ, vàng, hồng, đỏ, vàng, hồng, đỏ, vàng… Chiếc nào tiếp theo?"
+},
+{
+"part": "u7-man5",
+"en": "Look again: after yellow comes…",
+"vi": "Con nhìn lại nhé: sau màu vàng là…"
+},
+{
+"part": "u7-man5",
+"en": "The team picks flowers for the show tonight.",
+"vi": "Cả đội hái hoa để mang tới buổi diễn tối nay."
+},
+{
+"part": "u7-man5",
+"en": "Now we take the bus to the theatre!",
+"vi": "Giờ mình đi xe buýt tới nhà hát thôi!",
+"who": "Ben"
+},
+{
+"part": "u7-man5",
+"en": "Page five is in your book!",
+"vi": "Trang năm đã nằm trong sách rồi!"
+},
+{
+"part": "u7-man5",
+"en": "Page five: what a plant needs!",
+"vi": "Trang năm: cây cần gì!"
+},
+{
+"part": "u7-man5",
+"en": "Play time! Tap the sunflowers, and make music!",
+"vi": "Giờ chơi rồi! Con chạm vào các bông hướng dương để chơi nhạc nhé!"
+},
+{
+"part": "u7-man5",
+"en": "La, la! The flowers sing for you!",
+"vi": "La, la! Những bông hoa hát cho con nghe!"
+},
+{
+"part": "u7-man5",
+"en": "Next: the bus to the theatre.",
+"vi": "Tiếp theo: xe buýt tới nhà hát."
+},
+{
+"part": "u7-man6",
+"en": "At the bus stop, cars, bikes and motorbikes go by.",
+"vi": "Ở trạm xe buýt, ô tô, xe đạp và xe máy chạy qua."
+},
+{
+"part": "u7-man6",
+"en": "Our bus is number seven.",
+"vi": "Xe của tụi mình là xe số bảy.",
+"who": "Ben"
+},
+{
+"part": "u7-man6",
+"en": "Here comes a big green bus.",
+"vi": "Một chiếc xe buýt xanh thật to đang tới."
+},
+{
+"part": "u7-man6",
+"en": "Pip, this time keep your tail inside!",
+"vi": "Pip ơi, lần này nhớ cho đuôi vào trong xe nha!",
+"who": "Lam"
+},
+{
+"part": "u7-man6",
+"en": "It has wings, and it goes in the sky. Tap it!",
+"vi": "Nó có cánh, và nó bay trên trời. Con chạm vào nó nhé!"
+},
+{
+"part": "u7-man6",
+"en": "You found the plane: it has wings!",
+"vi": "Con tìm ra máy bay rồi: nó có cánh!"
+},
+{
+"part": "u7-man6",
+"en": "You looked again, and found the plane: it has wings!",
+"vi": "Con nhìn lại và tìm ra máy bay rồi: nó có cánh!"
+},
+{
+"part": "u7-man6",
+"en": "It has two wheels, and no engine. Tap it!",
+"vi": "Nó có hai bánh xe, và không có động cơ. Con chạm vào nó nhé!"
+},
+{
+"part": "u7-man6",
+"en": "You found the bike: two wheels, no engine!",
+"vi": "Con tìm ra xe đạp rồi: hai bánh, không có động cơ!"
+},
+{
+"part": "u7-man6",
+"en": "You looked again, and found the bike: two wheels, no engine!",
+"vi": "Con nhìn lại và tìm ra xe đạp rồi: hai bánh, không có động cơ!"
+},
+{
+"part": "u7-man6",
+"en": "That is a car.",
+"vi": "Đó là ô tô."
+},
+{
+"part": "u7-man6",
+"en": "That is a bike.",
+"vi": "Đó là xe đạp."
+},
+{
+"part": "u7-man6",
+"en": "That is a motorbike.",
+"vi": "Đó là xe máy."
+},
+{
+"part": "u7-man6",
+"en": "That is a plane.",
+"vi": "Đó là máy bay."
+},
+{
+"part": "u7-man6",
+"en": "You found it: a wheel is a circle!",
+"vi": "Con tìm ra rồi: bánh xe là hình tròn!"
+},
+{
+"part": "u7-man6",
+"en": "You looked again, and found it: a wheel is a circle!",
+"vi": "Con nhìn lại và tìm ra rồi: bánh xe là hình tròn!"
+},
+{
+"part": "u7-man6",
+"en": "Look at the wheels of the car. Which shape is a wheel?",
+"vi": "Con nhìn bánh xe của ô tô nhé. Bánh xe là hình gì?"
+},
+{
+"part": "u7-man6",
+"en": "Pip gets on the bus.",
+"vi": "Pip bước lên xe buýt."
+},
+{
+"part": "u7-man6",
+"en": "The doors close, and the tail is inside!",
+"vi": "Cửa đóng lại, và cái đuôi đã ở trong xe!",
+"who": "Lam"
+},
+{
+"part": "u7-man6",
+"en": "How did we come home today? Tap first the truck, next the boat, last the train!",
+"vi": "Hôm nay mình về bằng gì? Con chạm trước tiên là xe tải, tiếp theo là thuyền, cuối cùng là tàu hoả!"
+},
+{
+"part": "u7-man6",
+"en": "Truck, boat, train: you told the trip in order!",
+"vi": "Xe tải, thuyền, tàu hoả: con kể đúng thứ tự chuyến đi rồi!"
+},
+{
+"part": "u7-man6",
+"en": "Not yet! First the truck, next the boat, last the train.",
+"vi": "Chưa đúng! Trước tiên là xe tải, tiếp theo là thuyền, cuối cùng là tàu hoả."
+},
+{
+"part": "u7-man6",
+"en": "First, by truck.",
+"vi": "Trước tiên, đi xe tải."
+},
+{
+"part": "u7-man6",
+"en": "Next, by boat.",
+"vi": "Tiếp theo, đi thuyền."
+},
+{
+"part": "u7-man6",
+"en": "Last, by train.",
+"vi": "Cuối cùng, đi tàu hoả."
+},
+{
+"part": "u7-man6",
+"en": "Now write seven on the bus ticket!",
+"vi": "Giờ con viết số bảy lên tấm vé xe buýt nhé!"
+},
+{
+"part": "u7-man6",
+"en": "You wrote the number seven!",
+"vi": "Con viết được số bảy rồi!"
+},
+{
+"part": "u7-man6",
+"en": "You looked again, and wrote the number seven!",
+"vi": "Con nhìn lại và viết được số bảy rồi!"
+},
+{
+"part": "u7-man6",
+"en": "The bus rolls through the city.",
+"vi": "Xe buýt chạy qua thành phố."
+},
+{
+"part": "u7-man6",
+"en": "I can see the theatre!",
+"vi": "Mình thấy nhà hát rồi!",
+"who": "Na"
+},
+{
+"part": "u7-chung",
+"en": "Where does each one go? On the road, in the water, or in the sky?",
+"vi": "Mỗi chiếc đi ở đâu? Trên đường, dưới nước hay trên trời?"
+},
+{
+"part": "u7-chung",
+"en": "Road, water, sky: you know where they go!",
+"vi": "Đường, nước, trời: con biết xe nào đi ở đâu rồi!"
+},
+{
+"part": "u7-chung",
+"en": "A car goes on the road.",
+"vi": "Ô tô đi trên đường."
+},
+{
+"part": "u7-chung",
+"en": "A boat goes in the water.",
+"vi": "Thuyền đi dưới nước."
+},
+{
+"part": "u7-chung",
+"en": "A plane goes in the sky.",
+"vi": "Máy bay đi trên trời."
+},
+{
+"part": "u7-chung",
+"en": "Six red balls and four blue balls. Tap each ball, and count them all!",
+"vi": "Sáu quả bóng đỏ và bốn quả bóng xanh. Con chạm vào từng quả và đếm hết nhé!"
+},
+{
+"part": "u7-chung",
+"en": "You counted ten balls in all!",
+"vi": "Con đếm được tất cả mười quả bóng!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and counted ten balls in all!",
+"vi": "Con nhìn lại và đếm được tất cả mười quả bóng!"
+},
+{
+"part": "u7-chung",
+"en": "You know it: six and four make ten!",
+"vi": "Con biết rồi: sáu và bốn là mười!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and know it: six and four make ten!",
+"vi": "Con nhìn lại và biết rồi: sáu và bốn là mười!"
+},
+{
+"part": "u7-chung",
+"en": "Six and four make…?",
+"vi": "Sáu và bốn là…?"
+},
+{
+"part": "u7-chung",
+"en": "You found it: two are hiding!",
+"vi": "Con tìm ra rồi: hai chú đang trốn!"
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and found it: two are hiding!",
+"vi": "Con nhìn lại và tìm ra rồi: hai chú đang trốn!"
+},
+{
+"part": "u7-chung",
+"en": "Five ducklings play hide and seek, and I see three. How many are hiding?",
+"vi": "Năm chú vịt con chơi trốn tìm, mình thấy ba chú. Mấy chú đang trốn?"
+},
+{
+"part": "u7-chung",
+"en": "Three and one make four, not five.",
+"vi": "Ba và một là bốn, chưa phải năm."
+},
+{
+"part": "u7-chung",
+"en": "Three and three make six, not five.",
+"vi": "Ba và ba là sáu, không phải năm."
+},
+{
+"part": "u7-chung",
+"en": "Label the picture! Which letter does kite start with?",
+"vi": "Ghi chữ cho tranh nào! “Kite” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Kite"
+]
+},
+{
+"part": "u7-chung",
+"en": "You labelled the kite: k!",
+"vi": "Con ghi chữ cho cái diều rồi: chữ “k”!",
+"tiengAnhTrongCauViet": [
+"k"
+]
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and labelled the kite: k!",
+"vi": "Con nhìn lại và ghi chữ cho cái diều rồi: chữ “k”!",
+"tiengAnhTrongCauViet": [
+"k"
+]
+},
+{
+"part": "u7-chung",
+"en": "You labelled the monkey: m!",
+"vi": "Con ghi chữ cho chú khỉ rồi: chữ “m”!",
+"tiengAnhTrongCauViet": [
+"m"
+]
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and labelled the monkey: m!",
+"vi": "Con nhìn lại và ghi chữ cho chú khỉ rồi: chữ “m”!",
+"tiengAnhTrongCauViet": [
+"m"
+]
+},
+{
+"part": "u7-chung",
+"en": "You labelled the orange: o!",
+"vi": "Con ghi chữ cho quả cam rồi: chữ “o”!",
+"tiengAnhTrongCauViet": [
+"o"
+]
+},
+{
+"part": "u7-chung",
+"en": "You looked again, and labelled the orange: o!",
+"vi": "Con nhìn lại và ghi chữ cho quả cam rồi: chữ “o”!",
+"tiengAnhTrongCauViet": [
+"o"
+]
+},
+{
+"part": "u7-man6",
+"en": "Now, page six, the last page: how we get around.",
+"vi": "Giờ làm trang sáu, trang cuối: mình đi lại bằng gì."
+},
+{
+"part": "u7-man6",
+"en": "How do you go to school?",
+"vi": "Bạn đi học bằng gì?",
+"who": "Ben"
+},
+{
+"part": "u7-man6",
+"en": "How do you go to school? Choose one for your page!",
+"vi": "Con đi học bằng gì? Con chọn một câu cho trang của mình nhé!"
+},
+{
+"part": "u7-man6",
+"en": "Page six says how you go to school!",
+"vi": "Trang sáu đã nói con đi học bằng gì rồi!"
+},
+{
+"part": "u7-man6",
+"en": "I go to school by bus.",
+"vi": "Con đi học bằng xe buýt.",
+"who": "Ben"
+},
+{
+"part": "u7-man6",
+"en": "I go to school by car.",
+"vi": "Con đi học bằng ô tô.",
+"who": "Ben"
+},
+{
+"part": "u7-man6",
+"en": "I go to school by motorbike.",
+"vi": "Con đi học bằng xe máy.",
+"who": "Ben"
+},
+{
+"part": "u7-man6",
+"en": "On the bus, Pip finds the stop bell again.",
+"vi": "Trên xe, Pip lại tìm thấy cái chuông báo dừng."
+},
+{
+"part": "u7-man6",
+"en": "Stop!",
+"vi": "Dừng!",
+"polly": true
+},
+{
+"part": "u7-man6",
+"en": "Stop! Stop!",
+"vi": "Dừng! Dừng!",
+"polly": true
+},
+{
+"part": "u7-man6",
+"en": "Pip, not the bell again!",
+"vi": "Pip ơi, đừng bấm chuông nữa mà!",
+"who": "Ben"
+},
+{
+"part": "u7-man6",
+"en": "So many lanterns on the way to the theatre! Tap each one, and count past ten!",
+"vi": "Đường tới nhà hát treo nhiều đèn lồng quá! Con chạm vào từng chiếc và đếm qua số mười nhé!"
+},
+{
+"part": "u7-man6",
+"en": "You counted fourteen lanterns!",
+"vi": "Con đếm được mười bốn chiếc đèn lồng!"
+},
+{
+"part": "u7-man6",
+"en": "You looked again, and counted fourteen lanterns!",
+"vi": "Con nhìn lại và đếm được mười bốn chiếc đèn lồng!"
+},
+{
+"part": "u7-man6",
+"en": "Three friends wait at the door, and two more come. Tap each one, and count them all!",
+"vi": "Ba bạn đứng chờ ở cửa, thêm hai bạn nữa tới. Con chạm vào từng bạn và đếm hết nhé!"
+},
+{
+"part": "u7-man6",
+"en": "You counted five friends!",
+"vi": "Con đếm được năm bạn!"
+},
+{
+"part": "u7-man6",
+"en": "You looked again, and counted five friends!",
+"vi": "Con nhìn lại và đếm được năm bạn!"
+},
+{
+"part": "u7-man6",
+"en": "My turn to tell it: Three and two make five.",
+"vi": "Tới lượt mình kể: Ba và hai là năm.",
+"who": "Ben"
+},
+{
+"part": "u7-man6",
+"en": "Three and two make five.",
+"vi": "Ba và hai là năm.",
+"who": "Ben"
+},
+{
+"part": "u7-man6",
+"en": "The bus stops in front of the theatre.",
+"vi": "Xe buýt dừng trước nhà hát."
+},
+{
+"part": "u7-man6",
+"en": "We are here, and the book has six pages!",
+"vi": "Tới nơi rồi, và cuốn sách đã có sáu trang!",
+"who": "Lam"
+},
+{
+"part": "u7-man6",
+"en": "Page six is in your book!",
+"vi": "Trang sáu đã nằm trong sách rồi!"
+},
+{
+"part": "u7-man6",
+"en": "Page six: how you go to school!",
+"vi": "Trang sáu: con đi học bằng gì!"
+},
+{
+"part": "u7-man6",
+"en": "Play time! Tap the cars and bikes as they go by!",
+"vi": "Giờ chơi rồi! Con chạm vào ô tô và xe đang chạy qua nhé!"
+},
+{
+"part": "u7-man6",
+"en": "Beep, beep! You tapped six!",
+"vi": "Bíp, bíp! Con chạm được sáu chiếc!"
+},
+{
+"part": "u7-man6",
+"en": "Next: getting ready at the theatre.",
+"vi": "Tiếp theo: chuẩn bị ở nhà hát."
+},
+{
+"part": "u7-man7",
+"en": "The sun goes down behind the theatre.",
+"vi": "Mặt trời xuống dần sau nhà hát."
+},
+{
+"part": "u7-man7",
+"en": "Quick, inside: we must get ready!",
+"vi": "Nhanh lên, vào trong thôi: mình phải chuẩn bị!",
+"who": "Na"
+},
+{
+"part": "u7-man7",
+"en": "The stage is big, and still empty.",
+"vi": "Sân khấu thật rộng, và vẫn còn trống."
+},
+{
+"part": "u7-man7",
+"en": "First, we build a little step for the book.",
+"vi": "Trước tiên, mình dựng một cái bục nhỏ để đặt sách.",
+"who": "Ben"
+},
+{
+"part": "u7-man7",
+"en": "We cannot build with this one: it rolls away. Which one is it?",
+"vi": "Thứ này không xếp được: nó cứ lăn đi mất. Đó là thứ nào?"
+},
+{
+"part": "u7-man7",
+"en": "You know it: a ball rolls away!",
+"vi": "Con biết rồi: quả bóng thì lăn đi mất!"
+},
+{
+"part": "u7-man7",
+"en": "You looked again, and know it: a ball rolls away!",
+"vi": "Con nhìn lại và biết rồi: quả bóng thì lăn đi mất!"
+},
+{
+"part": "u7-man7",
+"en": "Which one has flat sides all round, so it can stack?",
+"vi": "Thứ nào có các mặt đều phẳng, nên xếp chồng lên nhau được?"
+},
+{
+"part": "u7-man7",
+"en": "You know it: a box can stack!",
+"vi": "Con biết rồi: cái hộp thì xếp chồng được!"
+},
+{
+"part": "u7-man7",
+"en": "You looked again, and know it: a box can stack!",
+"vi": "Con nhìn lại và biết rồi: cái hộp thì xếp chồng được!"
+},
+{
+"part": "u7-man7",
+"en": "And which one can roll and stack?",
+"vi": "Còn thứ nào vừa lăn được, vừa xếp chồng được?"
+},
+{
+"part": "u7-man7",
+"en": "You know it: a can can roll and stack!",
+"vi": "Con biết rồi: cái lon vừa lăn được, vừa xếp chồng được!"
+},
+{
+"part": "u7-man7",
+"en": "You looked again, and know it: a can can roll and stack!",
+"vi": "Con nhìn lại và biết rồi: cái lon vừa lăn được, vừa xếp chồng được!"
+},
+{
+"part": "u7-man7",
+"en": "That is a box.",
+"vi": "Đó là cái hộp."
+},
+{
+"part": "u7-man7",
+"en": "That is a ball.",
+"vi": "Đó là quả bóng."
+},
+{
+"part": "u7-man7",
+"en": "That is a can.",
+"vi": "Đó là cái lon."
+},
+{
+"part": "u7-man7",
+"en": "Lam stacks the boxes: a step for the book.",
+"vi": "Lam xếp chồng mấy cái hộp: thành cái bục để đặt sách."
+},
+{
+"part": "u7-man7",
+"en": "Curtain up! Curtain down!",
+"vi": "Kéo màn lên! Kéo màn xuống!",
+"polly": true
+},
+{
+"part": "u7-man7",
+"en": "Now the team practises the story of the day.",
+"vi": "Giờ cả đội tập kể lại chuyện của ngày hôm nay."
+},
+{
+"part": "u7-man7",
+"en": "What came first?",
+"vi": "Chuyện gì xảy ra trước tiên nhỉ?",
+"who": "Lam"
+},
+{
+"part": "u7-man7",
+"en": "Tell the story of today. Tap first the morning, next the afternoon, last the night!",
+"vi": "Con kể lại chuyện hôm nay nhé. Chạm trước tiên là buổi sáng, tiếp theo là buổi chiều, cuối cùng là buổi tối!"
+},
+{
+"part": "u7-man7",
+"en": "Morning, afternoon, night: you told the whole day!",
+"vi": "Sáng, chiều, tối: con kể được cả một ngày rồi!"
+},
+{
+"part": "u7-man7",
+"en": "Not yet! First the morning, next the afternoon, last the night.",
+"vi": "Chưa đúng! Trước tiên là buổi sáng, tiếp theo là buổi chiều, cuối cùng là buổi tối."
+},
+{
+"part": "u7-man7",
+"en": "First, in the morning, we made the cover at the bay.",
+"vi": "Trước tiên, buổi sáng, mình làm bìa sách ở vịnh."
+},
+{
+"part": "u7-man7",
+"en": "Next, in the afternoon, we rode the train.",
+"vi": "Tiếp theo, buổi chiều, mình đi tàu hoả."
+},
+{
+"part": "u7-man7",
+"en": "Last, at night, we are at the theatre.",
+"vi": "Cuối cùng, buổi tối, mình ở nhà hát."
+},
+{
+"part": "u7-man7",
+"en": "My turn: This is my book.",
+"vi": "Tới lượt mình: Đây là cuốn sách của mình.",
+"who": "Na"
+},
+{
+"part": "u7-man7",
+"en": "This is my book.",
+"vi": "Đây là cuốn sách của con.",
+"who": "Na"
+},
+{
+"part": "u7-man7",
+"en": "Now say one more thing: It has six pages.",
+"vi": "Giờ bạn nói thêm một câu: Nó có sáu trang.",
+"who": "Na"
+},
+{
+"part": "u7-man7",
+"en": "Two sentences about your book!",
+"vi": "Con nói được hai câu về cuốn sách của mình!"
+},
+{
+"part": "u7-man7",
+"en": "It has six pages.",
+"vi": "Nó có sáu trang.",
+"who": "Na"
+},
+{
+"part": "u7-man7",
+"en": "Pip looks at all the empty chairs, and Pip’s legs shake.",
+"vi": "Pip nhìn những hàng ghế trống, và chân Pip run run."
+},
+{
+"part": "u7-man7",
+"en": "Pip feels scared of the big show.",
+"vi": "Pip thấy sợ buổi diễn lớn.",
+"who": "Lam"
+},
+{
+"part": "u7-man7",
+"en": "You know it: a slow breath and a hug can help!",
+"vi": "Con biết rồi: hít thở chậm và một cái ôm sẽ giúp được!"
+},
+{
+"part": "u7-man7",
+"en": "You looked again, and know it: a slow breath and a hug can help!",
+"vi": "Con nhìn lại và biết rồi: hít thở chậm và một cái ôm sẽ giúp được!"
+},
+{
+"part": "u7-man7",
+"en": "Pip feels very scared. What can help Pip?",
+"vi": "Pip đang sợ lắm. Làm gì thì giúp được Pip?"
+},
+{
+"part": "u7-man7",
+"en": "Running away does not make the fear smaller.",
+"vi": "Bỏ chạy thì nỗi sợ không nhỏ đi đâu."
+},
+{
+"part": "u7-man7",
+"en": "Breathe slowly with Pip. Press and hold on Pip!",
+"vi": "Con hít thở thật chậm cùng Pip nhé. Con nhấn giữ vào Pip!"
+},
+{
+"part": "u7-man7",
+"en": "Pip feels better now.",
+"vi": "Giờ Pip thấy đỡ hơn rồi.",
+"who": "Lam"
+},
+{
+"part": "u7-man7",
+"en": "Thank you! Thank you!",
+"vi": "Cảm ơn! Cảm ơn!",
+"polly": true
+},
+{
+"part": "u7-man7",
+"en": "Polly practises her bow, again and again.",
+"vi": "Polly tập cúi chào, hết lần này tới lần khác."
+},
+{
+"part": "u7-man7",
+"en": "Who turned off the lights, Polly?",
+"vi": "Ai tắt đèn vậy, Polly?",
+"who": "Ben"
+},
+{
+"part": "u7-man7",
+"en": "Outside, the lanterns come on.",
+"vi": "Bên ngoài, đèn lồng đã sáng."
+},
+{
+"part": "u7-man7",
+"en": "Our friends are coming, so one more page, quick!",
+"vi": "Các bạn đang tới rồi, thêm một trang nữa, nhanh lên!",
+"who": "Na"
+},
+{
+"part": "u7-man7",
+"en": "One last page, from your friends. Tap each friend!",
+"vi": "Một trang cuối, do các bạn tặng con. Con chạm vào từng bạn nhé!"
+},
+{
+"part": "u7-man7",
+"en": "Now your book is full of friends!",
+"vi": "Giờ cuốn sách của con đầy ắp bạn bè!"
+},
+{
+"part": "u7-man7",
+"en": "My hand, for you!",
+"vi": "Bàn tay của mình, tặng bạn!",
+"who": "Lam"
+},
+{
+"part": "u7-man7",
+"en": "A heart, for you!",
+"vi": "Một trái tim, tặng bạn!",
+"who": "Na"
+},
+{
+"part": "u7-man7",
+"en": "My hand, too!",
+"vi": "Bàn tay của mình nữa!",
+"who": "Ben"
+},
+{
+"part": "u7-man7",
+"en": "Pip gives a footprint.",
+"vi": "Pip tặng một dấu chân."
+},
+{
+"part": "u7-man7",
+"en": "A feather, for you!",
+"vi": "Một chiếc lông vũ, tặng bạn!",
+"polly": true
+},
+{
+"part": "u7-man7",
+"en": "The last page: from your friends!",
+"vi": "Trang cuối: của các bạn tặng con!"
+},
+{
+"part": "u7-man7",
+"en": "Play time! Tap the lanterns, and light up the stage!",
+"vi": "Giờ chơi rồi! Con chạm vào đèn lồng để thắp sáng sân khấu nhé!"
+},
+{
+"part": "u7-man7",
+"en": "The stage is bright and ready!",
+"vi": "Sân khấu sáng rực và sẵn sàng rồi!"
+},
+{
+"part": "u7-man7",
+"en": "Next: the big show!",
+"vi": "Tiếp theo: buổi diễn lớn!"
+},
+{
+"part": "u7-man8",
+"en": "It is night, and the friends are here.",
+"vi": "Trời đã tối, và các bạn đã tới."
+},
+{
+"part": "u7-man8",
+"en": "Mum, the cow, the frog: everyone came!",
+"vi": "Mẹ Pip, cô bò, chú ếch: ai cũng tới rồi!",
+"who": "Na"
+},
+{
+"part": "u7-man8",
+"en": "Help the friends sit down. Put the frog between the cow and the horse!",
+"vi": "Con giúp các bạn ngồi vào chỗ nhé. Con đặt chú ếch vào giữa cô bò và chú ngựa!"
+},
+{
+"part": "u7-man8",
+"en": "Between: in the middle of the two.",
+"vi": "Ở giữa: nằm chính giữa hai bạn."
+},
+{
+"part": "u7-man8",
+"en": "Now put Pip’s sister next to the horse!",
+"vi": "Giờ con đặt em gái của Pip ngồi bên cạnh chú ngựa nhé!"
+},
+{
+"part": "u7-man8",
+"en": "Between and next to: everyone has a seat!",
+"vi": "Ở giữa và bên cạnh: ai cũng có chỗ ngồi rồi!"
+},
+{
+"part": "u7-man8",
+"en": "The lights go down, and the curtain is still closed.",
+"vi": "Đèn tắt bớt, và tấm màn vẫn còn đóng."
+},
+{
+"part": "u7-man8",
+"en": "Count down with me, and it will open!",
+"vi": "Bạn đếm lùi cùng mình là màn sẽ mở!",
+"who": "Ben"
+},
+{
+"part": "u7-man8",
+"en": "Count down from five: tap five, four, three, two, one!",
+"vi": "Đếm lùi từ năm nào: con chạm năm, bốn, ba, hai, một nhé!"
+},
+{
+"part": "u7-man8",
+"en": "Five, four, three, two, one: curtain up!",
+"vi": "Năm, bốn, ba, hai, một: kéo màn lên!"
+},
+{
+"part": "u7-man8",
+"en": "The curtain goes up, and there is your book!",
+"vi": "Tấm màn kéo lên, và cuốn sách của con ở ngay đó!"
+},
+{
+"part": "u7-man8",
+"en": "Hooray! Hooray!",
+"vi": "Hoan hô! Hoan hô!",
+"polly": true
+},
+{
+"part": "u7-chung",
+"en": "Now show your family: turn the pages, and tell them about your book!",
+"vi": "Giờ con cho cả nhà xem nhé: lật từng trang và kể về cuốn sách của mình!"
+},
+{
+"part": "u7-man8",
+"en": "What a wonderful book!",
+"vi": "Cuốn sách tuyệt quá!",
+"nguoiNoi": "mẹ Pip"
+},
+{
+"part": "u7-man8",
+"en": "Your family and your friends clap and clap.",
+"vi": "Cả nhà và các bạn vỗ tay mãi không thôi."
+},
+{
+"part": "u7-man8",
+"en": "My turn: I feel proud.",
+"vi": "Tới lượt mình: Mình thấy tự hào.",
+"who": "Na"
+},
+{
+"part": "u7-man8",
+"en": "Now Pip walks onto the stage, with a little leaf book.",
+"vi": "Giờ tới lượt Pip bước ra sân khấu, ôm theo một cuốn sách lá nhỏ."
+},
+{
+"part": "u7-man8",
+"en": "Pip made a book, too!",
+"vi": "Pip cũng làm một cuốn sách!",
+"who": "Lam"
+},
+{
+"part": "u7-man8",
+"en": "Friends!",
+"vi": "Bạn bè!",
+"nguoiNoi": "Pip (tiếng đầu tiên Pip nói được)"
+},
+{
+"part": "u7-man8",
+"en": "That is Pip’s very first word!",
+"vi": "Đó là tiếng đầu tiên Pip nói được!"
+},
+{
+"part": "u7-man8",
+"en": "Give Pip a big hug. Press and hold on Pip!",
+"vi": "Con ôm Pip một cái thật chặt nào. Con nhấn giữ vào Pip nhé!"
+},
+{
+"part": "u7-man8",
+"en": "What a warm hug!",
+"vi": "Cái ôm ấm quá!"
+},
+{
+"part": "u7-man8",
+"en": "After the show, there is cake for everyone.",
+"vi": "Diễn xong, ai cũng có bánh ăn."
+},
+{
+"part": "u7-man8",
+"en": "Pip, share with your sister!",
+"vi": "Pip ơi, chia cho em gái với nha!",
+"who": "Na"
+},
+{
+"part": "u7-man8",
+"en": "Six cookies for Pip and Pip’s sister. Share them fairly!",
+"vi": "Sáu cái bánh quy cho Pip và em gái. Con chia cho đều nhé!"
+},
+{
+"part": "u7-man8",
+"en": "You shared fairly: three and three!",
+"vi": "Con chia đều rồi: ba cái và ba cái!"
+},
+{
+"part": "u7-man8",
+"en": "You looked again, and shared fairly: three and three!",
+"vi": "Con nhìn lại và chia đều rồi: ba cái và ba cái!"
+},
+{
+"part": "u7-man8",
+"en": "You found it: two equal parts!",
+"vi": "Con tìm ra rồi: hai phần bằng nhau!"
+},
+{
+"part": "u7-man8",
+"en": "You looked again, and found it: two equal parts!",
+"vi": "Con nhìn lại và tìm ra rồi: hai phần bằng nhau!"
+},
+{
+"part": "u7-man8",
+"en": "Now the cake. Which cake has two equal parts?",
+"vi": "Giờ tới bánh kem. Cái bánh nào được cắt thành hai phần bằng nhau?"
+},
+{
+"part": "u7-man8",
+"en": "These two parts are not equal: one is bigger.",
+"vi": "Hai phần này không bằng nhau: một phần to hơn."
+},
+{
+"part": "u7-man8",
+"en": "Why are you happy tonight? Say it: I am happy because I made a book.",
+"vi": "Vì sao tối nay bạn vui? Bạn nói nhé: Con vui vì con đã làm được một cuốn sách.",
+"who": "Ben"
+},
+{
+"part": "u7-man8",
+"en": "I am happy because I made a book.",
+"vi": "Con vui vì con đã làm được một cuốn sách.",
+"who": "Ben"
+},
+{
+"part": "u7-man8",
+"en": "You all grew so much this year, just like the little seeds.",
+"vi": "Năm nay các con lớn nhanh quá, y như những hạt giống nhỏ.",
+"nguoiNoi": "mẹ Pip"
+},
+{
+"part": "u7-man8",
+"en": "Goodnight, friends, and see you in the next class!",
+"vi": "Chúc các bạn ngủ ngon, và hẹn gặp lại ở lớp tiếp theo nhé!"
+},
+{
+"part": "u7-man8",
+"en": "My Book is finished!",
+"vi": "Cuốn “My Book” đã hoàn thành!",
+"tiengAnhTrongCauViet": [
+"My Book"
+]
+},
+{
+"part": "u7-man8",
+"en": "Fireworks for your book! Tap the sky!",
+"vi": "Pháo hoa mừng cuốn sách của con! Con chạm lên bầu trời nhé!"
+},
+{
+"part": "u7-man8",
+"en": "Boom! What a night!",
+"vi": "Bùm! Một đêm thật tuyệt!"
+},
+{
+"part": "u7-man8",
+"en": "A whole year of adventures: you did it!",
+"vi": "Cả một năm phiêu lưu: con làm được rồi!"
+}
+]

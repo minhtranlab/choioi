@@ -20,9 +20,9 @@ U7.H=(()=>{ const W={cho:13,meo:10,chim:8,ca:9,bo:18,heo:12,ngua:19,'vit-me':10,
  /* ---- the My Book pages of a unit chapter (Màn 1–6): a Đọc page, the picture, the sentence; and the last page of the chapter ---- */
  const bookDoc=(n,bg,cast,props,say)=>({t:'doc',n:'Giờ làm trang '+n+' của My Book',bg,cast,props,say});
  const bookPic=(n,bg,stickers)=>({t:'lam',n:'My Book · trang '+n+': tranh (vẽ hoặc hình dán)',bg,cast:[],props:[],de:'giấy vẽ và hình dán',
-   do:{k:'bookpic',n,stickers,sk:'L2.E.WR.04',cmd:U7.BOOK_T.pick,pr:['What a lovely picture!','Bức tranh đẹp quá!']}});
+   do:{k:'bookpic',n,stickers,sk:'L2.E.WR.04',sks:['L2.E.WR.01'],cmd:U7.BOOK_T.pick,pr:['What a lovely picture!','Bức tranh đẹp quá!']}});
  const bookSay=(n,bg,who,cards,ask,pr)=>({t:'lam',n:'My Book · trang '+n+': câu (chọn, rồi nói vào micro)',bg,cast:[[who,88,4,{w:15}]],props:[],de:'trang sách của bé',
-   do:{k:'booksay',n,who,cards,sk:'L2.E.LS.03',cmd:ask,pr}});
+   do:{k:'booksay',n,who,cards,sk:'L2.E.LS.03',sks:[['L2.W.FEEL.02'],['L2.W.BODY.03'],['L2.W.FOOD.04','L2.W.FOOD.01'],['L2.W.ANIM.03','L2.W.ANIM.01'],['L2.W.PLANT.02'],['L2.W.TRANS.05','L2.W.TRANS.01']][n-1],cmd:ask,pr}});
  const stick=(n,bg,cast,pr)=>({t:'lam',n:'Dán trang '+n+' vào sách',bg,cast,props:[['sach','do/sach-mo',72,5,40,{on:'*'}],['tr','sach:'+n,40,8,20,{z:4,on:'*'}]],
    do:{k:'drag',items:[['tr','sach']],at:{tr:[63,14.5]},sk:'L2.E.PH.01',c:'book:stick',cmd:['Put your page in the book!','Con đặt trang của mình vào sách nhé!'],pr:pr||['Page '+['','one','two','three','four','five','six','seven'][n]+' is in your book!','Trang '+['','một','hai','ba','bốn','năm','sáu','bảy'][n]+' đã nằm trong sách rồi!']}});
  return {W,A,KIDS,PL,pip,SK,pgNum,domino,swatch,bookDoc,bookPic,bookSay,stick} })();

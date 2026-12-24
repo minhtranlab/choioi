@@ -13,7 +13,7 @@ Thoát mã 1 khi có câu bị cắt vì bé chạm."""
 import argparse, json, os, random, socket, subprocess, sys, time
 from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ap = argparse.ArgumentParser(); ap.add_argument('--levels', default='0,1,2,3,4,5,6,7,8,9,10'); ap.add_argument('--browser', default='chromium'); ap.add_argument('--name', default='Na')
+ap = argparse.ArgumentParser(); ap.add_argument('--levels', default='0,1,2,3,4,5,6,7,8,9'); ap.add_argument('--browser', default='chromium'); ap.add_argument('--name', default='Na')
 ap.add_argument('--toc', type=float, default=0.3, help='tỉ lệ rút ngắn thời gian (1 = đúng tốc độ thật)'); ap.add_argument('--out', default='/tmp/u7-be-cham.json'); A = ap.parse_args()
 s = socket.socket(); s.bind(('127.0.0.1', 0)); port = s.getsockname()[1]; s.close()
 srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(port), '--bind', '127.0.0.1'], cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL); time.sleep(1)

@@ -11,7 +11,7 @@ Thoát mã 1 khi có câu câm."""
 import argparse, json, os, socket, subprocess, sys, time
 from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ap = argparse.ArgumentParser(); ap.add_argument('--levels', default='0,1,2,3,4,5,6,7,8,9,10'); ap.add_argument('--langs', default='en,vi'); ap.add_argument('--name', default='Na')
+ap = argparse.ArgumentParser(); ap.add_argument('--levels', default='0,1,2,3,4,5,6,7,8,9'); ap.add_argument('--langs', default='en,vi'); ap.add_argument('--name', default='Na')
 ap.add_argument('--browser', default='chromium'); ap.add_argument('--out', default='/tmp/u7-giong-may.json'); A = ap.parse_args()
 FAKE = r"""(()=>{ const V=[{name:'Samantha',lang:'en-US',localService:true,default:true},{name:'Linh',lang:'vi-VN',localService:true}]; window.__SP=[]; let q=[];
   class U{ constructor(t){ this.text=t; this.rate=1; this.pitch=1; this.volume=1; this.voice=null; this.lang='' } }
