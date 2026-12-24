@@ -39,13 +39,13 @@ Luật "màn cuối của chương là màn ôn theo dữ liệu bé" và yêu c
 |---|---|---|---|---|---|---|
 | 0 | Sân chơi buổi sáng | – | cầm sách đúng (bìa, lật trang) · đếm và xếp 6 trang theo số · tìm trang bị thiếu · tìm tên mình, tô chữ đầu của tên · đếm 7 tấm thiệp | – | bìa: tên bé, chữ đầu, màu bìa và một hình dán | – |
 | 1 | Công viên (Unit 1) | 1 · Me and My Feelings | "I feel ___ when ___." · in / on / under · xếp theo màu và nói "They are all ___." | 1 trong 4: cảm xúc · nhìn nhanh · hình · âm thanh | trang 1: "I feel ___." | thấy bạn buồn thì giúp (FEEL.06) |
-| 2 | Đỉnh đồi, nơi gặp Pip (Unit 2) | 2 · My Body and Five Senses | bộ phận cơ thể, lệnh hai bước · thêm một, to/nhỏ, chia đều · từ tả của giác quan | 1 trong 4: đếm 6–10 · giác quan · vần · âm đầu | trang 2: "I see with my eyes." (và bốn giác quan kia) | ghép âm c-a-t = cat (PH.12) |
+| 2 | Đỉnh đồi, nơi gặp Pip (Unit 2) | 2 · My Body and Five Senses | bộ phận cơ thể, lệnh hai bước · thêm một, to/nhỏ · từ tả của giác quan | 1 trong 4: đếm 6–10 · giác quan · vần · âm đầu | trang 2: "I see with my eyes." (và bốn giác quan kia) | ghép âm c-a-t = cat (PH.12) |
 | 3 | Sạp trái cây ở chợ (Unit 3) | 3 · Food and Drink | tên món, "Can I have ___, please?", số 6–10 và khớp số với nhóm · xếp món theo nhóm, vị | 1 trong 4: liền trước/sau · nhiều hơn · bớt một · chữ s a t p | trang 3: "I like ___." | món từ cây hay từ con vật (FOOD.06) · xếp hai nhóm, nhóm nào nhiều hơn (SORT.07) |
-| 4 | Vịnh Dương Xỉ, nhà của Pip (Unit 4) | 4 · Animals and Where They Live | tên và tiếng kêu, "It has / It can" · đếm ra · nhóm bằng nhau, ball/box/can | 1 trong 4: nơi sống · đếm lùi · gộp đến 5 · chữ d g c m | trang 4: "It lives in the ___." | lông mao, lông vũ, vảy (ANIM.06) |
-| 5 | Khu vườn (Unit 5) | 5 · Plants | bộ phận của cây, hạt → mầm → cây (first, then, last) · số nào nhiều hơn, ghép tranh từ các hình | 1 trong 5: cây cần gì · thiếu số · mẫu AB · tách 5 · chữ i n o k | trang 5: "A plant needs ___." | thời tiết, mưa giúp cây (PLANT.06) · mẫu ABC (SORT.08) |
-| 6 | Trạm xe buýt (Unit 6) | 6 · Transport and Journeys | tên xe, bánh xe và cánh, hình quanh ta · thứ tự chuyến đi, tô số | 1 trong 4: xe đi ở đâu · gộp đến 10 · phần bị giấu · 12 chữ | trang 6: "I go to school by ___." | đếm 11–20 đồ vật (NUM.17, có đếm miệng 11–20) · kể chuyện số "3 and 2 make 5" (ADD.07) |
-| 7 | Nhà hát: tổng duyệt | cả năm | kể lại một ngày theo tranh (sáng, chiều, tối; first, next, last) · xếp khối dựng bục · tả tranh bằng 2 câu · làm gì khi hồi hộp | **3 trạm** bé cần nhất trong 25 trạm (màn ôn theo dữ liệu) | trang cuối: dấu tay, dấu chân của cả đội | – |
-| 8 | Nhà hát: đêm diễn | cả năm | xếp chỗ ngồi (bên cạnh, ở giữa) · đếm lùi mở màn · "because" · chia bánh hai phần bằng nhau · "I feel proud." | 1 trạm tiếp theo trong danh sách bé cần | **Show my family:** lật từng trang, phát lại giọng bé | trình bày "My Book" cho cả nhà (LS.10) |
+| 4 | Vịnh Dương Xỉ, nhà của Pip (Unit 4) | 4 · Animals and Where They Live | tên và tiếng kêu, "It has / It can" · đếm ra 9 · hai nhóm bằng nhau | 1 trong 4: nơi sống · đếm lùi · gộp đến 5 · chữ d g c m | trang 4: "It lives in the ___." | lông mao, lông vũ, vảy (ANIM.06) |
+| 5 | Khu vườn (Unit 5) | 5 · Plants | bộ phận của cây · hạt → mầm → cây (first, then, last), số nào nhiều hơn | 1 trong 6: cây cần gì · thiếu số · mẫu AB · tách 5 · chữ i n o k · ghép hình | trang 5: "A plant needs ___." | thời tiết, mưa giúp cây (PLANT.06) · mẫu ABC (SORT.08) |
+| 6 | Trạm xe buýt (Unit 6) | 6 · Transport and Journeys | bánh xe, cánh, động cơ; hình quanh ta · thứ tự chuyến về, tô số 7 | 1 trong 4: xe đi ở đâu · gộp đến 10 · phần bị giấu · 12 chữ | trang 6: "I go to school by ___." | đếm 11–20 đồ vật (NUM.17, có đếm miệng 11–20) · kể chuyện số "3 and 2 make 5" (ADD.07) |
+| 7 | Nhà hát: tổng duyệt | cả năm | kể lại một ngày theo tranh (sáng, chiều, tối; first, next, last) · xếp khối dựng bục · tả tranh bằng 2 câu · làm gì khi hồi hộp | **3 trạm** bé cần nhất trong 26 trạm (màn ôn theo dữ liệu) | trang cuối: dấu tay, dấu chân của cả đội | – |
+| 8 | Nhà hát: đêm diễn | cả năm | xếp chỗ ngồi (ở giữa, bên cạnh) · đếm lùi từ 5 mở màn · "I feel proud." · chia đều, hai phần bằng nhau · "because" | 1 trạm tiếp theo trong danh sách bé cần | **Show my family:** lật từng trang, phát lại giọng bé | trình bày "My Book" cho cả nhà (LS.10) |
 
 ## Bài thử thách: 10 kỹ năng mức S của Chương 7
 
@@ -64,11 +64,11 @@ Bài thử thách là trang Làm có ngôi sao. Trang hiện ra cùng lúc ngôi
 | L2.M.ADD.07 kể chuyện số | 6 | 13 | Ba bạn lên xe, thêm hai bạn nữa. Bé nói vào micro: "Three and two make five." |
 | L2.E.LS.10 trình bày "My Book" | 8 | 5 | Chế độ "Show my family": bé cầm iPad, lật từng trang, app phát lại câu bé đã nói. |
 
-## 25 trạm ôn theo dữ liệu
+## 26 trạm ôn theo dữ liệu
 
 Mỗi trạm là một trang Làm, gắn với một nhóm kỹ năng. App chọn trạm theo số lần bé chọn sai ở các kỹ năng của trạm đó.
 
-- **App thật (sau khi gộp):** hàm `u7yearData()` trong `u7-thu/src/u7-sach.js` đọc mọi lượt làm của bé ở Unit 1–6 (mỗi lượt có mã kỹ năng `s` và `ok`), đếm số lần sai theo mã kỹ năng, rồi xếp hạng 25 trạm. Trong app chính các lượt này nằm cùng một chỗ lưu (`S.attempts` của Unit 1, `S.u2.att` … `S.u6.att`), hàm đã đọc đúng các tên đó.
+- **App thật (sau khi gộp):** hàm `u7yearData()` trong `u7-thu/src/u7-sach.js` đọc mọi lượt làm của bé ở Unit 1–6 (mỗi lượt có mã kỹ năng `s` và `ok`), đếm số lần sai theo mã kỹ năng, rồi xếp hạng 26 trạm. Trong app chính các lượt này nằm cùng một chỗ lưu (`S.attempts` của Unit 1, `S.u2.att` … `S.u6.att`), hàm đã đọc đúng các tên đó.
 - **Bản thử:** mỗi bản thử lưu riêng. Hàm trên đọc thêm (chỉ đọc) chỗ lưu của trang chính Unit 1 và của các bản thử `u2-thu` … `u6-thu` trên cùng máy, nếu có. Không có gì thì dùng bộ mặc định.
 - **Giả lập:** thêm `?yeu=dem,van,truoc-sau` vào địa chỉ: các khoá liệt kê được coi là bé yếu nhất, theo đúng thứ tự. `?tram=all` mở mọi trạm.
 - **Bộ mặc định** khi không có dữ liệu: Màn 7 lấy `dem`, `van`, `truoc-sau`; Màn 8 lấy `nhieu-hon`; mỗi màn 1–6 lấy trạm đầu tiên của unit đó.
@@ -96,6 +96,7 @@ Mỗi trạm là một trang Làm, gắn với một nhóm kỹ năng. App chọ
 | `mau-ab` | 5 | mẫu AB | M.SORT.06 |
 | `tach-5` | 5 | tách 5, phần và toàn thể | M.ADD.04, M.GRP.03 |
 | `chu-inok` | 5 | chữ i, n, o, k | E.PH.10, E.WR.10 |
+| `ghep-hinh` | 5 | ghép tranh từ các hình | M.SHAPE.06 |
 | `xe` | 6 | xe đi ở đâu | W.TRANS.03 |
 | `gop-10` | 6 | gộp đến 10 | M.ADD.05 |
 | `phan-thieu` | 6 | phần bị giấu | M.ADD.06 |
@@ -111,7 +112,7 @@ B = nối từ Mầm · C = chính · S = thử thách. "Trong lúc chơi": bé 
 | Mã | Loại | Dạy ở | Kỹ năng | Unit 7 ôn ở |
 |---|---|---|---|---|
 | L2.M.NUM.01 | B | Unit 1 | đếm miệng 1–5 | Màn 0 (trong lúc chơi) |
-| L2.M.NUM.02 | B | Unit 1 | đếm 1–5 đồ vật | Màn 0 |
+| L2.M.NUM.02 | B | Unit 1 | đếm 1–5 đồ vật | Màn 0 (trong lúc chơi) |
 | L2.M.NUM.03 | B | Unit 1 | mặt số 1–5 | Màn 0 |
 | L2.M.NUM.04 | C | Unit 1 | đếm miệng đến 10 | trạm `dem` (trong lúc chơi) · Màn 8 (trong lúc chơi) |
 | L2.M.NUM.05 | C | Unit 1 | nhìn nhanh 1–3 | trạm `nhin-nhanh` |
@@ -135,9 +136,9 @@ B = nối từ Mầm · C = chính · S = thử thách. "Trong lúc chơi": bé 
 | L2.M.POS.01 | B | Unit 1 | in / on / under | Màn 1 |
 | L2.M.POS.02 | C | Unit 1 | sáng, chiều, tối | Màn 7 |
 | L2.M.POS.03 | C | Unit 2 | bên cạnh, phía sau, phía trước, ở giữa | Màn 8 |
-| L2.M.POS.04 | C | Unit 3 | nói thứ gì ở đâu | Màn 8 · Màn 1 (trong lúc chơi) |
+| L2.M.POS.04 | C | Unit 3 | nói thứ gì ở đâu | Màn 1 (trong lúc chơi) · Màn 8 (trong lúc chơi) |
 | L2.M.POS.05 | C | Unit 4 | first, then, last | Màn 5 · Màn 7 |
-| L2.M.POS.06 | C | Unit 6 | xếp thứ tự một chuyến đi | Màn 6 · Màn 7 |
+| L2.M.POS.06 | C | Unit 6 | xếp thứ tự một chuyến đi | Màn 6 |
 
 ### Toán · Hình
 
@@ -147,8 +148,8 @@ B = nối từ Mầm · C = chính · S = thử thách. "Trong lúc chơi": bé 
 | L2.M.SHAPE.02 | C | Unit 1 | chữ nhật (khác hình vuông) | trạm `hinh` |
 | L2.M.SHAPE.03 | C | Unit 2 | cạnh và góc | trạm `hinh` |
 | L2.M.SHAPE.04 | C | Unit 3 | hình quanh ta | Màn 6 |
-| L2.M.SHAPE.05 | C | Unit 4 | ball, box, can | Màn 4 |
-| L2.M.SHAPE.06 | C | Unit 5 | ghép tranh từ các hình | Màn 5 |
+| L2.M.SHAPE.05 | C | Unit 4 | ball, box, can | Màn 7 |
+| L2.M.SHAPE.06 | C | Unit 5 | ghép tranh từ các hình | trạm `ghep-hinh` |
 | L2.M.SHAPE.07 | C | Unit 6 | xếp khối: chồng được, lăn được | Màn 7 |
 
 ### Toán · Phân loại và so sánh
@@ -180,7 +181,7 @@ B = nối từ Mầm · C = chính · S = thử thách. "Trong lúc chơi": bé 
 
 | Mã | Loại | Dạy ở | Kỹ năng | Unit 7 ôn ở |
 |---|---|---|---|---|
-| L2.M.GRP.01 | C | Unit 2 | chia đều cho hai bạn | Màn 2 |
+| L2.M.GRP.01 | C | Unit 2 | chia đều cho hai bạn | Màn 8 |
 | L2.M.GRP.02 | C | Unit 4 | nhóm bằng nhau | Màn 4 |
 | L2.M.GRP.03 | C | Unit 5 | phần và toàn thể | trạm `tach-5` |
 | L2.M.GRP.04 | C | Unit 6 | hai phần bằng nhau hay không | Màn 8 |
@@ -200,7 +201,7 @@ B = nối từ Mầm · C = chính · S = thử thách. "Trong lúc chơi": bé 
 
 | Mã | Loại | Dạy ở | Kỹ năng | Unit 7 ôn ở |
 |---|---|---|---|---|
-| L2.W.BODY.01 | B | Unit 2 | bộ phận cơ thể chính | Màn 2 |
+| L2.W.BODY.01 | B | Unit 2 | bộ phận cơ thể chính | Màn 2 (trong lúc chơi) |
 | L2.W.BODY.02 | C | Unit 2 | thêm bộ phận cơ thể | Màn 2 |
 | L2.W.BODY.03 | C | Unit 2 | năm giác quan và bộ phận | trạm `giac-quan` · My Book trang 2 (Màn 2) |
 | L2.W.BODY.04 | C | Unit 2 | việc nào, giác quan nào | trạm `giac-quan` |
@@ -258,7 +259,7 @@ B = nối từ Mầm · C = chính · S = thử thách. "Trong lúc chơi": bé 
 | L2.E.LS.03 | C | Unit 1 | nói cả câu theo mẫu | My Book trang 1 (Màn 1) · My Book trang 2 (Màn 2) · My Book trang 3 (Màn 3) · My Book trang 4 (Màn 4) · My Book trang 5 (Màn 5) · My Book trang 6 (Màn 6) |
 | L2.E.LS.04 | C | Unit 2 | lệnh hai bước | Màn 2 |
 | L2.E.LS.05 | C | Unit 3 | đặt câu hỏi đơn giản | Màn 3 |
-| L2.E.LS.06 | C | Unit 4 | lượt lời | Màn 4 (trong lúc chơi) (mọi trang micro) |
+| L2.E.LS.06 | C | Unit 4 | lượt lời | Màn 7 (mọi trang micro) |
 | L2.E.LS.07 | C | Unit 5 | tả một bức tranh bằng 2 câu | Màn 7 |
 | L2.E.LS.09 | C | Unit 6 | trả lời "why" bằng "because" | Màn 8 |
 | L2.E.LS.08 | C | Unit 6 | kể lại chuyện theo tranh | Màn 7 |
@@ -299,8 +300,8 @@ B = nối từ Mầm · C = chính · S = thử thách. "Trong lúc chơi": bé 
 ## Đếm lại
 
 - 115 kỹ năng: 16 Mầm, 88 chính, 11 thử thách.
-- Có trang cố định hoặc trang My Book (bé nào cũng gặp): 63 kỹ năng.
-- Chỉ có ở trạm theo dữ liệu (gặp khi bé cần): 30 kỹ năng.
+- Có trang cố định hoặc trang My Book (bé nào cũng gặp): 60 kỹ năng.
+- Chỉ có ở trạm theo dữ liệu (gặp khi bé cần): 31 kỹ năng.
 - Không có lượt hỏi riêng: vỗ tay theo tiếng (PH.03, luật đã chốt: chỉ ôn trong Fun Mix); các kỹ năng "trong lúc chơi" ghi ở bảng trên.
 
 ## Kiểm luật

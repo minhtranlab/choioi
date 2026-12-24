@@ -2,6 +2,8 @@
    chữ i, n, o, k, vài hình vẽ ngay trong mã (trang có số, quân đô-mi-nô). */
 Object.assign(U7.GLY,{ i:[[[30,24],[30,44]],[[30,14],[30,15]]], n:[[[21,24],[21,44],[21,30],...u7arc(30,32,9,-170,-10,6),[39,44]]], o:[u7arc(30,34,10,-60,-420,16)], k:[[[22,10],[22,44]],[[38,24],[23,35],[38,44]]] });
 U7.SIGN_T[1]=['Sign your book: trace your letter!','Con ký tên lên cuốn sách nhé: tô chữ của con!']; U7.SIGN=U7.SIGN_T; U7.COMMON.push(['C',...U7.SIGN_T[1]]);
+Object.assign(SFX,{ toot(){ tone(622,.3,'square',.05); tone(523,.5,'square',.05,.36) }, putt(){ for(let i=0;i<4;i++) tone(95,.07,'sawtooth',.1,i*.16,70) }, beep(){ tone(440,.16,'square',.06); tone(440,.22,'square',.06,.24) },
+  clap(){ for(let i=0;i<14;i++) noise(.05,.16,i*.085+Math.random()*.03,1800+Math.random()*900) }, rain(){ for(let i=0;i<10;i++) tone(1100+Math.random()*500,.04,'sine',.03,i*.09,700) }, wind(){ noise(1.1,.14,0,500); noise(.8,.1,.3,900) } });
 U7.H=(()=>{ const W={cho:13,meo:10,chim:8,ca:9,bo:18,heo:12,ngua:19,'vit-me':10,'vit-con':6,tho:8,ech:8,ngong:12,de:13,khi:11,ran:15,voi:24,'su-tu':17,cua:10,rua:13,
    'xe-tai':46,'xe-buyt':44,'o-to':24,'xe-dap':16,'xe-may':18,thuyen:40,'may-bay':26,'truc-thang':24,'dau-tau':30,toa:24};
  const A=(id,art,x,b,o)=>[id,'do/'+art,x,b,(o&&o.w)||W[art]||10,o||{}];

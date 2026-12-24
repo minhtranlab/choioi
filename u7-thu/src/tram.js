@@ -1,4 +1,4 @@
-/* Unit 7 · 25 trạm ôn theo dữ liệu của bé. Mỗi trạm là một trang Làm, gắn với một nhóm kỹ năng của một unit.
+/* Unit 7 · 26 trạm ôn theo dữ liệu của bé. Mỗi trạm là một trang Làm, gắn với một nhóm kỹ năng của một unit.
    Màn 1–6 lấy 1 trạm của unit đó; Màn 7 lấy 3 trạm bé cần nhất của cả năm; Màn 8 lấy 1 trạm tiếp theo (U7.tramOf, U7.tramTop trong u7-sach.js).
    Trạm chỉ hỏi, không giảng lại. Nền là nền trơn của màn đang chơi (bg), nên trạm nào cũng đứng được ở mọi nơi. */
 (()=>{ const {A,SK,domino}=U7.H, T=(key,u,sk,page)=>{ U7.TRAM[key]={u,sk:sk.map(SK),page} }, R5=[14,32,50,68,86];
@@ -84,6 +84,9 @@
     {ok:3,c:'ltr:k',pre:[['cls','dieu','u7hop',600]],ask:['Which letter does kite start with?','“Kite” bắt đầu bằng chữ nào?'],pr:['You found the letter for kite!','Con tìm ra chữ đầu của “kite” rồi!']},
     {ok:2,c:'ltr:o',pre:[['cls','cam','u7hop',600]],ask:['And which letter does orange start with?','Còn “orange” bắt đầu bằng chữ nào?'],pr:['You found the letter for orange!','Con tìm ra chữ đầu của “orange” rồi!']}]},
    {k:'trace',path:U7.glyPath('o',50,46,74),col:'#3A1B49',keepLine:1,sk:SK('E.WR.10'),c:'write:o',cmd:['Now write o for orange!','Giờ con viết chữ “o” của “orange” nhé!'],pr:['You wrote the letter o!','Con viết được chữ “o” rồi!']}]}));
+ T('ghep-hinh',5,['M.SHAPE.06'],bg=>({t:'lam',n:'ghép tranh từ các hình: ngôi nhà',bg,cast:[],props:[['nha','do/hinh-vuong',50,5,22,{on:'*'}],['zmai','zone',50,36.4,22],['ztroi','zone',16,62,13],['tg','do/hinh-tg',82,5,24,{z:4}],['tron','do/hinh-tron',16,5,12,{z:4}]],
+  do:[{k:'drag',items:[['tg','zmai']],zones:['ztroi'],at:{tg:[50,36.4]},sk:SK('M.SHAPE.06'),c:'make:roof',cmd:['Make a house from shapes. Put the triangle on top of the square!','Con ghép một ngôi nhà từ các hình nhé. Con đặt hình tam giác lên trên hình vuông!'],bad:['On top of the square: a roof.','Lên trên hình vuông: làm mái nhà.']},
+   {k:'drag',items:[['tron','ztroi']],zones:[],at:{tron:[16,62]},sk:SK('M.SHAPE.06'),c:'make:sun',cmd:['Now put the circle up in the sky: a sun!','Giờ con đặt hình tròn lên trời: làm mặt trời nhé!'],pr:['A square, a triangle and a circle: a house in the sun!','Hình vuông, hình tam giác và hình tròn: thành ngôi nhà dưới nắng!']}]}));
  /* ---------- Unit 6 ---------- */
  T('xe',6,['W.TRANS.03'],bg=>({t:'lam',n:'xe đi ở đâu: trên đường, dưới nước, trên trời',bg,cast:[],props:[['duong','do/the-duong',14,34,20,{on:'*'}],['nuoc','do/the-nuoc',50,34,20,{on:'*'}],['troi','do/the-troi',86,34,20,{on:'*'}],A('mb','may-bay',20,5,{w:17,z:4}),A('oto','o-to',50,5,{w:16,z:4}),A('th','thuyen',80,5,{w:18,z:4})],
   do:{k:'drag',items:[['oto','duong'],['th','nuoc'],['mb','troi']],lift:3,sk:SK('W.TRANS.03'),c:'move:where',cmd:['Where does each one go? On the road, in the water, or in the sky?','Mỗi chiếc đi ở đâu? Trên đường, dưới nước hay trên trời?'],

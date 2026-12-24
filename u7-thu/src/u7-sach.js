@@ -76,8 +76,9 @@ U7.tramOf=u=>{ const w=U7.weak(), of=Object.keys(U7.TRAM).filter(k=>U7.TRAM[k].u
 U7.tramTop=(n,skip=0)=>{ const w=U7.weak(), seen=(u7S().seen)||{}; const ks=w.keys.filter(k=>!(seen[k]&&(w.why[k]||0)<2)); return (ks.length>=skip+n?ks:w.keys).slice(skip,skip+n) };
 /** a chapter with stations: L.raw holds {tram:{u:2}} (the unit's station) or {tram:{top:3,skip:0}}; build() puts the real pages in */
 U7.withTram=L=>{ L.raw=L.pages; L.build=(L2,all)=>{ if(U7.q.get('tram')==='all') all=true; const used=[];
-    L.pages=L.raw.flatMap(P=>{ if(!P.tram) return [P]; const T=P.tram, keys=all?(T.u?Object.keys(U7.TRAM).filter(k=>U7.TRAM[k].u===T.u):(T.skip?[]:Object.keys(U7.TRAM))):(T.u?[U7.tramOf(T.u)]:U7.tramTop(T.top,T.skip||0));
-      return keys.filter(Boolean).map(k=>{ used.push(k); const Q=U7.TRAM[k].page(T.bg||'co-tron'); Q.station=k; Q.n='Trạm theo dữ liệu · '+Q.n; return Q }) }); L.chosen=used; L.pool=Object.keys(U7.TRAM) }; L.build(L); return L };
+    const m7=()=>{ const s=u7S().m7; return s&&s.length?s:U7.tramTop(3,0) };
+    L.pages=L.raw.flatMap(P=>{ if(!P.tram) return [P]; const T=P.tram, keys=all?(T.u?Object.keys(U7.TRAM).filter(k=>U7.TRAM[k].u===T.u):(T.skip||T.after7?[]:Object.keys(U7.TRAM))):(T.u?[U7.tramOf(T.u)]:T.after7?[U7.weak().keys.find(k=>!m7().includes(k))]:U7.tramTop(T.top,T.skip||0));
+      return keys.filter(Boolean).map(k=>{ used.push(k); const Q=U7.TRAM[k].page(T.bg||'co-tron'); Q.station=k; Q.n='Trạm theo dữ liệu · '+Q.n; return Q }) }); L.chosen=used; L.pool=Object.keys(U7.TRAM); if(!all&&L.key==='tong-duyet'&&used.length){ try{ u7S().m7=used.slice() }catch(e){} } }; L.build(L); return L };
 
 /* ---------------- the new tasks of a Làm page ---------------- */
 const U7PAPER={x:40,b:23,w:50};   // the sheet of paper on a book page: centre x, bottom, width (% of the scene); 4 : 3
@@ -138,7 +139,7 @@ Object.assign(U7DO,{
       else await sleep(500);
       nx.dataset.live='1'; nx.dataset.ok='1'; nx.classList.add('show'); const hh=u7hint(()=>nx,{kind:'tap'}); if(AUTO) setTimeout(()=>{ if(nx.dataset.live) nx.click() },u7kidMs()+80);
       try{ await u7tapOnce([nx],{nudge:false}) }finally{ hh() } unpinHand(); delete nx.dataset.live; nx.classList.remove('show'); SFX.soft() }
-    nx.remove(); holder.innerHTML=u7bookArt('sao'); holder.classList.remove('flip'); void holder.offsetWidth; holder.classList.add('flip'); confetti(); SFX.magic(); await say(U7.BOOK_T.end[0],U7.BOOK_T.end[1],{q:false}); u7rec('L2.E.LS.10','show',true);
+    nx.remove(); holder.innerHTML=u7bookArt('sao'); holder.classList.remove('flip'); void holder.offsetWidth; holder.classList.add('flip'); confetti(); SFX.magic(); await say(U7.BOOK_T.end[0],U7.BOOK_T.end[1],{q:false}); u7rec('L2.E.LS.10','show',true); if(D.badge&&!(RUN&&RUN.dev)){ B.badge[D.badge]=(B.badge[D.badge]||0)+1; save(); holder.innerHTML=u7bookArt('sao'); await say(U7.STAR[1][0],U7.STAR[1][1],{gap:150}) }
     if(D.keep) return; st.remove() },
 });
 Object.assign(U7X,{
@@ -147,7 +148,7 @@ Object.assign(U7X,{
     walk:(d,{act,add,pair})=>{ act('chọn một câu cho trang sách'); add('story',d.who||'C',d.cards[0][1],d.cards[0][2]); pair('cmd',U7.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U7.COMMON[5].slice(1)) }},
   choose:{walk:(d,{act})=>act('chọn (chọn gì cũng được)')},
   show:{lines:(d,add)=>{ const o=d.open||['This is your book. Show it to your family!','Đây là cuốn sách của con. Con cho cả nhà xem nhé!']; add('C',o[0],o[1]) },
-    walk:(d,{act,add,pair})=>{ const o=d.open||['This is your book. Show it to your family!','Đây là cuốn sách của con. Con cho cả nhà xem nhé!']; add('story','C',o[0],o[1]); for(let i=0;i<8;i++) act(i?'nghe lại câu của mình, rồi chạm mũi tên lật trang':'chạm mũi tên lật trang'); pair('praise',U7.BOOK_T.end) }},
+    walk:(d,{act,add,pair})=>{ const o=d.open||['This is your book. Show it to your family!','Đây là cuốn sách của con. Con cho cả nhà xem nhé!']; add('story','C',o[0],o[1]); for(let i=0;i<8;i++) act(i?'nghe lại câu của mình, rồi chạm mũi tên lật trang':'chạm mũi tên lật trang'); pair('praise',U7.BOOK_T.end); if(d.badge) pair('praise',U7.STAR[1]) }},
 });
 
 /* ---------------- the end card of a chapter: the new page goes into the book ---------------- */

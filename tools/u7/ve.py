@@ -59,16 +59,16 @@ def pho(plain_=False, dusk=False):
     s += ground(88, '#E6E1EA', None) + '<rect x="-400" y="100" width="1000" height="220" fill="#B9B4C6"/><path d="M-400 100 H600" stroke="#8E88A0" stroke-width="1.4"/><path d="M-400 123 H600" stroke="#fff" stroke-width="2.4" stroke-dasharray="13 11" opacity=".9"/>'
     return s
 nen('pho', pho()); nen('pho-tron', pho(True)); nen('pho-chieu', pho(dusk=True))
-def nha_hat():
-    s = sky('#FFC9A3') + cloud_tl('#FFE9DA') + '<g class="bg-far">'
+def nha_hat(night=False):
+    s = (sky('#2E2A5E') + ''.join(f'<circle cx="{x}" cy="{y}" r="1.3" fill="#FFE98A"/>' for x, y in [(-60, 20), (-10, 34), (20, 14), (70, 22), (150, 16), (186, 30), (230, 18), (262, 36)]) + '<path d="M14 12 a9 9 0 1 0 9 12 a7.4 7.4 0 0 1 -9 -12z" fill="#FFE98A"/>' if night else sky('#FFC9A3') + cloud_tl('#FFE9DA')) + '<g class="bg-far">'
     for x, w, h in [(-140, 34, 30), (-98, 26, 22), (238, 30, 28), (276, 34, 22)]: s += f'<rect x="{x}" y="{88-h}" width="{w}" height="{h}" fill="#F4E6D8" {FAR}/>'
     s += '</g>'
     s += f'<rect x="36" y="50" width="128" height="38" fill="#FBF1DF" {S(1.6)}/><path d="M30 50 H170 L100 30Z" fill="#F6D9A6" {S(1.6)}/><circle cx="100" cy="43" r="4.2" fill="#FFD21F" {S(1.2)}/><rect x="32" y="47" width="136" height="5" rx="1.5" fill="#F2676B" {S(1.4)}/>'
     for x in (46, 68, 90, 110, 132, 154): s += f'<rect x="{x-3}" y="54" width="6" height="30" rx="2" fill="#fff" {S(1.2)}/>'
     for x in (57, 121): s += f'<path d="M{x-7} 86 V70 q7 -9 14 0 V86Z" fill="#8E6BBE" {S(1.2)}/>'
     s += f'<path d="M92 86 V66 q8 -10 16 0 V86Z" fill="#C2315A" {S(1.4)}/><rect x="28" y="84" width="144" height="5" rx="1.5" fill="#E9D3C2" {S(1.3)}/>'
-    return s + ground(88, '#EADFD0', '#E0D3C0') + ''.join(f'<path d="M{x} 88 l{(x-100)*.5:.0f} 60" stroke="#D6C7B0" stroke-width="1"/>' for x in range(-40, 260, 28))
-nen('nha-hat', nha_hat()); nen('nha-hat-tron', sky('#FFC9A3') + ground(88, '#EADFD0', '#E0D3C0'))
+    return s + (ground(88, '#B9AFCB', '#A99EBE') if night else ground(88, '#EADFD0', '#E0D3C0') + ''.join(f'<path d="M{x} 88 l{(x-100)*.5:.0f} 60" stroke="#D6C7B0" stroke-width="1"/>' for x in range(-40, 260, 28)))
+nen('nha-hat', nha_hat()); nen('nha-hat-toi', nha_hat(True)); nen('nha-hat-tron', sky('#FFC9A3') + ground(88, '#EADFD0', '#E0D3C0'))
 def san_khau(curtain=True, night=False):
     wall = '#3D2F66' if night else '#6A58A6'
     s = f'<rect x="-400" y="-300" width="1000" height="700" fill="{wall}"/>'
@@ -144,7 +144,7 @@ POT = f'<path d="M10 0 H40 L36 26 H14Z" fill="#E08A5A" {S(2.2)}/><rect x="7" y="
 def pot(y): return f'<g transform="translate(0 {y})">{POT}<ellipse cx="25" cy="-4" rx="14" ry="2.2" fill="#8A5A36"/></g>'
 do('chau', 50, 40, pot(12))
 do('hat-to', 20, 24, f'<path d="M10 2 Q19 10 16 18 Q13 23 10 23 Q7 23 4 18 Q1 10 10 2Z" fill="#B5733E" {S(1.8)}/><path d="M8 8 q-2 5 0 9" stroke="#E0A66E" stroke-width="1.6" fill="none" stroke-linecap="round"/>')
-def leafp(x, y, d=1, c='#58B592'): return f'<path d="M{x} {y} q{12*d} -10 {20*d} -2 q-{6*d} 10 -{20*d} 2z" fill="{c}" {S(1.6)}/>'
+def leafp(x, y, d=1, c='#58B592'): return f'<path d="M{x} {y} q{12*d} -10 {20*d} -2 q{-6*d} 10 {-20*d} 2z" fill="{c}" {S(1.6)}/>'
 do('hat-giong', 50, 46, pot(18) + f'<path d="M25 8 Q30 12 28.5 16 Q27 18.5 25 18.5 Q23 18.5 21.5 16 Q20 12 25 8Z" fill="#B5733E" {S(1.4)}/>')
 do('mam', 50, 58, pot(30) + f'<path d="M25 26 V16" stroke="#3FA35B" stroke-width="3" stroke-linecap="round"/>' + leafp(25, 17, 1, '#7FD79A') + leafp(25, 19, -1, '#7FD79A'))
 do('cay-con', 50, 76, pot(48) + f'<path d="M25 44 V14" stroke="#3FA35B" stroke-width="3.4" stroke-linecap="round"/>' + leafp(25, 34, 1) + leafp(25, 28, -1) + leafp(25, 20, 1) + leafp(25, 16, -1))
@@ -173,6 +173,13 @@ def cake(cut):
 do('banh-doi', 80, 44, cake(40)); do('banh-lech', 80, 44, cake(60))
 do('pip-sach', 60, 50, f'<path d="M4 44 Q16 30 30 40 Q44 30 56 44 V12 Q44 2 30 10 Q16 2 4 12Z" fill="#7FD79A" {S(2)}/><path d="M30 10 V40" stroke="#3FA35B" stroke-width="1.8"/>' + ''.join(f'<g transform="translate({x} {y}) scale(.5)"><ellipse cx="0" cy="6" rx="6" ry="7" fill="#8A6A3E"/><circle cx="-6" cy="-4" r="2.6" fill="#8A6A3E"/><circle cx="0" cy="-7" r="2.6" fill="#8A6A3E"/><circle cx="6" cy="-4" r="2.6" fill="#8A6A3E"/></g>' for x, y in [(14, 20), (20, 32), (42, 18), (46, 32)]))
 do('ve', 50, 28, f'<path d="M3 3 H47 V10 a4 4 0 0 0 0 8 V25 H3 V18 a4 4 0 0 0 0 -8Z" fill="#FFE98A" {S(1.8)}/><path d="M14 4 V24" stroke="{PL}" stroke-width="1.2" stroke-dasharray="2.4 2.4"/><path d="M20 10 H40 M20 17 H34" stroke="#C9955C" stroke-width="2" stroke-linecap="round"/>')
+do('ve-to', 100, 60, f'<path d="M4 4 H96 V22 a8 8 0 0 0 0 16 V56 H4 V38 a8 8 0 0 0 0 -16Z" fill="#FFF6D6" {S(2.2)}/><path d="M24 6 V54" stroke="{PL}" stroke-width="1.4" stroke-dasharray="3 3"/>' + wheel(14, 30, 5))
+def tcard(body, skyc): return f'<rect x="3" y="3" width="64" height="44" rx="8" fill="{skyc}" {S(2.2)}/>' + body + f'<rect x="3" y="3" width="64" height="44" rx="8" fill="none" {S(2.2)}/>'
+do('the-sang', 70, 50, tcard(f'<circle cx="35" cy="32" r="11" fill="#FFD21F" {S(1.6)}/>' + ''.join(f'<path d="M{35+math.cos(a)*14:.1f} {32+math.sin(a)*14:.1f} L{35+math.cos(a)*19:.1f} {32+math.sin(a)*19:.1f}" stroke="#FFB02E" stroke-width="2.4" stroke-linecap="round"/>' for a in [math.pi + k*math.pi/6 for k in range(7)]) + '<rect x="3.5" y="32" width="63" height="14" fill="#4DB7E8"/><path d="M12 39 q5 -3 10 0 q5 3 10 0 M40 41 q5 -3 10 0 q5 3 10 0" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round"/>', '#FFE9C9'))
+do('the-chieu', 70, 50, tcard(f'<circle cx="52" cy="14" r="6.5" fill="#FFD21F" {S(1.4)}/><rect x="3.5" y="36" width="63" height="10" fill="#8FE0A6"/><rect x="10" y="22" width="26" height="13" rx="3" fill="#F2676B" {S(1.4)}/><rect x="14" y="25" width="6" height="5" rx="1" fill="#DDF3FC"/><rect x="24" y="25" width="6" height="5" rx="1" fill="#DDF3FC"/><rect x="38" y="18" width="14" height="17" rx="3" fill="#C2315A" {S(1.4)}/><rect x="41" y="21" width="7" height="6" rx="1" fill="#DDF3FC"/><circle cx="17" cy="37" r="3.2" fill="#4A3A57"/><circle cx="29" cy="37" r="3.2" fill="#4A3A57"/><circle cx="45" cy="37" r="3.6" fill="#4A3A57"/>', '#7FD0F5'))
+do('the-toi', 70, 50, tcard(f'<path d="M50 9 a8 8 0 1 0 8 11 a6.5 6.5 0 0 1 -8 -11z" fill="#FFE98A" {S(1.2)}/>' + ''.join(f'<circle cx="{x}" cy="{y}" r="1.2" fill="#FFE98A"/>' for x, y in [(12, 10), (24, 16), (36, 8), (62, 30), (10, 26)]) + f'<rect x="3.5" y="38" width="63" height="8" fill="#6A58A6"/><rect x="16" y="24" width="38" height="14" fill="#FBF1DF" {S(1.4)}/><path d="M13 24 H57 L35 14Z" fill="#F6D9A6" {S(1.4)}/><path d="M31 38 V30 q4 -5 8 0 V38Z" fill="#C2315A" {S(1.2)}/>', '#3D2F66'))
+do('the-tho', 60, 60, card(face(22, 28, 12) + f'<path d="M38 24 H50 q5 0 5 -4 M38 31 H54 M38 38 H48 q5 0 5 4" {S(2.4)} fill="none"/>'))
+do('man-do', 120, 90, f'<path d="M2 2 H118 V84 q-9.7 6 -19.3 0 q-9.7 -6 -19.3 0 q-9.7 6 -19.3 0 q-9.7 -6 -19.3 0 q-9.7 6 -19.3 0 q-9.7 -6 -19.3 0Z" fill="#D9434E" {S(2.2)}/>' + ''.join(f'<path d="M{x} 4 V82" stroke="#B83340" stroke-width="1.8"/>' for x in range(14, 118, 13)) + f'<path d="M2 8 H118" stroke="#FFD21F" stroke-width="3"/>')
 do('quay', 90, 70, f'<rect x="6" y="30" width="78" height="38" rx="3" fill="#F6D9A6" {S(2.2)}/><path d="M2 30 H88 L80 10 H10Z" fill="#F2676B" {S(2.2)}/>' + ''.join(f'<path d="M{x} 10 L{x-4+ (x-45)*.09:.0f} 30" stroke="#fff" stroke-width="5"/>' for x in (24, 45, 66)) + f'<path d="M2 30 H88 L80 10 H10Z" fill="none" {S(2.2)}/><rect x="14" y="38" width="62" height="8" rx="2" fill="#E2B978"/>')
 do('bang-ten', 80, 34, f'<rect x="3" y="3" width="74" height="28" rx="6" fill="#fff" {S(2)}/>')
 def write():

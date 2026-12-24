@@ -6,7 +6,7 @@ Cột cuối: M3 = trang cố định của Màn 3 · T:dem = trạm theo dữ l
 B3 = trang "My Book" của Unit 3 · * = ôn trong lúc chơi, không có trang riêng · FM = chỉ ôn trong Fun Mix (luật đã chốt) · NG = làm ngoài app."""
 ROWS = """
 L2.M.NUM.01|B|1|đếm miệng 1–5|M0*
-L2.M.NUM.02|B|1|đếm 1–5 đồ vật|M0
+L2.M.NUM.02|B|1|đếm 1–5 đồ vật|M0*
 L2.M.NUM.03|B|1|mặt số 1–5|M0
 L2.M.NUM.04|C|1|đếm miệng đến 10|T:dem* M8*
 L2.M.NUM.05|C|1|nhìn nhanh 1–3|T:nhin-nhanh
@@ -25,15 +25,15 @@ L2.M.NUM.17|S|7|đếm 11–20 đồ vật|S:M6
 L2.M.POS.01|B|1|in / on / under|M1
 L2.M.POS.02|C|1|sáng, chiều, tối|M7
 L2.M.POS.03|C|2|bên cạnh, phía sau, phía trước, ở giữa|M8
-L2.M.POS.04|C|3|nói thứ gì ở đâu|M8 M1*
+L2.M.POS.04|C|3|nói thứ gì ở đâu|M1* M8*
 L2.M.POS.05|C|4|first, then, last|M5 M7
-L2.M.POS.06|C|6|xếp thứ tự một chuyến đi|M6 M7
+L2.M.POS.06|C|6|xếp thứ tự một chuyến đi|M6
 L2.M.SHAPE.01|B|1|tròn, vuông, tam giác|T:hinh
 L2.M.SHAPE.02|C|1|chữ nhật (khác hình vuông)|T:hinh
 L2.M.SHAPE.03|C|2|cạnh và góc|T:hinh
 L2.M.SHAPE.04|C|3|hình quanh ta|M6
-L2.M.SHAPE.05|C|4|ball, box, can|M4
-L2.M.SHAPE.06|C|5|ghép tranh từ các hình|M5
+L2.M.SHAPE.05|C|4|ball, box, can|M7
+L2.M.SHAPE.06|C|5|ghép tranh từ các hình|T:ghep-hinh
 L2.M.SHAPE.07|C|6|xếp khối: chồng được, lăn được|M7
 L2.M.SORT.01|B|1|phân loại theo màu|M1
 L2.M.SORT.02|C|1|phân loại theo cỡ, theo hình|M1*
@@ -50,7 +50,7 @@ L2.M.ADD.04|C|5|tách một nhóm đến 5|T:tach-5
 L2.M.ADD.05|C|6|gộp hai nhóm đến 10|T:gop-10
 L2.M.ADD.06|C|6|tìm phần bị giấu|T:phan-thieu
 L2.M.ADD.07|S|7|kể chuyện số "3 and 2 make 5"|S:M6
-L2.M.GRP.01|C|2|chia đều cho hai bạn|M2
+L2.M.GRP.01|C|2|chia đều cho hai bạn|M8
 L2.M.GRP.02|C|4|nhóm bằng nhau|M4
 L2.M.GRP.03|C|5|phần và toàn thể|T:tach-5
 L2.M.GRP.04|C|6|hai phần bằng nhau hay không|M8
@@ -60,7 +60,7 @@ L2.W.FEEL.03|C|1|thể hiện và nhận ra cảm xúc|T:cam-xuc
 L2.W.FEEL.04|C|1|"I feel ___ when ___."|M1
 L2.W.FEEL.05|C|1|làm gì khi cảm xúc quá lớn|M7
 L2.W.FEEL.06|S|7|thấy bạn buồn thì giúp|S:M1
-L2.W.BODY.01|B|2|bộ phận cơ thể chính|M2
+L2.W.BODY.01|B|2|bộ phận cơ thể chính|M2*
 L2.W.BODY.02|C|2|thêm bộ phận cơ thể|M2
 L2.W.BODY.03|C|2|năm giác quan và bộ phận|T:giac-quan B2
 L2.W.BODY.04|C|2|việc nào, giác quan nào|T:giac-quan
@@ -93,7 +93,7 @@ L2.E.LS.02|C|1|trả lời What / Who / Where|M1 (mọi trang hỏi)
 L2.E.LS.03|C|1|nói cả câu theo mẫu|B1 B2 B3 B4 B5 B6
 L2.E.LS.04|C|2|lệnh hai bước|M2
 L2.E.LS.05|C|3|đặt câu hỏi đơn giản|M3
-L2.E.LS.06|C|4|lượt lời|M4* (mọi trang micro)
+L2.E.LS.06|C|4|lượt lời|M7 (mọi trang micro)
 L2.E.LS.07|C|5|tả một bức tranh bằng 2 câu|M7
 L2.E.LS.09|C|6|trả lời "why" bằng "because"|M8
 L2.E.LS.08|C|6|kể lại chuyện theo tranh|M7
@@ -132,5 +132,5 @@ TRAM = [('cam-xuc', 1, 'nhìn mặt, gọi tên cảm xúc'), ('nhin-nhanh', 1, 
         ('dem', 2, 'đếm 6–10 đồ vật'), ('giac-quan', 2, 'việc nào, giác quan nào'), ('van', 2, 'vần'), ('am-dau', 2, 'âm đầu'),
         ('truoc-sau', 3, 'số liền trước, liền sau'), ('nhieu-hon', 3, 'nhiều hơn, ít hơn, bằng nhau'), ('bot-mot', 3, 'bớt một'), ('chu-satp', 3, 'chữ s, a, t, p'),
         ('noi-song', 4, 'con vật và nơi sống'), ('dem-lui', 4, 'đếm lùi'), ('gop-5', 4, 'gộp đến 5'), ('chu-dgcm', 4, 'chữ d, g, c, m'),
-        ('cay-can', 5, 'cây cần gì'), ('thieu-so', 5, 'thiếu số nào'), ('mau-ab', 5, 'mẫu AB'), ('tach-5', 5, 'tách 5, phần và toàn thể'), ('chu-inok', 5, 'chữ i, n, o, k'),
+        ('cay-can', 5, 'cây cần gì'), ('thieu-so', 5, 'thiếu số nào'), ('mau-ab', 5, 'mẫu AB'), ('tach-5', 5, 'tách 5, phần và toàn thể'), ('chu-inok', 5, 'chữ i, n, o, k'), ('ghep-hinh', 5, 'ghép tranh từ các hình'),
         ('xe', 6, 'xe đi ở đâu'), ('gop-10', 6, 'gộp đến 10'), ('phan-thieu', 6, 'phần bị giấu'), ('chu-12', 6, '12 chữ lẫn lộn, ghi chữ đầu cho tranh')]

@@ -44,6 +44,6 @@ U7.L[0]={key:'vinh-sang',en:'Morning at Fern Bay',vi:'Buổi sáng ở Vịnh D�
  {t:'lam',n:'Ôn: đếm 7 lá thư, tìm số 7',bg:T,cast:[],props:[10,23,36,49,62,75,88].map((x,i)=>['t'+(i+1),'do/la-thu',x,8,10]),
   do:[{k:'count',ids:[1,2,3,4,5,6,7].map(i=>'t'+i),sk:SK('M.NUM.06'),c:'count:7',cmd:['How many leaf letters? Tap each one, and count!','Có mấy lá thư? Con chạm vào từng lá và đếm nhé!'],pr:['You counted seven leaf letters!','Con đếm được bảy lá thư!']},
    {k:'pick',cards:[['num:6'],['num:7'],['num:9']],rowAt:'top',ok:1,sk:SK('M.NUM.07'),c:'numeral:7',ask:['Seven letters. Which number is seven?','Bảy lá thư. Số nào là số bảy?'],lab:[['That is six.','Đó là số sáu.'],null,['That is nine.','Đó là số chín.']],pr:['You found the number seven!','Con tìm ra số bảy rồi!']}]},
- {t:'doc',n:'Xe tải tới đón',bg:'duong-bien',cast:[...KIDS],props:[pip(50,'pip-vui'),A('xe','xe-tai',78,4,{z:2})],pre:[['sfx','honk']],
+ {t:'doc',n:'Xe tải tới đón',bg:'duong-bien',cast:[...KIDS],props:[pip(50,'pip-vui'),A('xe','xe-tai',78,4,{z:2})],pre:[['sfx','beep']],
   say:[['C','Beep, beep! The truck is here to take the team down the hill.','Bíp, bíp! Xe tải tới đón cả đội xuống đồi rồi.'],['Lam','First stop: the port!','Chặng đầu tiên: ra bến cảng!']]},
 ]}; })();
