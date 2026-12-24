@@ -1,0 +1,33 @@
+# Hướng A · Thực đơn của Pip: truyện chia trang
+
+Các file trong thư mục này do `tools/u3/xuat.py` viết ra từ chính dữ liệu màn của bản thử (`u3-thu/src/man-NN.js`), nên lời ở đây luôn trùng với lời trong app. Sửa lời thì sửa trong file màn, rồi chạy `python3 tools/u3/build.py && python3 tools/u3/xuat.py`.
+
+## Cách đọc
+
+- **Đọc**: trang truyện, tối đa 2 câu, bé nghe rồi lật trang. **Xem**: trang chỉ xem (cảnh chuyển động, cảnh hài). **Làm**: bé làm việc của trang, làm xong góc lật trang mới hiện.
+- Mỗi dòng lời: người nói, câu tiếng Anh, rồi câu tiếng Việt in nghiêng. Từ mới của màn nằm giữa hai dấu sao trong file màn và được tô trên màn hình.
+- "→ Bé …" là một lần bé làm. Trước mỗi lần bé làm có tối đa 2 câu (kiểm bằng `tools/u3/kiem_cau.py`).
+- "Nếu chọn sai" là câu Chồi chỉ nói khi bé chọn sai lựa chọn đó.
+- Người lớn trong truyện: cô Ba (sạp trái cây), dì Sáu (hàng rau), bác Tư (xe trái cây), cô Năm (xe bánh mì), mẹ Na. Pip không nói, chỉ kêu "pip".
+
+## Đúng, sai chung cho mọi trang Làm (luật phiếu #6 và #7)
+
+- Lựa chọn chạm được ngay khi câu hỏi bắt đầu. Bé chọn đúng trước khi câu hỏi hết: câu hỏi dừng, Chồi khen luôn.
+- Bé chọn sai trước khi câu hỏi hết: không tính là sai. Chồi nói "Listen!" rồi đọc lại câu hỏi.
+- Bé chọn sai sau khi câu hỏi hết: Chồi nói lựa chọn đó là gì, rồi "Try again!". Sai lần thứ hai: bàn tay tới chỉ đáp án và ở lại đó.
+- Bé chạm sai dồn dập: các cú chạm sai trong khoảng 1,5 giây (và những cú chạm lúc Chồi đang trả lời) chỉ tính là một lần sai và chỉ được trả lời một lần. Một cú chạm đúng lọt vào giữa loạt chạm đó (cách cú chạm sai dưới 0,7 giây) chưa được tính, để bé không qua bài bằng cách gõ lung tung.
+- Bé không làm gì: bàn tay gợi ý hiện theo đồng hồ (kiểu chạm mới 4 giây → thêm 6 → thêm 8 → làm cùng bé; kiểu quen 5,5 → 8 → 10; câu cần nghĩ 8 giây, tay lướt dưới vùng lựa chọn).
+- Việc ngoài màn hình (vỗ tay, sờ mũi, giậm chân): không chạm, app chờ vài giây rồi đi tiếp.
+- Trang nói vào micro: micro luôn hiện, app phát lại giọng bé. Bé không nói thì Chồi nói cùng bé một lần rồi đi tiếp.
+- Trang tìm tên (Màn 0): chỉ có tên bé. Từ Màn 1, trang cuối mỗi màn là trang ký tên: bé tô chữ đầu của tên mình lên thẻ món ăn; ba lần đầu có nét đứt, sau đó chỉ còn chữ mờ và chấm xanh. Chồi không đọc tên bé.
+- Trang tô chữ: bé di ngón tay theo chữ, bắt đầu từ chấm xanh, từng nét một, đúng chiều. Trang vẽ: vẽ gì cũng đúng, bé chạm dấu tích xanh khi xong.
+- Trang "I like": bé chọn món nào cũng đúng, rồi nói cả câu vào micro.
+
+## Các màn
+
+| Màn | Tên | Số trang (Đọc / Xem / Làm) | Học gì | File |
+|---|---|---|---|---|
+| 0 | Sân chơi, buổi sáng · Good Morning, Pip! | 16 (4 / 3 / 9) | ⭐ hỏi "What is this?" · 🟡 apple, banana, orange, grapes · 🔁 đếm 10 đồ vật (U2) · nếm bằng lưỡi (U2) · mặt số 1–5 (U1) · vui/buồn (U1) · tìm tên mình (U2) | [man-00-san-choi.md](man-00-san-choi.md) |
+| 1 | Sạp trái cây của cô Ba · The Fruit Stall | 16 (2 / 3 / 11) | ⭐ mặt số 6, 7 · ➕ chữ s: âm đầu và nét viết · 🔁 "What is this?" · tên trái cây · đếm 6–7 (U2) · âm đầu của từ (U2) · nét cong (U2) | [man-01-sap-trai-cay.md](man-01-sap-trai-cay.md) |
+
+Màn 0–9 cộng lại: 32 trang (6 Đọc, 6 Xem, 20 Làm).
