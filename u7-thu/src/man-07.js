@@ -19,7 +19,7 @@ U7.L[7]=U7.withTram({key:'tong-duyet',en:'Getting Ready at the Theatre',vi:'Tổ
    {ok:'hop',c:'block:stack',ask:['Which one has flat sides all round, so it can stack?','Thứ nào có các mặt đều phẳng, nên xếp chồng lên nhau được?'],pr:['You know it: a box can stack!','Con biết rồi: cái hộp thì xếp chồng được!']},
    {ok:'lon',c:'block:both',ask:['And which one can roll and stack?','Còn thứ nào vừa lăn được, vừa xếp chồng được?'],pr:['You know it: a can can roll and stack!','Con biết rồi: cái lon vừa lăn được, vừa xếp chồng được!']}]}},
  {t:'xem',n:'Lam xếp bục, Polly kéo dây màn',bg:K,cast:[['Lam',22,4,{w:15,pose:'cam-do'}],PL(90,4)],props:[['h1','do/hop',50,5,13,{on:'*'}],['h2','do/hop',63,5,13,{on:'*'}],['h3','do/hop',22,14,10,{z:4,on:'lam'}]],
-  anim:[['say','C','Lam stacks the boxes: a step for the book.','Lam xếp chồng mấy cái hộp: thành cái bục để đặt sách.'],['par',[['walk','lam',40,4,700],['mv','h3',40,14,700]]],['mv','h3',56.5,20.5,500,{arc:8}],['sfx','thump'],['pose','lam','vo-tay',800],
+  anim:[['say','C','Lam stacks the boxes: a step for the book.','Lam xếp chồng mấy cái hộp: thành cái bục để đặt sách.'],['par',[['walk','lam',34,4,600],['mv','h3',34,14,600]]],['mv','h3',56.5,20.5,500,{arc:8}],['sfx','thump'],['pose','lam','vo-tay',800],
    ['fly','polly',90,40,500],['par',[['sfx','whoosh'],['fly','polly',90,4,500]]],['say','P','Curtain up! Curtain down!','Kéo màn lên! Kéo màn xuống!']]},
  {tram:{top:1,skip:0,bg:T}},
  {t:'doc',n:'Tập kể lại chuyện của một ngày',bg:K,cast:TEAM,props:[pip(62,'pip')],

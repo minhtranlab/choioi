@@ -2,7 +2,7 @@
    📖 My Book trang 2: "I see with my eyes." · ⭐ thử thách (tuỳ chọn): ghép âm c-a-t = cat (PH.12)
    🔁 bộ phận cơ thể, lệnh hai bước (BODY.02, LS.04) · thêm một, to/nhỏ (ADD.01, SORT.04) · từ tả: cold, rough, loud (BODY.05) · 📊 1 trạm của Unit 2 theo dữ liệu */
 (()=>{ const {A,KIDS,PL,pip,SK,bookDoc,bookPic,bookSay,stick}=U7.H, D='san-thuyen', T='san-thuyen-tron', TEAM=[...KIDS,PL(48)];
- const FISH=[A('c1','ca',18,38.5,{w:8,on:'nen'}),A('c2','ca',34,38.5,{w:8,on:'nen'}),A('c3','ca',50,38.5,{w:8,on:'nen'})], BIG=A('c4','ca',72,38.5,{w:17,on:'nen',hide:1});
+ const FISH=[A('c1','ca',18,48,{w:8,on:'nen'}),A('c2','ca',34,48,{w:8,on:'nen'}),A('c3','ca',50,48,{w:8,on:'nen'})], BIG=A('c4','ca',72,48,{w:13,on:'nen',hide:1});
 U7.L[2]=U7.withTram({key:'thuyen',en:'A Boat on the River',vi:'Thuyền trên sông',bg0:'san-thuyen',
  clue:['sach:2','Page two: your body and your senses!','Trang hai: cơ thể và các giác quan!'],
  bye:[['C','Next: lunch at the train station.','Tiếp theo: ăn trưa ở nhà ga.']],
@@ -27,7 +27,7 @@ U7.L[2]=U7.withTram({key:'thuyen',en:'A Boat on the River',vi:'Thuyền trên s�
  bookDoc(2,D,TEAM,[pip(62,'pip')],[['C','Now, page two of My Book: a page about your body and your senses.','Giờ làm trang hai của “My Book”: trang nói về cơ thể và các giác quan.'],['Lam','What can you see, hear and smell on the river?','Trên sông, bạn nhìn thấy gì, nghe thấy gì, ngửi thấy gì?']]),
  bookPic(2,T,['do/the-mat','do/the-tai','do/the-mui','do/ca','do/mat-troi','do/thuyen']),
  bookSay(2,T,'Lam',[['do/the-mat','I see with my eyes.','Con nhìn bằng mắt.',['see','eyes']],['do/the-tai','I hear with my ears.','Con nghe bằng tai.',['hear','ears']],['do/the-mui','I smell with my nose.','Con ngửi bằng mũi.',['smell','nose']]],['What does your page say? Choose one!','Trang của con nói gì? Con chọn một câu nhé!'],['Page two tells about your senses!','Trang hai đã kể về giác quan của con rồi!']),
- {t:'xem',n:'Cảnh hài: Pip cúi nhìn cá, cả thuyền ướt',funny:1,bg:D,cast:[['Ben',30,4,{w:15}],PL(12)],props:[pip(56,'pip-o'),A('ca','ca',76,38.5,{w:10,on:'nen',hide:1})],
+ {t:'xem',n:'Cảnh hài: Pip cúi nhìn cá, cả thuyền ướt',funny:1,bg:D,cast:[['Ben',30,4,{w:15}],PL(12)],props:[pip(56,'pip-o'),A('ca','ca',80,48,{w:10,on:'nen',hide:1})],
   anim:[['say','C','Pip leans out to see one more fish.','Pip nhoài người ra xem thêm một con cá.'],['mv','pip',66,4,500],['par',[['rot','pip',30,400],['show','ca'],['sfx','splash']]],['par',[['cls','ca','u7hop',500],['rot','pip',0,300],['mv','pip',52,4,400,{arc:8}]]],['sfx','splash'],['hide','ca'],
    ['par',[['face','ben','surprised'],['cls','ben','u7hop',500]]],['say','Ben','Brr! The water is cold!','Brr! Nước lạnh quá!'],['say','P','Cold! Cold!','Lạnh! Lạnh!'],['face','ben','happy'],['sfx','giggle']]},
  {t:'lam',n:'Thử thách: ghép âm thành từ',opt:'L2.E.PH.12',bg:T,cast:[PL(50,4,{w:9})],props:[A('meo','meo',16,5,{w:13}),A('cho','cho',34,5,{w:14}),A('heo','heo',84,5,{w:14})],

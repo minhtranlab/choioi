@@ -7,8 +7,8 @@ U7.L[4]=U7.withTram({key:'ga-nong-trai',en:'Farm Station',vi:'Ga Nông Trại',b
  clue:['sach:4','Page four: an animal and its home!','Trang bốn: một con vật và nhà của nó!'],
  bye:[['C','Next: the garden at the playground.','Tiếp theo: khu vườn ở sân chơi.']],
  pages:[
- {t:'doc',n:'Cô bò đứng trên đường ray',bg:F,cast:[...KIDS],props:[pip(52,'pip-o'),A('bo','bo',78,5,{w:22})],pre:[['sfx','moo']],
-  say:[['C','Moo! A cow stands on the track, so the train stops at the farm.','Moo! Một cô bò đứng trên đường ray, nên tàu dừng lại ở nông trại.'],['Lam','It is our friend, the cow!','Cô bò bạn của tụi mình kìa!']]},
+ {t:'doc',n:'Cô bò đứng chắn trước đầu tàu',bg:F,cast:[PL(31,34,{on:'tau'})],props:[A('tau','dau-tau',22,5,{w:34}),A('bo','bo',66,5,{w:22,flip:1})],pre:[['sfx','toot'],['sfx','moo']],
+  say:[['C','Moo! A cow stands in front of the train, so the train stops at the farm.','Moo! Một cô bò đứng chắn trước đầu tàu, nên tàu dừng lại ở nông trại.'],['P','It is our friend, the cow!','Cô bò bạn của tụi mình kìa!']]},
  {t:'doc',n:'Các bạn thú ra chào',bg:F,cast:[['Na',10,4,{w:15}]],props:[A('bo','bo',32,5,{w:19}),A('ngua','ngua',56,5,{w:19}),A('vit','vit-me',76,5,{w:11}),A('ech','ech',90,5,{w:10})],pre:[['sfx','neigh'],['sfx','quack']],
   say:[['C','The horse, the duck and the frog come to say hello.','Chú ngựa, cô vịt và chú ếch cũng ra chào.'],['Na','We have a leaf letter for each of you!','Tụi mình có thư lá cho từng bạn đây!']]},
  {t:'lam',n:'Ôn: tiếng kêu, It has, It can',bg:T,cast:[],props:FR,
