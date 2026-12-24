@@ -32,5 +32,8 @@ Các file trong thư mục này do `tools/u3/xuat.py` viết ra từ chính dữ
 | 2 | Trong chợ · Inside the Market | 15 (2 / 3 / 10) | ⭐ xếp nhóm: fruit, vegetable, drinks · ➕ nói vật ở đâu · 🟡 carrot, milk, water, juice · 🔁 mặt số 6–7, bước tiếp số 8 · chữ s · bên cạnh/ở giữa/trước/sau (U2) · "They are all ___" (U1) · in/on/under (U1) | [man-02-trong-cho.md](man-02-trong-cho.md) |
 | 3 | Xe trái cây ở cổng chợ · The Fruit Cart | 15 (3 / 1 / 11) | ⭐ vị: sweet, sour, salty · ➕ chữ a: âm đầu và nét viết · 🔁 xếp nhóm · nói vật ở đâu · mặt số 8 · chữ s · việc nào dùng giác quan nào: ngửi, nếm (U2) · nét tròn (U2) | [man-03-xe-trai-cay.md](man-03-xe-trai-cay.md) |
 | 4 | Xe bánh mì của cô Năm · The Bread Cart | 15 (3 / 1 / 11) | ⭐ nhiều hơn, ít hơn, bằng nhau (ghép một–một) · 🟡 bread, egg · 🔁 vị · chữ a · bước tiếp: mặt số 9 · chia đều (U2) · nhìn nhanh 1–3 (U1) · "I feel ___" (U1) | [man-04-xe-banh-mi.md](man-04-xe-banh-mi.md) |
+| 5 | Ghế đá công viên · The Park Bench | 14 (3 / 1 / 10) | ⭐ kết cấu: crunchy, soft, juicy · ➕ bớt một (one less) · 🔁 nhiều hơn/ít hơn · tên bread, egg · mặt số 9 · bước tiếp: mặt số 10 · thêm một (U2) · nghe to/khẽ (U2) | [man-05-ghe-da.md](man-05-ghe-da.md) |
+| 6 | Quán phở · The Noodle Shop | 16 (3 / 1 / 12) | ⭐ "I like ___." / "I don't like ___." · ➕ chữ t: âm đầu và nét viết · 🟡 rice, fish, chicken · 🔁 kết cấu · bớt một · vị · mặt số 10 · "I feel ___" (U1) · kẻ đường thẳng (U2) | [man-06-quan-pho.md](man-06-quan-pho.md) |
+| 7 | Siêu thị · The Supermarket | 14 (3 / 1 / 10) | ⭐ ghép mặt số với nhóm đồ vật, 1–10 · ➕ hình quanh ta trong đồ ăn: tròn, vuông, tam giác, chữ nhật · 🔁 "I like ___" · chữ t (lẫn s, a) · tên rice, fish, chicken · cạnh của hình (U2) · vuông khác chữ nhật | [man-07-sieu-thi.md](man-07-sieu-thi.md) |
 
-Màn 0–9 cộng lại: 77 trang (14 Đọc, 11 Xem, 52 Làm).
+Màn 0–9 cộng lại: 121 trang (23 Đọc, 14 Xem, 84 Làm).

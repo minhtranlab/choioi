@@ -264,7 +264,7 @@
 "vi": "Con nhìn lại và tìm ra quả cam rồi!"
 },
 {
-"part": "u3-man0",
+"part": "u3-chung",
 "en": "Now tap the banana!",
 "vi": "Giờ con chạm vào quả chuối nhé!"
 },
@@ -1408,12 +1408,12 @@
 "vi": "Xoài xanh thì chua. Pip sẽ làm bộ mặt nào?"
 },
 {
-"part": "u3-man3",
+"part": "u3-chung",
 "en": "You found Pip’s sour face!",
 "vi": "Con tìm ra bộ mặt chua của Pip rồi!"
 },
 {
-"part": "u3-man3",
+"part": "u3-chung",
 "en": "You looked again, and found Pip’s sour face!",
 "vi": "Con nhìn lại và tìm ra bộ mặt chua của Pip rồi!"
 },
@@ -1433,17 +1433,17 @@
 "vi": "Con nhìn lại và tìm ra bộ mặt ngọt của Pip rồi!"
 },
 {
-"part": "u3-man3",
+"part": "u3-chung",
 "en": "That is Pip’s sweet face.",
 "vi": "Đó là bộ mặt của Pip khi ăn ngọt."
 },
 {
-"part": "u3-man3",
+"part": "u3-chung",
 "en": "That is Pip’s sour face.",
 "vi": "Đó là bộ mặt của Pip khi ăn chua."
 },
 {
-"part": "u3-man3",
+"part": "u3-chung",
 "en": "That is Pip’s salty face.",
 "vi": "Đó là bộ mặt của Pip khi ăn mặn."
 },
@@ -1491,7 +1491,7 @@
 ]
 },
 {
-"part": "u3-man3",
+"part": "u3-chung",
 "en": "Sun starts with s.",
 "vi": "“Sun” bắt đầu bằng chữ “s”.",
 "tiengAnhTrongCauViet": [
@@ -1553,7 +1553,7 @@
 ]
 },
 {
-"part": "u3-man3",
+"part": "u3-chung",
 "en": "That is the letter a, like apple.",
 "vi": "Đó là chữ “a” của “apple”.",
 "tiengAnhTrongCauViet": [
@@ -1896,12 +1896,12 @@
 "who": "CoNam"
 },
 {
-"part": "u3-man4",
+"part": "u3-chung",
 "en": "You found the number nine!",
 "vi": "Con tìm ra số chín rồi!"
 },
 {
-"part": "u3-man4",
+"part": "u3-chung",
 "en": "You looked again, and found the number nine!",
 "vi": "Con nhìn lại và tìm ra số chín rồi!"
 },
@@ -2042,5 +2042,1593 @@
 "part": "u3-man4",
 "en": "To the park, with our bread and fruit!",
 "vi": "Mình mang bánh mì và trái cây ra công viên nào!"
+},
+{
+"part": "u3-man5",
+"en": "The friends stop at a bench in the park.",
+"vi": "Cả đội dừng lại ở cái ghế đá trong công viên."
+},
+{
+"part": "u3-man5",
+"en": "Picnic time, Pip!",
+"vi": "Tới giờ ăn ngoài trời rồi, Pip ơi!",
+"who": "Na"
+},
+{
+"part": "u3-man5",
+"en": "Pip tries three foods. Tap the carrot!",
+"vi": "Pip ăn thử ba món. Con chạm vào củ cà rốt nhé!"
+},
+{
+"part": "u3-man5",
+"en": "The carrot is crunchy!",
+"vi": "Cà rốt thì giòn!",
+"who": "Lam"
+},
+{
+"part": "u3-man5",
+"en": "Crunchy! Crunchy!",
+"vi": "Giòn! Giòn!",
+"polly": true
+},
+{
+"part": "u3-man5",
+"en": "The banana is soft!",
+"vi": "Chuối thì mềm!",
+"who": "Na"
+},
+{
+"part": "u3-man5",
+"en": "Soft! Soft!",
+"vi": "Mềm! Mềm!",
+"polly": true
+},
+{
+"part": "u3-man5",
+"en": "And now the watermelon!",
+"vi": "Còn bây giờ là miếng dưa hấu!"
+},
+{
+"part": "u3-man5",
+"en": "You gave Pip three bites: crunchy, soft and juicy!",
+"vi": "Con cho Pip cắn ba miếng: giòn, mềm và mọng nước!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and gave Pip three bites: crunchy, soft and juicy!",
+"vi": "Con nhìn lại và cho Pip cắn ba miếng: giòn, mềm và mọng nước!"
+},
+{
+"part": "u3-man5",
+"en": "The watermelon is juicy!",
+"vi": "Dưa hấu thì mọng nước!",
+"who": "Ben"
+},
+{
+"part": "u3-man5",
+"en": "Juicy! Juicy!",
+"vi": "Mọng nước! Mọng nước!",
+"polly": true
+},
+{
+"part": "u3-man5",
+"en": "Which one is juicy? Tap it!",
+"vi": "Cái nào mọng nước? Con chạm vào nhé!"
+},
+{
+"part": "u3-man5",
+"en": "You found the juicy one: the watermelon!",
+"vi": "Con tìm ra thứ mọng nước rồi: dưa hấu!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and found the juicy one: the watermelon!",
+"vi": "Con nhìn lại và tìm ra thứ mọng nước rồi: dưa hấu!"
+},
+{
+"part": "u3-man5",
+"en": "And which one is crunchy?",
+"vi": "Còn cái nào giòn?"
+},
+{
+"part": "u3-man5",
+"en": "You found the crunchy one: the carrot!",
+"vi": "Con tìm ra thứ giòn rồi: cà rốt!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and found the crunchy one: the carrot!",
+"vi": "Con nhìn lại và tìm ra thứ giòn rồi: cà rốt!"
+},
+{
+"part": "u3-man5",
+"en": "Now, the soft one!",
+"vi": "Giờ tới cái mềm!"
+},
+{
+"part": "u3-man5",
+"en": "You found the soft one: the banana!",
+"vi": "Con tìm ra thứ mềm rồi: quả chuối!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and found the soft one: the banana!",
+"vi": "Con nhìn lại và tìm ra thứ mềm rồi: quả chuối!"
+},
+{
+"part": "u3-man5",
+"en": "The carrot is crunchy.",
+"vi": "Cà rốt thì giòn."
+},
+{
+"part": "u3-man5",
+"en": "The banana is soft.",
+"vi": "Chuối thì mềm."
+},
+{
+"part": "u3-man5",
+"en": "The watermelon is juicy.",
+"vi": "Dưa hấu thì mọng nước."
+},
+{
+"part": "u3-man5",
+"en": "Three more foods for Pip. Which one is crunchy?",
+"vi": "Thêm ba món nữa cho Pip. Cái nào giòn?"
+},
+{
+"part": "u3-man5",
+"en": "You found the crunchy one: the cucumber!",
+"vi": "Con tìm ra thứ giòn rồi: dưa leo!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and found the crunchy one: the cucumber!",
+"vi": "Con nhìn lại và tìm ra thứ giòn rồi: dưa leo!"
+},
+{
+"part": "u3-man5",
+"en": "And which one is juicy?",
+"vi": "Còn cái nào mọng nước?"
+},
+{
+"part": "u3-man5",
+"en": "You found the juicy one: the orange!",
+"vi": "Con tìm ra thứ mọng nước rồi: quả cam!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and found the juicy one: the orange!",
+"vi": "Con nhìn lại và tìm ra thứ mọng nước rồi: quả cam!"
+},
+{
+"part": "u3-man5",
+"en": "You found the soft one: the cake!",
+"vi": "Con tìm ra thứ mềm rồi: bánh kem!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and found the soft one: the cake!",
+"vi": "Con nhìn lại và tìm ra thứ mềm rồi: bánh kem!"
+},
+{
+"part": "u3-man5",
+"en": "A cucumber is crunchy.",
+"vi": "Dưa leo thì giòn."
+},
+{
+"part": "u3-man5",
+"en": "A cake is soft.",
+"vi": "Bánh kem thì mềm."
+},
+{
+"part": "u3-chung",
+"en": "An orange is juicy.",
+"vi": "Cam thì mọng nước."
+},
+{
+"part": "u3-man5",
+"en": "Listen to Pip’s bite!",
+"vi": "Con nghe tiếng Pip cắn nhé!"
+},
+{
+"part": "u3-man5",
+"en": "Which bite is so loud?",
+"vi": "Miếng nào kêu to thế?"
+},
+{
+"part": "u3-man5",
+"en": "You heard it: the crunchy carrot is loud!",
+"vi": "Con nghe ra rồi: cà rốt giòn kêu thật to!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and heard it: the crunchy carrot is loud!",
+"vi": "Con nhìn lại và nghe ra rồi: cà rốt giòn kêu thật to!"
+},
+{
+"part": "u3-man5",
+"en": "And which bite is so quiet?",
+"vi": "Còn miếng nào kêu khẽ thế?"
+},
+{
+"part": "u3-man5",
+"en": "You heard it: the soft banana is quiet!",
+"vi": "Con nghe ra rồi: chuối mềm kêu thật khẽ!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and heard it: the soft banana is quiet!",
+"vi": "Con nhìn lại và nghe ra rồi: chuối mềm kêu thật khẽ!"
+},
+{
+"part": "u3-man5",
+"en": "A carrot is crunchy and loud.",
+"vi": "Cà rốt giòn nên kêu to."
+},
+{
+"part": "u3-man5",
+"en": "A banana is soft and quiet.",
+"vi": "Chuối mềm nên kêu khẽ."
+},
+{
+"part": "u3-man5",
+"en": "I have a big watermelon!",
+"vi": "Mình có một quả dưa hấu thật to!",
+"who": "Na"
+},
+{
+"part": "u3-man5",
+"en": "Na cuts it into slices for everyone.",
+"vi": "Na cắt dưa thành từng miếng cho cả đội."
+},
+{
+"part": "u3-man5",
+"en": "How many slices on the tray? Tap each one, and count!",
+"vi": "Trên khay có mấy miếng dưa? Con chạm vào từng miếng và đếm nhé!"
+},
+{
+"part": "u3-man5",
+"en": "You touched each one, and counted seven slices!",
+"vi": "Con chạm từng miếng và đếm được bảy miếng dưa!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and touched each one, and counted seven slices!",
+"vi": "Con nhìn lại và chạm từng miếng và đếm được bảy miếng dưa!"
+},
+{
+"part": "u3-man5",
+"en": "Pip eats one slice: that is one less. Seven, and one less: how many now?",
+"vi": "Pip ăn mất một miếng: vậy là bớt một. Bảy bớt một còn mấy?"
+},
+{
+"part": "u3-man5",
+"en": "You found it: seven, and one less, is six!",
+"vi": "Con tìm ra rồi: bảy bớt một còn sáu!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and found it: seven, and one less, is six!",
+"vi": "Con nhìn lại và tìm ra rồi: bảy bớt một còn sáu!"
+},
+{
+"part": "u3-man5",
+"en": "That is seven. One slice is gone now.",
+"vi": "Đó là số bảy. Giờ đã mất một miếng rồi."
+},
+{
+"part": "u3-man5",
+"en": "That is five. Count the slices!",
+"vi": "Đó là số năm. Con đếm lại số miếng dưa nhé!"
+},
+{
+"part": "u3-man5",
+"en": "Pip eats one more slice. Six, and one less: how many now?",
+"vi": "Pip ăn thêm một miếng nữa. Sáu bớt một còn mấy?"
+},
+{
+"part": "u3-man5",
+"en": "You found it: six, and one less, is five!",
+"vi": "Con tìm ra rồi: sáu bớt một còn năm!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and found it: six, and one less, is five!",
+"vi": "Con nhìn lại và tìm ra rồi: sáu bớt một còn năm!"
+},
+{
+"part": "u3-man5",
+"en": "That is seven. Count the slices!",
+"vi": "Đó là số bảy. Con đếm lại số miếng dưa nhé!"
+},
+{
+"part": "u3-man5",
+"en": "That is six. One more slice is gone.",
+"vi": "Đó là số sáu. Lại mất thêm một miếng rồi."
+},
+{
+"part": "u3-man5",
+"en": "You found it: five, and one more, is six!",
+"vi": "Con tìm ra rồi: năm thêm một là sáu!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and found it: five, and one more, is six!",
+"vi": "Con nhìn lại và tìm ra rồi: năm thêm một là sáu!"
+},
+{
+"part": "u3-man5",
+"en": "Na puts one more slice on the tray. Five, and one more: how many now?",
+"vi": "Na đặt thêm một miếng lên khay. Năm thêm một là mấy?"
+},
+{
+"part": "u3-man5",
+"en": "That is four. Count the slices!",
+"vi": "Đó là số bốn. Con đếm lại số miếng dưa nhé!"
+},
+{
+"part": "u3-man5",
+"en": "That is five. There is one more slice now.",
+"vi": "Đó là số năm. Giờ đã có thêm một miếng rồi."
+},
+{
+"part": "u3-man5",
+"en": "Pip does not eat the seeds. Tap each seed, and count!",
+"vi": "Pip không ăn hạt dưa. Con chạm vào từng hạt và đếm nhé!"
+},
+{
+"part": "u3-man5",
+"en": "You touched each one, and counted ten seeds!",
+"vi": "Con chạm từng hạt và đếm được mười hạt dưa!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and touched each one, and counted ten seeds!",
+"vi": "Con nhìn lại và chạm từng hạt và đếm được mười hạt dưa!"
+},
+{
+"part": "u3-man5",
+"en": "Ten seeds: this is the number ten.",
+"vi": "Mười hạt dưa: đây là số mười.",
+"who": "Ben"
+},
+{
+"part": "u3-chung",
+"en": "You found the number ten!",
+"vi": "Con tìm ra số mười rồi!"
+},
+{
+"part": "u3-chung",
+"en": "You looked again, and found the number ten!",
+"vi": "Con nhìn lại và tìm ra số mười rồi!"
+},
+{
+"part": "u3-man5",
+"en": "Find the number ten!",
+"vi": "Con tìm số mười nhé!"
+},
+{
+"part": "u3-chung",
+"en": "That is the number nine.",
+"vi": "Đó là số chín."
+},
+{
+"part": "u3-man5",
+"en": "Here is a cup for you, Pip!",
+"vi": "Ly của Pip đây nhé!",
+"who": "Na"
+},
+{
+"part": "u3-man5",
+"en": "One cup for each friend, but Pip has no cup! Which group has fewer: the cups, or the friends?",
+"vi": "Mỗi bạn một ly, mà Pip không có ly nào! Nhóm nào ít hơn: ly nước, hay các bạn?"
+},
+{
+"part": "u3-man5",
+"en": "You found it: fewer cups than friends!",
+"vi": "Con tìm ra rồi: ly nước ít hơn các bạn!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and found it: fewer cups than friends!",
+"vi": "Con nhìn lại và tìm ra rồi: ly nước ít hơn các bạn!"
+},
+{
+"part": "u3-man5",
+"en": "There are four friends, and only three cups.",
+"vi": "Có bốn bạn mà chỉ có ba ly nước."
+},
+{
+"part": "u3-man5",
+"en": "And which group has more?",
+"vi": "Còn nhóm nào nhiều hơn?"
+},
+{
+"part": "u3-man5",
+"en": "You found it: more friends than cups!",
+"vi": "Con tìm ra rồi: các bạn nhiều hơn ly nước!"
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and found it: more friends than cups!",
+"vi": "Con nhìn lại và tìm ra rồi: các bạn nhiều hơn ly nước!"
+},
+{
+"part": "u3-man5",
+"en": "There are only three cups, and four friends.",
+"vi": "Chỉ có ba ly nước mà có tới bốn bạn."
+},
+{
+"part": "u3-man5",
+"en": "What is left in the basket? Find the bread!",
+"vi": "Trong giỏ còn gì nhỉ? Con tìm “bread” nhé!",
+"tiengAnhTrongCauViet": [
+"bread"
+]
+},
+{
+"part": "u3-man5",
+"en": "You found the bread!",
+"vi": "Con tìm ra “bread” rồi: bánh mì!",
+"tiengAnhTrongCauViet": [
+"bread"
+]
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and found the bread!",
+"vi": "Con nhìn lại và tìm ra “bread” rồi: bánh mì!",
+"tiengAnhTrongCauViet": [
+"bread"
+]
+},
+{
+"part": "u3-man5",
+"en": "And where is the egg?",
+"vi": "Còn “egg” ở đâu?",
+"tiengAnhTrongCauViet": [
+"egg"
+]
+},
+{
+"part": "u3-man5",
+"en": "You found the egg!",
+"vi": "Con tìm ra “egg” rồi: quả trứng!",
+"tiengAnhTrongCauViet": [
+"egg"
+]
+},
+{
+"part": "u3-man5",
+"en": "You looked again, and found the egg!",
+"vi": "Con nhìn lại và tìm ra “egg” rồi: quả trứng!",
+"tiengAnhTrongCauViet": [
+"egg"
+]
+},
+{
+"part": "u3-man5",
+"en": "That is an egg.",
+"vi": "Đó là quả trứng: “egg”.",
+"tiengAnhTrongCauViet": [
+"egg"
+]
+},
+{
+"part": "u3-man5",
+"en": "That is cheese.",
+"vi": "Đó là phô mai: “cheese”.",
+"tiengAnhTrongCauViet": [
+"cheese"
+]
+},
+{
+"part": "u3-man5",
+"en": "That is bread.",
+"vi": "Đó là bánh mì: “bread”.",
+"tiengAnhTrongCauViet": [
+"bread"
+]
+},
+{
+"part": "u3-man5",
+"en": "Nine grapes for Polly. Find the number nine!",
+"vi": "Chín quả nho cho Polly. Con tìm số chín nhé!"
+},
+{
+"part": "u3-man5",
+"en": "This orange is so juicy!",
+"vi": "Quả cam này mọng nước quá!",
+"who": "Na"
+},
+{
+"part": "u3-man5",
+"en": "Now my glasses are juicy!",
+"vi": "Giờ thì kính của mình cũng mọng nước luôn!",
+"who": "Ben"
+},
+{
+"part": "u3-man5",
+"en": "Pip eats the last slice, down to the skin.",
+"vi": "Pip ăn miếng dưa cuối cùng, tới sát vỏ."
+},
+{
+"part": "u3-man5",
+"en": "Juicy watermelon goes on the menu.",
+"vi": "Dưa hấu mọng nước được ghi vào thực đơn.",
+"who": "Ben"
+},
+{
+"part": "u3-man5",
+"en": "Card six: Pip likes juicy watermelon!",
+"vi": "Thẻ số sáu: Pip thích dưa hấu mọng nước!"
+},
+{
+"part": "u3-man5",
+"en": "Play time! Catch the juicy slices for Pip!",
+"vi": "Giờ chơi rồi! Con bắt những miếng trái cây mọng nước cho Pip nhé!"
+},
+{
+"part": "u3-man5",
+"en": "You caught ten juicy slices for Pip!",
+"vi": "Con bắt được mười miếng cho Pip rồi!"
+},
+{
+"part": "u3-man5",
+"en": "It is lunch time: off to the noodle shop!",
+"vi": "Tới giờ ăn trưa rồi: mình ra quán phở nào!"
+},
+{
+"part": "u3-man6",
+"en": "It is lunch time at the noodle shop.",
+"vi": "Trưa rồi, cả đội vào quán phở."
+},
+{
+"part": "u3-man6",
+"en": "Three bowls of noodle soup, please!",
+"vi": "Cho tụi con ba tô phở ạ!",
+"who": "Na"
+},
+{
+"part": "u3-man6",
+"en": "I feel hungry!",
+"vi": "Mình thấy đói bụng: “I feel hungry!”",
+"who": "Ben",
+"tiengAnhTrongCauViet": [
+"I feel hungry!"
+]
+},
+{
+"part": "u3-man6",
+"en": "I feel hungry!",
+"vi": "“I feel hungry!”",
+"who": "Ben",
+"tiengAnhTrongCauViet": [
+"I feel hungry!"
+]
+},
+{
+"part": "u3-man6",
+"en": "Three more dishes come to the table. Tap each one, and hear its name!",
+"vi": "Thêm ba món nữa được mang ra bàn. Con chạm vào từng món để nghe tên nhé!"
+},
+{
+"part": "u3-man6",
+"en": "Rice.",
+"vi": "Cơm: “rice”.",
+"tiengAnhTrongCauViet": [
+"rice"
+]
+},
+{
+"part": "u3-man6",
+"en": "A fish.",
+"vi": "Con cá: “fish”.",
+"tiengAnhTrongCauViet": [
+"fish"
+]
+},
+{
+"part": "u3-man6",
+"en": "Chicken.",
+"vi": "Thịt gà: “chicken”.",
+"tiengAnhTrongCauViet": [
+"chicken"
+]
+},
+{
+"part": "u3-man6",
+"en": "I like fish!",
+"vi": "Mình thích cá: “I like fish!”",
+"who": "Lam",
+"tiengAnhTrongCauViet": [
+"I like fish!"
+]
+},
+{
+"part": "u3-man6",
+"en": "I like chicken!",
+"vi": "Mình thích gà: “I like chicken!”",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"I like chicken!"
+]
+},
+{
+"part": "u3-man6",
+"en": "What do you like? Tap one!",
+"vi": "Con thích món nào? Con chạm vào một món nhé!"
+},
+{
+"part": "u3-man6",
+"en": "I like rice!",
+"vi": "“I like rice!”",
+"who": "Lam",
+"tiengAnhTrongCauViet": [
+"I like rice!"
+]
+},
+{
+"part": "u3-man6",
+"en": "I like fish!",
+"vi": "“I like fish!”",
+"who": "Lam",
+"tiengAnhTrongCauViet": [
+"I like fish!"
+]
+},
+{
+"part": "u3-man6",
+"en": "I like chicken!",
+"vi": "“I like chicken!”",
+"who": "Lam",
+"tiengAnhTrongCauViet": [
+"I like chicken!"
+]
+},
+{
+"part": "u3-man6",
+"en": "Now tap one that you don’t like!",
+"vi": "Giờ con chạm vào một món mà con không thích nhé!"
+},
+{
+"part": "u3-man6",
+"en": "I don’t like onion!",
+"vi": "Mình không thích hành tây: “I don’t like onion!”",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"I don’t like onion!"
+]
+},
+{
+"part": "u3-man6",
+"en": "I don’t like onion!",
+"vi": "“I don’t like onion!”",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"I don’t like onion!"
+]
+},
+{
+"part": "u3-man6",
+"en": "I don’t like lime!",
+"vi": "“I don’t like lime!”",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"I don’t like lime!"
+]
+},
+{
+"part": "u3-man6",
+"en": "I don’t like tomato!",
+"vi": "“I don’t like tomato!”",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"I don’t like tomato!"
+]
+},
+{
+"part": "u3-man6",
+"en": "Which one does Na like?",
+"vi": "Na thích món nào?"
+},
+{
+"part": "u3-man6",
+"en": "You found it: Na likes chicken!",
+"vi": "Con tìm ra rồi: Na thích gà!"
+},
+{
+"part": "u3-man6",
+"en": "You looked again, and found it: Na likes chicken!",
+"vi": "Con nhìn lại và tìm ra rồi: Na thích gà!"
+},
+{
+"part": "u3-man6",
+"en": "I like chicken!",
+"vi": "“I like chicken!”",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"I like chicken!"
+]
+},
+{
+"part": "u3-man6",
+"en": "Which one does Ben not like?",
+"vi": "Ben không thích món nào?"
+},
+{
+"part": "u3-man6",
+"en": "You found it: Ben does not like onion!",
+"vi": "Con tìm ra rồi: Ben không thích hành tây!"
+},
+{
+"part": "u3-man6",
+"en": "You looked again, and found it: Ben does not like onion!",
+"vi": "Con nhìn lại và tìm ra rồi: Ben không thích hành tây!"
+},
+{
+"part": "u3-man6",
+"en": "I don’t like onion!",
+"vi": "“I don’t like onion!”",
+"who": "Ben",
+"tiengAnhTrongCauViet": [
+"I don’t like onion!"
+]
+},
+{
+"part": "u3-chung",
+"en": "That is a fish.",
+"vi": "Đó là con cá: “fish”.",
+"tiengAnhTrongCauViet": [
+"fish"
+]
+},
+{
+"part": "u3-chung",
+"en": "That is chicken.",
+"vi": "Đó là thịt gà: “chicken”.",
+"tiengAnhTrongCauViet": [
+"chicken"
+]
+},
+{
+"part": "u3-man6",
+"en": "That is an onion.",
+"vi": "Đó là củ hành tây: “onion”.",
+"tiengAnhTrongCauViet": [
+"onion"
+]
+},
+{
+"part": "u3-man6",
+"en": "Table starts with this letter, t.",
+"vi": "“Table” bắt đầu bằng chữ này, chữ “t”.",
+"tiengAnhTrongCauViet": [
+"Table",
+"t"
+]
+},
+{
+"part": "u3-man6",
+"en": "You found it: table starts with t!",
+"vi": "Con tìm ra rồi: “table” bắt đầu bằng chữ “t”!",
+"tiengAnhTrongCauViet": [
+"table",
+"t"
+]
+},
+{
+"part": "u3-man6",
+"en": "You looked again, and found it: table starts with t!",
+"vi": "Con nhìn lại và tìm ra rồi: “table” bắt đầu bằng chữ “t”!",
+"tiengAnhTrongCauViet": [
+"table",
+"t"
+]
+},
+{
+"part": "u3-man6",
+"en": "Which one starts with t: table, or sun?",
+"vi": "Từ nào bắt đầu bằng chữ “t”: “table”, hay “sun”?",
+"tiengAnhTrongCauViet": [
+"t",
+"table",
+"sun"
+]
+},
+{
+"part": "u3-man6",
+"en": "You found it: tea starts with t!",
+"vi": "Con tìm ra rồi: “tea” bắt đầu bằng chữ “t”!",
+"tiengAnhTrongCauViet": [
+"tea",
+"t"
+]
+},
+{
+"part": "u3-man6",
+"en": "You looked again, and found it: tea starts with t!",
+"vi": "Con nhìn lại và tìm ra rồi: “tea” bắt đầu bằng chữ “t”!",
+"tiengAnhTrongCauViet": [
+"tea",
+"t"
+]
+},
+{
+"part": "u3-man6",
+"en": "And now: apple, or tea?",
+"vi": "Còn bây giờ: “apple”, hay “tea”?",
+"tiengAnhTrongCauViet": [
+"apple",
+"tea"
+]
+},
+{
+"part": "u3-man6",
+"en": "Apple starts with a.",
+"vi": "“Apple” bắt đầu bằng chữ “a”.",
+"tiengAnhTrongCauViet": [
+"Apple",
+"a"
+]
+},
+{
+"part": "u3-man6",
+"en": "You found it: they all start with t!",
+"vi": "Con tìm ra rồi: các từ đó đều bắt đầu bằng chữ “t”!",
+"tiengAnhTrongCauViet": [
+"t"
+]
+},
+{
+"part": "u3-man6",
+"en": "You looked again, and found it: they all start with t!",
+"vi": "Con nhìn lại và tìm ra rồi: các từ đó đều bắt đầu bằng chữ “t”!",
+"tiengAnhTrongCauViet": [
+"t"
+]
+},
+{
+"part": "u3-man6",
+"en": "Tomato, tea, table: which letter do they start with?",
+"vi": "“Tomato”, “tea”, “table”: các từ này bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Tomato",
+"tea",
+"table"
+]
+},
+{
+"part": "u3-chung",
+"en": "That is the letter s, like sun.",
+"vi": "Đó là chữ “s” của “sun”.",
+"tiengAnhTrongCauViet": [
+"s",
+"sun"
+]
+},
+{
+"part": "u3-man6",
+"en": "Chopsticks are straight. Draw a straight line down!",
+"vi": "Chiếc đũa thì thẳng. Con kẻ một đường thẳng từ trên xuống nhé!"
+},
+{
+"part": "u3-man6",
+"en": "You drew a straight line down!",
+"vi": "Con kẻ được một đường thẳng từ trên xuống rồi!"
+},
+{
+"part": "u3-man6",
+"en": "You looked again, and drew a straight line down!",
+"vi": "Con nhìn lại và kẻ được một đường thẳng từ trên xuống rồi!"
+},
+{
+"part": "u3-man6",
+"en": "Now a straight line across!",
+"vi": "Giờ con kẻ một đường thẳng nằm ngang nhé!"
+},
+{
+"part": "u3-man6",
+"en": "You drew a straight line across!",
+"vi": "Con kẻ được một đường thẳng nằm ngang rồi!"
+},
+{
+"part": "u3-man6",
+"en": "You looked again, and drew a straight line across!",
+"vi": "Con nhìn lại và kẻ được một đường thẳng nằm ngang rồi!"
+},
+{
+"part": "u3-man6",
+"en": "The letter t is two straight lines: down, then across. Start at the green dot!",
+"vi": "Chữ “t” có hai nét thẳng: kéo xuống, rồi gạch ngang. Con bắt đầu từ chấm xanh nhé!",
+"tiengAnhTrongCauViet": [
+"t"
+]
+},
+{
+"part": "u3-man6",
+"en": "You wrote the letter t!",
+"vi": "Con viết được chữ “t” rồi!",
+"tiengAnhTrongCauViet": [
+"t"
+]
+},
+{
+"part": "u3-man6",
+"en": "You looked again, and wrote the letter t!",
+"vi": "Con nhìn lại và viết được chữ “t” rồi!",
+"tiengAnhTrongCauViet": [
+"t"
+]
+},
+{
+"part": "u3-man6",
+"en": "T for table! T for tea!",
+"vi": "“T” của “table”! “T” của “tea”!",
+"polly": true,
+"tiengAnhTrongCauViet": [
+"T",
+"table",
+"T",
+"tea"
+]
+},
+{
+"part": "u3-man6",
+"en": "Pip wants something crunchy. Which one is crunchy?",
+"vi": "Pip muốn ăn một món giòn. Cái nào giòn?"
+},
+{
+"part": "u3-man6",
+"en": "You found the crunchy one: the spring roll!",
+"vi": "Con tìm ra thứ giòn rồi: chả giò!"
+},
+{
+"part": "u3-man6",
+"en": "You looked again, and found the crunchy one: the spring roll!",
+"vi": "Con nhìn lại và tìm ra thứ giòn rồi: chả giò!"
+},
+{
+"part": "u3-man6",
+"en": "And which one is soft?",
+"vi": "Còn cái nào mềm?"
+},
+{
+"part": "u3-man6",
+"en": "You found the soft one: the rice!",
+"vi": "Con tìm ra thứ mềm rồi: cơm!"
+},
+{
+"part": "u3-man6",
+"en": "You looked again, and found the soft one: the rice!",
+"vi": "Con nhìn lại và tìm ra thứ mềm rồi: cơm!"
+},
+{
+"part": "u3-man6",
+"en": "A spring roll is crunchy.",
+"vi": "Chả giò thì giòn."
+},
+{
+"part": "u3-man6",
+"en": "Rice is soft.",
+"vi": "Cơm thì mềm."
+},
+{
+"part": "u3-man6",
+"en": "Ten spring rolls for the table. Find the number ten!",
+"vi": "Mười cái chả giò cho cả bàn. Con tìm số mười nhé!"
+},
+{
+"part": "u3-man6",
+"en": "Pip eats one spring roll. Ten, and one less: how many now?",
+"vi": "Pip ăn mất một cái chả giò. Mười bớt một còn mấy?"
+},
+{
+"part": "u3-man6",
+"en": "You found it: ten, and one less, is nine!",
+"vi": "Con tìm ra rồi: mười bớt một còn chín!"
+},
+{
+"part": "u3-man6",
+"en": "You looked again, and found it: ten, and one less, is nine!",
+"vi": "Con nhìn lại và tìm ra rồi: mười bớt một còn chín!"
+},
+{
+"part": "u3-man6",
+"en": "That is ten. One spring roll is gone now.",
+"vi": "Đó là số mười. Giờ đã mất một cái rồi."
+},
+{
+"part": "u3-man6",
+"en": "That is eight. Count the spring rolls!",
+"vi": "Đó là số tám. Con đếm lại số chả giò nhé!"
+},
+{
+"part": "u3-man6",
+"en": "Na squeezes lime into her soup. Which face is the sour face?",
+"vi": "Na vắt chanh vào tô phở. Bộ mặt nào là bộ mặt chua?"
+},
+{
+"part": "u3-man6",
+"en": "Ben adds a little salt. Which face is the salty face?",
+"vi": "Ben thêm một chút muối. Bộ mặt nào là bộ mặt mặn?"
+},
+{
+"part": "u3-man6",
+"en": "You found Pip’s salty face!",
+"vi": "Con tìm ra bộ mặt mặn của Pip rồi!"
+},
+{
+"part": "u3-man6",
+"en": "You looked again, and found Pip’s salty face!",
+"vi": "Con nhìn lại và tìm ra bộ mặt mặn của Pip rồi!"
+},
+{
+"part": "u3-man6",
+"en": "Pip finds the end of a very long noodle…",
+"vi": "Pip tìm thấy đầu một sợi phở rất dài…"
+},
+{
+"part": "u3-man6",
+"en": "Hey, that is my bowl!",
+"vi": "Ơ, tô của mình mà!",
+"who": "Lam"
+},
+{
+"part": "u3-man6",
+"en": "Slurp! Slurp!",
+"vi": "Xì xụp! Xì xụp!",
+"polly": true
+},
+{
+"part": "u3-man6",
+"en": "Pip eats a whole fish, and licks the plate.",
+"vi": "Pip ăn hết cả một con cá, rồi liếm sạch cái đĩa."
+},
+{
+"part": "u3-man6",
+"en": "Pip likes fish: that goes on the menu.",
+"vi": "Pip thích cá: món này được ghi vào thực đơn.",
+"who": "Ben"
+},
+{
+"part": "u3-man6",
+"en": "Card seven: Pip likes fish!",
+"vi": "Thẻ số bảy: Pip thích cá!"
+},
+{
+"part": "u3-man6",
+"en": "Play time! Tap the bowls, and make music!",
+"vi": "Giờ chơi rồi! Con gõ vào những cái tô để chơi nhạc nhé!"
+},
+{
+"part": "u3-man6",
+"en": "You played a song on the bowls!",
+"vi": "Con chơi được một bài nhạc bằng những cái tô!"
+},
+{
+"part": "u3-man6",
+"en": "Now let’s shop for Pip’s party: off to the supermarket!",
+"vi": "Giờ mình đi mua đồ làm tiệc cho Pip: tới siêu thị nào!"
+},
+{
+"part": "u3-man7",
+"en": "The supermarket has everything for a party.",
+"vi": "Siêu thị có đủ mọi thứ để làm tiệc."
+},
+{
+"part": "u3-man7",
+"en": "I have the shopping list!",
+"vi": "Mình cầm tờ giấy ghi đồ cần mua đây!",
+"who": "Ben"
+},
+{
+"part": "u3-man7",
+"en": "Ben’s list says six eggs. Which tray has six eggs?",
+"vi": "Tờ giấy của Ben ghi sáu quả trứng. Khay nào có sáu quả trứng?"
+},
+{
+"part": "u3-man7",
+"en": "You found the tray with six eggs!",
+"vi": "Con tìm ra khay có sáu quả trứng rồi!"
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and found the tray with six eggs!",
+"vi": "Con nhìn lại và tìm ra khay có sáu quả trứng rồi!"
+},
+{
+"part": "u3-man7",
+"en": "That tray has five eggs. Count them!",
+"vi": "Khay đó có năm quả trứng. Con đếm thử nhé!"
+},
+{
+"part": "u3-man7",
+"en": "Now the list says eight cookies. Which tray has eight cookies?",
+"vi": "Giờ tờ giấy ghi tám cái bánh quy. Khay nào có tám cái bánh quy?"
+},
+{
+"part": "u3-man7",
+"en": "You found the tray with eight cookies!",
+"vi": "Con tìm ra khay có tám cái bánh quy rồi!"
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and found the tray with eight cookies!",
+"vi": "Con nhìn lại và tìm ra khay có tám cái bánh quy rồi!"
+},
+{
+"part": "u3-man7",
+"en": "That tray has seven cookies. Count them!",
+"vi": "Khay đó có bảy cái bánh quy. Con đếm thử nhé!"
+},
+{
+"part": "u3-man7",
+"en": "Here is a tray of milk. Which number goes with it?",
+"vi": "Đây là một khay sữa. Số nào đi với khay này?"
+},
+{
+"part": "u3-man7",
+"en": "You found it: seven cartons, number seven!",
+"vi": "Con tìm ra rồi: bảy hộp sữa, số bảy!"
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and found it: seven cartons, number seven!",
+"vi": "Con nhìn lại và tìm ra rồi: bảy hộp sữa, số bảy!"
+},
+{
+"part": "u3-man7",
+"en": "That is six. Count the milk!",
+"vi": "Đó là số sáu. Con đếm lại số hộp sữa nhé!"
+},
+{
+"part": "u3-man7",
+"en": "That is ten. Count the milk!",
+"vi": "Đó là số mười. Con đếm lại số hộp sữa nhé!"
+},
+{
+"part": "u3-man7",
+"en": "And a tray of strawberries. Which number goes with it?",
+"vi": "Còn đây là một khay dâu. Số nào đi với khay này?"
+},
+{
+"part": "u3-man7",
+"en": "You found it: ten strawberries, number ten!",
+"vi": "Con tìm ra rồi: mười quả dâu, số mười!"
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and found it: ten strawberries, number ten!",
+"vi": "Con nhìn lại và tìm ra rồi: mười quả dâu, số mười!"
+},
+{
+"part": "u3-man7",
+"en": "That is six. Count the strawberries!",
+"vi": "Đó là số sáu. Con đếm lại số quả dâu nhé!"
+},
+{
+"part": "u3-man7",
+"en": "That is seven. Count the strawberries!",
+"vi": "Đó là số bảy. Con đếm lại số quả dâu nhé!"
+},
+{
+"part": "u3-man7",
+"en": "Each tray needs its number. Put each number on its tray!",
+"vi": "Mỗi khay cần một biển số. Con đặt từng biển số lên đúng khay nhé!"
+},
+{
+"part": "u3-man7",
+"en": "You gave each tray its number: three, five and nine!",
+"vi": "Con đặt đúng biển số cho từng khay rồi: ba, năm và chín!"
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and gave each tray its number: three, five and nine!",
+"vi": "Con nhìn lại và đặt đúng biển số cho từng khay rồi: ba, năm và chín!"
+},
+{
+"part": "u3-man7",
+"en": "Count the things on that tray!",
+"vi": "Con đếm lại số món trên khay đó nhé!"
+},
+{
+"part": "u3-man7",
+"en": "Look, a cookie is a circle!",
+"vi": "Nhìn này, cái bánh quy có hình tròn!",
+"who": "Na"
+},
+{
+"part": "u3-man7",
+"en": "Food has shapes too.",
+"vi": "Đồ ăn cũng có hình dạng đấy."
+},
+{
+"part": "u3-man7",
+"en": "Four snacks, four shapes. Tap each one, and hear its shape!",
+"vi": "Bốn món ăn vặt, bốn hình. Con chạm vào từng món để nghe tên hình nhé!"
+},
+{
+"part": "u3-man7",
+"en": "The cookie is a circle.",
+"vi": "Bánh quy có hình tròn: “circle”.",
+"tiengAnhTrongCauViet": [
+"circle"
+]
+},
+{
+"part": "u3-man7",
+"en": "The cracker is a square.",
+"vi": "Bánh quy giòn có hình vuông: “square”.",
+"tiengAnhTrongCauViet": [
+"square"
+]
+},
+{
+"part": "u3-man7",
+"en": "The cheese is a triangle.",
+"vi": "Miếng phô mai có hình tam giác: “triangle”.",
+"tiengAnhTrongCauViet": [
+"triangle"
+]
+},
+{
+"part": "u3-man7",
+"en": "The chocolate is a rectangle.",
+"vi": "Thanh sô-cô-la có hình chữ nhật: “rectangle”.",
+"tiengAnhTrongCauViet": [
+"rectangle"
+]
+},
+{
+"part": "u3-man7",
+"en": "Three more foods on the shelf. Which one is a triangle?",
+"vi": "Trên kệ có thêm ba món nữa. Món nào có hình tam giác?"
+},
+{
+"part": "u3-man7",
+"en": "You found the triangle: the sandwich!",
+"vi": "Con tìm ra hình tam giác rồi: miếng bánh mì kẹp!"
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and found the triangle: the sandwich!",
+"vi": "Con nhìn lại và tìm ra hình tam giác rồi: miếng bánh mì kẹp!"
+},
+{
+"part": "u3-man7",
+"en": "And which one is a square?",
+"vi": "Còn món nào có hình vuông?"
+},
+{
+"part": "u3-man7",
+"en": "You found the square: the rice cake!",
+"vi": "Con tìm ra hình vuông rồi: cái bánh chưng!"
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and found the square: the rice cake!",
+"vi": "Con nhìn lại và tìm ra hình vuông rồi: cái bánh chưng!"
+},
+{
+"part": "u3-man7",
+"en": "Now, the circle!",
+"vi": "Giờ tới hình tròn!"
+},
+{
+"part": "u3-man7",
+"en": "You found the circle: the orange!",
+"vi": "Con tìm ra hình tròn rồi: quả cam!"
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and found the circle: the orange!",
+"vi": "Con nhìn lại và tìm ra hình tròn rồi: quả cam!"
+},
+{
+"part": "u3-man7",
+"en": "That one is a square.",
+"vi": "Món đó có hình vuông."
+},
+{
+"part": "u3-man7",
+"en": "That one is a triangle.",
+"vi": "Món đó có hình tam giác."
+},
+{
+"part": "u3-man7",
+"en": "That one is a circle.",
+"vi": "Món đó có hình tròn."
+},
+{
+"part": "u3-man7",
+"en": "A square has four sides, all the same. Which one is the square?",
+"vi": "Hình vuông có bốn cạnh dài bằng nhau. Món nào có hình vuông?"
+},
+{
+"part": "u3-man7",
+"en": "You found the square: four sides, all the same!",
+"vi": "Con tìm ra hình vuông rồi: bốn cạnh dài bằng nhau!"
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and found the square: four sides, all the same!",
+"vi": "Con nhìn lại và tìm ra hình vuông rồi: bốn cạnh dài bằng nhau!"
+},
+{
+"part": "u3-man7",
+"en": "A rectangle has two long sides and two short sides. Which one is the rectangle?",
+"vi": "Hình chữ nhật có hai cạnh dài và hai cạnh ngắn. Món nào có hình chữ nhật?"
+},
+{
+"part": "u3-man7",
+"en": "You found the rectangle: two long sides, two short sides!",
+"vi": "Con tìm ra hình chữ nhật rồi: hai cạnh dài, hai cạnh ngắn!"
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and found the rectangle: two long sides, two short sides!",
+"vi": "Con nhìn lại và tìm ra hình chữ nhật rồi: hai cạnh dài, hai cạnh ngắn!"
+},
+{
+"part": "u3-man7",
+"en": "The chocolate is a rectangle.",
+"vi": "Thanh sô-cô-la có hình chữ nhật."
+},
+{
+"part": "u3-man7",
+"en": "The cracker is a square.",
+"vi": "Bánh quy giòn có hình vuông."
+},
+{
+"part": "u3-man7",
+"en": "You found it: a triangle has three sides!",
+"vi": "Con tìm ra rồi: hình tam giác có ba cạnh!"
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and found it: a triangle has three sides!",
+"vi": "Con nhìn lại và tìm ra rồi: hình tam giác có ba cạnh!"
+},
+{
+"part": "u3-man7",
+"en": "One of these has three sides. Which one?",
+"vi": "Có một món có ba cạnh. Món nào nhỉ?"
+},
+{
+"part": "u3-man7",
+"en": "A circle has no sides.",
+"vi": "Hình tròn không có cạnh nào."
+},
+{
+"part": "u3-man7",
+"en": "A rectangle has four sides.",
+"vi": "Hình chữ nhật có bốn cạnh."
+},
+{
+"part": "u3-man7",
+"en": "One snack for the trolley. Which one do you like?",
+"vi": "Mình lấy một món ăn vặt bỏ vào xe. Con thích món nào?"
+},
+{
+"part": "u3-man7",
+"en": "I like cookies!",
+"vi": "“I like cookies!”",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"I like cookies!"
+]
+},
+{
+"part": "u3-man7",
+"en": "I like cheese!",
+"vi": "“I like cheese!”",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"I like cheese!"
+]
+},
+{
+"part": "u3-man7",
+"en": "I like chocolate!",
+"vi": "“I like chocolate!”",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"I like chocolate!"
+]
+},
+{
+"part": "u3-man7",
+"en": "Tomato is on the list. Which letter does tomato start with?",
+"vi": "Trên giấy có ghi “tomato”. “Tomato” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"tomato",
+"Tomato"
+]
+},
+{
+"part": "u3-man7",
+"en": "You found it: tomato starts with t!",
+"vi": "Con tìm ra rồi: “tomato” bắt đầu bằng chữ “t”!",
+"tiengAnhTrongCauViet": [
+"tomato",
+"t"
+]
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and found it: tomato starts with t!",
+"vi": "Con nhìn lại và tìm ra rồi: “tomato” bắt đầu bằng chữ “t”!",
+"tiengAnhTrongCauViet": [
+"tomato",
+"t"
+]
+},
+{
+"part": "u3-man7",
+"en": "And sandwich?",
+"vi": "Còn “sandwich”?",
+"tiengAnhTrongCauViet": [
+"sandwich"
+]
+},
+{
+"part": "u3-man7",
+"en": "You found it: sandwich starts with s!",
+"vi": "Con tìm ra rồi: “sandwich” bắt đầu bằng chữ “s”!",
+"tiengAnhTrongCauViet": [
+"sandwich",
+"s"
+]
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and found it: sandwich starts with s!",
+"vi": "Con nhìn lại và tìm ra rồi: “sandwich” bắt đầu bằng chữ “s”!",
+"tiengAnhTrongCauViet": [
+"sandwich",
+"s"
+]
+},
+{
+"part": "u3-man7",
+"en": "And apple?",
+"vi": "Còn “apple”?",
+"tiengAnhTrongCauViet": [
+"apple"
+]
+},
+{
+"part": "u3-man7",
+"en": "That is the letter t, like table.",
+"vi": "Đó là chữ “t” của “table”.",
+"tiengAnhTrongCauViet": [
+"t",
+"table"
+]
+},
+{
+"part": "u3-man7",
+"en": "Write t for tomato on the board!",
+"vi": "Con viết chữ “t” của “tomato” lên bảng nhé!",
+"tiengAnhTrongCauViet": [
+"t",
+"tomato"
+]
+},
+{
+"part": "u3-man7",
+"en": "You wrote the letter t again!",
+"vi": "Con lại viết được chữ “t” rồi!",
+"tiengAnhTrongCauViet": [
+"t"
+]
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and wrote the letter t again!",
+"vi": "Con nhìn lại và lại viết được chữ “t” rồi!",
+"tiengAnhTrongCauViet": [
+"t"
+]
+},
+{
+"part": "u3-man7",
+"en": "The list says chicken. Find the chicken!",
+"vi": "Trên giấy có ghi “chicken”. Con tìm “chicken” nhé!",
+"tiengAnhTrongCauViet": [
+"chicken",
+"chicken"
+]
+},
+{
+"part": "u3-man7",
+"en": "You found the chicken!",
+"vi": "Con tìm ra “chicken” rồi: thịt gà!",
+"tiengAnhTrongCauViet": [
+"chicken"
+]
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and found the chicken!",
+"vi": "Con nhìn lại và tìm ra “chicken” rồi: thịt gà!",
+"tiengAnhTrongCauViet": [
+"chicken"
+]
+},
+{
+"part": "u3-man7",
+"en": "And where is the rice?",
+"vi": "Còn “rice” ở đâu?",
+"tiengAnhTrongCauViet": [
+"rice"
+]
+},
+{
+"part": "u3-man7",
+"en": "You found the rice!",
+"vi": "Con tìm ra “rice” rồi: cơm!",
+"tiengAnhTrongCauViet": [
+"rice"
+]
+},
+{
+"part": "u3-man7",
+"en": "You looked again, and found the rice!",
+"vi": "Con nhìn lại và tìm ra “rice” rồi: cơm!",
+"tiengAnhTrongCauViet": [
+"rice"
+]
+},
+{
+"part": "u3-man7",
+"en": "That is rice.",
+"vi": "Đó là cơm: “rice”.",
+"tiengAnhTrongCauViet": [
+"rice"
+]
+},
+{
+"part": "u3-man7",
+"en": "The trolley is very, very full…",
+"vi": "Cái xe đẩy đầy ơi là đầy…"
+},
+{
+"part": "u3-man7",
+"en": "Pip is not on the list!",
+"vi": "Trên giấy đâu có ghi Pip!",
+"who": "Lam"
+},
+{
+"part": "u3-man7",
+"en": "Pip drinks a whole carton of milk.",
+"vi": "Pip uống hết cả một hộp sữa."
+},
+{
+"part": "u3-man7",
+"en": "A milk moustache: milk goes on the menu!",
+"vi": "Ria mép sữa kìa: sữa được ghi vào thực đơn!",
+"who": "Ben"
+},
+{
+"part": "u3-man7",
+"en": "Card eight: Pip likes milk!",
+"vi": "Thẻ số tám: Pip thích sữa!"
+},
+{
+"part": "u3-man7",
+"en": "Play time! Catch the snacks for the party!",
+"vi": "Giờ chơi rồi! Con bắt đồ ăn vặt cho bữa tiệc nhé!"
+},
+{
+"part": "u3-man7",
+"en": "You caught eight snacks for the party!",
+"vi": "Con bắt được tám món cho bữa tiệc rồi!"
+},
+{
+"part": "u3-man7",
+"en": "Na’s mum is baking today: let’s take it all to her kitchen!",
+"vi": "Hôm nay mẹ Na làm bánh: mình mang hết đồ về bếp nhà Na nào!"
 }
 ]

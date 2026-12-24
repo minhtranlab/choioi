@@ -14,4 +14,10 @@ U3.RW={
     cmd:['Play time! Tap the glasses, and make music!','Giờ chơi rồi! Con chạm vào những cái ly để chơi nhạc nhé!'],pr:['You played a sweet song on the glasses!','Con chơi được một bài nhạc ngọt ngào bằng những cái ly!']},
  4:{k:'pop',n:'Chim sẻ bay qua',bg:'via-he-tron',art:['do/chim-se'],w:9,dir:'across',b0:46,b1:80,ms:7000,goal:9,sfx:'tweet',
     cmd:['Play time! Tap the little birds!','Giờ chơi rồi! Con chạm vào những chú chim sẻ nhé!'],pr:['Tweet, tweet! You found nine birds.','Chíp, chíp! Con tìm được chín chú chim.']},
+ 5:{k:'pop',n:'Bắt dưa hấu cho Pip',bg:'cong-vien-tron',cast:[['Pip',10,4,{w:18,art:'do/pip-ha'}]],props:[['gio','do/gio-qua',50,4,14,{z:3}]],art:['do/dua-hau-tam-giac','do/cam-cat'],w:9.6,from:[50,16],x0:22,x1:88,goal:10,sfx:'slurp',
+    cmd:['Play time! Catch the juicy slices for Pip!','Giờ chơi rồi! Con bắt những miếng trái cây mọng nước cho Pip nhé!'],pr:['You caught ten juicy slices for Pip!','Con bắt được mười miếng cho Pip rồi!']},
+ 6:{k:'music',n:'Gõ tô làm trống',bg:'quan-ban',props:K(5).map(i=>['l'+(i+1),'do/to',14+i*18,8,15,{on:'nen',z:4}]),keys:K(5).map(i=>'l'+(i+1)),notes:[392,440,523,587,659],goal:8,
+    cmd:['Play time! Tap the bowls, and make music!','Giờ chơi rồi! Con gõ vào những cái tô để chơi nhạc nhé!'],pr:['You played a song on the bowls!','Con chơi được một bài nhạc bằng những cái tô!']},
+ 7:{k:'pop',n:'Bắt bánh quy',bg:'sieu-thi-tron',cast:[['Pip',10,4,{w:17,art:'do/pip-ha'}]],art:['do/banh-quy','do/banh-quy-vuong','do/pho-mai'],w:9.6,dir:'across',b0:8,b1:36,ms:6400,goal:8,sfx:'crunch',
+    cmd:['Play time! Catch the snacks for the party!','Giờ chơi rồi! Con bắt đồ ăn vặt cho bữa tiệc nhé!'],pr:['You caught eight snacks for the party!','Con bắt được tám món cho bữa tiệc rồi!']},
 }; })();

@@ -12134,7 +12134,7 @@ Object.assign(SFX,{
   roar(){ tone(60,1,'sawtooth',.2,0,40); noise(.9,.3,0,400) }, giggle(){ [900,1100,900,1100].forEach((f,i)=>tone(f,.07,'triangle',.05,i*.09)) }, tap(){ tone(700,.05,'sine',.05) },
   rumble(){ tone(62,.55,'sawtooth',.16,0,44); tone(80,.4,'sawtooth',.1,.3,52); noise(.5,.08,.05,220) }, slurp(){ tone(300,.5,'sine',.07,0,900); noise(.45,.06,0,1800) }, munch(){ noise(.06,.26,0,1500); noise(.06,.22,.14,1300); noise(.06,.2,.28,1500) },
   bleh(){ tone(420,.35,'sawtooth',.06,0,180) }, cart(){ tone(1760,.25,'sine',.06); tone(2217,.3,'sine',.05,.16); tone(1760,.3,'sine',.05,.34) }, sizzle(){ for(let i=0;i<4;i++) noise(.3,.07,i*.22,5200) }, ovend(){ tone(1319,.5,'sine',.09); tone(1976,.7,'sine',.05,.02) },
-  pour(){ tone(500,.5,'sine',.04,0,900); noise(.45,.05,0,2600) }, whisk(){ for(let i=0;i<5;i++) noise(.07,.12,i*.11,3600) }, wind(){ noise(.9,.12,0,500); noise(.7,.08,.2,800) }, burp(){ tone(130,.28,'sawtooth',.12,0,70) }, squeak(){ tone(1300,.16,'sine',.09,0,2300) }, bite(){ noise(.09,.32,0,2200) },
+  pour(){ tone(500,.5,'sine',.04,0,900); noise(.45,.05,0,2600) }, whisk(){ for(let i=0;i<5;i++) noise(.07,.12,i*.11,3600) }, wind(){ noise(.9,.12,0,500); noise(.7,.08,.2,800) }, burp(){ tone(130,.28,'sawtooth',.12,0,70) }, softbite(){ noise(.1,.05,0,420); noise(.1,.04,.2,380) }, bigcrunch(){ noise(.09,.5,0,3200); noise(.09,.45,.13,2800); noise(.09,.42,.27,3000) }, squeak(){ tone(1300,.16,'sine',.09,0,2300) }, bite(){ noise(.09,.32,0,2200) },
   tweet(){ tone(2300,.05,'sine',.022,0,2700); tone(2500,.06,'sine',.022,.11,2900) }, drip(){ tone(1250,.05,'sine',.03,0,700) }, firework(){ noise(.25,.2,0,900); [988,1319,1568,2093].forEach((f,i)=>tone(f,.25,'sine',.04,.2+i*.05)) } });
 const u3sfx=k=>{ u3log({ev:'sfx',k}); try{ (SFX[k]||SFX.pop)() }catch(e){} };
 
@@ -12228,6 +12228,8 @@ function u3art(k){ if(!k) return '';
   if(k.startsWith('chu:')) return u3chuSVG(k.slice(4));
   if(k.startsWith('ban:')){ const n=+k.slice(4)||2, names=['Lam','Na','Ben'].slice(0,Math.min(3,n)), w=60, pip=n>3?(U3.ART['do/pip-dau']||''):'';   // a few friends' heads: the card of "the friends" when two groups are compared; the fourth friend is Pip
     return `<svg viewBox="0 0 ${(names.length+(pip?1:0))*w} 64">${names.map((nm,i)=>kidHead(nm,'happy').replace(/^<svg/,`<svg x="${i*w+2}" y="2" width="${w-4}" height="60"`)).join('')}${pip?pip.replace(/^<svg/,`<svg x="${names.length*w+2}" y="2" width="${w-4}" height="60"`):''}</svg>` }
+  if(k.startsWith('nhom:')){ const m=k.split(':'), n=+m[1]||1, a=U3.ART[m.slice(2).join(':')]||'', cols=5, rows=2, c=40, W=cols*c+16, H=rows*c+16;   // one tray of ten places (two rows of five) with N of the same thing: a group to match with a numeral
+    return `<svg viewBox="0 0 ${W} ${H}"><rect x="2" y="2" width="${W-4}" height="${H-4}" rx="10" fill="#FFF6E0" stroke="#3A1B49" stroke-width="2.4"/>${[...Array(n).keys()].map(i=>a.replace(/^<svg/,`<svg x="${8+(i%cols)*c+3}" y="${8+Math.floor(i/cols)*c+3}" width="${c-6}" height="${c-6}"`)).join('')}</svg>` }
   if(k==='ve:pic') return u3S().pic||`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="#fff" stroke="#3A1B49" stroke-width="2.2"/><circle cx="30" cy="30" r="15" fill="none" stroke="#D8CDE0" stroke-width="1.6"/></svg>`;
   if(k.startsWith('dots:')){ const n=+k.slice(5), P=[[30,30]],Q={1:[[30,30]],2:[[18,30],[42,30]],3:[[16,40],[30,18],[44,40]],4:[[18,18],[42,18],[18,42],[42,42]],5:[[16,16],[44,16],[30,30],[16,44],[44,44]]}[n]||P; return `<svg viewBox="0 0 60 60">${Q.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7" fill="#3A1B49"/>`).join('')}</svg>` }
   return U3.ART[k]||U3.ART['do/'+k]||U3.ART['nen/'+k]||(typeof PROP!=='undefined'&&(PROP[k]||PROP[k+'-phai']))||(typeof PLACE!=='undefined'&&(PLACE[k]||PLACE[k.replace(/^nen\//,'')]))||`<svg viewBox="0 0 40 40"><rect x="4" y="4" width="32" height="32" rx="6" fill="#F5C6D2" stroke="#3A1B49" stroke-width="2"/><text x="20" y="25" font-size="7" text-anchor="middle">${esc(k)}</text></svg>` }
@@ -12383,7 +12385,7 @@ const U3DO={
     u3rec(D.sk,D.c||('count:'+els.length),true); await sleep(250) },
   /* pick: one right answer. {opts:[ids] | cards:[[art,label]…], ok, ask, lab, rounds:[{ok,ask,lab,pr,then}]} */
   async pick(sc,D){ let opts; if(D.cards){ const row=el(`<div class="u3row ${D.rowAt||''}"></div>`); opts=D.cards.map(([art,lb],i)=>{ const b=el(`<button class="u3opt ${D.optCls||''}" data-id="k${i}">${u3art(art)}</button>`); row.append(b); sc.ids['k'+i]=b; return b }); sc.pg.append(row) } else opts=D.opts.map(i=>sc.ids[i]);
-    const rounds=D.rounds||[D];
+    const rounds=D.rounds||[{...D,pre:null}];   // the step's own `pre` has already run once (u3page); do not run it again as the round's
     opts.forEach(o=>{ delete o.dataset.used; o.classList.remove('counted','used','zoomme') }); if(D.ring) opts.forEach(o=>{ if(!/^zm/.test(o.dataset.id||'')) o.classList.add('ring') });
     for(const R of rounds){ if(R.pre) await u3anim(sc,R.pre);
       const ok=typeof R.ok==='number'?R.ok:(D.opts||[]).indexOf(R.ok); const first=await u3pick(sc,opts,ok,R.ask,{lab:R.lab||D.lab,sk:R.sk||D.sk,c:R.c||D.c,pr:R.pr,again:R.replay&&R.pre?()=>u3anim(sc,R.pre):null,oks:R.oks?R.oks.map(x=>(D.opts||[]).indexOf(x)):null});
@@ -12559,7 +12561,7 @@ function u3walk(L,all){ if(L.build) L.build(L,all); const pages=[];
     ops(P.pre); (P.say||[]).forEach(l=>add('story',l[0],l[1],l[2])); ops(P.anim);
     for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ ops(d.pre); pair('cmd',d.cmd);
       if(d.k==='tap'){ for(const id of d.ids){ act('chạm'); if(d.then&&d.then[id]) ops(d.then[id]); const e=d.each&&d.each[id]; if(e) add('story',e[2],e[0],e[1]) } }
-      else if(d.k==='pick'){ for(const R of d.rounds||[d]){ ops(R.pre); pair('cmd',R.ask||d.ask); (R.lab||d.lab||[]).forEach(x=>pair('react',x)); act('chọn'); pair('praise',R.pr); ops(R.then) } }
+      else if(d.k==='pick'){ for(const R of d.rounds||[{...d,pre:null}]){ ops(R.pre); pair('cmd',R.ask||d.ask); (R.lab||d.lab||[]).forEach(x=>pair('react',x)); act('chọn'); pair('praise',R.pr); ops(R.then) } }
       else if(d.k==='mic'){ pair('cmd',U3.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U3.COMMON[5].slice(1)) }
       else if(d.k==='sign'){ pair('cmd',U3.SIGN[1]); act('tô chữ đầu của tên mình'); pair('praise',U3.SIGN[2]) }
       else if(d.k==='like'){ act('chọn một món (món nào cũng đúng)'); const it=d.items[0]; add('story',d.who,d.frame[0].replace('{x}',it[1]),d.frame[1].replace('{x}',it[2])); pair('cmd',U3.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U3.COMMON[5].slice(1)) }
@@ -13027,6 +13029,210 @@ U3.L[4]={key:'xe-banh-mi',en:'The Bread Cart',vi:'Xe bánh mì của cô Năm',b
  U3.signPage([['Ben',9,4,{w:15}],['Na',23,4,{w:15}],PIP('pip',82,17)],{bg:'via-he-tron'}),
 ]}; })();
 
+/* MÀN 5 · Ghế đá công viên (The Park Bench)
+   ⭐ kết cấu: crunchy, soft, juicy · ➕ bớt một (one less) · 🔁 nhiều hơn/ít hơn · tên bread, egg · mặt số 9 · bước tiếp: mặt số 10 · thêm một (U2) · nghe to/khẽ (U2) */
+/* Bố cục: công viên có bãi cỏ ở dải dưới. Ghế đá là đồ vật của trang, giỏ trái cây đặt trên ghế. Trang nếm: Pip đứng bên trái, ba món nằm trên tấm thảm,
+   cách nhau 16%. Trang bớt một: bảy miếng dưa nằm thành một hàng trên khay gỗ, Pip đứng bên phải. */
+(()=>{ const PIP=(art,x=88,w=16,o={})=>['Pip',x,4,{w,art:'do/'+art,...o}];
+ const GHE=['ghe','do/ghe-da',47,4,32], GIO=['gio','do/gio-qua',47,17.4,11,{on:'ghe',z:4}], TEAM=[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',72,4,{w:15,dir:'trai'}]];
+ const THAM=['tham','do/tham-dai',62,3,60,{on:'nen'}], FOOD=[['cr','do/ca-rot',44,8,7.4,{on:'tham',z:4}],['ch','do/chuoi',62,8,14,{on:'tham',z:4}],['dh','do/dua-hau',81,8,15,{on:'tham',z:4}]];
+ const TL=[['The carrot is crunchy.','Cà rốt thì giòn.'],['The banana is soft.','Chuối thì mềm.'],['The watermelon is juicy.','Dưa hấu thì mọng nước.']];
+ const SX=i=>11+i*10.6, SL=[0,1,2,3,4,5,6].map(i=>['s'+(i+1),'do/dua-hau-tam-giac',SX(i),9,9,{on:'khay',z:4}]);
+ const HX=[20,33,46,59,72], HAT=[...HX.map((x,i)=>['h'+(i+1),'do/hat-dua',x,21,6,{on:'nen'}]),...HX.map((x,i)=>['h'+(i+6),'do/hat-dua',x,6,6,{on:'nen'}])];
+ const FX=[16,36,56,76], ROW=[['Lam',FX[0],4,{w:14}],['Na',FX[1],4,{w:14}],['Ben',FX[2],4,{w:14}],['Pip',FX[3],4,{w:15,art:'do/pip'}]];
+U3.L[5]={key:'ghe-da',en:'The Park Bench',vi:'Ghế đá công viên',bg0:'cong-vien',
+ clue:['do/dua-hau','Card six: Pip likes juicy watermelon!','Thẻ số sáu: Pip thích dưa hấu mọng nước!'],
+ bye:[['C','It is lunch time: off to the noodle shop!','Tới giờ ăn trưa rồi: mình ra quán phở nào!']],
+ pages:[
+ {t:'doc',n:'Cả đội ngồi nghỉ ở ghế đá công viên',bg:'cong-vien',go:1,cast:[...TEAM,PIP('pip-ha')],props:[GHE,GIO],
+  say:[['C','The friends stop at a bench in the park.','Cả đội dừng lại ở cái ghế đá trong công viên.'],['Na','Picnic time, Pip!','Tới giờ ăn ngoài trời rồi, Pip ơi!']]},
+ {t:'lam',n:'Mới: Pip cắn ba món (crunchy, soft, juicy)',bg:'cong-vien-tron',cast:[PIP('pip-ha',14,20)],props:[THAM,...FOOD],
+  do:[{k:'tap',ids:['cr'],cmd:['Pip tries three foods. Tap the carrot!','Pip ăn thử ba món. Con chạm vào củ cà rốt nhé!'],
+     then:{cr:[['mv','cr',24,19,450,{arc:8}],['par',[['sfx','bigcrunch'],['art','pip','do/pip-an'],['cls','pip','u3chew',900]]],['mv','cr',44,8,400,{arc:6}],['art','pip','do/pip-yum'],['tag','t1',44,30,'crunchy',0,'giòn'],['say','Lam','The carrot is *crunchy*!','Cà rốt thì *giòn*!'],['say','P','Crunchy! Crunchy!','Giòn! Giòn!']]}},
+   {k:'tap',ids:['ch'],pre:[['art','pip','do/pip-ha']],cmd:['Now tap the banana!','Giờ con chạm vào quả chuối nhé!'],
+     then:{ch:[['mv','ch',25,19,450,{arc:8}],['par',[['sfx','softbite'],['art','pip','do/pip-an'],['cls','pip','u3chew',900]]],['mv','ch',62,8,400,{arc:6}],['art','pip','do/pip-yum'],['tag','t2',62,30,'soft',0,'mềm'],['say','Na','The banana is *soft*!','Chuối thì *mềm*!'],['say','P','Soft! Soft!','Mềm! Mềm!']]}},
+   {k:'tap',ids:['dh'],pre:[['art','pip','do/pip-ha']],cmd:['And now the watermelon!','Còn bây giờ là miếng dưa hấu!'],
+     then:{dh:[['mv','dh',26,19,450,{arc:8}],['par',[['sfx','slurp'],['art','pip','do/pip-an'],['cls','pip','u3chew',900]]],['mv','dh',81,8,400,{arc:6}],['art','pip','do/pip-yum'],['tag','t3',81,30,'juicy',0,'mọng nước'],['say','Ben','The watermelon is *juicy*!','Dưa hấu thì *mọng nước*!'],['say','P','Juicy! Juicy!','Mọng nước! Mọng nước!']]},
+     pr:['You gave Pip three bites: crunchy, soft and juicy!','Con cho Pip cắn ba miếng: giòn, mềm và mọng nước!']}]},
+ {t:'lam',n:'Mới: cái nào giòn, cái nào mọng nước, cái nào mềm',cast:[PIP('pip',14,20)],props:[THAM,...FOOD],
+  do:[{k:'pick',opts:['cr','ch','dh'],sk:'L2.W.FOOD.03',lab:TL,rounds:[
+   {ok:'dh',c:'juicy',ask:['Which one is juicy? Tap it!','Cái nào mọng nước? Con chạm vào nhé!'],pr:['You found the juicy one: the watermelon!','Con tìm ra thứ mọng nước rồi: dưa hấu!']},
+   {ok:'cr',c:'crunchy',ask:['And which one is crunchy?','Còn cái nào giòn?'],pr:['You found the crunchy one: the carrot!','Con tìm ra thứ giòn rồi: cà rốt!']},
+   {ok:'ch',c:'soft',ask:['Now, the soft one!','Giờ tới cái mềm!'],pr:['You found the soft one: the banana!','Con tìm ra thứ mềm rồi: quả chuối!']}]},
+   {k:'mic',who:'Lam',pre:[['say','Lam','The carrot is crunchy!','Cà rốt thì giòn!']],model:['The carrot is crunchy!','Cà rốt thì giòn!'],kws:['carrot','crunchy'],x:50,b:62,sk:'L2.W.FOOD.03'}]},
+ {t:'lam',n:'Khoe: món khác cũng giòn, mọng nước, mềm',cast:[PIP('pip-ha',50,18)],props:[],
+  do:{k:'pick',cards:[['do/dua-leo'],['do/mieng-banh'],['do/cam-cat']],rowAt:'top',sk:'L2.W.FOOD.03',lab:[['A cucumber is crunchy.','Dưa leo thì giòn.'],['A cake is soft.','Bánh kem thì mềm.'],['An orange is juicy.','Cam thì mọng nước.']],rounds:[
+   {ok:0,c:'crunchy',ask:['Three more foods for Pip. Which one is crunchy?','Thêm ba món nữa cho Pip. Cái nào giòn?'],pr:['You found the crunchy one: the cucumber!','Con tìm ra thứ giòn rồi: dưa leo!']},
+   {ok:2,c:'juicy',ask:['And which one is juicy?','Còn cái nào mọng nước?'],pr:['You found the juicy one: the orange!','Con tìm ra thứ mọng nước rồi: quả cam!']},
+   {ok:1,c:'soft',ask:['Now, the soft one!','Giờ tới cái mềm!'],pr:['You found the soft one: the cake!','Con tìm ra thứ mềm rồi: bánh kem!']}]}},
+ {t:'lam',n:'Ôn: nghe to, nghe khẽ (miếng cắn nào kêu to)',cast:[PIP('pip-an',50,18)],props:[],
+  do:{k:'pick',cards:[['do/ca-rot'],['do/chuoi']],rowAt:'top',sk:'L2.W.BODY.04',cmd:['Listen to Pip’s bite!','Con nghe tiếng Pip cắn nhé!'],lab:[['A carrot is crunchy and loud.','Cà rốt giòn nên kêu to.'],['A banana is soft and quiet.','Chuối mềm nên kêu khẽ.']],rounds:[
+   {ok:0,c:'loud',replay:1,pre:[['par',[['sfx','bigcrunch'],['cls','pip','u3chew',700]]],['wait',700]],ask:['Which bite is so loud?','Miếng nào kêu to thế?'],pr:['You heard it: the crunchy carrot is loud!','Con nghe ra rồi: cà rốt giòn kêu thật to!']},
+   {ok:1,c:'quiet',replay:1,pre:[['par',[['sfx','softbite'],['cls','pip','u3chew',700]]],['wait',700]],ask:['And which bite is so quiet?','Còn miếng nào kêu khẽ thế?'],pr:['You heard it: the soft banana is quiet!','Con nghe ra rồi: chuối mềm kêu thật khẽ!']}]}},
+ {t:'doc',n:'Na cắt dưa hấu thành từng miếng',bg:'cong-vien',cast:[['Lam',8,4,{w:15}],['Na',24,4,{w:16,pose:'cam-do'}],['Ben',72,4,{w:15,dir:'trai'}],PIP('pip-o')],props:[GHE,['dq','do/dua-hau-qua',47,17.4,13,{on:'ghe',z:4}],['d1','do/dua-hau-tam-giac',24,8.6,6.6,{on:'na',z:4}]],
+  say:[['Na','I have a big watermelon!','Mình có một quả dưa hấu thật to!'],['C','Na cuts it into slices for everyone.','Na cắt dưa thành từng miếng cho cả đội.']]},
+ {t:'lam',n:'Mới phụ: bớt một (bảy bớt một còn sáu), ôn thêm một',bg:'cong-vien-tron',cast:[PIP('pip-ha',91,15)],props:[['khay','do/khay-go',42,5,80,{on:'nen'}],...SL,['s8','do/dua-hau-tam-giac',SX(5),9,9,{on:'khay',z:4,hide:1}]],
+  do:[{k:'count',ids:SL.map(q=>q[0]),sk:'L2.M.NUM.06',c:'count:7',cmd:['How many slices on the tray? Tap each one, and count!','Trên khay có mấy miếng dưa? Con chạm vào từng miếng và đếm nhé!'],pr:['You touched each one, and counted seven slices!','Con chạm từng miếng và đếm được bảy miếng dưa!']},
+   {k:'pick',cards:[['num:7'],['num:6'],['num:5']],rowAt:'top',sk:'L2.M.ADD.02',rounds:[
+    {ok:1,c:'oneless:7',pre:[['num',''],['mv','s7',84,13,500,{arc:8}],['par',[['sfx','munch'],['hide','s7'],['art','pip','do/pip-an'],['cls','pip','u3chew',800]]],['art','pip','do/pip-yum']],ask:['Pip eats one slice: that is *one less*. Seven, and one less: how many now?','Pip ăn mất một miếng: vậy là *bớt một*. Bảy bớt một còn mấy?'],
+     lab:[['That is seven. One slice is gone now.','Đó là số bảy. Giờ đã mất một miếng rồi.'],null,['That is five. Count the slices!','Đó là số năm. Con đếm lại số miếng dưa nhé!']],pr:['You found it: seven, and one less, is six!','Con tìm ra rồi: bảy bớt một còn sáu!']},
+    {ok:2,c:'oneless:6',pre:[['art','pip','do/pip-ha'],['mv','s6',84,13,500,{arc:8}],['par',[['sfx','munch'],['hide','s6'],['art','pip','do/pip-an'],['cls','pip','u3chew',800]]],['art','pip','do/pip-yum']],ask:['Pip eats one more slice. Six, and one less: how many now?','Pip ăn thêm một miếng nữa. Sáu bớt một còn mấy?'],
+     lab:[['That is seven. Count the slices!','Đó là số bảy. Con đếm lại số miếng dưa nhé!'],['That is six. One more slice is gone.','Đó là số sáu. Lại mất thêm một miếng rồi.'],null],pr:['You found it: six, and one less, is five!','Con tìm ra rồi: sáu bớt một còn năm!']}]},
+   {k:'pick',cards:[['num:4'],['num:6'],['num:5']],rowAt:'top',ok:1,sk:'L2.M.ADD.01',c:'onemore',pre:[['show','s8'],['cls','s8','u3hop',700],['sfx','pop']],ask:['Na puts one more slice on the tray. Five, and one more: how many now?','Na đặt thêm một miếng lên khay. Năm thêm một là mấy?'],
+    lab:[['That is four. Count the slices!','Đó là số bốn. Con đếm lại số miếng dưa nhé!'],null,['That is five. There is one more slice now.','Đó là số năm. Giờ đã có thêm một miếng rồi.']],pr:['You found it: five, and one more, is six!','Con tìm ra rồi: năm thêm một là sáu!']}]},
+ {t:'lam',n:'Bước tiếp: đếm 10 hạt dưa, số 10; tìm số 10',cast:[],props:[...HAT,['b10','bang:10',90,8,12,{hide:1,on:'nen'}]],
+  do:[{k:'count',ids:HAT.map(q=>q[0]),sk:'L2.M.NUM.06',c:'count:10',cmd:['Pip does not eat the seeds. Tap each seed, and count!','Pip không ăn hạt dưa. Con chạm vào từng hạt và đếm nhé!'],done:[['show','b10'],['sfx','ding']],
+    pr:['You touched each one, and counted ten seeds!','Con chạm từng hạt và đếm được mười hạt dưa!'],end:[['Ben','Ten seeds: this is the number *ten*.','Mười hạt dưa: đây là số *mười*.']]},
+   {k:'pick',cards:[['num:9'],['num:10'],['num:6']],rowAt:'top',ok:1,sk:'L2.M.NUM.07',c:'numeral:10',ask:['Find the number ten!','Con tìm số mười nhé!'],lab:[['That is the number nine.','Đó là số chín.'],null,['That is the number six.','Đó là số sáu.']],pr:['You found the number ten!','Con tìm ra số mười rồi!']}]},
+ {t:'lam',n:'Ôn: ít hơn, nhiều hơn (ba ly nước, bốn bạn)',cast:ROW,props:[...[0,1,2].map(i=>['c'+(i+1),'do/nuoc-cam',FX[i]+9,4,6,{on:'*',z:4}]),['c4','do/nuoc-cam',FX[3]+12,4,6,{on:'*',z:4,hide:1}]],
+  do:{k:'pick',cards:[['do/nuoc-cam'],['ban:4']],rowAt:'top',optCls:'big',sk:'L2.M.SORT.05',rounds:[
+   {ok:0,c:'fewer',ask:['One cup for each friend, but Pip has no cup! Which group has *fewer*: the cups, or the friends?','Mỗi bạn một ly, mà Pip không có ly nào! Nhóm nào *ít hơn*: ly nước, hay các bạn?'],lab:[null,['There are four friends, and only three cups.','Có bốn bạn mà chỉ có ba ly nước.']],pr:['You found it: fewer cups than friends!','Con tìm ra rồi: ly nước ít hơn các bạn!']},
+   {ok:1,c:'more',ask:['And which group has *more*?','Còn nhóm nào *nhiều hơn*?'],lab:[['There are only three cups, and four friends.','Chỉ có ba ly nước mà có tới bốn bạn.'],null],pr:['You found it: more friends than cups!','Con tìm ra rồi: các bạn nhiều hơn ly nước!']}],
+   then:[['show','c4'],['sfx','pop'],['art','pip','do/pip-yum']],end:[['Na','Here is a cup for you, Pip!','Ly của Pip đây nhé!']]}},
+ {t:'lam',n:'Ôn: tên bread, egg',cast:[PIP('pip-ha',50,18)],props:[],
+  do:{k:'pick',cards:[['do/trung'],['do/pho-mai'],['do/banh-mi']],rowAt:'top',sk:'L2.W.FOOD.01',lab:[['That is an egg.','Đó là quả trứng: “egg”.'],['That is cheese.','Đó là phô mai: “cheese”.'],['That is bread.','Đó là bánh mì: “bread”.']],rounds:[
+   {ok:2,c:'bread',ask:['What is left in the basket? Find the bread!','Trong giỏ còn gì nhỉ? Con tìm “bread” nhé!'],pr:['You found the bread!','Con tìm ra “bread” rồi: bánh mì!']},
+   {ok:0,c:'egg',ask:['And where is the egg?','Còn “egg” ở đâu?'],pr:['You found the egg!','Con tìm ra “egg” rồi: quả trứng!']}]}},
+ {t:'lam',n:'Ôn: mặt số 9 (chín quả nho cho Polly)',bg:'cong-vien',cast:[...TEAM,PIP('pip'),['Polly',53,17.6,{w:8,on:'ghe',dir:'trai'}]],props:[GHE,['nho','do/nho',41,17.4,7,{on:'ghe',z:4}]],
+  do:{k:'pick',cards:[['num:6'],['num:9'],['num:8']],rowAt:'top',ok:1,sk:'L2.M.NUM.07',c:'numeral:9',ask:['Nine grapes for Polly. Find the number nine!','Chín quả nho cho Polly. Con tìm số chín nhé!'],
+   lab:[['That is the number six.','Đó là số sáu.'],null,['That is the number eight.','Đó là số tám.']],pr:['You found the number nine!','Con tìm ra số chín rồi!']}},
+ {t:'xem',n:'Cảnh hài: cam mọng nước bắn lên kính của Ben',funny:1,bg:'cong-vien-tron',cast:[['Lam',8,4,{w:15}],['Na',32,4,{w:17,pose:'cam-do'}],['Ben',58,4,{w:17,dir:'trai'}],PIP('pip-ha',88,17)],
+  props:[['cam','do/cam',32,9,6.6,{on:'na',z:4}],['tia','do/tia-nuoc',45,15,13,{hide:1,z:5,on:'*'}],['g1','do/nuoc-mat',55,24,2.6,{hide:1,z:6,on:'ben'}],['g2','do/nuoc-mat',61,24,2.6,{hide:1,z:6,on:'ben'}]],
+  anim:[['say','Na','This orange is so juicy!','Quả cam này mọng nước quá!'],['par',[['sfx','squeak'],['cls','cam','u3shake',500]]],['par',[['sfx','slurp'],['show','tia'],['face','ben','surprised'],['cls','ben','u3shake',700]]],['hide','tia'],['show','g1'],['show','g2'],
+   ['par',[['mv','g1',55,17,900,{ease:'ease-in'}],['mv','g2',61,17,900,{ease:'ease-in'}]]],['say','Ben','Now my glasses are juicy!','Giờ thì kính của mình cũng mọng nước luôn!'],
+   ['par',[['sfx','giggle'],['pose','lam','nhay',900],['art','pip','do/pip-vui'],['cls','pip','u3hop',900]]],['say','P','Juicy! Juicy!','Mọng nước! Mọng nước!']]},
+ {t:'doc',n:'Pip thích dưa hấu',bg:'cong-vien',cast:[...TEAM,PIP('pip-yum')],props:[GHE,['dh','do/dua-hau',88,8.6,8,{z:4,on:'pip'}]],
+  say:[['C','Pip eats the last slice, down to the skin.','Pip ăn miếng dưa cuối cùng, tới sát vỏ.'],['Ben','Juicy watermelon goes on the menu.','Dưa hấu mọng nước được ghi vào thực đơn.']]},
+ U3.signPage([['Ben',9,4,{w:15}],['Na',23,4,{w:15}],PIP('pip',82,17)],{bg:'cong-vien-tron'}),
+]}; })();
+
+/* MÀN 6 · Quán phở (The Noodle Shop)
+   ⭐ "I like ___." / "I don't like ___." · ➕ chữ t: âm đầu và nét viết · 🟡 rice, fish, chicken · 🔁 kết cấu · bớt một · vị · mặt số 10 · "I feel ___" (U1) · kẻ đường thẳng (U2) */
+/* Bố cục: quán phở có quầy ở dải giữa. Cái bàn inox là đồ vật của trang, tô và đĩa nằm trên mặt bàn. Trang nhìn gần dùng mặt bàn (quan-ban): món ăn nằm thành một hàng,
+   cách nhau từ 24%. Trang chữ t dùng nền trơn (quan-pho-tron) với cái bảng đen. */
+(()=>{ const PIP=(art,x=91,w=16,o={})=>['Pip',x,4,{w,art:'do/'+art,...o}], TEAM=[['Lam',8,4,{w:15}],['Na',21.5,4,{w:15}],['Ben',78,4,{w:15,dir:'trai'}]];
+ const BAN=['ban','do/ban-inox',50,4,40], TOP=24.6, BOWLS=[['p1','do/pho',40,TOP,10,{on:'ban',z:4}],['p2','do/pho',52,TOP,10,{on:'ban',z:4}],['p3','do/pho',64,TOP,10,{on:'ban',z:4}]];
+ const DISH=[['com','do/com',20,8,17,{on:'nen'}],['ca','do/ca',50,8,21,{on:'nen'}],['ga','do/ga',80,8,13,{on:'nen'}]];
+ const NO=[['ht','do/hanh-tay',22,8,13,{on:'nen'}],['ch','do/chanh',50,8,15,{on:'nen'}],['cc','do/ca-chua',78,8,13,{on:'nen'}]];
+ const CX=[18,32,46,60,74], CG=[...CX.map((x,i)=>['g'+(i+1),'do/cha-gio',x,21,11,{on:'nen'}]),...CX.map((x,i)=>['g'+(i+6),'do/cha-gio',x,7,11,{on:'nen'}])];
+U3.L[6]={key:'quan-pho',en:'The Noodle Shop',vi:'Quán phở',bg0:'quan-pho',
+ clue:['do/ca','Card seven: Pip likes fish!','Thẻ số bảy: Pip thích cá!'],
+ bye:[['C','Now let’s shop for Pip’s party: off to the supermarket!','Giờ mình đi mua đồ làm tiệc cho Pip: tới siêu thị nào!']],
+ pages:[
+ {t:'doc',n:'Trưa rồi, cả đội vào quán phở',bg:'quan-pho',go:1,cast:[...TEAM,PIP('pip-doi')],props:[BAN,...BOWLS,['hn','do/hoi-nong',52,36,6,{cls:'u3steam',on:'*'}]],
+  say:[['C','It is lunch time at the noodle shop.','Trưa rồi, cả đội vào quán phở.'],['Na','Three bowls of noodle soup, please!','Cho tụi con ba tô phở ạ!']]},
+ {t:'lam',n:'Ôn: nói "I feel hungry!"',cast:[['Lam',8,4,{w:15}],['Na',21.5,4,{w:15}],['Ben',76,4,{w:16,dir:'trai',pose:'nhay'}],PIP('pip-doi')],
+  say:[['Ben','I feel hungry!','Mình thấy đói bụng: “I feel hungry!”']],
+  do:{k:'mic',who:'Ben',model:['I feel hungry!','“I feel hungry!”'],kws:['feel','hungry'],x:62,b:66,sk:'L2.E.LS.03'}},
+ {t:'lam',n:'Mầm: rice, fish, chicken',bg:'quan-ban',cast:[],props:DISH,
+  do:{k:'tap',ids:['com','ca','ga'],cmd:['Three more dishes come to the table. Tap each one, and hear its name!','Thêm ba món nữa được mang ra bàn. Con chạm vào từng món để nghe tên nhé!'],each:{com:['Rice.','Cơm: “rice”.'],ca:['A fish.','Con cá: “fish”.'],ga:['Chicken.','Thịt gà: “chicken”.']}}},
+ {t:'doc',n:'Mới: Lam thích cá, Na thích gà',bg:'quan-pho',cast:[['Lam',10,4,{w:17,pose:'cam-do'}],['Na',30,4,{w:17,pose:'cam-do'}],['Ben',78,4,{w:15,dir:'trai'}],PIP('pip-ha')],props:[['ca','do/ca',10,9,11,{on:'lam',z:4}],['ga','do/ga',30,9,7,{on:'na',z:4}]],
+  say:[['Lam','I like fish!','Mình thích cá: “I like fish!”'],['Na','I like chicken!','Mình thích gà: “I like chicken!”']]},
+ {t:'lam',n:'Mới: bé chọn món mình thích rồi nói "I like ___!"',bg:'quan-ban',cast:[],props:DISH,
+  do:{k:'like',items:[['com','rice','rice'],['ca','fish','fish'],['ga','chicken','chicken']],frame:['I like {x}!','“I like {x}!”'],who:'Lam',kw:['like'],x:50,b:62,sk:'L2.W.FOOD.04',
+   cmd:['What do you like? Tap one!','Con thích món nào? Con chạm vào một món nhé!']}},
+ {t:'lam',n:'Mới: bé chọn món mình không thích rồi nói "I don’t like ___!"',props:NO,
+  do:{k:'like',items:[['ht','onion','onion'],['ch','lime','lime'],['cc','tomato','tomato']],frame:['I don’t like {x}!','“I don’t like {x}!”'],who:'Na',kw:['don’t','like'],x:50,b:62,sk:'L2.W.FOOD.04',auto:1,
+   pre:[['say','Na','I don’t like onion!','Mình không thích hành tây: “I don’t like onion!”']],cmd:['Now tap one that you don’t like!','Giờ con chạm vào một món mà con không thích nhé!']}},
+ {t:'lam',n:'Mới: nghe bạn nói rồi tìm món bạn thích, món bạn không thích',bg:'quan-pho',cast:[['Na',12,4,{w:16}],['Ben',88,4,{w:16,dir:'trai'}]],props:[],
+  do:{k:'pick',cards:[['do/ca'],['do/ga'],['do/hanh-tay']],rowAt:'top',sk:'L2.W.FOOD.04',lab:[['That is a fish.','Đó là con cá: “fish”.'],['That is chicken.','Đó là thịt gà: “chicken”.'],['That is an onion.','Đó là củ hành tây: “onion”.']],rounds:[
+   {ok:1,c:'like',replay:1,pre:[['pose','na','nhay',600],['say','Na','I like chicken!','“I like chicken!”']],ask:['Which one does Na like?','Na thích món nào?'],pr:['You found it: Na likes chicken!','Con tìm ra rồi: Na thích gà!']},
+   {ok:2,c:'dontlike',replay:1,pre:[['face','ben','sad'],['say','Ben','I don’t like onion!','“I don’t like onion!”']],ask:['Which one does Ben not like?','Ben không thích món nào?'],pr:['You found it: Ben does not like onion!','Con tìm ra rồi: Ben không thích hành tây!']}]}},
+ {t:'lam',n:'Mới phụ: table bắt đầu bằng chữ t; ôn chữ s, a',bg:'quan-pho-tron',cast:[['Polly',10,4,{w:8,dir:'phai'}]],props:[['bd','do/bang-den',76,4,34],['t','chu:t',76,18,11,{z:4,on:'bd',cls:'u3phan'}]],
+  do:[{k:'pick',cards:[['do/ban-go'],['do/the-mat-troi']],rowAt:'top',ok:0,sk:'L2.E.PH.07',c:'t',pre:[['say','C','Table starts with this letter, *t*.','“Table” bắt đầu bằng chữ này, chữ “t”.']],ask:['Which one starts with t: table, or sun?','Từ nào bắt đầu bằng chữ “t”: “table”, hay “sun”?'],lab:[null,['Sun starts with s.','“Sun” bắt đầu bằng chữ “s”.']],pr:['You found it: table starts with t!','Con tìm ra rồi: “table” bắt đầu bằng chữ “t”!']},
+   {k:'pick',cards:[['do/tao'],['do/tra-da']],rowAt:'top',ok:1,sk:'L2.E.PH.07',c:'t',ask:['And now: apple, or tea?','Còn bây giờ: “apple”, hay “tea”?'],lab:[['Apple starts with a.','“Apple” bắt đầu bằng chữ “a”.'],null],pr:['You found it: tea starts with t!','Con tìm ra rồi: “tea” bắt đầu bằng chữ “t”!']},
+   {k:'pick',cards:[['chu:s'],['chu:t'],['chu:a']],rowAt:'top',ok:1,sk:'L2.E.PH.07',c:'t:letter',ask:['Tomato, tea, table: which letter do they start with?','“Tomato”, “tea”, “table”: các từ này bắt đầu bằng chữ nào?'],lab:[['That is the letter s, like sun.','Đó là chữ “s” của “sun”.'],null,['That is the letter a, like apple.','Đó là chữ “a” của “apple”.']],pr:['You found it: they all start with t!','Con tìm ra rồi: các từ đó đều bắt đầu bằng chữ “t”!']}]},
+ {t:'lam',n:'Ôn: kẻ đường thẳng (thẳng như chiếc đũa)',cast:[['Polly',10,4,{w:8,dir:'phai'}]],props:[['dua','do/doi-dua',50,8,34,{on:'nen'}]],
+  do:[{k:'trace',path:[[38,24],[38,70]],col:'#B5733E',sk:'L2.E.WR.03',c:'straight',cmd:['Chopsticks are straight. Draw a straight line down!','Chiếc đũa thì thẳng. Con kẻ một đường thẳng từ trên xuống nhé!'],pr:['You drew a straight line down!','Con kẻ được một đường thẳng từ trên xuống rồi!']},
+   {k:'trace',path:[[48,46],[84,46]],col:'#B5733E',sk:'L2.E.WR.03',c:'straight',cmd:['Now a straight line across!','Giờ con kẻ một đường thẳng nằm ngang nhé!'],pr:['You drew a straight line across!','Con kẻ được một đường thẳng nằm ngang rồi!']}]},
+ {t:'lam',n:'Mới phụ: viết chữ t',cast:[['Polly',93,4,{w:8,dir:'trai'}]],props:[['bd','do/bang-den',48,3,64]],
+  do:{k:'write',ch:'t',at:[48,63],size:.8,sk:'L2.E.WR.06',c:'write:t',cmd:['The letter t is two straight lines: down, then across. Start at the green dot!','Chữ “t” có hai nét thẳng: kéo xuống, rồi gạch ngang. Con bắt đầu từ chấm xanh nhé!'],pr:['You wrote the letter t!','Con viết được chữ “t” rồi!'],
+   end:[['P','T for table! T for tea!','“T” của “table”! “T” của “tea”!']]}},
+ {t:'lam',n:'Ôn: kết cấu (chả giò giòn, cơm mềm)',bg:'quan-ban',cast:[],props:[['cg','do/cha-gio',20,8,19,{on:'nen'}],['com','do/com',50,8,17,{on:'nen'}],['cam','do/cam-cat',80,8,17,{on:'nen'}]],
+  do:{k:'pick',opts:['cg','com','cam'],sk:'L2.W.FOOD.03',lab:[['A spring roll is crunchy.','Chả giò thì giòn.'],['Rice is soft.','Cơm thì mềm.'],['An orange is juicy.','Cam thì mọng nước.']],rounds:[
+   {ok:'cg',c:'crunchy',ask:['Pip wants something crunchy. Which one is crunchy?','Pip muốn ăn một món giòn. Cái nào giòn?'],pr:['You found the crunchy one: the spring roll!','Con tìm ra thứ giòn rồi: chả giò!']},
+   {ok:'com',c:'soft',ask:['And which one is soft?','Còn cái nào mềm?'],pr:['You found the soft one: the rice!','Con tìm ra thứ mềm rồi: cơm!']}]}},
+ {t:'lam',n:'Ôn: mặt số 10, bớt một (mười bớt một còn chín)',cast:[PIP('pip-ha',91,15)],props:CG,
+  do:{k:'pick',cards:[['num:9'],['num:10'],['num:8']],rowAt:'top',rounds:[
+   {ok:1,sk:'L2.M.NUM.07',c:'numeral:10',ask:['Ten spring rolls for the table. Find the number ten!','Mười cái chả giò cho cả bàn. Con tìm số mười nhé!'],lab:[['That is the number nine.','Đó là số chín.'],null,['That is the number eight.','Đó là số tám.']],pr:['You found the number ten!','Con tìm ra số mười rồi!']},
+   {ok:0,sk:'L2.M.ADD.02',c:'oneless:10',pre:[['mv','g5',85,13,500,{arc:8}],['par',[['sfx','bigcrunch'],['hide','g5'],['art','pip','do/pip-an'],['cls','pip','u3chew',800]]],['art','pip','do/pip-yum']],ask:['Pip eats one spring roll. Ten, and one less: how many now?','Pip ăn mất một cái chả giò. Mười bớt một còn mấy?'],
+    lab:[null,['That is ten. One spring roll is gone now.','Đó là số mười. Giờ đã mất một cái rồi.'],['That is eight. Count the spring rolls!','Đó là số tám. Con đếm lại số chả giò nhé!']],pr:['You found it: ten, and one less, is nine!','Con tìm ra rồi: mười bớt một còn chín!']}]}},
+ {t:'lam',n:'Ôn: vị (chanh chua, muối mặn)',cast:[],props:[['ch','do/chanh',50,8,17,{on:'nen'}],['mu','do/muoi',50,8,15,{on:'nen',hide:1}]],
+  do:{k:'pick',cards:[['do/pip-yum'],['do/pip-chua'],['do/pip-man']],rowAt:'top',optCls:'big',sk:'L2.W.FOOD.03',
+   lab:[['That is Pip’s sweet face.','Đó là bộ mặt của Pip khi ăn ngọt.'],['That is Pip’s sour face.','Đó là bộ mặt của Pip khi ăn chua.'],['That is Pip’s salty face.','Đó là bộ mặt của Pip khi ăn mặn.']],rounds:[
+   {ok:1,c:'sour',ask:['Na squeezes lime into her soup. Which face is the sour face?','Na vắt chanh vào tô phở. Bộ mặt nào là bộ mặt chua?'],pr:['You found Pip’s sour face!','Con tìm ra bộ mặt chua của Pip rồi!']},
+   {ok:2,c:'salty',pre:[['hide','ch'],['show','mu']],ask:['Ben adds a little salt. Which face is the salty face?','Ben thêm một chút muối. Bộ mặt nào là bộ mặt mặn?'],pr:['You found Pip’s salty face!','Con tìm ra bộ mặt mặn của Pip rồi!']}]}},
+ {t:'xem',n:'Cảnh hài: sợi phở dài kéo luôn tô của Lam',funny:1,bg:'quan-pho-tron',cast:[['Lam',12,4,{w:16}],['Na',92,4,{w:14,dir:'trai'}],PIP('pip-ha',72,18)],
+  props:[['ban','do/ban-inox',40,4,44],['to','do/pho',30,26.6,12,{on:'ban',z:4}],['soi','do/soi-pho',47,30,26,{on:'*',z:5,hide:1}]],
+  anim:[['say','C','Pip finds the end of a very long noodle…','Pip tìm thấy đầu một sợi phở rất dài…'],['show','soi'],['par',[['sfx','slurp'],['art','pip','do/pip-an'],['cls','pip','u3chew',900]]],
+   ['par',[['sfx','slurp'],['mv','to',52,26.6,900],['mv','soi',60,30,900],['sc','soi',.5,900],['face','lam','surprised']]],['hide','soi'],['say','Lam','Hey, that is my bowl!','Ơ, tô của mình mà!'],
+   ['par',[['sfx','giggle'],['pose','na','nhay',900],['art','pip','do/pip-vui'],['cls','pip','u3hop',900]]],['say','P','Slurp! Slurp!','Xì xụp! Xì xụp!']]},
+ {t:'doc',n:'Pip thích cá',bg:'quan-pho',cast:[...TEAM,PIP('pip-yum')],props:[BAN,['dia','do/dia-tron',52,TOP,13,{on:'ban',z:4}]],
+  say:[['C','Pip eats a whole fish, and licks the plate.','Pip ăn hết cả một con cá, rồi liếm sạch cái đĩa.'],['Ben','Pip likes fish: that goes on the menu.','Pip thích cá: món này được ghi vào thực đơn.']]},
+ U3.signPage([['Ben',9,4,{w:15}],['Na',23,4,{w:15}],PIP('pip',82,17)],{bg:'quan-pho-tron'}),
+]}; })();
+
+/* MÀN 7 · Siêu thị (The Supermarket)
+   ⭐ ghép mặt số với nhóm đồ vật, 1–10 · ➕ hình quanh ta trong đồ ăn: tròn, vuông, tam giác, chữ nhật · 🔁 "I like ___" · chữ t (lẫn s, a) · tên rice, fish, chicken · cạnh của hình (U2) · vuông khác chữ nhật */
+/* Bố cục: siêu thị có kệ hàng ở dải giữa. Trang ghép số: mỗi nhóm đồ nằm gọn trong một cái khay (một hình), khay nằm ở dải dưới, cách nhau từ 30%;
+   biển số nằm trên cái bàn dài (sieu-thi-can-ghe). Trang hình: bốn món nằm thành một hàng, cách nhau 24%. */
+(()=>{ const PIP=(art,x=91,w=16,o={})=>['Pip',x,4,{w,art:'do/'+art,...o}], TEAM=[['Lam',8,4,{w:15}],['Na',21.5,4,{w:15}],['Ben',35,4,{w:15}]], XE=['xe','do/xe-day',66,4,22];
+ const SH=[['bq','do/banh-quy',14,8,15,{on:'nen'}],['bv','do/banh-quy-vuong',38,8,14,{on:'nen'}],['pm','do/pho-mai',62,8,16,{on:'nen'}],['sc','do/so-co-la',86,8,18,{on:'nen'}]];
+U3.L[7]={key:'sieu-thi',en:'The Supermarket',vi:'Siêu thị',bg0:'sieu-thi',
+ clue:['do/sua','Card eight: Pip likes milk!','Thẻ số tám: Pip thích sữa!'],
+ bye:[['C','Na’s mum is baking today: let’s take it all to her kitchen!','Hôm nay mẹ Na làm bánh: mình mang hết đồ về bếp nhà Na nào!']],
+ pages:[
+ {t:'doc',n:'Cả đội vào siêu thị mua đồ làm tiệc',bg:'sieu-thi',go:1,cast:[...TEAM,PIP('pip-o')],props:[XE,['ds','do/thuc-don',35,6.6,5.8,{on:'ben',z:4}]],
+  say:[['C','The supermarket has everything for a party.','Siêu thị có đủ mọi thứ để làm tiệc.'],['Ben','I have the shopping list!','Mình cầm tờ giấy ghi đồ cần mua đây!']]},
+ {t:'lam',n:'Mới: số trên giấy, tìm khay có đúng ngần ấy món',bg:'sieu-thi-tron',cast:[],props:[['k1','nhom:5:do/trung',26,6,40,{on:'nen'}],['k2','nhom:6:do/trung',74,6,40,{on:'nen'}],['b','bang:6',50,40,12,{on:'nen'}]],
+  do:{k:'pick',opts:['k1','k2'],sk:'L2.M.NUM.08',rounds:[
+   {ok:'k2',c:'match:6',ask:['Ben’s list says six eggs. Which tray has six eggs?','Tờ giấy của Ben ghi sáu quả trứng. Khay nào có sáu quả trứng?'],lab:[['That tray has five eggs. Count them!','Khay đó có năm quả trứng. Con đếm thử nhé!'],null],pr:['You found the tray with six eggs!','Con tìm ra khay có sáu quả trứng rồi!']},
+   {ok:'k1',c:'match:8',pre:[['art','b','bang:8'],['art','k1','nhom:8:do/banh-quy'],['art','k2','nhom:7:do/banh-quy'],['sfx','pop']],ask:['Now the list says eight cookies. Which tray has eight cookies?','Giờ tờ giấy ghi tám cái bánh quy. Khay nào có tám cái bánh quy?'],lab:[null,['That tray has seven cookies. Count them!','Khay đó có bảy cái bánh quy. Con đếm thử nhé!']],pr:['You found the tray with eight cookies!','Con tìm ra khay có tám cái bánh quy rồi!']}]}},
+ {t:'lam',n:'Mới: nhìn khay, tìm đúng mặt số',cast:[],props:[['k','nhom:7:do/sua',50,6,46,{on:'nen'}]],
+  do:{k:'pick',cards:[['num:6'],['num:7'],['num:10']],rowAt:'top',sk:'L2.M.NUM.08',rounds:[
+   {ok:1,c:'match:7',ask:['Here is a tray of milk. Which number goes with it?','Đây là một khay sữa. Số nào đi với khay này?'],lab:[['That is six. Count the milk!','Đó là số sáu. Con đếm lại số hộp sữa nhé!'],null,['That is ten. Count the milk!','Đó là số mười. Con đếm lại số hộp sữa nhé!']],pr:['You found it: seven cartons, number seven!','Con tìm ra rồi: bảy hộp sữa, số bảy!']},
+   {ok:2,c:'match:10',pre:[['art','k','nhom:10:do/dau'],['sfx','pop']],ask:['And a tray of strawberries. Which number goes with it?','Còn đây là một khay dâu. Số nào đi với khay này?'],lab:[['That is six. Count the strawberries!','Đó là số sáu. Con đếm lại số quả dâu nhé!'],['That is seven. Count the strawberries!','Đó là số bảy. Con đếm lại số quả dâu nhé!'],null],pr:['You found it: ten strawberries, number ten!','Con tìm ra rồi: mười quả dâu, số mười!']}]}},
+ {t:'lam',n:'Khoe: kéo từng biển số về đúng khay',bg:'sieu-thi-can-ghe',cast:[],props:[['t3','nhom:3:do/tao',17,4,30,{on:'nen',z:2}],['t9','nhom:9:do/nho-1',50,4,30,{on:'nen',z:2}],['t5','nhom:5:do/ca-rot',83,4,30,{on:'nen',z:2}],['n9','bang:9',30,41,9.6,{on:'nen',z:4}],['n5','bang:5',50,41,9.6,{on:'nen',z:4}],['n3','bang:3',70,41,9.6,{on:'nen',z:4}]],
+  do:{k:'drag',items:[['n9','t9'],['n5','t5'],['n3','t3']],think:1,zIn:5,lift:19,spread:0,sk:'L2.M.NUM.08',c:'match:drag',bad:['Count the things on that tray!','Con đếm lại số món trên khay đó nhé!'],
+   cmd:['Each tray needs its number. Put each number on its tray!','Mỗi khay cần một biển số. Con đặt từng biển số lên đúng khay nhé!'],pr:['You gave each tray its number: three, five and nine!','Con đặt đúng biển số cho từng khay rồi: ba, năm và chín!']}},
+ {t:'doc',n:'Na tìm thấy kệ bánh kẹo',bg:'sieu-thi',cast:[['Lam',8,4,{w:15}],['Na',24,4,{w:16,pose:'chi-tay'}],['Ben',78,4,{w:15,dir:'trai'}],PIP('pip-ha')],props:[['bq','do/banh-quy',50,8,13,{on:'nen'}]],
+  say:[['Na','Look, a cookie is a circle!','Nhìn này, cái bánh quy có hình tròn!'],['C','Food has shapes too.','Đồ ăn cũng có hình dạng đấy.']]},
+ {t:'lam',n:'Mới phụ: hình trong đồ ăn (tròn, vuông, tam giác, chữ nhật)',bg:'sieu-thi-tron',cast:[],props:SH,
+  do:{k:'tap',ids:['bq','bv','pm','sc'],cmd:['Four snacks, four shapes. Tap each one, and hear its shape!','Bốn món ăn vặt, bốn hình. Con chạm vào từng món để nghe tên hình nhé!'],
+   each:{bq:['The cookie is a circle.','Bánh quy có hình tròn: “circle”.'],bv:['The cracker is a square.','Bánh quy giòn có hình vuông: “square”.'],pm:['The cheese is a triangle.','Miếng phô mai có hình tam giác: “triangle”.'],sc:['The chocolate is a rectangle.','Thanh sô-cô-la có hình chữ nhật: “rectangle”.']}}},
+ {t:'lam',n:'Mới phụ: tìm món có hình tam giác, hình vuông, hình tròn',cast:[PIP('pip-ha',50,18)],props:[],
+  do:{k:'pick',cards:[['do/banh-chung'],['do/sandwich'],['do/cam']],rowAt:'top',sk:'L2.M.SHAPE.04',lab:[['That one is a square.','Món đó có hình vuông.'],['That one is a triangle.','Món đó có hình tam giác.'],['That one is a circle.','Món đó có hình tròn.']],rounds:[
+   {ok:1,c:'triangle',ask:['Three more foods on the shelf. Which one is a triangle?','Trên kệ có thêm ba món nữa. Món nào có hình tam giác?'],pr:['You found the triangle: the sandwich!','Con tìm ra hình tam giác rồi: miếng bánh mì kẹp!']},
+   {ok:0,c:'square',ask:['And which one is a square?','Còn món nào có hình vuông?'],pr:['You found the square: the rice cake!','Con tìm ra hình vuông rồi: cái bánh chưng!']},
+   {ok:2,c:'circle',ask:['Now, the circle!','Giờ tới hình tròn!'],pr:['You found the circle: the orange!','Con tìm ra hình tròn rồi: quả cam!']}]}},
+ {t:'lam',n:'Ôn: vuông khác chữ nhật; hình có ba cạnh',cast:[],props:[],
+  do:[{k:'pick',cards:[['do/so-co-la'],['do/banh-quy-vuong']],rowAt:'top',optCls:'big',sk:'L2.M.SHAPE.04',lab:[['The chocolate is a rectangle.','Thanh sô-cô-la có hình chữ nhật.'],['The cracker is a square.','Bánh quy giòn có hình vuông.']],rounds:[
+    {ok:1,c:'square:vs',ask:['A square has four sides, all the same. Which one is the square?','Hình vuông có bốn cạnh dài bằng nhau. Món nào có hình vuông?'],pr:['You found the square: four sides, all the same!','Con tìm ra hình vuông rồi: bốn cạnh dài bằng nhau!']},
+    {ok:0,c:'rectangle:vs',ask:['A rectangle has two long sides and two short sides. Which one is the rectangle?','Hình chữ nhật có hai cạnh dài và hai cạnh ngắn. Món nào có hình chữ nhật?'],pr:['You found the rectangle: two long sides, two short sides!','Con tìm ra hình chữ nhật rồi: hai cạnh dài, hai cạnh ngắn!']}]},
+   {k:'pick',cards:[['do/banh-quy'],['do/pho-mai'],['do/so-co-la']],rowAt:'top',ok:1,sk:'L2.M.SHAPE.03',c:'sides',ask:['One of these has three sides. Which one?','Có một món có ba cạnh. Món nào nhỉ?'],lab:[['A circle has no sides.','Hình tròn không có cạnh nào.'],null,['A rectangle has four sides.','Hình chữ nhật có bốn cạnh.']],pr:['You found it: a triangle has three sides!','Con tìm ra rồi: hình tam giác có ba cạnh!']}]},
+ {t:'lam',n:'Ôn: bé chọn món mình thích rồi nói "I like ___!"',cast:[],props:[['bq','do/banh-quy',20,8,15,{on:'nen'}],['pm','do/pho-mai',50,8,16,{on:'nen'}],['sc','do/so-co-la',80,8,18,{on:'nen'}]],
+  do:{k:'like',items:[['bq','cookies','cookies'],['pm','cheese','cheese'],['sc','chocolate','chocolate']],frame:['I like {x}!','“I like {x}!”'],who:'Na',kw:['like'],x:50,b:62,sk:'L2.W.FOOD.04',auto:2,
+   cmd:['One snack for the trolley. Which one do you like?','Mình lấy một món ăn vặt bỏ vào xe. Con thích món nào?']}},
+ {t:'lam',n:'Ôn: chữ t lẫn với s và a; viết lại chữ t',cast:[['Polly',10,4,{w:8,dir:'phai'}]],props:[['bd','do/bang-den',66,4,44]],
+  do:[{k:'pick',cards:[['chu:a'],['chu:t'],['chu:s']],rowAt:'top',sk:'L2.E.PH.07',lab:[['That is the letter a, like apple.','Đó là chữ “a” của “apple”.'],['That is the letter t, like table.','Đó là chữ “t” của “table”.'],['That is the letter s, like sun.','Đó là chữ “s” của “sun”.']],rounds:[
+    {ok:1,c:'t:mix',ask:['Tomato is on the list. Which letter does tomato start with?','Trên giấy có ghi “tomato”. “Tomato” bắt đầu bằng chữ nào?'],pr:['You found it: tomato starts with t!','Con tìm ra rồi: “tomato” bắt đầu bằng chữ “t”!']},
+    {ok:2,c:'s:mix',ask:['And sandwich?','Còn “sandwich”?'],pr:['You found it: sandwich starts with s!','Con tìm ra rồi: “sandwich” bắt đầu bằng chữ “s”!']},
+    {ok:0,c:'a:mix',ask:['And apple?','Còn “apple”?'],pr:['You found it: apple starts with a!','Con tìm ra rồi: “apple” bắt đầu bằng chữ “a”!']}]},
+   {k:'write',ch:'t',at:[66,72.6],size:.56,guide:1,sk:'L2.E.WR.06',c:'write:t',cmd:['Write t for tomato on the board!','Con viết chữ “t” của “tomato” lên bảng nhé!'],pr:['You wrote the letter t again!','Con lại viết được chữ “t” rồi!']}]},
+ {t:'lam',n:'Ôn: tên rice, fish, chicken',bg:'sieu-thi',cast:[...TEAM,PIP('pip')],props:[XE],
+  do:{k:'pick',cards:[['do/ca'],['do/com'],['do/ga']],rowAt:'top',sk:'L2.W.FOOD.01',lab:[['That is a fish.','Đó là con cá: “fish”.'],['That is rice.','Đó là cơm: “rice”.'],['That is chicken.','Đó là thịt gà: “chicken”.']],rounds:[
+   {ok:2,c:'chicken',ask:['The list says chicken. Find the chicken!','Trên giấy có ghi “chicken”. Con tìm “chicken” nhé!'],pr:['You found the chicken!','Con tìm ra “chicken” rồi: thịt gà!']},
+   {ok:1,c:'rice',ask:['And where is the rice?','Còn “rice” ở đâu?'],pr:['You found the rice!','Con tìm ra “rice” rồi: cơm!']}]}},
+ {t:'xem',n:'Cảnh hài: xe đẩy đầy quá, có cả Pip trong đó',funny:1,bg:'sieu-thi-tron',cast:[['Lam',14,4,{w:16,pose:'chi-tay'}],['Na',86,4,{w:15,dir:'trai'}]],
+  props:[['pip','do/pip-nup',50,17,13,{hide:1,z:2,on:'*'}],['xe','do/xe-day',50,4,30,{z:3}],['h1','do/hop-qua',47,24,10,{z:4,on:'*'}],['h2','do/tui-giay',55,24,8,{z:4,on:'*'}],['h3','do/sua',50,36,6,{z:4,on:'*'}],['la','do/la-bap-cai',50,44,12,{z:5,on:'*'}]],
+  anim:[['say','C','The trolley is very, very full…','Cái xe đẩy đầy ơi là đầy…'],['par',[['sfx','rumble'],['cls','h1','u3shake',700],['cls','h2','u3shake',700],['cls','h3','u3shake',700],['cls','la','u3shake',700]]],
+   ['par',[['sfx','pip'],['show','pip'],['mv','pip',50,38,500],['mv','la',50,58,500],['mv','h3',34,4,600,{arc:10}],['face','lam','surprised']]],['say','Lam','Pip is not on the list!','Trên giấy đâu có ghi Pip!'],
+   ['par',[['sfx','giggle'],['pose','na','nhay',900],['cls','pip','u3hop',900]]]]},
+ {t:'doc',n:'Pip uống hết một hộp sữa',bg:'sieu-thi',cast:[...TEAM,PIP('pip-sua')],props:[XE,['sua','do/sua',80.6,4,5,{on:'*',z:4}]],pre:[['sfx','slurp']],
+  say:[['C','Pip drinks a whole carton of milk.','Pip uống hết cả một hộp sữa.'],['Ben','A milk moustache: milk goes on the menu!','Ria mép sữa kìa: sữa được ghi vào thực đơn!']]},
+ U3.signPage([['Ben',9,4,{w:15}],['Na',23,4,{w:15}],PIP('pip-sua',82,17)],{bg:'sieu-thi-tron'}),
+]}; })();
+
 /* TRÒ THƯỞNG sau mỗi màn · chơi tự do, không có đúng sai, tự kết thúc sau vài lần chạm. Mỗi màn một trò, dùng chính đồ vật của màn đó.
    Bốn kiểu chơi của Unit 2 (máy ở u3-may.js, U3RW): pop: đồ vật bay qua, bé chạm · music: chạm phím nào phím đó kêu ·
    peek: chạm chỗ nấp, có bạn ló ra · fire: chạm lên trời, pháo hoa nổ. Sau thẻ món ăn là trò thưởng; câu rủ đi tiếp (bye) nói ở cuối trò. Tắt: ?thuong=0 */
@@ -13043,6 +13249,12 @@ U3.RW={
     cmd:['Play time! Tap the glasses, and make music!','Giờ chơi rồi! Con chạm vào những cái ly để chơi nhạc nhé!'],pr:['You played a sweet song on the glasses!','Con chơi được một bài nhạc ngọt ngào bằng những cái ly!']},
  4:{k:'pop',n:'Chim sẻ bay qua',bg:'via-he-tron',art:['do/chim-se'],w:9,dir:'across',b0:46,b1:80,ms:7000,goal:9,sfx:'tweet',
     cmd:['Play time! Tap the little birds!','Giờ chơi rồi! Con chạm vào những chú chim sẻ nhé!'],pr:['Tweet, tweet! You found nine birds.','Chíp, chíp! Con tìm được chín chú chim.']},
+ 5:{k:'pop',n:'Bắt dưa hấu cho Pip',bg:'cong-vien-tron',cast:[['Pip',10,4,{w:18,art:'do/pip-ha'}]],props:[['gio','do/gio-qua',50,4,14,{z:3}]],art:['do/dua-hau-tam-giac','do/cam-cat'],w:9.6,from:[50,16],x0:22,x1:88,goal:10,sfx:'slurp',
+    cmd:['Play time! Catch the juicy slices for Pip!','Giờ chơi rồi! Con bắt những miếng trái cây mọng nước cho Pip nhé!'],pr:['You caught ten juicy slices for Pip!','Con bắt được mười miếng cho Pip rồi!']},
+ 6:{k:'music',n:'Gõ tô làm trống',bg:'quan-ban',props:K(5).map(i=>['l'+(i+1),'do/to',14+i*18,8,15,{on:'nen',z:4}]),keys:K(5).map(i=>'l'+(i+1)),notes:[392,440,523,587,659],goal:8,
+    cmd:['Play time! Tap the bowls, and make music!','Giờ chơi rồi! Con gõ vào những cái tô để chơi nhạc nhé!'],pr:['You played a song on the bowls!','Con chơi được một bài nhạc bằng những cái tô!']},
+ 7:{k:'pop',n:'Bắt bánh quy',bg:'sieu-thi-tron',cast:[['Pip',10,4,{w:17,art:'do/pip-ha'}]],art:['do/banh-quy','do/banh-quy-vuong','do/pho-mai'],w:9.6,dir:'across',b0:8,b1:36,ms:6400,goal:8,sfx:'crunch',
+    cmd:['Play time! Catch the snacks for the party!','Giờ chơi rồi! Con bắt đồ ăn vặt cho bữa tiệc nhé!'],pr:['You caught eight snacks for the party!','Con bắt được tám món cho bữa tiệc rồi!']},
 }; })();
 
 u3boot();

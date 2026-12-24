@@ -22,7 +22,7 @@ Object.assign(SFX,{
   roar(){ tone(60,1,'sawtooth',.2,0,40); noise(.9,.3,0,400) }, giggle(){ [900,1100,900,1100].forEach((f,i)=>tone(f,.07,'triangle',.05,i*.09)) }, tap(){ tone(700,.05,'sine',.05) },
   rumble(){ tone(62,.55,'sawtooth',.16,0,44); tone(80,.4,'sawtooth',.1,.3,52); noise(.5,.08,.05,220) }, slurp(){ tone(300,.5,'sine',.07,0,900); noise(.45,.06,0,1800) }, munch(){ noise(.06,.26,0,1500); noise(.06,.22,.14,1300); noise(.06,.2,.28,1500) },
   bleh(){ tone(420,.35,'sawtooth',.06,0,180) }, cart(){ tone(1760,.25,'sine',.06); tone(2217,.3,'sine',.05,.16); tone(1760,.3,'sine',.05,.34) }, sizzle(){ for(let i=0;i<4;i++) noise(.3,.07,i*.22,5200) }, ovend(){ tone(1319,.5,'sine',.09); tone(1976,.7,'sine',.05,.02) },
-  pour(){ tone(500,.5,'sine',.04,0,900); noise(.45,.05,0,2600) }, whisk(){ for(let i=0;i<5;i++) noise(.07,.12,i*.11,3600) }, wind(){ noise(.9,.12,0,500); noise(.7,.08,.2,800) }, burp(){ tone(130,.28,'sawtooth',.12,0,70) }, squeak(){ tone(1300,.16,'sine',.09,0,2300) }, bite(){ noise(.09,.32,0,2200) },
+  pour(){ tone(500,.5,'sine',.04,0,900); noise(.45,.05,0,2600) }, whisk(){ for(let i=0;i<5;i++) noise(.07,.12,i*.11,3600) }, wind(){ noise(.9,.12,0,500); noise(.7,.08,.2,800) }, burp(){ tone(130,.28,'sawtooth',.12,0,70) }, softbite(){ noise(.1,.05,0,420); noise(.1,.04,.2,380) }, bigcrunch(){ noise(.09,.5,0,3200); noise(.09,.45,.13,2800); noise(.09,.42,.27,3000) }, squeak(){ tone(1300,.16,'sine',.09,0,2300) }, bite(){ noise(.09,.32,0,2200) },
   tweet(){ tone(2300,.05,'sine',.022,0,2700); tone(2500,.06,'sine',.022,.11,2900) }, drip(){ tone(1250,.05,'sine',.03,0,700) }, firework(){ noise(.25,.2,0,900); [988,1319,1568,2093].forEach((f,i)=>tone(f,.25,'sine',.04,.2+i*.05)) } });
 const u3sfx=k=>{ u3log({ev:'sfx',k}); try{ (SFX[k]||SFX.pop)() }catch(e){} };
 
@@ -116,6 +116,8 @@ function u3art(k){ if(!k) return '';
   if(k.startsWith('chu:')) return u3chuSVG(k.slice(4));
   if(k.startsWith('ban:')){ const n=+k.slice(4)||2, names=['Lam','Na','Ben'].slice(0,Math.min(3,n)), w=60, pip=n>3?(U3.ART['do/pip-dau']||''):'';   // a few friends' heads: the card of "the friends" when two groups are compared; the fourth friend is Pip
     return `<svg viewBox="0 0 ${(names.length+(pip?1:0))*w} 64">${names.map((nm,i)=>kidHead(nm,'happy').replace(/^<svg/,`<svg x="${i*w+2}" y="2" width="${w-4}" height="60"`)).join('')}${pip?pip.replace(/^<svg/,`<svg x="${names.length*w+2}" y="2" width="${w-4}" height="60"`):''}</svg>` }
+  if(k.startsWith('nhom:')){ const m=k.split(':'), n=+m[1]||1, a=U3.ART[m.slice(2).join(':')]||'', cols=5, rows=2, c=40, W=cols*c+16, H=rows*c+16;   // one tray of ten places (two rows of five) with N of the same thing: a group to match with a numeral
+    return `<svg viewBox="0 0 ${W} ${H}"><rect x="2" y="2" width="${W-4}" height="${H-4}" rx="10" fill="#FFF6E0" stroke="#3A1B49" stroke-width="2.4"/>${[...Array(n).keys()].map(i=>a.replace(/^<svg/,`<svg x="${8+(i%cols)*c+3}" y="${8+Math.floor(i/cols)*c+3}" width="${c-6}" height="${c-6}"`)).join('')}</svg>` }
   if(k==='ve:pic') return u3S().pic||`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="#fff" stroke="#3A1B49" stroke-width="2.2"/><circle cx="30" cy="30" r="15" fill="none" stroke="#D8CDE0" stroke-width="1.6"/></svg>`;
   if(k.startsWith('dots:')){ const n=+k.slice(5), P=[[30,30]],Q={1:[[30,30]],2:[[18,30],[42,30]],3:[[16,40],[30,18],[44,40]],4:[[18,18],[42,18],[18,42],[42,42]],5:[[16,16],[44,16],[30,30],[16,44],[44,44]]}[n]||P; return `<svg viewBox="0 0 60 60">${Q.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7" fill="#3A1B49"/>`).join('')}</svg>` }
   return U3.ART[k]||U3.ART['do/'+k]||U3.ART['nen/'+k]||(typeof PROP!=='undefined'&&(PROP[k]||PROP[k+'-phai']))||(typeof PLACE!=='undefined'&&(PLACE[k]||PLACE[k.replace(/^nen\//,'')]))||`<svg viewBox="0 0 40 40"><rect x="4" y="4" width="32" height="32" rx="6" fill="#F5C6D2" stroke="#3A1B49" stroke-width="2"/><text x="20" y="25" font-size="7" text-anchor="middle">${esc(k)}</text></svg>` }
@@ -271,7 +273,7 @@ const U3DO={
     u3rec(D.sk,D.c||('count:'+els.length),true); await sleep(250) },
   /* pick: one right answer. {opts:[ids] | cards:[[art,label]…], ok, ask, lab, rounds:[{ok,ask,lab,pr,then}]} */
   async pick(sc,D){ let opts; if(D.cards){ const row=el(`<div class="u3row ${D.rowAt||''}"></div>`); opts=D.cards.map(([art,lb],i)=>{ const b=el(`<button class="u3opt ${D.optCls||''}" data-id="k${i}">${u3art(art)}</button>`); row.append(b); sc.ids['k'+i]=b; return b }); sc.pg.append(row) } else opts=D.opts.map(i=>sc.ids[i]);
-    const rounds=D.rounds||[D];
+    const rounds=D.rounds||[{...D,pre:null}];   // the step's own `pre` has already run once (u3page); do not run it again as the round's
     opts.forEach(o=>{ delete o.dataset.used; o.classList.remove('counted','used','zoomme') }); if(D.ring) opts.forEach(o=>{ if(!/^zm/.test(o.dataset.id||'')) o.classList.add('ring') });
     for(const R of rounds){ if(R.pre) await u3anim(sc,R.pre);
       const ok=typeof R.ok==='number'?R.ok:(D.opts||[]).indexOf(R.ok); const first=await u3pick(sc,opts,ok,R.ask,{lab:R.lab||D.lab,sk:R.sk||D.sk,c:R.c||D.c,pr:R.pr,again:R.replay&&R.pre?()=>u3anim(sc,R.pre):null,oks:R.oks?R.oks.map(x=>(D.opts||[]).indexOf(x)):null});
@@ -447,7 +449,7 @@ function u3walk(L,all){ if(L.build) L.build(L,all); const pages=[];
     ops(P.pre); (P.say||[]).forEach(l=>add('story',l[0],l[1],l[2])); ops(P.anim);
     for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ ops(d.pre); pair('cmd',d.cmd);
       if(d.k==='tap'){ for(const id of d.ids){ act('chạm'); if(d.then&&d.then[id]) ops(d.then[id]); const e=d.each&&d.each[id]; if(e) add('story',e[2],e[0],e[1]) } }
-      else if(d.k==='pick'){ for(const R of d.rounds||[d]){ ops(R.pre); pair('cmd',R.ask||d.ask); (R.lab||d.lab||[]).forEach(x=>pair('react',x)); act('chọn'); pair('praise',R.pr); ops(R.then) } }
+      else if(d.k==='pick'){ for(const R of d.rounds||[{...d,pre:null}]){ ops(R.pre); pair('cmd',R.ask||d.ask); (R.lab||d.lab||[]).forEach(x=>pair('react',x)); act('chọn'); pair('praise',R.pr); ops(R.then) } }
       else if(d.k==='mic'){ pair('cmd',U3.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U3.COMMON[5].slice(1)) }
       else if(d.k==='sign'){ pair('cmd',U3.SIGN[1]); act('tô chữ đầu của tên mình'); pair('praise',U3.SIGN[2]) }
       else if(d.k==='like'){ act('chọn một món (món nào cũng đúng)'); const it=d.items[0]; add('story',d.who,d.frame[0].replace('{x}',it[1]),d.frame[1].replace('{x}',it[2])); pair('cmd',U3.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U3.COMMON[5].slice(1)) }
