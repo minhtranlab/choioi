@@ -271,6 +271,8 @@ def cmd_lines(a):
     pend = json.load(open(os.path.join(VOICE, 'pending-unit1.json'), encoding='utf-8'))
     p2 = os.path.join(VOICE, 'pending-unit2.json')   # Unit 2 (written by tools/u2/xuat.py): the same shape, parts u2-chung, u2-man0 … u2-man10
     if os.path.exists(p2): pend = pend + json.load(open(p2, encoding='utf-8'))
+    p4 = os.path.join(VOICE, 'pending-unit4.json')   # Unit 4 (written by tools/u4/xuat.py): the same shape, parts u4-chung, u4-man0 … u4-man10
+    if os.path.exists(p4): pend = pend + json.load(open(p4, encoding='utf-8'))
     parts = a.parts.split(',') if a.parts else None; out = collections.OrderedDict()
     def add(lang, text, slow, who, part, key=None):
         # a kid's line (Lam, Na, Ben) is keyed "@" + the line, in the kid's own voice; the app falls back to Chồi's recording
@@ -441,7 +443,7 @@ def layout(lang, M):
     G = {g: [] for g in GROUPS}; seen = {}
     for idx, (h, m) in enumerate(M.items()):
         k = m['k']; kid = bool(re.match(r'^@[A-Za-z]+:', k)); text = KEYPFX.sub('', k)
-        if str(m.get('part', '')).startswith('u2-'): g = m['part']   # Unit 2: the part xuat.py gave it, in the order of pending-unit2.json
+        if str(m.get('part', '')).startswith(('u2-', 'u4-')): g = m['part']   # Unit 2: the part xuat.py gave it, in the order of pending-unit2.json
         elif k in FIX: g = FIX[k]; seen[h] = (-1, 0)                   # nhom-co-dinh.json: a line whose place is known (the greeting of every level: chung, first)
         elif k.startswith('@') and not kid: g = 'cu'                   # the old shared kid voice: never asked for now
         elif not U.get(h) and (h in T or text in zoo): g = 'sothu'; seen[h] = (0, T.get(h, 9))

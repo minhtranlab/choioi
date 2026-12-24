@@ -1,0 +1,4602 @@
+[
+{
+"part": "u4-chung",
+"en": "Listen!",
+"vi": "Con nghe nhé!"
+},
+{
+"part": "u4-chung",
+"en": "Try again!",
+"vi": "Con thử lại nhé!"
+},
+{
+"part": "u4-chung",
+"en": "Turn the page!",
+"vi": "Con lật trang nhé!"
+},
+{
+"part": "u4-chung",
+"en": "Tap the microphone, and say it!",
+"vi": "Con chạm vào micro rồi nói nhé!"
+},
+{
+"part": "u4-chung",
+"en": "Let’s say it together!",
+"vi": "Mình cùng nói nhé!"
+},
+{
+"part": "u4-chung",
+"en": "Listen! That’s you!",
+"vi": "Nghe này, giọng của con đấy!"
+},
+{
+"part": "u4-chung",
+"en": "This is your name! Tap your name.",
+"vi": "Đây là tên của con! Con chạm vào tên mình nhé."
+},
+{
+"part": "u4-chung",
+"en": "Now tap your name!",
+"vi": "Giờ con chạm vào tên mình nhé!"
+},
+{
+"part": "u4-chung",
+"en": "That is a friend’s name.",
+"vi": "Đó là tên của một bạn khác."
+},
+{
+"part": "u4-chung",
+"en": "You found your name!",
+"vi": "Con tìm ra tên mình rồi!"
+},
+{
+"part": "u4-chung",
+"en": "You looked again, and found your name!",
+"vi": "Con nhìn lại và tìm ra tên mình rồi!"
+},
+{
+"part": "u4-chung",
+"en": "Hello! Hello!",
+"vi": "Xin chào! Xin chào!",
+"polly": true
+},
+{
+"part": "u4-chung",
+"en": "Hi! I’m Lam!",
+"vi": "Chào bạn! Mình là Lam!",
+"who": "Lam"
+},
+{
+"part": "u4-chung",
+"en": "Hi! I’m Na!",
+"vi": "Chào bạn! Mình là Na!",
+"who": "Na"
+},
+{
+"part": "u4-chung",
+"en": "Hi! I’m Ben!",
+"vi": "Chào bạn! Mình là Ben!",
+"who": "Ben"
+},
+{
+"part": "u4-chung",
+"en": "Keep your finger on it. Hold, hold, hold!",
+"vi": "Con giữ ngón tay thật lâu nhé. Giữ, giữ, giữ!"
+},
+{
+"part": "u4-chung",
+"en": "One.",
+"vi": "Một."
+},
+{
+"part": "u4-chung",
+"en": "Two.",
+"vi": "Hai."
+},
+{
+"part": "u4-chung",
+"en": "Three.",
+"vi": "Ba."
+},
+{
+"part": "u4-chung",
+"en": "Four.",
+"vi": "Bốn."
+},
+{
+"part": "u4-chung",
+"en": "Five.",
+"vi": "Năm."
+},
+{
+"part": "u4-chung",
+"en": "Six.",
+"vi": "Sáu."
+},
+{
+"part": "u4-chung",
+"en": "Seven.",
+"vi": "Bảy."
+},
+{
+"part": "u4-chung",
+"en": "Eight.",
+"vi": "Tám."
+},
+{
+"part": "u4-chung",
+"en": "Nine.",
+"vi": "Chín."
+},
+{
+"part": "u4-chung",
+"en": "Ten.",
+"vi": "Mười."
+},
+{
+"part": "u4-man0",
+"en": "This morning, Pip is not hungry.",
+"vi": "Sáng nay Pip hết đói rồi."
+},
+{
+"part": "u4-man0",
+"en": "But Pip looks at the hill, and looks, and looks.",
+"vi": "Nhưng Pip cứ nhìn mãi về phía ngọn đồi."
+},
+{
+"part": "u4-man0",
+"en": "Look at Pip’s face. How does Pip feel?",
+"vi": "Con nhìn mặt Pip nhé. Pip đang thấy thế nào?"
+},
+{
+"part": "u4-man0",
+"en": "You found it: Pip feels sad.",
+"vi": "Con tìm ra rồi: Pip đang buồn."
+},
+{
+"part": "u4-man0",
+"en": "You looked again, and found it: Pip feels sad.",
+"vi": "Con nhìn lại và tìm ra rồi: Pip đang buồn."
+},
+{
+"part": "u4-man0",
+"en": "That face is happy.",
+"vi": "Khuôn mặt đó đang vui."
+},
+{
+"part": "u4-man0",
+"en": "That face is angry.",
+"vi": "Khuôn mặt đó đang giận."
+},
+{
+"part": "u4-man0",
+"en": "Lam, Na and Ben all talk at the same time.",
+"vi": "Lam, Na và Ben nói cùng một lúc."
+},
+{
+"part": "u4-man0",
+"en": "It is too loud: Pip cannot hear them.",
+"vi": "Ồn quá, Pip không nghe ra ai nói gì."
+},
+{
+"part": "u4-man0",
+"en": "One at a time! Tap a friend, and listen.",
+"vi": "Từng bạn nói một nhé! Con chạm vào một bạn rồi nghe."
+},
+{
+"part": "u4-man0",
+"en": "Now Pip can hear every friend.",
+"vi": "Giờ thì Pip nghe rõ từng bạn."
+},
+{
+"part": "u4-man0",
+"en": "My turn: What is wrong, Pip?",
+"vi": "Tới lượt mình: Pip ơi, bạn sao thế?",
+"who": "Lam"
+},
+{
+"part": "u4-man0",
+"en": "My turn: Are you cold, Pip?",
+"vi": "Tới lượt mình: Pip ơi, bạn lạnh à?",
+"who": "Na"
+},
+{
+"part": "u4-man0",
+"en": "My turn: Are you lost, Pip?",
+"vi": "Tới lượt mình: Pip ơi, bạn bị lạc à?",
+"who": "Ben"
+},
+{
+"part": "u4-man0",
+"en": "Now it is your turn.",
+"vi": "Giờ tới lượt của con."
+},
+{
+"part": "u4-man0",
+"en": "What is wrong, Pip?",
+"vi": "Pip ơi, bạn sao thế?",
+"who": "Lam"
+},
+{
+"part": "u4-man0",
+"en": "Pip draws in the sand: a big one, two small ones, and big, big water.",
+"vi": "Pip vẽ lên cát: một con to, hai con nhỏ, và nước thật là to."
+},
+{
+"part": "u4-man0",
+"en": "It is Pip’s family, and Pip misses home.",
+"vi": "Đó là gia đình của Pip, và Pip nhớ nhà.",
+"who": "Na"
+},
+{
+"part": "u4-man0",
+"en": "Pip shakes its head: no, no, no.",
+"vi": "Pip lắc đầu: không phải, không phải."
+},
+{
+"part": "u4-man0",
+"en": "Ben shows Pip some animals. Tap the dog!",
+"vi": "Ben cho Pip xem hình các con vật. Con chạm vào con chó nhé!"
+},
+{
+"part": "u4-man0",
+"en": "You found the dog!",
+"vi": "Con tìm ra con chó rồi!"
+},
+{
+"part": "u4-man0",
+"en": "You looked again, and found the dog!",
+"vi": "Con nhìn lại và tìm ra con chó rồi!"
+},
+{
+"part": "u4-man0",
+"en": "Is Pip’s family a fish? Tap the fish!",
+"vi": "Nhà Pip có phải là cá không? Con chạm vào con cá nhé!"
+},
+{
+"part": "u4-chung",
+"en": "You found the fish!",
+"vi": "Con tìm ra con cá rồi!"
+},
+{
+"part": "u4-chung",
+"en": "You looked again, and found the fish!",
+"vi": "Con nhìn lại và tìm ra con cá rồi!"
+},
+{
+"part": "u4-man0",
+"en": "Now tap the cat!",
+"vi": "Giờ con chạm vào con mèo nhé!"
+},
+{
+"part": "u4-man0",
+"en": "You found the cat!",
+"vi": "Con tìm ra con mèo rồi!"
+},
+{
+"part": "u4-man0",
+"en": "You looked again, and found the cat!",
+"vi": "Con nhìn lại và tìm ra con mèo rồi!"
+},
+{
+"part": "u4-man0",
+"en": "And tap the bird!",
+"vi": "Con chạm vào con chim nữa nhé!"
+},
+{
+"part": "u4-man0",
+"en": "You found the bird!",
+"vi": "Con tìm ra con chim rồi!"
+},
+{
+"part": "u4-man0",
+"en": "You looked again, and found the bird!",
+"vi": "Con nhìn lại và tìm ra con chim rồi!"
+},
+{
+"part": "u4-man0",
+"en": "That is a dog.",
+"vi": "Đó là con chó."
+},
+{
+"part": "u4-chung",
+"en": "That is a fish.",
+"vi": "Đó là con cá."
+},
+{
+"part": "u4-man0",
+"en": "That is a cat.",
+"vi": "Đó là con mèo."
+},
+{
+"part": "u4-man0",
+"en": "That is a bird.",
+"vi": "Đó là con chim."
+},
+{
+"part": "u4-man0",
+"en": "Mummy dog, mummy cat and mummy bird call their babies.",
+"vi": "Chó mẹ, mèo mẹ và chim mẹ đang gọi con."
+},
+{
+"part": "u4-man0",
+"en": "Tap each mummy, and listen!",
+"vi": "Con chạm vào từng bạn mẹ rồi nghe nhé!"
+},
+{
+"part": "u4-chung",
+"en": "The dog says woof.",
+"vi": "Con chó kêu “woof”.",
+"tiengAnhTrongCauViet": [
+"woof"
+]
+},
+{
+"part": "u4-chung",
+"en": "The cat says meow.",
+"vi": "Con mèo kêu “meow”.",
+"tiengAnhTrongCauViet": [
+"meow"
+]
+},
+{
+"part": "u4-chung",
+"en": "The bird says tweet.",
+"vi": "Con chim kêu “tweet”.",
+"tiengAnhTrongCauViet": [
+"tweet"
+]
+},
+{
+"part": "u4-chung",
+"en": "Woof, woof!",
+"vi": "“Woof, woof!”",
+"tiengAnhTrongCauViet": [
+"Woof, woof!"
+]
+},
+{
+"part": "u4-man0",
+"en": "Meow, meow!",
+"vi": "“Meow, meow!”",
+"tiengAnhTrongCauViet": [
+"Meow, meow!"
+]
+},
+{
+"part": "u4-chung",
+"en": "Tweet, tweet!",
+"vi": "“Tweet, tweet!”",
+"tiengAnhTrongCauViet": [
+"Tweet, tweet!"
+]
+},
+{
+"part": "u4-man0",
+"en": "Listen: who says meow?",
+"vi": "Con nghe nhé: Con gì kêu “meow”?",
+"tiengAnhTrongCauViet": [
+"meow"
+]
+},
+{
+"part": "u4-man0",
+"en": "You found it: the cat says meow!",
+"vi": "Con tìm ra rồi: con mèo kêu “meow”!",
+"tiengAnhTrongCauViet": [
+"meow"
+]
+},
+{
+"part": "u4-man0",
+"en": "You looked again, and found it: the cat says meow!",
+"vi": "Con nhìn lại và tìm ra rồi: con mèo kêu “meow”!",
+"tiengAnhTrongCauViet": [
+"meow"
+]
+},
+{
+"part": "u4-man0",
+"en": "Meow!",
+"vi": "“Meow!”",
+"tiengAnhTrongCauViet": [
+"Meow!"
+]
+},
+{
+"part": "u4-man0",
+"en": "Who says woof?",
+"vi": "Con gì kêu “woof”?",
+"tiengAnhTrongCauViet": [
+"woof"
+]
+},
+{
+"part": "u4-man0",
+"en": "You found it: the dog says woof!",
+"vi": "Con tìm ra rồi: con chó kêu “woof”!",
+"tiengAnhTrongCauViet": [
+"woof"
+]
+},
+{
+"part": "u4-man0",
+"en": "You looked again, and found it: the dog says woof!",
+"vi": "Con nhìn lại và tìm ra rồi: con chó kêu “woof”!",
+"tiengAnhTrongCauViet": [
+"woof"
+]
+},
+{
+"part": "u4-man0",
+"en": "Woof!",
+"vi": "“Woof!”",
+"tiengAnhTrongCauViet": [
+"Woof!"
+]
+},
+{
+"part": "u4-man0",
+"en": "And who says tweet?",
+"vi": "Còn con gì kêu “tweet”?",
+"tiengAnhTrongCauViet": [
+"tweet"
+]
+},
+{
+"part": "u4-man0",
+"en": "You found it: the bird says tweet!",
+"vi": "Con tìm ra rồi: con chim kêu “tweet”!",
+"tiengAnhTrongCauViet": [
+"tweet"
+]
+},
+{
+"part": "u4-man0",
+"en": "You looked again, and found it: the bird says tweet!",
+"vi": "Con nhìn lại và tìm ra rồi: con chim kêu “tweet”!",
+"tiengAnhTrongCauViet": [
+"tweet"
+]
+},
+{
+"part": "u4-man0",
+"en": "Tweet!",
+"vi": "“Tweet!”",
+"tiengAnhTrongCauViet": [
+"Tweet!"
+]
+},
+{
+"part": "u4-man0",
+"en": "Listen with your ears! Tap the loud one.",
+"vi": "Con nghe bằng tai nhé! Con chạm vào bạn kêu to."
+},
+{
+"part": "u4-man0",
+"en": "You found the loud one: the big dog!",
+"vi": "Con tìm ra bạn kêu to: chú chó to!"
+},
+{
+"part": "u4-man0",
+"en": "You looked again, and found the loud one: the big dog!",
+"vi": "Con nhìn lại và tìm ra bạn kêu to: chú chó to!"
+},
+{
+"part": "u4-man0",
+"en": "Now tap the quiet one!",
+"vi": "Giờ con chạm vào bạn kêu khẽ nhé!"
+},
+{
+"part": "u4-man0",
+"en": "You found the quiet one: the baby bird!",
+"vi": "Con tìm ra bạn kêu khẽ: chim con!"
+},
+{
+"part": "u4-man0",
+"en": "You looked again, and found the quiet one: the baby bird!",
+"vi": "Con nhìn lại và tìm ra bạn kêu khẽ: chim con!"
+},
+{
+"part": "u4-man0",
+"en": "The big dog is loud.",
+"vi": "Chú chó to kêu to tiếng."
+},
+{
+"part": "u4-man0",
+"en": "The baby bird is quiet.",
+"vi": "Chim con kêu khe khẽ."
+},
+{
+"part": "u4-man0",
+"en": "Pip calls too: pip, pip!",
+"vi": "Pip cũng gọi: píp, píp!"
+},
+{
+"part": "u4-man0",
+"en": "Nobody answers.",
+"vi": "Không ai trả lời cả."
+},
+{
+"part": "u4-man0",
+"en": "Meow! Meow!",
+"vi": "“Meow! Meow!”",
+"polly": true,
+"tiengAnhTrongCauViet": [
+"Meow! Meow!"
+]
+},
+{
+"part": "u4-man0",
+"en": "Polly, you are not a cat!",
+"vi": "Polly ơi, bạn có phải mèo đâu!",
+"who": "Lam"
+},
+{
+"part": "u4-man0",
+"en": "The little bird points to the stream: the water runs down the hill.",
+"vi": "Chú chim nhỏ chỉ về con suối: nước chảy xuống chân đồi."
+},
+{
+"part": "u4-man0",
+"en": "Follow the water, and we will find the big water!",
+"vi": "Cứ đi theo dòng nước là mình sẽ tìm ra chỗ nước thật to!",
+"who": "Ben"
+},
+{
+"part": "u4-man0",
+"en": "How many friends go to find Pip’s home? Tap each one, and count!",
+"vi": "Có mấy bạn đi tìm nhà cho Pip? Con chạm vào từng bạn và đếm nhé!"
+},
+{
+"part": "u4-man0",
+"en": "You counted six friends!",
+"vi": "Con đếm được sáu bạn!"
+},
+{
+"part": "u4-man0",
+"en": "You looked again, and counted six friends!",
+"vi": "Con nhìn lại và đếm được sáu bạn!"
+},
+{
+"part": "u4-man0",
+"en": "You found the number six!",
+"vi": "Con tìm ra số sáu rồi!"
+},
+{
+"part": "u4-man0",
+"en": "You looked again, and found the number six!",
+"vi": "Con nhìn lại và tìm ra số sáu rồi!"
+},
+{
+"part": "u4-man0",
+"en": "Which one is the number six?",
+"vi": "Số nào là số sáu?"
+},
+{
+"part": "u4-chung",
+"en": "That is nine.",
+"vi": "Đó là số chín."
+},
+{
+"part": "u4-man0",
+"en": "That is seven.",
+"vi": "Đó là số bảy."
+},
+{
+"part": "u4-man0",
+"en": "The little bird gives Ben a card for the Friends Book.",
+"vi": "Chú chim nhỏ tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú."
+},
+{
+"part": "u4-man0",
+"en": "A friend card: the little bird!",
+"vi": "Thẻ bạn thú: chú chim nhỏ!"
+},
+{
+"part": "u4-man0",
+"en": "Play time! Pop the bubbles!",
+"vi": "Giờ chơi rồi! Con chạm vào bong bóng cho vỡ nhé!"
+},
+{
+"part": "u4-man0",
+"en": "Pop, pop, pop! You popped five bubbles!",
+"vi": "Bụp, bụp, bụp! Con làm vỡ năm cái bong bóng!"
+},
+{
+"part": "u4-man0",
+"en": "Next, we follow the water down to the farm.",
+"vi": "Tiếp theo, mình đi theo dòng nước xuống nông trại nhé."
+},
+{
+"part": "u4-man1",
+"en": "The water runs down the hill, to a farm.",
+"vi": "Dòng nước chảy xuống chân đồi, tới một nông trại."
+},
+{
+"part": "u4-man1",
+"en": "Is this your home, Pip?",
+"vi": "Đây có phải nhà của bạn không, Pip?",
+"who": "Lam"
+},
+{
+"part": "u4-man1",
+"en": "Listen: who is behind the fence?",
+"vi": "Con nghe nhé: Ai ở sau hàng rào thế?"
+},
+{
+"part": "u4-man1",
+"en": "You found it: a dog says woof!",
+"vi": "Con tìm ra rồi: con chó kêu “woof”!",
+"tiengAnhTrongCauViet": [
+"woof"
+]
+},
+{
+"part": "u4-man1",
+"en": "You looked again, and found it: a dog says woof!",
+"vi": "Con nhìn lại và tìm ra rồi: con chó kêu “woof”!",
+"tiengAnhTrongCauViet": [
+"woof"
+]
+},
+{
+"part": "u4-man1",
+"en": "And who is this?",
+"vi": "Còn đây là ai?"
+},
+{
+"part": "u4-man1",
+"en": "You found it: a bird says tweet!",
+"vi": "Con tìm ra rồi: con chim kêu “tweet”!",
+"tiengAnhTrongCauViet": [
+"tweet"
+]
+},
+{
+"part": "u4-man1",
+"en": "You looked again, and found it: a bird says tweet!",
+"vi": "Con nhìn lại và tìm ra rồi: con chim kêu “tweet”!",
+"tiengAnhTrongCauViet": [
+"tweet"
+]
+},
+{
+"part": "u4-man1",
+"en": "The gate opens: who lives on the farm?",
+"vi": "Cổng mở ra: ai sống ở nông trại thế nhỉ?"
+},
+{
+"part": "u4-man1",
+"en": "A cow, a pig, a horse and a duck!",
+"vi": "Một cô bò, một chú lợn, một chú ngựa và một cô vịt!"
+},
+{
+"part": "u4-man1",
+"en": "Tap each animal, and listen!",
+"vi": "Con chạm vào từng con vật rồi nghe nhé!"
+},
+{
+"part": "u4-man1",
+"en": "The cow says moo.",
+"vi": "“Cow”, con bò, kêu “moo”.",
+"tiengAnhTrongCauViet": [
+"Cow",
+"moo"
+]
+},
+{
+"part": "u4-man1",
+"en": "The pig says oink.",
+"vi": "“Pig”, con lợn, kêu “oink”.",
+"tiengAnhTrongCauViet": [
+"Pig",
+"oink"
+]
+},
+{
+"part": "u4-man1",
+"en": "The horse says neigh.",
+"vi": "“Horse”, con ngựa, kêu “neigh”.",
+"tiengAnhTrongCauViet": [
+"Horse",
+"neigh"
+]
+},
+{
+"part": "u4-man1",
+"en": "The duck says quack.",
+"vi": "“Duck”, con vịt, kêu “quack”.",
+"tiengAnhTrongCauViet": [
+"Duck",
+"quack"
+]
+},
+{
+"part": "u4-man1",
+"en": "Moo!",
+"vi": "“Moo!”",
+"tiengAnhTrongCauViet": [
+"Moo!"
+]
+},
+{
+"part": "u4-man1",
+"en": "Oink, oink!",
+"vi": "“Oink, oink!”",
+"tiengAnhTrongCauViet": [
+"Oink, oink!"
+]
+},
+{
+"part": "u4-chung",
+"en": "Neigh!",
+"vi": "“Neigh!”",
+"tiengAnhTrongCauViet": [
+"Neigh!"
+]
+},
+{
+"part": "u4-man1",
+"en": "Quack, quack!",
+"vi": "“Quack, quack!”",
+"tiengAnhTrongCauViet": [
+"Quack, quack!"
+]
+},
+{
+"part": "u4-man1",
+"en": "Listen: who says oink?",
+"vi": "Con nghe nhé: Con gì kêu “oink”?",
+"tiengAnhTrongCauViet": [
+"oink"
+]
+},
+{
+"part": "u4-man1",
+"en": "You found it: the pig says oink!",
+"vi": "Con tìm ra rồi: con lợn kêu “oink”!",
+"tiengAnhTrongCauViet": [
+"oink"
+]
+},
+{
+"part": "u4-man1",
+"en": "You looked again, and found it: the pig says oink!",
+"vi": "Con nhìn lại và tìm ra rồi: con lợn kêu “oink”!",
+"tiengAnhTrongCauViet": [
+"oink"
+]
+},
+{
+"part": "u4-chung",
+"en": "Oink!",
+"vi": "“Oink!”",
+"tiengAnhTrongCauViet": [
+"Oink!"
+]
+},
+{
+"part": "u4-man1",
+"en": "Who says moo?",
+"vi": "Con gì kêu “moo”?",
+"tiengAnhTrongCauViet": [
+"moo"
+]
+},
+{
+"part": "u4-man1",
+"en": "You found it: the cow says moo!",
+"vi": "Con tìm ra rồi: con bò kêu “moo”!",
+"tiengAnhTrongCauViet": [
+"moo"
+]
+},
+{
+"part": "u4-man1",
+"en": "You looked again, and found it: the cow says moo!",
+"vi": "Con nhìn lại và tìm ra rồi: con bò kêu “moo”!",
+"tiengAnhTrongCauViet": [
+"moo"
+]
+},
+{
+"part": "u4-man1",
+"en": "Who says neigh?",
+"vi": "Con gì kêu “neigh”?",
+"tiengAnhTrongCauViet": [
+"neigh"
+]
+},
+{
+"part": "u4-man1",
+"en": "You found it: the horse says neigh!",
+"vi": "Con tìm ra rồi: con ngựa kêu “neigh”!",
+"tiengAnhTrongCauViet": [
+"neigh"
+]
+},
+{
+"part": "u4-man1",
+"en": "You looked again, and found it: the horse says neigh!",
+"vi": "Con nhìn lại và tìm ra rồi: con ngựa kêu “neigh”!",
+"tiengAnhTrongCauViet": [
+"neigh"
+]
+},
+{
+"part": "u4-man1",
+"en": "And now, tap the duck!",
+"vi": "Còn bây giờ, con chạm vào con vịt nhé!"
+},
+{
+"part": "u4-man1",
+"en": "You found the duck: quack, quack!",
+"vi": "Con tìm ra con vịt rồi: “quack, quack”!",
+"tiengAnhTrongCauViet": [
+"quack, quack"
+]
+},
+{
+"part": "u4-man1",
+"en": "You looked again, and found the duck: quack, quack!",
+"vi": "Con nhìn lại và tìm ra con vịt rồi: “quack, quack”!",
+"tiengAnhTrongCauViet": [
+"quack, quack"
+]
+},
+{
+"part": "u4-man1",
+"en": "The cow says moo.",
+"vi": "Con bò kêu “moo”.",
+"tiengAnhTrongCauViet": [
+"moo"
+]
+},
+{
+"part": "u4-man1",
+"en": "The pig says oink.",
+"vi": "Con lợn kêu “oink”.",
+"tiengAnhTrongCauViet": [
+"oink"
+]
+},
+{
+"part": "u4-man1",
+"en": "The horse says neigh.",
+"vi": "Con ngựa kêu “neigh”.",
+"tiengAnhTrongCauViet": [
+"neigh"
+]
+},
+{
+"part": "u4-man1",
+"en": "The duck says quack.",
+"vi": "Con vịt kêu “quack”.",
+"tiengAnhTrongCauViet": [
+"quack"
+]
+},
+{
+"part": "u4-man1",
+"en": "My turn: The cow lives on the farm.",
+"vi": "Tới lượt mình: Cô bò sống ở nông trại.",
+"who": "Na"
+},
+{
+"part": "u4-man1",
+"en": "It lives on the farm.",
+"vi": "Nó sống ở nông trại.",
+"who": "Na"
+},
+{
+"part": "u4-man1",
+"en": "Pip tries to say moo: pip, pip!",
+"vi": "Pip thử kêu “moo”: píp, píp!",
+"tiengAnhTrongCauViet": [
+"moo"
+]
+},
+{
+"part": "u4-man1",
+"en": "No animal here looks like Pip, so this is not Pip’s home.",
+"vi": "Ở đây không con vật nào giống Pip, vậy đây không phải nhà của Pip."
+},
+{
+"part": "u4-man1",
+"en": "The duck has many babies. Tap each duckling, and count!",
+"vi": "Cô vịt có nhiều con lắm. Con chạm vào từng chú vịt con và đếm nhé!"
+},
+{
+"part": "u4-man1",
+"en": "You counted seven ducklings!",
+"vi": "Con đếm được bảy chú vịt con!"
+},
+{
+"part": "u4-man1",
+"en": "You looked again, and counted seven ducklings!",
+"vi": "Con nhìn lại và đếm được bảy chú vịt con!"
+},
+{
+"part": "u4-chung",
+"en": "You found the number seven!",
+"vi": "Con tìm ra số bảy rồi!"
+},
+{
+"part": "u4-chung",
+"en": "You looked again, and found the number seven!",
+"vi": "Con nhìn lại và tìm ra số bảy rồi!"
+},
+{
+"part": "u4-man1",
+"en": "Seven ducklings. Which number is seven?",
+"vi": "Bảy chú vịt con. Số nào là số bảy?"
+},
+{
+"part": "u4-man1",
+"en": "That is five.",
+"vi": "Đó là số năm."
+},
+{
+"part": "u4-man1",
+"en": "That is ten.",
+"vi": "Đó là số mười."
+},
+{
+"part": "u4-man1",
+"en": "The sun is up over the farm. Which letter does sun start with?",
+"vi": "Mặt trời lên trên nông trại rồi. “Sun” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Sun"
+]
+},
+{
+"part": "u4-man1",
+"en": "You found the letter for sun!",
+"vi": "Con tìm ra chữ đầu của “sun” rồi!",
+"tiengAnhTrongCauViet": [
+"sun"
+]
+},
+{
+"part": "u4-man1",
+"en": "You looked again, and found the letter for sun!",
+"vi": "Con nhìn lại và tìm ra chữ đầu của “sun” rồi!",
+"tiengAnhTrongCauViet": [
+"sun"
+]
+},
+{
+"part": "u4-man1",
+"en": "And which letter does pig start with?",
+"vi": "Còn “pig” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"pig"
+]
+},
+{
+"part": "u4-man1",
+"en": "You found the letter for pig!",
+"vi": "Con tìm ra chữ đầu của “pig” rồi!",
+"tiengAnhTrongCauViet": [
+"pig"
+]
+},
+{
+"part": "u4-man1",
+"en": "You looked again, and found the letter for pig!",
+"vi": "Con nhìn lại và tìm ra chữ đầu của “pig” rồi!",
+"tiengAnhTrongCauViet": [
+"pig"
+]
+},
+{
+"part": "u4-chung",
+"en": "That letter is for sun.",
+"vi": "Chữ đó là chữ đầu của “sun”.",
+"tiengAnhTrongCauViet": [
+"sun"
+]
+},
+{
+"part": "u4-chung",
+"en": "That letter is for ten.",
+"vi": "Chữ đó là chữ đầu của “ten”.",
+"tiengAnhTrongCauViet": [
+"ten"
+]
+},
+{
+"part": "u4-chung",
+"en": "That letter is for pig.",
+"vi": "Chữ đó là chữ đầu của “pig”.",
+"tiengAnhTrongCauViet": [
+"pig"
+]
+},
+{
+"part": "u4-man1",
+"en": "Look, a letter on the duck house: d, for duck.",
+"vi": "Nhìn kìa, trên chuồng vịt có một chữ: chữ “d”, chữ đầu của “duck”.",
+"tiengAnhTrongCauViet": [
+"d",
+"duck"
+]
+},
+{
+"part": "u4-man1",
+"en": "Duck, dog: they start the same!",
+"vi": "“Duck”, “dog”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Duck",
+"dog"
+]
+},
+{
+"part": "u4-man1",
+"en": "Which one starts like duck: dog, or cat?",
+"vi": "Từ nào bắt đầu giống “duck”: “dog” hay “cat”?",
+"tiengAnhTrongCauViet": [
+"duck",
+"dog",
+"cat"
+]
+},
+{
+"part": "u4-man1",
+"en": "Duck, cat: they do not start the same.",
+"vi": "“Duck”, “cat”: hai từ này bắt đầu không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Duck",
+"cat"
+]
+},
+{
+"part": "u4-chung",
+"en": "You found the letter d!",
+"vi": "Con tìm ra chữ “d” rồi!",
+"tiengAnhTrongCauViet": [
+"d"
+]
+},
+{
+"part": "u4-chung",
+"en": "You looked again, and found the letter d!",
+"vi": "Con nhìn lại và tìm ra chữ “d” rồi!",
+"tiengAnhTrongCauViet": [
+"d"
+]
+},
+{
+"part": "u4-man1",
+"en": "Dog and duck start with d. Tap the letter d!",
+"vi": "“Dog” và “duck” bắt đầu bằng chữ “d”. Con chạm vào chữ “d” nhé!",
+"tiengAnhTrongCauViet": [
+"Dog",
+"duck",
+"d",
+"d"
+]
+},
+{
+"part": "u4-man1",
+"en": "The rain washed the letter away. Write d for duck!",
+"vi": "Mưa làm trôi mất chữ rồi. Con viết chữ “d” cho chuồng vịt nhé!",
+"tiengAnhTrongCauViet": [
+"d"
+]
+},
+{
+"part": "u4-man1",
+"en": "You wrote the letter d!",
+"vi": "Con viết được chữ “d” rồi!",
+"tiengAnhTrongCauViet": [
+"d"
+]
+},
+{
+"part": "u4-man1",
+"en": "You looked again, and wrote the letter d!",
+"vi": "Con nhìn lại và viết được chữ “d” rồi!",
+"tiengAnhTrongCauViet": [
+"d"
+]
+},
+{
+"part": "u4-man1",
+"en": "Oops! Now I am a muddy pig, too!",
+"vi": "Ối! Giờ mình cũng thành lợn lấm bùn rồi!",
+"who": "Ben"
+},
+{
+"part": "u4-man1",
+"en": "The cow points with her nose: the water runs past the barn.",
+"vi": "Cô bò hất mũi chỉ đường: dòng nước chảy ngang qua cái chuồng."
+},
+{
+"part": "u4-man1",
+"en": "She says: the horse knows the way!",
+"vi": "Cô ấy bảo: chú ngựa biết đường đấy!",
+"polly": true
+},
+{
+"part": "u4-man1",
+"en": "The cow gives Ben a card for the Friends Book.",
+"vi": "Cô bò tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú."
+},
+{
+"part": "u4-man1",
+"en": "A friend card: the cow!",
+"vi": "Thẻ bạn thú: cô bò!"
+},
+{
+"part": "u4-man1",
+"en": "Who is hiding? Tap the hay!",
+"vi": "Ai đang trốn thế? Con chạm vào các đống cỏ khô nhé!"
+},
+{
+"part": "u4-chung",
+"en": "Peekaboo! You found everyone!",
+"vi": "Ú oà! Con tìm ra hết các bạn rồi!"
+},
+{
+"part": "u4-man1",
+"en": "Next, we help in the barn.",
+"vi": "Tiếp theo, mình vào chuồng giúp một tay nhé."
+},
+{
+"part": "u4-man2",
+"en": "In the barn, the horse and the rabbit stamp their feet.",
+"vi": "Trong chuồng, chú ngựa và bạn thỏ giậm chân thình thịch."
+},
+{
+"part": "u4-man2",
+"en": "They are hungry!",
+"vi": "Các bạn ấy đói rồi!"
+},
+{
+"part": "u4-man2",
+"en": "Listen: who says neigh?",
+"vi": "Con nghe nhé: Con gì kêu “neigh”?",
+"tiengAnhTrongCauViet": [
+"neigh"
+]
+},
+{
+"part": "u4-man2",
+"en": "You found the horse!",
+"vi": "Con tìm ra chú ngựa rồi!"
+},
+{
+"part": "u4-man2",
+"en": "You looked again, and found the horse!",
+"vi": "Con nhìn lại và tìm ra chú ngựa rồi!"
+},
+{
+"part": "u4-man2",
+"en": "The rabbit has long ears. Tap the rabbit!",
+"vi": "Bạn thỏ có đôi tai dài. Con chạm vào bạn thỏ nhé!"
+},
+{
+"part": "u4-man2",
+"en": "You found the rabbit!",
+"vi": "Con tìm ra bạn thỏ rồi!"
+},
+{
+"part": "u4-man2",
+"en": "You looked again, and found the rabbit!",
+"vi": "Con nhìn lại và tìm ra bạn thỏ rồi!"
+},
+{
+"part": "u4-man2",
+"en": "And who says oink?",
+"vi": "Còn con gì kêu “oink”?",
+"tiengAnhTrongCauViet": [
+"oink"
+]
+},
+{
+"part": "u4-man2",
+"en": "You found the pig!",
+"vi": "Con tìm ra chú lợn rồi!"
+},
+{
+"part": "u4-man2",
+"en": "You looked again, and found the pig!",
+"vi": "Con nhìn lại và tìm ra chú lợn rồi!"
+},
+{
+"part": "u4-man2",
+"en": "That is the horse.",
+"vi": "Đó là chú ngựa."
+},
+{
+"part": "u4-chung",
+"en": "That is the rabbit.",
+"vi": "Đó là bạn thỏ."
+},
+{
+"part": "u4-man2",
+"en": "That is the pig.",
+"vi": "Đó là chú lợn."
+},
+{
+"part": "u4-man2",
+"en": "Neigh means: seven carrots, please!",
+"vi": "“Neigh” nghĩa là: cho xin bảy củ cà rốt!",
+"polly": true,
+"tiengAnhTrongCauViet": [
+"Neigh"
+]
+},
+{
+"part": "u4-man2",
+"en": "Can I have seven carrots, please?",
+"vi": "Cho mình xin bảy củ cà rốt nhé?",
+"who": "Na"
+},
+{
+"part": "u4-man2",
+"en": "You found the carrot!",
+"vi": "Con tìm ra củ cà rốt rồi!"
+},
+{
+"part": "u4-man2",
+"en": "You looked again, and found the carrot!",
+"vi": "Con nhìn lại và tìm ra củ cà rốt rồi!"
+},
+{
+"part": "u4-man2",
+"en": "The horse likes carrots. Tap the carrot!",
+"vi": "Chú ngựa thích cà rốt. Con chạm vào củ cà rốt nhé!"
+},
+{
+"part": "u4-man2",
+"en": "That is an apple.",
+"vi": "Đó là quả táo."
+},
+{
+"part": "u4-man2",
+"en": "That is a lettuce.",
+"vi": "Đó là cây rau."
+},
+{
+"part": "u4-man2",
+"en": "The horse wants seven. Which number is seven?",
+"vi": "Chú ngựa muốn bảy củ. Số nào là số bảy?"
+},
+{
+"part": "u4-chung",
+"en": "That is six.",
+"vi": "Đó là số sáu."
+},
+{
+"part": "u4-man2",
+"en": "Give the horse seven carrots. Then ring the bell!",
+"vi": "Con cho chú ngựa bảy củ cà rốt. Xong thì rung chuông nhé!"
+},
+{
+"part": "u4-man2",
+"en": "You gave the horse seven carrots!",
+"vi": "Con cho chú ngựa đúng bảy củ cà rốt!"
+},
+{
+"part": "u4-man2",
+"en": "You looked again, and gave the horse seven carrots!",
+"vi": "Con nhìn lại và cho chú ngựa đúng bảy củ cà rốt!"
+},
+{
+"part": "u4-man2",
+"en": "Not seven yet! Count, and give some more.",
+"vi": "Chưa đủ bảy đâu! Con đếm rồi cho thêm nhé."
+},
+{
+"part": "u4-man2",
+"en": "Seven is enough! Now ring the bell.",
+"vi": "Bảy củ là đủ rồi! Giờ con rung chuông nhé."
+},
+{
+"part": "u4-man2",
+"en": "Hey! Who turned off the light?",
+"vi": "Ơ kìa! Ai tắt đèn thế?",
+"who": "Ben"
+},
+{
+"part": "u4-man2",
+"en": "Now we feed the rabbit. First, open the door!",
+"vi": "Giờ mình cho thỏ ăn. Trước tiên, con mở cửa nhé!"
+},
+{
+"part": "u4-man2",
+"en": "Then, give the rabbit its food.",
+"vi": "Sau đó, con đưa đồ ăn cho thỏ."
+},
+{
+"part": "u4-man2",
+"en": "Last, close the door!",
+"vi": "Cuối cùng, con đóng cửa lại nhé!"
+},
+{
+"part": "u4-man2",
+"en": "First, then, last: you fed the rabbit!",
+"vi": "Trước tiên, sau đó, cuối cùng: con cho thỏ ăn xong rồi!"
+},
+{
+"part": "u4-man2",
+"en": "Next, we feed the pig. What do we do first?",
+"vi": "Tiếp theo mình cho lợn ăn. Mình làm gì trước tiên?"
+},
+{
+"part": "u4-man2",
+"en": "First, we open the door!",
+"vi": "Trước tiên, mình mở cửa!"
+},
+{
+"part": "u4-man2",
+"en": "And what do we do last?",
+"vi": "Còn cuối cùng mình làm gì?"
+},
+{
+"part": "u4-man2",
+"en": "Last, we close the door!",
+"vi": "Cuối cùng, mình đóng cửa!"
+},
+{
+"part": "u4-man2",
+"en": "That is: open the door.",
+"vi": "Đó là: mở cửa."
+},
+{
+"part": "u4-man2",
+"en": "That is: give the food.",
+"vi": "Đó là: cho ăn."
+},
+{
+"part": "u4-man2",
+"en": "That is: close the door.",
+"vi": "Đó là: đóng cửa."
+},
+{
+"part": "u4-man2",
+"en": "Lam opens the door, and gives the pig an apple.",
+"vi": "Lam mở cửa rồi cho chú lợn một quả táo."
+},
+{
+"part": "u4-man2",
+"en": "Lam, you forgot: last, close the door!",
+"vi": "Lam ơi, cuối cùng phải đóng cửa chứ!",
+"who": "Na"
+},
+{
+"part": "u4-man2",
+"en": "Show Lam how: first the door, then the apple, last the door.",
+"vi": "Con làm mẫu cho Lam nhé: trước tiên là cửa, sau đó là quả táo, cuối cùng là cửa."
+},
+{
+"part": "u4-man2",
+"en": "You did it in order: first, then, last!",
+"vi": "Con làm đúng thứ tự rồi: trước tiên, sau đó, cuối cùng!"
+},
+{
+"part": "u4-man2",
+"en": "You looked again, and did it in order: first, then, last!",
+"vi": "Con nhìn lại và làm đúng thứ tự rồi: trước tiên, sau đó, cuối cùng!"
+},
+{
+"part": "u4-man2",
+"en": "First, open the door.",
+"vi": "Trước tiên, con mở cửa."
+},
+{
+"part": "u4-man2",
+"en": "Then, the apple.",
+"vi": "Sau đó là quả táo."
+},
+{
+"part": "u4-man2",
+"en": "Last, close the door.",
+"vi": "Cuối cùng, con đóng cửa."
+},
+{
+"part": "u4-man2",
+"en": "The pigs are back. Give them six apples, then ring the bell!",
+"vi": "Đàn lợn về chuồng rồi. Con cho các bạn ấy sáu quả táo, xong thì rung chuông nhé!"
+},
+{
+"part": "u4-man2",
+"en": "You gave the pigs six apples!",
+"vi": "Con cho đàn lợn đúng sáu quả táo!"
+},
+{
+"part": "u4-man2",
+"en": "You looked again, and gave the pigs six apples!",
+"vi": "Con nhìn lại và cho đàn lợn đúng sáu quả táo!"
+},
+{
+"part": "u4-man2",
+"en": "Not six yet! Count, and give some more.",
+"vi": "Chưa đủ sáu đâu! Con đếm rồi cho thêm nhé."
+},
+{
+"part": "u4-man2",
+"en": "Six is enough! Now ring the bell.",
+"vi": "Sáu quả là đủ rồi! Giờ con rung chuông nhé."
+},
+{
+"part": "u4-man2",
+"en": "Duck, door: they start the same!",
+"vi": "“Duck”, “door”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Duck",
+"door"
+]
+},
+{
+"part": "u4-man2",
+"en": "Which one starts like duck: door, or carrot?",
+"vi": "Từ nào bắt đầu giống “duck”: “door” hay “carrot”?",
+"tiengAnhTrongCauViet": [
+"duck",
+"door",
+"carrot"
+]
+},
+{
+"part": "u4-man2",
+"en": "Duck, carrot: they do not start the same.",
+"vi": "“Duck”, “carrot”: hai từ này bắt đầu không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Duck",
+"carrot"
+]
+},
+{
+"part": "u4-man2",
+"en": "Tap the letter for door!",
+"vi": "Con chạm vào chữ đầu của “door” nhé!",
+"tiengAnhTrongCauViet": [
+"door"
+]
+},
+{
+"part": "u4-man2",
+"en": "The horse is full, and very happy.",
+"vi": "Chú ngựa no bụng và vui lắm."
+},
+{
+"part": "u4-man2",
+"en": "It says: go past the barnyard, to the pond!",
+"vi": "Bạn ấy bảo: đi qua sân kho là tới cái ao đấy!",
+"polly": true
+},
+{
+"part": "u4-man2",
+"en": "The horse gives Ben a card for the Friends Book.",
+"vi": "Chú ngựa tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú."
+},
+{
+"part": "u4-man2",
+"en": "A friend card: the horse!",
+"vi": "Thẻ bạn thú: chú ngựa!"
+},
+{
+"part": "u4-man2",
+"en": "Play time! Catch seven carrots and apples!",
+"vi": "Giờ chơi rồi! Con bắt bảy củ cà rốt và quả táo nhé!"
+},
+{
+"part": "u4-man2",
+"en": "Yum! You caught seven!",
+"vi": "Ngon quá! Con bắt được bảy cái!"
+},
+{
+"part": "u4-man2",
+"en": "Next, we cross the barnyard.",
+"vi": "Tiếp theo, mình đi qua sân kho nhé."
+},
+{
+"part": "u4-man3",
+"en": "The way to the pond goes through the barnyard.",
+"vi": "Lối ra ao đi ngang qua sân kho."
+},
+{
+"part": "u4-man3",
+"en": "Oh no, the little calf kicked everything over!",
+"vi": "Ôi không, chú bê con đá đổ hết mọi thứ rồi!"
+},
+{
+"part": "u4-man3",
+"en": "Look at these three things. Which one has corners, like a square?",
+"vi": "Con nhìn ba thứ này nhé. Thứ nào có góc, giống hình vuông?"
+},
+{
+"part": "u4-man3",
+"en": "You found the one with corners!",
+"vi": "Con tìm ra thứ có góc rồi!"
+},
+{
+"part": "u4-man3",
+"en": "You looked again, and found the one with corners!",
+"vi": "Con nhìn lại và tìm ra thứ có góc rồi!"
+},
+{
+"part": "u4-man3",
+"en": "Which one is round all over, like a circle?",
+"vi": "Thứ nào tròn khắp mọi phía, giống hình tròn?"
+},
+{
+"part": "u4-man3",
+"en": "You found the round one!",
+"vi": "Con tìm ra thứ tròn rồi!"
+},
+{
+"part": "u4-man3",
+"en": "You looked again, and found the round one!",
+"vi": "Con nhìn lại và tìm ra thứ tròn rồi!"
+},
+{
+"part": "u4-man3",
+"en": "That one is round all over.",
+"vi": "Thứ đó tròn khắp mọi phía."
+},
+{
+"part": "u4-man3",
+"en": "That one has corners.",
+"vi": "Thứ đó có góc."
+},
+{
+"part": "u4-man3",
+"en": "That one is round on top, and tall.",
+"vi": "Thứ đó tròn ở trên và cao."
+},
+{
+"part": "u4-man3",
+"en": "Tap each thing, and listen to its name!",
+"vi": "Con chạm vào từng thứ rồi nghe tên của nó nhé!"
+},
+{
+"part": "u4-man3",
+"en": "This is a ball.",
+"vi": "Đây là “ball”, quả bóng.",
+"tiengAnhTrongCauViet": [
+"ball"
+]
+},
+{
+"part": "u4-man3",
+"en": "This is a box.",
+"vi": "Đây là “box”, cái hộp.",
+"tiengAnhTrongCauViet": [
+"box"
+]
+},
+{
+"part": "u4-man3",
+"en": "This is a can.",
+"vi": "Đây là “can”, cái lon.",
+"tiengAnhTrongCauViet": [
+"can"
+]
+},
+{
+"part": "u4-man3",
+"en": "Here are three more. Tap the can!",
+"vi": "Đây là ba thứ khác. Con chạm vào cái “can” nhé!",
+"tiengAnhTrongCauViet": [
+"can"
+]
+},
+{
+"part": "u4-chung",
+"en": "You found the can!",
+"vi": "Con tìm ra cái lon rồi!"
+},
+{
+"part": "u4-chung",
+"en": "You looked again, and found the can!",
+"vi": "Con nhìn lại và tìm ra cái lon rồi!"
+},
+{
+"part": "u4-man3",
+"en": "Tap the ball!",
+"vi": "Con chạm vào quả “ball” nhé!",
+"tiengAnhTrongCauViet": [
+"ball"
+]
+},
+{
+"part": "u4-chung",
+"en": "You found the ball!",
+"vi": "Con tìm ra quả bóng rồi!"
+},
+{
+"part": "u4-chung",
+"en": "You looked again, and found the ball!",
+"vi": "Con nhìn lại và tìm ra quả bóng rồi!"
+},
+{
+"part": "u4-man3",
+"en": "And tap the box!",
+"vi": "Con chạm vào cái “box” nữa nhé!",
+"tiengAnhTrongCauViet": [
+"box"
+]
+},
+{
+"part": "u4-chung",
+"en": "You found the box!",
+"vi": "Con tìm ra cái hộp rồi!"
+},
+{
+"part": "u4-chung",
+"en": "You looked again, and found the box!",
+"vi": "Con nhìn lại và tìm ra cái hộp rồi!"
+},
+{
+"part": "u4-chung",
+"en": "That is a box.",
+"vi": "Đó là cái hộp."
+},
+{
+"part": "u4-chung",
+"en": "That is a can.",
+"vi": "Đó là cái lon."
+},
+{
+"part": "u4-chung",
+"en": "That is a ball.",
+"vi": "Đó là quả bóng."
+},
+{
+"part": "u4-man3",
+"en": "Let’s tidy up! Balls in the basket, boxes on the shelf, cans on the cart.",
+"vi": "Mình dọn sân nào! Bóng vào rổ, hộp lên kệ, lon lên xe đẩy."
+},
+{
+"part": "u4-man3",
+"en": "You put away the balls, the boxes and the cans!",
+"vi": "Con cất hết bóng, hộp và lon rồi!"
+},
+{
+"part": "u4-man3",
+"en": "You looked again, and put away the balls, the boxes and the cans!",
+"vi": "Con nhìn lại và cất hết bóng, hộp và lon rồi!"
+},
+{
+"part": "u4-man3",
+"en": "A ball goes in the basket.",
+"vi": "Quả bóng thì cho vào rổ."
+},
+{
+"part": "u4-man3",
+"en": "A box goes on the shelf.",
+"vi": "Cái hộp thì để lên kệ."
+},
+{
+"part": "u4-man3",
+"en": "A can goes on the cart.",
+"vi": "Cái lon thì để lên xe đẩy."
+},
+{
+"part": "u4-man3",
+"en": "A ball! A ball!",
+"vi": "Quả bóng! Quả bóng!",
+"polly": true
+},
+{
+"part": "u4-man3",
+"en": "Polly is in the circus!",
+"vi": "Polly đang làm xiếc kìa!",
+"who": "Lam"
+},
+{
+"part": "u4-man3",
+"en": "Mummy cat has hungry kittens. Give her eight fish, then ring the bell!",
+"vi": "Mèo mẹ có đàn con đang đói. Con cho mèo mẹ tám con cá, xong thì rung chuông nhé!"
+},
+{
+"part": "u4-man3",
+"en": "You gave mummy cat eight fish!",
+"vi": "Con cho mèo mẹ đúng tám con cá!"
+},
+{
+"part": "u4-man3",
+"en": "You looked again, and gave mummy cat eight fish!",
+"vi": "Con nhìn lại và cho mèo mẹ đúng tám con cá!"
+},
+{
+"part": "u4-chung",
+"en": "Not eight yet! Count, and give some more.",
+"vi": "Chưa đủ tám đâu! Con đếm rồi cho thêm nhé."
+},
+{
+"part": "u4-man3",
+"en": "Eight is enough! Now ring the bell.",
+"vi": "Tám con là đủ rồi! Giờ con rung chuông nhé."
+},
+{
+"part": "u4-man3",
+"en": "The animals say goodbye. First tap the cat, then the cow, last the duck.",
+"vi": "Các bạn thú chào tạm biệt. Trước tiên con chạm con mèo, sau đó con bò, cuối cùng con vịt."
+},
+{
+"part": "u4-chung",
+"en": "First, then, last: you did it in order!",
+"vi": "Trước tiên, sau đó, cuối cùng: con làm đúng thứ tự rồi!"
+},
+{
+"part": "u4-man3",
+"en": "Not yet! First the cat, then the cow, last the duck.",
+"vi": "Chưa đúng! Trước tiên con mèo, sau đó con bò, cuối cùng con vịt."
+},
+{
+"part": "u4-man3",
+"en": "Five cans, and one falls off! How many are on the cart now?",
+"vi": "Trên xe có năm cái lon, một cái rơi xuống! Giờ trên xe còn mấy cái?"
+},
+{
+"part": "u4-man3",
+"en": "Five, one less, is four!",
+"vi": "Năm, bớt một, còn bốn!"
+},
+{
+"part": "u4-chung",
+"en": "That is three.",
+"vi": "Đó là số ba."
+},
+{
+"part": "u4-man3",
+"en": "That is five. One fell off!",
+"vi": "Đó là số năm. Có một cái rơi mất rồi!"
+},
+{
+"part": "u4-man3",
+"en": "On the cow shed, there is a letter: c, for cow.",
+"vi": "Trên chuồng bò có một chữ: chữ “c”, chữ đầu của “cow”.",
+"tiengAnhTrongCauViet": [
+"c",
+"cow"
+]
+},
+{
+"part": "u4-man3",
+"en": "Cow, cat: they start the same!",
+"vi": "“Cow”, “cat”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Cow",
+"cat"
+]
+},
+{
+"part": "u4-man3",
+"en": "Which one starts like cow: cat, or horse?",
+"vi": "Từ nào bắt đầu giống “cow”: “cat” hay “horse”?",
+"tiengAnhTrongCauViet": [
+"cow",
+"cat",
+"horse"
+]
+},
+{
+"part": "u4-man3",
+"en": "Cow, horse: they do not start the same.",
+"vi": "“Cow”, “horse”: hai từ này bắt đầu không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Cow",
+"horse"
+]
+},
+{
+"part": "u4-man3",
+"en": "Cat, can: they start the same!",
+"vi": "“Cat”, “can”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Cat",
+"can"
+]
+},
+{
+"part": "u4-man3",
+"en": "Which one starts like cat: ball, or can?",
+"vi": "Từ nào bắt đầu giống “cat”: “ball” hay “can”?",
+"tiengAnhTrongCauViet": [
+"cat",
+"ball",
+"can"
+]
+},
+{
+"part": "u4-man3",
+"en": "Cat, ball: they do not start the same.",
+"vi": "“Cat”, “ball”: hai từ này bắt đầu không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Cat",
+"ball"
+]
+},
+{
+"part": "u4-man3",
+"en": "You found the letter c!",
+"vi": "Con tìm ra chữ “c” rồi!",
+"tiengAnhTrongCauViet": [
+"c"
+]
+},
+{
+"part": "u4-man3",
+"en": "You looked again, and found the letter c!",
+"vi": "Con nhìn lại và tìm ra chữ “c” rồi!",
+"tiengAnhTrongCauViet": [
+"c"
+]
+},
+{
+"part": "u4-man3",
+"en": "Cow, cat and can start with c. Tap the letter c!",
+"vi": "“Cow”, “cat” và “can” bắt đầu bằng chữ “c”. Con chạm vào chữ “c” nhé!",
+"tiengAnhTrongCauViet": [
+"Cow",
+"cat",
+"can",
+"c",
+"c"
+]
+},
+{
+"part": "u4-chung",
+"en": "That letter is for duck.",
+"vi": "Chữ đó là chữ đầu của “duck”.",
+"tiengAnhTrongCauViet": [
+"duck"
+]
+},
+{
+"part": "u4-man3",
+"en": "Mummy cat’s basket needs a letter. Write c for cat!",
+"vi": "Ổ của mèo mẹ cần một chữ. Con viết chữ “c” cho mèo nhé!",
+"tiengAnhTrongCauViet": [
+"c"
+]
+},
+{
+"part": "u4-man3",
+"en": "You wrote the letter c!",
+"vi": "Con viết được chữ “c” rồi!",
+"tiengAnhTrongCauViet": [
+"c"
+]
+},
+{
+"part": "u4-man3",
+"en": "You looked again, and wrote the letter c!",
+"vi": "Con nhìn lại và viết được chữ “c” rồi!",
+"tiengAnhTrongCauViet": [
+"c"
+]
+},
+{
+"part": "u4-man3",
+"en": "Help, the box is walking!",
+"vi": "Cứu với, cái hộp biết đi kìa!",
+"who": "Na"
+},
+{
+"part": "u4-man3",
+"en": "It is only Pip, hiding in the box.",
+"vi": "Hoá ra là Pip trốn trong hộp."
+},
+{
+"part": "u4-man3",
+"en": "The yard is tidy, and the way is free.",
+"vi": "Sân đã gọn, lối đi đã thông."
+},
+{
+"part": "u4-man3",
+"en": "Mummy cat says: this way to the pond!",
+"vi": "Mèo mẹ bảo: ra ao thì đi lối này!",
+"polly": true
+},
+{
+"part": "u4-man3",
+"en": "Mummy cat gives Ben a card for the Friends Book.",
+"vi": "Mèo mẹ tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú."
+},
+{
+"part": "u4-man3",
+"en": "A friend card: the mummy cat!",
+"vi": "Thẻ bạn thú: cô mèo mẹ!"
+},
+{
+"part": "u4-man3",
+"en": "Play time! Tap the cans, and make music!",
+"vi": "Giờ chơi rồi! Con chạm vào các cái lon để chơi nhạc nhé!"
+},
+{
+"part": "u4-man3",
+"en": "Ting, ting! What a happy song!",
+"vi": "Tinh, tinh! Bài nhạc vui quá!"
+},
+{
+"part": "u4-man3",
+"en": "Next, we walk down to the pond.",
+"vi": "Tiếp theo, mình đi xuống cái ao nhé."
+},
+{
+"part": "u4-man4",
+"en": "The water runs into a pond.",
+"vi": "Dòng nước chảy vào một cái ao."
+},
+{
+"part": "u4-man4",
+"en": "Big water: is this your home, Pip?",
+"vi": "Nước to chưa này: đây có phải nhà của bạn không, Pip?",
+"who": "Lam"
+},
+{
+"part": "u4-man4",
+"en": "Pip shakes its head: home has more water, much more.",
+"vi": "Pip lắc đầu: nhà Pip còn nhiều nước hơn thế, nhiều hơn nhiều."
+},
+{
+"part": "u4-man4",
+"en": "Then we must cross the pond.",
+"vi": "Vậy thì mình phải sang bên kia ao.",
+"who": "Na"
+},
+{
+"part": "u4-man4",
+"en": "Who lives in the pond? Tap each animal, and listen!",
+"vi": "Ai sống ở ao thế nhỉ? Con chạm vào từng con vật rồi nghe nhé!"
+},
+{
+"part": "u4-man4",
+"en": "This is a frog: ribbit, ribbit!",
+"vi": "Đây là “frog”, chú ếch: ộp, ộp!",
+"tiengAnhTrongCauViet": [
+"frog"
+]
+},
+{
+"part": "u4-man4",
+"en": "This is a fish.",
+"vi": "Đây là “fish”, con cá.",
+"tiengAnhTrongCauViet": [
+"fish"
+]
+},
+{
+"part": "u4-man4",
+"en": "The duck swims in the pond.",
+"vi": "“Duck”, cô vịt, đang bơi trong ao.",
+"tiengAnhTrongCauViet": [
+"Duck"
+]
+},
+{
+"part": "u4-man4",
+"en": "Listen: who says ribbit?",
+"vi": "Con nghe nhé: Con gì kêu “ộp ộp”?",
+"tiengAnhTrongCauViet": [
+"ộp ộp"
+]
+},
+{
+"part": "u4-man4",
+"en": "You found the frog!",
+"vi": "Con tìm ra chú ếch rồi!"
+},
+{
+"part": "u4-man4",
+"en": "You looked again, and found the frog!",
+"vi": "Con nhìn lại và tìm ra chú ếch rồi!"
+},
+{
+"part": "u4-man4",
+"en": "Tap the fish!",
+"vi": "Con chạm vào con cá nhé!"
+},
+{
+"part": "u4-man4",
+"en": "And who says quack?",
+"vi": "Còn con gì kêu “quack”?",
+"tiengAnhTrongCauViet": [
+"quack"
+]
+},
+{
+"part": "u4-chung",
+"en": "You found the duck!",
+"vi": "Con tìm ra cô vịt rồi!"
+},
+{
+"part": "u4-chung",
+"en": "You looked again, and found the duck!",
+"vi": "Con nhìn lại và tìm ra cô vịt rồi!"
+},
+{
+"part": "u4-chung",
+"en": "That is the frog.",
+"vi": "Đó là chú ếch."
+},
+{
+"part": "u4-chung",
+"en": "That is the fish.",
+"vi": "Đó là con cá."
+},
+{
+"part": "u4-chung",
+"en": "That is the duck.",
+"vi": "Đó là cô vịt."
+},
+{
+"part": "u4-man4",
+"en": "My turn: The frog lives in the pond.",
+"vi": "Tới lượt mình: Chú ếch sống ở ao.",
+"who": "Ben"
+},
+{
+"part": "u4-man4",
+"en": "It lives in the pond.",
+"vi": "Nó sống ở ao.",
+"who": "Ben"
+},
+{
+"part": "u4-man4",
+"en": "Where do they live? Put each animal on the farm, or in the pond.",
+"vi": "Các bạn ấy sống ở đâu? Con đưa từng bạn về nông trại hoặc về ao nhé."
+},
+{
+"part": "u4-chung",
+"en": "You took every animal home!",
+"vi": "Con đưa bạn nào về nhà bạn nấy rồi!"
+},
+{
+"part": "u4-chung",
+"en": "You looked again, and took every animal home!",
+"vi": "Con nhìn lại và đưa bạn nào về nhà bạn nấy rồi!"
+},
+{
+"part": "u4-chung",
+"en": "The cow lives on the farm.",
+"vi": "Cô bò sống ở nông trại."
+},
+{
+"part": "u4-chung",
+"en": "The pig lives on the farm.",
+"vi": "Chú lợn sống ở nông trại."
+},
+{
+"part": "u4-chung",
+"en": "The frog lives in the pond.",
+"vi": "Chú ếch sống ở ao."
+},
+{
+"part": "u4-man4",
+"en": "The fish lives in the pond.",
+"vi": "Con cá sống ở ao."
+},
+{
+"part": "u4-man4",
+"en": "A log goes across the pond, but five frogs sit on it.",
+"vi": "Có một khúc gỗ bắc qua ao, nhưng năm chú ếch đang ngồi kín."
+},
+{
+"part": "u4-man4",
+"en": "Excuse me, frogs: can we cross?",
+"vi": "Các bạn ếch ơi, cho tụi mình qua với nhé?",
+"who": "Lam"
+},
+{
+"part": "u4-man4",
+"en": "Four comes just before five!",
+"vi": "Số bốn đứng ngay trước số năm!"
+},
+{
+"part": "u4-man4",
+"en": "Look at the numbers on the log. Which number comes just before five?",
+"vi": "Con nhìn các số trên khúc gỗ nhé. Số nào đứng ngay trước số năm?"
+},
+{
+"part": "u4-man4",
+"en": "That is two.",
+"vi": "Đó là số hai."
+},
+{
+"part": "u4-man4",
+"en": "Count back from five! Tap frog five, then four, three, two, one.",
+"vi": "Mình đếm lùi từ năm nhé! Con chạm chú ếch số năm, rồi bốn, ba, hai, một."
+},
+{
+"part": "u4-man4",
+"en": "Five, four, three, two, one: the log is free!",
+"vi": "Năm, bốn, ba, hai, một: khúc gỗ trống rồi!"
+},
+{
+"part": "u4-man4",
+"en": "Count back: five, four, three, two, one.",
+"vi": "Đếm lùi nhé: năm, bốn, ba, hai, một."
+},
+{
+"part": "u4-chung",
+"en": "Five!",
+"vi": "Năm!"
+},
+{
+"part": "u4-chung",
+"en": "Four!",
+"vi": "Bốn!"
+},
+{
+"part": "u4-chung",
+"en": "Three!",
+"vi": "Ba!"
+},
+{
+"part": "u4-chung",
+"en": "Two!",
+"vi": "Hai!"
+},
+{
+"part": "u4-chung",
+"en": "One!",
+"vi": "Một!"
+},
+{
+"part": "u4-man4",
+"en": "Now count back with us, and jump at the end!",
+"vi": "Giờ con đếm lùi cùng cả đội, đếm xong thì nhảy nhé!"
+},
+{
+"part": "u4-man4",
+"en": "You counted back from five!",
+"vi": "Con đếm lùi từ năm rồi đấy!"
+},
+{
+"part": "u4-man4",
+"en": "You looked again, and counted back from five!",
+"vi": "Con nhìn lại và đếm lùi từ năm rồi đấy!"
+},
+{
+"part": "u4-man4",
+"en": "Five, four, three, two, one, jump!",
+"vi": "Năm, bốn, ba, hai, một, nhảy!"
+},
+{
+"part": "u4-man4",
+"en": "Five, four, three, two, one, jump!",
+"vi": "Năm, bốn, ba, hai, một, nhảy!",
+"who": "Na"
+},
+{
+"part": "u4-man4",
+"en": "Ribbit! Ribbit!",
+"vi": "Ộp! Ộp!",
+"polly": true
+},
+{
+"part": "u4-man4",
+"en": "Things from the barnyard float by. Tap the ball!",
+"vi": "Đồ ở sân kho trôi ra ao rồi. Con chạm vào quả bóng nhé!"
+},
+{
+"part": "u4-man4",
+"en": "Tap the box!",
+"vi": "Con chạm vào cái hộp nhé!"
+},
+{
+"part": "u4-man4",
+"en": "What is on the log? Tap it!",
+"vi": "Cái gì ở trên khúc gỗ? Con chạm vào nó nhé!"
+},
+{
+"part": "u4-man4",
+"en": "The can is on the log!",
+"vi": "Cái lon ở trên khúc gỗ!"
+},
+{
+"part": "u4-man4",
+"en": "The duck waves goodbye. Which letter does duck start with?",
+"vi": "Cô vịt vẫy chào tạm biệt. “Duck” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Duck"
+]
+},
+{
+"part": "u4-man4",
+"en": "You found the letter for duck!",
+"vi": "Con tìm ra chữ đầu của “duck” rồi!",
+"tiengAnhTrongCauViet": [
+"duck"
+]
+},
+{
+"part": "u4-man4",
+"en": "You looked again, and found the letter for duck!",
+"vi": "Con nhìn lại và tìm ra chữ đầu của “duck” rồi!",
+"tiengAnhTrongCauViet": [
+"duck"
+]
+},
+{
+"part": "u4-man4",
+"en": "Mummy cat came to wave, too. Which letter does cat start with?",
+"vi": "Mèo mẹ cũng ra vẫy chào. “Cat” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Cat"
+]
+},
+{
+"part": "u4-man4",
+"en": "You found the letter for cat!",
+"vi": "Con tìm ra chữ đầu của “cat” rồi!",
+"tiengAnhTrongCauViet": [
+"cat"
+]
+},
+{
+"part": "u4-man4",
+"en": "You looked again, and found the letter for cat!",
+"vi": "Con nhìn lại và tìm ra chữ đầu của “cat” rồi!",
+"tiengAnhTrongCauViet": [
+"cat"
+]
+},
+{
+"part": "u4-chung",
+"en": "That letter is for cat.",
+"vi": "Chữ đó là chữ đầu của “cat”.",
+"tiengAnhTrongCauViet": [
+"cat"
+]
+},
+{
+"part": "u4-man4",
+"en": "Across the pond, the water runs on, through the reeds.",
+"vi": "Qua khỏi ao, dòng nước chảy tiếp vào đám lau."
+},
+{
+"part": "u4-man4",
+"en": "The frog points that way: let’s go!",
+"vi": "Chú ếch chỉ lối kia kìa: mình đi thôi!",
+"who": "Ben"
+},
+{
+"part": "u4-man4",
+"en": "The frog gives Ben a card for the Friends Book.",
+"vi": "Chú ếch tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú."
+},
+{
+"part": "u4-man4",
+"en": "A friend card: the frog!",
+"vi": "Thẻ bạn thú: chú ếch!"
+},
+{
+"part": "u4-man4",
+"en": "Play time! Tap the lily pads, and the frog will hop!",
+"vi": "Giờ chơi rồi! Con chạm vào lá súng cho chú ếch nhảy nhé!"
+},
+{
+"part": "u4-man4",
+"en": "Ribbit! What a happy song!",
+"vi": "Ộp ộp! Bài nhạc vui quá!"
+},
+{
+"part": "u4-man4",
+"en": "Next, we walk along the reeds.",
+"vi": "Tiếp theo, mình đi dọc bờ lau nhé."
+},
+{
+"part": "u4-man5",
+"en": "In the reeds, a mother goose runs here and there.",
+"vi": "Trong đám lau, một cô ngỗng mẹ chạy tới chạy lui."
+},
+{
+"part": "u4-man5",
+"en": "Honk, honk: she cannot find her babies.",
+"vi": "Quác, quác: cô ấy không tìm thấy các con."
+},
+{
+"part": "u4-man5",
+"en": "Pip knows how that feels.",
+"vi": "Pip hiểu cảm giác ấy lắm."
+},
+{
+"part": "u4-man5",
+"en": "We will help you, mother goose!",
+"vi": "Tụi mình sẽ giúp cô, ngỗng mẹ ơi!",
+"who": "Na"
+},
+{
+"part": "u4-man5",
+"en": "The goose has a long neck, and says honk. Tap the goose!",
+"vi": "“Goose”, cô ngỗng, có cái cổ dài và kêu “honk”. Con chạm vào cô ngỗng nhé!",
+"tiengAnhTrongCauViet": [
+"Goose",
+"honk"
+]
+},
+{
+"part": "u4-man5",
+"en": "You found the goose!",
+"vi": "Con tìm ra cô ngỗng rồi!"
+},
+{
+"part": "u4-man5",
+"en": "You looked again, and found the goose!",
+"vi": "Con nhìn lại và tìm ra cô ngỗng rồi!"
+},
+{
+"part": "u4-man5",
+"en": "Who lives in the pond, and says ribbit?",
+"vi": "Bạn nào sống ở ao và kêu “ộp ộp”?",
+"tiengAnhTrongCauViet": [
+"ộp ộp"
+]
+},
+{
+"part": "u4-chung",
+"en": "The frog lives in the pond!",
+"vi": "Chú ếch sống ở ao!"
+},
+{
+"part": "u4-man5",
+"en": "That is the goose.",
+"vi": "Đó là cô ngỗng."
+},
+{
+"part": "u4-man5",
+"en": "How many goslings popped up? Tap the dots!",
+"vi": "Mấy chú ngỗng con vừa ló ra? Con chạm vào thẻ chấm nhé!"
+},
+{
+"part": "u4-man5",
+"en": "You saw two goslings, quick as a wink!",
+"vi": "Con nhìn ra hai chú ngỗng con thật nhanh!"
+},
+{
+"part": "u4-man5",
+"en": "You looked again, and saw two goslings, quick as a wink!",
+"vi": "Con nhìn lại và nhìn ra hai chú ngỗng con thật nhanh!"
+},
+{
+"part": "u4-man5",
+"en": "And how many on this side?",
+"vi": "Còn bên này mấy chú?"
+},
+{
+"part": "u4-man5",
+"en": "You saw three goslings, quick as a wink!",
+"vi": "Con nhìn ra ba chú ngỗng con thật nhanh!"
+},
+{
+"part": "u4-man5",
+"en": "You looked again, and saw three goslings, quick as a wink!",
+"vi": "Con nhìn lại và nhìn ra ba chú ngỗng con thật nhanh!"
+},
+{
+"part": "u4-man5",
+"en": "That is one dot.",
+"vi": "Đó là một chấm."
+},
+{
+"part": "u4-man5",
+"en": "That is two dots.",
+"vi": "Đó là hai chấm."
+},
+{
+"part": "u4-man5",
+"en": "That is three dots.",
+"vi": "Đó là ba chấm."
+},
+{
+"part": "u4-man5",
+"en": "The goslings come out. Tap the group with more goslings!",
+"vi": "Ngỗng con chui ra rồi. Con chạm vào nhóm có nhiều ngỗng con hơn nhé!"
+},
+{
+"part": "u4-man5",
+"en": "Three is more than two!",
+"vi": "Ba thì nhiều hơn hai!"
+},
+{
+"part": "u4-man5",
+"en": "That group has two: fewer.",
+"vi": "Nhóm đó có hai chú: ít hơn."
+},
+{
+"part": "u4-man5",
+"en": "That group has three: more.",
+"vi": "Nhóm đó có ba chú: nhiều hơn."
+},
+{
+"part": "u4-man5",
+"en": "Two goslings here, and three goslings there.",
+"vi": "Bên này hai chú ngỗng con, bên kia ba chú."
+},
+{
+"part": "u4-man5",
+"en": "Now they are all together: tap each one, and count them all!",
+"vi": "Giờ các chú đứng chung một chỗ: con chạm vào từng chú và đếm tất cả nhé!"
+},
+{
+"part": "u4-man5",
+"en": "Two and three make five!",
+"vi": "Hai với ba là năm!"
+},
+{
+"part": "u4-man5",
+"en": "Five goslings: all her babies are here!",
+"vi": "Năm chú ngỗng con: các con của cô đủ cả rồi!"
+},
+{
+"part": "u4-man5",
+"en": "Pip watches them, and thinks of its own mum.",
+"vi": "Pip nhìn theo và nhớ tới mẹ của mình."
+},
+{
+"part": "u4-man5",
+"en": "One and four make five!",
+"vi": "Một với bốn là năm!"
+},
+{
+"part": "u4-man5",
+"en": "One gosling on her back, and four in the water. How many altogether?",
+"vi": "Một chú ngồi trên lưng mẹ, bốn chú dưới nước. Tất cả là mấy chú?"
+},
+{
+"part": "u4-man5",
+"en": "That is three. Count them all!",
+"vi": "Đó là số ba. Con đếm tất cả xem!"
+},
+{
+"part": "u4-man5",
+"en": "That is four. Count the one on her back, too!",
+"vi": "Đó là số bốn. Con đếm cả chú trên lưng mẹ nữa nhé!"
+},
+{
+"part": "u4-man5",
+"en": "I am not your mum! I am Lam!",
+"vi": "Mình không phải mẹ các bạn! Mình là Lam mà!",
+"who": "Lam"
+},
+{
+"part": "u4-man5",
+"en": "Five, four, three, two!",
+"vi": "Năm, bốn, ba, hai!"
+},
+{
+"part": "u4-man5",
+"en": "Count back with the goslings: five, four, three, and what comes next?",
+"vi": "Đếm lùi cùng ngỗng con: năm, bốn, ba, rồi tới số mấy?"
+},
+{
+"part": "u4-man5",
+"en": "Four comes before. Count back: five, four, three…",
+"vi": "Số bốn ở phía trước rồi. Đếm lùi nhé: năm, bốn, ba…"
+},
+{
+"part": "u4-man5",
+"en": "Not yet! Count back: five, four, three…",
+"vi": "Chưa tới! Đếm lùi nhé: năm, bốn, ba…"
+},
+{
+"part": "u4-man5",
+"en": "Mother goose wants a letter for her nest: g, for goose.",
+"vi": "Ngỗng mẹ muốn có một chữ cho tổ của mình: chữ “g”, chữ đầu của “goose”.",
+"tiengAnhTrongCauViet": [
+"g",
+"goose"
+]
+},
+{
+"part": "u4-man5",
+"en": "Goose, goat: they start the same!",
+"vi": "“Goose”, “goat”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Goose",
+"goat"
+]
+},
+{
+"part": "u4-man5",
+"en": "Which one starts like goose: goat, or duck?",
+"vi": "Từ nào bắt đầu giống “goose”: “goat” hay “duck”?",
+"tiengAnhTrongCauViet": [
+"goose",
+"goat",
+"duck"
+]
+},
+{
+"part": "u4-man5",
+"en": "Goose, duck: they do not start the same.",
+"vi": "“Goose”, “duck”: hai từ này bắt đầu không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Goose",
+"duck"
+]
+},
+{
+"part": "u4-man5",
+"en": "You found the letter g!",
+"vi": "Con tìm ra chữ “g” rồi!",
+"tiengAnhTrongCauViet": [
+"g"
+]
+},
+{
+"part": "u4-man5",
+"en": "You looked again, and found the letter g!",
+"vi": "Con nhìn lại và tìm ra chữ “g” rồi!",
+"tiengAnhTrongCauViet": [
+"g"
+]
+},
+{
+"part": "u4-man5",
+"en": "Goose and goat start with g. Tap the letter g!",
+"vi": "“Goose” và “goat” bắt đầu bằng chữ “g”. Con chạm vào chữ “g” nhé!",
+"tiengAnhTrongCauViet": [
+"Goose",
+"goat",
+"g",
+"g"
+]
+},
+{
+"part": "u4-man5",
+"en": "The nest needs its letter. Write g for goose!",
+"vi": "Tổ ngỗng cần có chữ. Con viết chữ “g” cho ngỗng nhé!",
+"tiengAnhTrongCauViet": [
+"g"
+]
+},
+{
+"part": "u4-man5",
+"en": "You wrote the letter g!",
+"vi": "Con viết được chữ “g” rồi!",
+"tiengAnhTrongCauViet": [
+"g"
+]
+},
+{
+"part": "u4-man5",
+"en": "You looked again, and wrote the letter g!",
+"vi": "Con nhìn lại và viết được chữ “g” rồi!",
+"tiengAnhTrongCauViet": [
+"g"
+]
+},
+{
+"part": "u4-man5",
+"en": "Stop, goat: that is not grass, it is a g!",
+"vi": "Dừng lại, dê ơi: đó không phải cỏ, đó là chữ “g”!",
+"who": "Ben",
+"tiengAnhTrongCauViet": [
+"g"
+]
+},
+{
+"part": "u4-man5",
+"en": "Mother goose points with her wing.",
+"vi": "Ngỗng mẹ giơ cánh chỉ đường."
+},
+{
+"part": "u4-man5",
+"en": "She says: follow the river into the forest!",
+"vi": "Cô ấy bảo: cứ theo con sông mà vào rừng!",
+"polly": true
+},
+{
+"part": "u4-man5",
+"en": "Mother goose gives Ben a card for the Friends Book.",
+"vi": "Ngỗng mẹ tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú."
+},
+{
+"part": "u4-man5",
+"en": "A friend card: the mother goose!",
+"vi": "Thẻ bạn thú: cô ngỗng mẹ!"
+},
+{
+"part": "u4-man5",
+"en": "Play time! Tap the butterflies!",
+"vi": "Giờ chơi rồi! Con chạm vào những chú bướm nhé!"
+},
+{
+"part": "u4-man5",
+"en": "So many butterflies! You touched eight.",
+"vi": "Nhiều bướm quá! Con chạm được tám chú."
+},
+{
+"part": "u4-man5",
+"en": "Next, we follow the river into the forest.",
+"vi": "Tiếp theo, mình đi theo con sông vào rừng nhé."
+},
+{
+"part": "u4-man6",
+"en": "The river runs into a forest of big, big trees.",
+"vi": "Con sông chảy vào một khu rừng toàn cây thật to."
+},
+{
+"part": "u4-man6",
+"en": "Pip jumps for joy: home has big trees, too!",
+"vi": "Pip nhảy lên mừng rỡ: nhà Pip cũng có cây to!"
+},
+{
+"part": "u4-man6",
+"en": "But where is the big water?",
+"vi": "Nhưng nước to ở đâu nhỉ?",
+"who": "Lam"
+},
+{
+"part": "u4-man6",
+"en": "Something moves behind the trees.",
+"vi": "Có gì đó động đậy sau những thân cây."
+},
+{
+"part": "u4-man6",
+"en": "Who hides behind the tree? Tap!",
+"vi": "Ai đang nấp phía sau cái cây? Con chạm vào nhé!"
+},
+{
+"part": "u4-man6",
+"en": "A monkey is behind the tree!",
+"vi": "Một chú khỉ ở phía sau cái cây!"
+},
+{
+"part": "u4-man6",
+"en": "And who is next to the tree?",
+"vi": "Còn ai ở bên cạnh cái cây?"
+},
+{
+"part": "u4-man6",
+"en": "A snake is next to the tree!",
+"vi": "Một chú rắn ở bên cạnh cái cây!"
+},
+{
+"part": "u4-man6",
+"en": "That one is behind the tree.",
+"vi": "Bạn đó ở phía sau cái cây."
+},
+{
+"part": "u4-man6",
+"en": "That one is next to the tree.",
+"vi": "Bạn đó ở bên cạnh cái cây."
+},
+{
+"part": "u4-man6",
+"en": "Who lives in the forest? Tap each animal, and listen!",
+"vi": "Ai sống trong rừng thế nhỉ? Con chạm vào từng con vật rồi nghe nhé!"
+},
+{
+"part": "u4-man6",
+"en": "This is a monkey.",
+"vi": "Đây là “monkey”, chú khỉ.",
+"tiengAnhTrongCauViet": [
+"monkey"
+]
+},
+{
+"part": "u4-man6",
+"en": "This is a snake: hiss!",
+"vi": "Đây là “snake”, chú rắn: xì!",
+"tiengAnhTrongCauViet": [
+"snake"
+]
+},
+{
+"part": "u4-man6",
+"en": "This is an elephant.",
+"vi": "Đây là “elephant”, bà voi.",
+"tiengAnhTrongCauViet": [
+"elephant"
+]
+},
+{
+"part": "u4-man6",
+"en": "This is a lion: roar!",
+"vi": "Đây là “lion”, bác sư tử: gừ!",
+"tiengAnhTrongCauViet": [
+"lion"
+]
+},
+{
+"part": "u4-man6",
+"en": "Listen: who says hiss?",
+"vi": "Con nghe nhé: Con gì kêu “xì”?",
+"tiengAnhTrongCauViet": [
+"xì"
+]
+},
+{
+"part": "u4-man6",
+"en": "You found the snake!",
+"vi": "Con tìm ra chú rắn rồi!"
+},
+{
+"part": "u4-man6",
+"en": "You looked again, and found the snake!",
+"vi": "Con nhìn lại và tìm ra chú rắn rồi!"
+},
+{
+"part": "u4-man6",
+"en": "Who has a long, long nose? Tap the elephant!",
+"vi": "Ai có cái mũi thật là dài? Con chạm vào bà voi nhé!"
+},
+{
+"part": "u4-man6",
+"en": "You found the elephant!",
+"vi": "Con tìm ra bà voi rồi!"
+},
+{
+"part": "u4-man6",
+"en": "You looked again, and found the elephant!",
+"vi": "Con nhìn lại và tìm ra bà voi rồi!"
+},
+{
+"part": "u4-man6",
+"en": "Tap the monkey!",
+"vi": "Con chạm vào chú khỉ nhé!"
+},
+{
+"part": "u4-chung",
+"en": "You found the monkey!",
+"vi": "Con tìm ra chú khỉ rồi!"
+},
+{
+"part": "u4-chung",
+"en": "You looked again, and found the monkey!",
+"vi": "Con nhìn lại và tìm ra chú khỉ rồi!"
+},
+{
+"part": "u4-man6",
+"en": "And tap the lion!",
+"vi": "Con chạm vào bác sư tử nữa nhé!"
+},
+{
+"part": "u4-man6",
+"en": "You found the lion!",
+"vi": "Con tìm ra bác sư tử rồi!"
+},
+{
+"part": "u4-man6",
+"en": "You looked again, and found the lion!",
+"vi": "Con nhìn lại và tìm ra bác sư tử rồi!"
+},
+{
+"part": "u4-man6",
+"en": "That is the elephant.",
+"vi": "Đó là bà voi."
+},
+{
+"part": "u4-man6",
+"en": "That is the lion.",
+"vi": "Đó là bác sư tử."
+},
+{
+"part": "u4-chung",
+"en": "That is the monkey.",
+"vi": "Đó là chú khỉ."
+},
+{
+"part": "u4-chung",
+"en": "That is the snake.",
+"vi": "Đó là chú rắn."
+},
+{
+"part": "u4-man6",
+"en": "My turn: The monkey lives in the forest.",
+"vi": "Tới lượt mình: Chú khỉ sống trong rừng.",
+"who": "Lam"
+},
+{
+"part": "u4-man6",
+"en": "It lives in the forest.",
+"vi": "Nó sống trong rừng.",
+"who": "Lam"
+},
+{
+"part": "u4-man6",
+"en": "They all live in the forest!",
+"vi": "Cả ba cùng sống trong rừng!"
+},
+{
+"part": "u4-man6",
+"en": "The monkey, the snake and the lion: where do they all live?",
+"vi": "Chú khỉ, chú rắn và bác sư tử: cả ba cùng sống ở đâu?"
+},
+{
+"part": "u4-chung",
+"en": "That is the farm.",
+"vi": "Đó là nông trại."
+},
+{
+"part": "u4-chung",
+"en": "That is the pond.",
+"vi": "Đó là cái ao."
+},
+{
+"part": "u4-man6",
+"en": "They all live on the farm!",
+"vi": "Cả ba cùng sống ở nông trại!"
+},
+{
+"part": "u4-man6",
+"en": "And the cow, the pig and the horse: where do they all live?",
+"vi": "Còn cô bò, chú lợn và chú ngựa: cả ba cùng sống ở đâu?"
+},
+{
+"part": "u4-chung",
+"en": "That is the forest.",
+"vi": "Đó là khu rừng."
+},
+{
+"part": "u4-man6",
+"en": "Three monkeys on the log, and one on the ground. Count them all!",
+"vi": "Ba chú khỉ trên khúc gỗ, một chú dưới đất. Con đếm tất cả nhé!"
+},
+{
+"part": "u4-man6",
+"en": "Three and one make four!",
+"vi": "Ba với một là bốn!"
+},
+{
+"part": "u4-man6",
+"en": "The monkeys want bananas. Give them nine bananas, then ring the bell!",
+"vi": "Đàn khỉ muốn ăn chuối. Con cho các bạn ấy chín quả chuối, xong thì rung chuông nhé!"
+},
+{
+"part": "u4-man6",
+"en": "You gave the monkeys nine bananas!",
+"vi": "Con cho đàn khỉ đúng chín quả chuối!"
+},
+{
+"part": "u4-man6",
+"en": "You looked again, and gave the monkeys nine bananas!",
+"vi": "Con nhìn lại và cho đàn khỉ đúng chín quả chuối!"
+},
+{
+"part": "u4-man6",
+"en": "Not nine yet! Count, and give some more.",
+"vi": "Chưa đủ chín đâu! Con đếm rồi cho thêm nhé."
+},
+{
+"part": "u4-man6",
+"en": "Nine is enough! Now ring the bell.",
+"vi": "Chín quả là đủ rồi! Giờ con rung chuông nhé."
+},
+{
+"part": "u4-man6",
+"en": "Hey! That is my book, not a hat!",
+"vi": "Này! Đó là sổ của mình, đâu phải cái mũ!",
+"who": "Ben"
+},
+{
+"part": "u4-man6",
+"en": "The little monkey loves letters: its letter is m, for monkey.",
+"vi": "Chú khỉ con mê chữ lắm: chữ của bạn ấy là “m”, chữ đầu của “monkey”.",
+"tiengAnhTrongCauViet": [
+"m",
+"monkey"
+]
+},
+{
+"part": "u4-man6",
+"en": "Monkey, mango: they start the same!",
+"vi": "“Monkey”, “mango”: hai từ bắt đầu giống nhau!",
+"tiengAnhTrongCauViet": [
+"Monkey",
+"mango"
+]
+},
+{
+"part": "u4-man6",
+"en": "Which one starts like monkey: mango, or banana?",
+"vi": "Từ nào bắt đầu giống “monkey”: “mango” hay “banana”?",
+"tiengAnhTrongCauViet": [
+"monkey",
+"mango",
+"banana"
+]
+},
+{
+"part": "u4-man6",
+"en": "Monkey, banana: they do not start the same.",
+"vi": "“Monkey”, “banana”: hai từ này bắt đầu không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Monkey",
+"banana"
+]
+},
+{
+"part": "u4-man6",
+"en": "You found the letter m!",
+"vi": "Con tìm ra chữ “m” rồi!",
+"tiengAnhTrongCauViet": [
+"m"
+]
+},
+{
+"part": "u4-man6",
+"en": "You looked again, and found the letter m!",
+"vi": "Con nhìn lại và tìm ra chữ “m” rồi!",
+"tiengAnhTrongCauViet": [
+"m"
+]
+},
+{
+"part": "u4-man6",
+"en": "Monkey and mango start with m. Tap the letter m!",
+"vi": "“Monkey” và “mango” bắt đầu bằng chữ “m”. Con chạm vào chữ “m” nhé!",
+"tiengAnhTrongCauViet": [
+"Monkey",
+"mango",
+"m",
+"m"
+]
+},
+{
+"part": "u4-chung",
+"en": "That letter is for goose.",
+"vi": "Chữ đó là chữ đầu của “goose”.",
+"tiengAnhTrongCauViet": [
+"goose"
+]
+},
+{
+"part": "u4-man6",
+"en": "You found the letter for goose!",
+"vi": "Con tìm ra chữ đầu của “goose” rồi!",
+"tiengAnhTrongCauViet": [
+"goose"
+]
+},
+{
+"part": "u4-man6",
+"en": "You looked again, and found the letter for goose!",
+"vi": "Con nhìn lại và tìm ra chữ đầu của “goose” rồi!",
+"tiengAnhTrongCauViet": [
+"goose"
+]
+},
+{
+"part": "u4-man6",
+"en": "Mother goose waves from the river. Which letter does goose start with?",
+"vi": "Ngỗng mẹ vẫy chào từ ngoài sông. “Goose” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Goose"
+]
+},
+{
+"part": "u4-chung",
+"en": "That letter is for monkey.",
+"vi": "Chữ đó là chữ đầu của “monkey”.",
+"tiengAnhTrongCauViet": [
+"monkey"
+]
+},
+{
+"part": "u4-man6",
+"en": "Make a sign for the monkey’s tree. Write m for monkey!",
+"vi": "Mình làm biển cho cây của khỉ nhé. Con viết chữ “m” cho khỉ nào!",
+"tiengAnhTrongCauViet": [
+"m"
+]
+},
+{
+"part": "u4-chung",
+"en": "You wrote the letter m!",
+"vi": "Con viết được chữ “m” rồi!",
+"tiengAnhTrongCauViet": [
+"m"
+]
+},
+{
+"part": "u4-chung",
+"en": "You looked again, and wrote the letter m!",
+"vi": "Con nhìn lại và viết được chữ “m” rồi!",
+"tiengAnhTrongCauViet": [
+"m"
+]
+},
+{
+"part": "u4-man6",
+"en": "Rain! Rain!",
+"vi": "Mưa! Mưa!",
+"polly": true
+},
+{
+"part": "u4-man6",
+"en": "No, Polly: it is an elephant shower!",
+"vi": "Không phải đâu Polly: voi tắm cho bạn đấy!",
+"who": "Lam"
+},
+{
+"part": "u4-man6",
+"en": "The little monkey swings ahead.",
+"vi": "Chú khỉ con đu cành đi trước."
+},
+{
+"part": "u4-man6",
+"en": "It says: come and meet the old elephant!",
+"vi": "Bạn ấy bảo: tới gặp bà voi già đi!",
+"polly": true
+},
+{
+"part": "u4-man6",
+"en": "The little monkey gives Ben a card for the Friends Book.",
+"vi": "Chú khỉ con tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú."
+},
+{
+"part": "u4-man6",
+"en": "A friend card: the little monkey!",
+"vi": "Thẻ bạn thú: chú khỉ con!"
+},
+{
+"part": "u4-man6",
+"en": "Who is hiding? Tap the bushes!",
+"vi": "Ai đang trốn thế? Con chạm vào các bụi cây nhé!"
+},
+{
+"part": "u4-man6",
+"en": "Next, we meet the old elephant.",
+"vi": "Tiếp theo, mình tới gặp bà voi già nhé."
+},
+{
+"part": "u4-man7",
+"en": "By the river sits an old, wise elephant.",
+"vi": "Bên sông có một bà voi già thông thái."
+},
+{
+"part": "u4-man7",
+"en": "She asks: Pip, what does your family look like?",
+"vi": "Bà hỏi: Pip ơi, nhà con trông thế nào?",
+"polly": true
+},
+{
+"part": "u4-man7",
+"en": "To tell about an animal, we name its parts. Tap Lam’s leg!",
+"vi": "Muốn tả một con vật thì mình gọi tên các bộ phận. Con chạm vào chân của Lam nhé!"
+},
+{
+"part": "u4-man7",
+"en": "You found Lam’s leg!",
+"vi": "Con tìm ra chân của Lam rồi!"
+},
+{
+"part": "u4-man7",
+"en": "You looked again, and found Lam’s leg!",
+"vi": "Con nhìn lại và tìm ra chân của Lam rồi!"
+},
+{
+"part": "u4-man7",
+"en": "Now tap Lam’s arm!",
+"vi": "Giờ con chạm vào tay của Lam nhé!"
+},
+{
+"part": "u4-man7",
+"en": "You found Lam’s arm!",
+"vi": "Con tìm ra tay của Lam rồi!"
+},
+{
+"part": "u4-man7",
+"en": "You looked again, and found Lam’s arm!",
+"vi": "Con nhìn lại và tìm ra tay của Lam rồi!"
+},
+{
+"part": "u4-man7",
+"en": "That is his leg.",
+"vi": "Đó là chân."
+},
+{
+"part": "u4-man7",
+"en": "That is his arm.",
+"vi": "Đó là tay."
+},
+{
+"part": "u4-man7",
+"en": "The elephant plays a game. It has wings: who is it?",
+"vi": "Bà voi bày một trò chơi. Nó có cánh: đó là ai?"
+},
+{
+"part": "u4-man7",
+"en": "The bird has wings!",
+"vi": "Con chim có cánh!"
+},
+{
+"part": "u4-man7",
+"en": "It has a long tail: who is it?",
+"vi": "Nó có cái đuôi dài: đó là ai?"
+},
+{
+"part": "u4-man7",
+"en": "The monkey has a long tail!",
+"vi": "Chú khỉ có cái đuôi dài!"
+},
+{
+"part": "u4-man7",
+"en": "It has no legs: who is it?",
+"vi": "Nó không có chân: đó là ai?"
+},
+{
+"part": "u4-man7",
+"en": "The fish has no legs!",
+"vi": "Con cá không có chân!"
+},
+{
+"part": "u4-man7",
+"en": "The bird has wings.",
+"vi": "Con chim có cánh."
+},
+{
+"part": "u4-man7",
+"en": "The monkey has a long tail.",
+"vi": "Chú khỉ có cái đuôi dài."
+},
+{
+"part": "u4-man7",
+"en": "The fish has no legs.",
+"vi": "Con cá không có chân."
+},
+{
+"part": "u4-man7",
+"en": "It can fly: who is it?",
+"vi": "Nó biết bay: đó là ai?"
+},
+{
+"part": "u4-man7",
+"en": "The bird can fly!",
+"vi": "Con chim biết bay!"
+},
+{
+"part": "u4-man7",
+"en": "It can hop: who is it?",
+"vi": "Nó biết nhảy: đó là ai?"
+},
+{
+"part": "u4-man7",
+"en": "The frog can hop!",
+"vi": "Chú ếch biết nhảy!"
+},
+{
+"part": "u4-man7",
+"en": "It can swim: who is it?",
+"vi": "Nó biết bơi: đó là ai?"
+},
+{
+"part": "u4-man7",
+"en": "Yes, it can swim!",
+"vi": "Đúng rồi, bạn ấy biết bơi!"
+},
+{
+"part": "u4-man7",
+"en": "The bird can fly.",
+"vi": "Con chim biết bay."
+},
+{
+"part": "u4-man7",
+"en": "The fish can swim.",
+"vi": "Con cá biết bơi."
+},
+{
+"part": "u4-man7",
+"en": "The frog can hop.",
+"vi": "Chú ếch biết nhảy."
+},
+{
+"part": "u4-man7",
+"en": "It has wings, and it can swim. Who is it?",
+"vi": "Nó có cánh và biết bơi. Đó là ai?"
+},
+{
+"part": "u4-man7",
+"en": "The duck has wings, and it can swim!",
+"vi": "Cô vịt có cánh và biết bơi!"
+},
+{
+"part": "u4-man7",
+"en": "It has long ears, and it can hop. Who is it?",
+"vi": "Nó có đôi tai dài và biết nhảy. Đó là ai?"
+},
+{
+"part": "u4-man7",
+"en": "The rabbit has long ears, and it can hop!",
+"vi": "Bạn thỏ có đôi tai dài và biết nhảy!"
+},
+{
+"part": "u4-man7",
+"en": "It has no legs, and it lives in the forest. Who is it?",
+"vi": "Nó không có chân và sống trong rừng. Đó là ai?"
+},
+{
+"part": "u4-man7",
+"en": "The snake has no legs!",
+"vi": "Chú rắn không có chân!"
+},
+{
+"part": "u4-chung",
+"en": "That is the cow.",
+"vi": "Đó là cô bò."
+},
+{
+"part": "u4-man7",
+"en": "My turn: Pip’s mum has a long tail, and she can hop.",
+"vi": "Tới lượt mình: Mẹ của Pip có cái đuôi dài, và mẹ biết nhảy.",
+"who": "Na"
+},
+{
+"part": "u4-man7",
+"en": "It has a long tail.",
+"vi": "Nó có cái đuôi dài.",
+"who": "Na"
+},
+{
+"part": "u4-man7",
+"en": "The old elephant flaps her big ears: she knows!",
+"vi": "Bà voi già vẫy đôi tai to: bà biết rồi!"
+},
+{
+"part": "u4-man7",
+"en": "She says: big ones with long tails live by the sea!",
+"vi": "Bà bảo: những con to có đuôi dài sống ở phía biển!",
+"polly": true
+},
+{
+"part": "u4-man7",
+"en": "I can fly!",
+"vi": "Mình biết bay!",
+"polly": true
+},
+{
+"part": "u4-man7",
+"en": "I can fly, too!",
+"vi": "Mình cũng biết bay!",
+"who": "Lam"
+},
+{
+"part": "u4-man7",
+"en": "The path splits in three, and the signs have lost their pictures.",
+"vi": "Lối đi rẽ làm ba, mà tranh trên các tấm biển rơi mất hết."
+},
+{
+"part": "u4-man7",
+"en": "Each picture goes on its first letter!",
+"vi": "Tranh nào thì gắn vào chữ đầu của nó!",
+"who": "Ben"
+},
+{
+"part": "u4-man7",
+"en": "Put each picture on the sign with its first letter.",
+"vi": "Con gắn mỗi bức tranh vào tấm biển có chữ đầu của nó nhé."
+},
+{
+"part": "u4-man7",
+"en": "Monkey on m, duck on d, sun on s!",
+"vi": "“Monkey” ở chữ “m”, “duck” ở chữ “d”, “sun” ở chữ “s”!",
+"tiengAnhTrongCauViet": [
+"Monkey",
+"m",
+"duck",
+"d",
+"sun",
+"s"
+]
+},
+{
+"part": "u4-man7",
+"en": "Duck starts with d.",
+"vi": "“Duck” bắt đầu bằng chữ “d”.",
+"tiengAnhTrongCauViet": [
+"Duck",
+"d"
+]
+},
+{
+"part": "u4-man7",
+"en": "Monkey starts with m.",
+"vi": "“Monkey” bắt đầu bằng chữ “m”.",
+"tiengAnhTrongCauViet": [
+"Monkey",
+"m"
+]
+},
+{
+"part": "u4-man7",
+"en": "Sun starts with s.",
+"vi": "“Sun” bắt đầu bằng chữ “s”.",
+"tiengAnhTrongCauViet": [
+"Sun",
+"s"
+]
+},
+{
+"part": "u4-man7",
+"en": "More pictures! Which letter does goat start with?",
+"vi": "Còn tranh nữa này! “Goat” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Goat"
+]
+},
+{
+"part": "u4-chung",
+"en": "Goat starts with g!",
+"vi": "“Goat” bắt đầu bằng chữ “g”!",
+"tiengAnhTrongCauViet": [
+"Goat",
+"g"
+]
+},
+{
+"part": "u4-man7",
+"en": "Which letter does cat start with?",
+"vi": "“Cat” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Cat"
+]
+},
+{
+"part": "u4-man7",
+"en": "Cat starts with c!",
+"vi": "“Cat” bắt đầu bằng chữ “c”!",
+"tiengAnhTrongCauViet": [
+"Cat",
+"c"
+]
+},
+{
+"part": "u4-man7",
+"en": "And which letter does mango start with?",
+"vi": "Còn “mango” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"mango"
+]
+},
+{
+"part": "u4-man7",
+"en": "Mango starts with m!",
+"vi": "“Mango” bắt đầu bằng chữ “m”!",
+"tiengAnhTrongCauViet": [
+"Mango",
+"m"
+]
+},
+{
+"part": "u4-chung",
+"en": "That letter is for goat.",
+"vi": "Chữ đó là chữ đầu của “goat”.",
+"tiengAnhTrongCauViet": [
+"goat"
+]
+},
+{
+"part": "u4-man7",
+"en": "Before we go, take each animal home: farm, pond, or forest?",
+"vi": "Trước khi đi, con đưa từng bạn về nhà nhé: nông trại, ao, hay rừng?"
+},
+{
+"part": "u4-man7",
+"en": "The lion lives in the forest.",
+"vi": "Bác sư tử sống trong rừng."
+},
+{
+"part": "u4-man7",
+"en": "The monkey lives in the forest.",
+"vi": "Chú khỉ sống trong rừng."
+},
+{
+"part": "u4-man7",
+"en": "Sea starts like sun: this way!",
+"vi": "“Sea” bắt đầu giống “sun”: đi lối này!",
+"tiengAnhTrongCauViet": [
+"Sea",
+"sun"
+]
+},
+{
+"part": "u4-man7",
+"en": "We want the sea. Which sign has the first letter of sea?",
+"vi": "Mình muốn ra biển. Tấm biển nào có chữ đầu của “sea”?",
+"tiengAnhTrongCauViet": [
+"sea"
+]
+},
+{
+"part": "u4-man7",
+"en": "It is still an s, upside down!",
+"vi": "Lộn ngược lại vẫn là chữ “s” kìa!",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"s"
+]
+},
+{
+"part": "u4-man7",
+"en": "The old elephant gives Ben a card for the Friends Book.",
+"vi": "Bà voi già tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú."
+},
+{
+"part": "u4-man7",
+"en": "A friend card: the old elephant!",
+"vi": "Thẻ bạn thú: bà voi già!"
+},
+{
+"part": "u4-man7",
+"en": "Play time! Tap the letter signs, and make music!",
+"vi": "Giờ chơi rồi! Con chạm vào các tấm biển chữ để chơi nhạc nhé!"
+},
+{
+"part": "u4-man7",
+"en": "Every sign sings its own note!",
+"vi": "Mỗi tấm biển hát một nốt riêng!"
+},
+{
+"part": "u4-man7",
+"en": "Next, we run down to the sea.",
+"vi": "Tiếp theo, mình chạy ra biển nhé."
+},
+{
+"part": "u4-man8",
+"en": "The forest ends, and there it is: the sea!",
+"vi": "Hết rừng rồi, và kia rồi: biển!"
+},
+{
+"part": "u4-man8",
+"en": "Pip dances on the sand: big, big water!",
+"vi": "Pip nhảy múa trên cát: nước thật là to!"
+},
+{
+"part": "u4-man8",
+"en": "They are like Pip’s, but much bigger!",
+"vi": "Giống dấu chân của Pip, nhưng to hơn nhiều!"
+},
+{
+"part": "u4-man8",
+"en": "It has three toes, and it can hop. Who is it like?",
+"vi": "Nó có ba ngón và biết nhảy. Giống ai nhỉ?"
+},
+{
+"part": "u4-man8",
+"en": "A duck can hop, but its feet are small.",
+"vi": "Vịt cũng nhảy được, nhưng chân vịt bé thôi."
+},
+{
+"part": "u4-man8",
+"en": "A horse has no toes like these.",
+"vi": "Ngựa không có ngón chân như thế này."
+},
+{
+"part": "u4-man8",
+"en": "The footprints go across the rock pools, but the waves moved the stepping stones.",
+"vi": "Dấu chân đi qua vũng đá, nhưng sóng đã xô lệch hết các tảng đá."
+},
+{
+"part": "u4-man8",
+"en": "The stones have numbers, so we can put them back in order.",
+"vi": "Đá có số kìa, mình xếp lại theo thứ tự được.",
+"who": "Ben"
+},
+{
+"part": "u4-man8",
+"en": "Seven comes just after six!",
+"vi": "Số bảy đứng ngay sau số sáu!"
+},
+{
+"part": "u4-man8",
+"en": "Here is stone six. Which number comes just after six?",
+"vi": "Đây là tảng đá số sáu. Số nào đứng ngay sau số sáu?"
+},
+{
+"part": "u4-man8",
+"en": "Five comes before six.",
+"vi": "Số năm đứng trước số sáu."
+},
+{
+"part": "u4-man8",
+"en": "Nine comes later.",
+"vi": "Số chín ở xa hơn."
+},
+{
+"part": "u4-man8",
+"en": "Put the stones in order: one, two, three, four, five.",
+"vi": "Con xếp đá theo thứ tự nhé: một, hai, ba, bốn, năm."
+},
+{
+"part": "u4-man8",
+"en": "One, two, three, four, five: in order!",
+"vi": "Một, hai, ba, bốn, năm: đúng thứ tự rồi!"
+},
+{
+"part": "u4-man8",
+"en": "Look at the number: one, two, three, four, five.",
+"vi": "Con nhìn số nhé: một, hai, ba, bốn, năm."
+},
+{
+"part": "u4-man8",
+"en": "Now the next stones: six, seven, eight, nine, ten.",
+"vi": "Giờ tới các tảng đá tiếp theo: sáu, bảy, tám, chín, mười."
+},
+{
+"part": "u4-man8",
+"en": "Six, seven, eight, nine, ten: in order!",
+"vi": "Sáu, bảy, tám, chín, mười: đúng thứ tự rồi!"
+},
+{
+"part": "u4-man8",
+"en": "Look at the number: six, seven, eight, nine, ten.",
+"vi": "Con nhìn số nhé: sáu, bảy, tám, chín, mười."
+},
+{
+"part": "u4-man8",
+"en": "One, two, three, four, five: hop, hop, across the rock pools!",
+"vi": "Một, hai, ba, bốn, năm: nhảy, nhảy qua vũng đá nào!"
+},
+{
+"part": "u4-man8",
+"en": "Who lives in the ocean? Tap each animal, and listen!",
+"vi": "Ai sống ở biển thế nhỉ? Con chạm vào từng con vật rồi nghe nhé!"
+},
+{
+"part": "u4-man8",
+"en": "This is a crab.",
+"vi": "Đây là “crab”, chú cua.",
+"tiengAnhTrongCauViet": [
+"crab"
+]
+},
+{
+"part": "u4-man8",
+"en": "This is a turtle.",
+"vi": "Đây là “turtle”, bà rùa.",
+"tiengAnhTrongCauViet": [
+"turtle"
+]
+},
+{
+"part": "u4-man8",
+"en": "Fish live in the ocean, too.",
+"vi": "Cá cũng sống ở biển nữa."
+},
+{
+"part": "u4-man8",
+"en": "Who has a house on its back? Tap the turtle!",
+"vi": "Ai cõng cái nhà trên lưng? Con chạm vào bà rùa nhé!"
+},
+{
+"part": "u4-man8",
+"en": "You found the turtle!",
+"vi": "Con tìm ra bà rùa rồi!"
+},
+{
+"part": "u4-man8",
+"en": "You looked again, and found the turtle!",
+"vi": "Con nhìn lại và tìm ra bà rùa rồi!"
+},
+{
+"part": "u4-man8",
+"en": "Tap the crab!",
+"vi": "Con chạm vào chú cua nhé!"
+},
+{
+"part": "u4-man8",
+"en": "You found the crab!",
+"vi": "Con tìm ra chú cua rồi!"
+},
+{
+"part": "u4-man8",
+"en": "You looked again, and found the crab!",
+"vi": "Con nhìn lại và tìm ra chú cua rồi!"
+},
+{
+"part": "u4-man8",
+"en": "That is the crab.",
+"vi": "Đó là chú cua."
+},
+{
+"part": "u4-man8",
+"en": "That is the turtle.",
+"vi": "Đó là bà rùa."
+},
+{
+"part": "u4-man8",
+"en": "My turn: The turtle lives in the ocean.",
+"vi": "Tới lượt mình: Bà rùa sống ở biển.",
+"who": "Na"
+},
+{
+"part": "u4-man8",
+"en": "It lives in the ocean.",
+"vi": "Nó sống ở biển.",
+"who": "Na"
+},
+{
+"part": "u4-man8",
+"en": "Ouch! Ouch!",
+"vi": "Ui! Ui!",
+"polly": true
+},
+{
+"part": "u4-man8",
+"en": "Polly, you took the crab for a ride!",
+"vi": "Polly ơi, bạn chở chú cua đi chơi một vòng rồi kìa!",
+"who": "Lam"
+},
+{
+"part": "u4-man8",
+"en": "Ten, nine, eight, seven!",
+"vi": "Mười, chín, tám, bảy!"
+},
+{
+"part": "u4-man8",
+"en": "A big wave is coming! Ten, nine, eight, and what comes next?",
+"vi": "Một con sóng to đang tới! Mười, chín, tám, rồi tới số mấy?"
+},
+{
+"part": "u4-man8",
+"en": "Not yet! Count back: ten, nine, eight…",
+"vi": "Chưa tới! Đếm lùi nhé: mười, chín, tám…"
+},
+{
+"part": "u4-man8",
+"en": "Nine comes before. Count back: ten, nine, eight…",
+"vi": "Số chín ở phía trước rồi. Đếm lùi nhé: mười, chín, tám…"
+},
+{
+"part": "u4-man8",
+"en": "Count back from ten with us, then jump over the wave!",
+"vi": "Con đếm lùi từ mười cùng cả đội, rồi nhảy qua sóng nhé!"
+},
+{
+"part": "u4-man8",
+"en": "You counted back from ten!",
+"vi": "Con đếm lùi từ mười rồi đấy!"
+},
+{
+"part": "u4-man8",
+"en": "You looked again, and counted back from ten!",
+"vi": "Con nhìn lại và đếm lùi từ mười rồi đấy!"
+},
+{
+"part": "u4-man8",
+"en": "Ten, nine, eight, seven, six, five, four, three, two, one, jump!",
+"vi": "Mười, chín, tám, bảy, sáu, năm, bốn, ba, hai, một, nhảy!"
+},
+{
+"part": "u4-man8",
+"en": "Three crabs here, and two crabs there. Count them all!",
+"vi": "Bên này ba chú cua, bên kia hai chú. Con đếm tất cả nhé!"
+},
+{
+"part": "u4-man8",
+"en": "Three and two make five!",
+"vi": "Ba với hai là năm!"
+},
+{
+"part": "u4-man8",
+"en": "Crab starts like cat. Which letter does crab start with?",
+"vi": "“Crab” bắt đầu giống “cat”. “Crab” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Crab",
+"cat",
+"Crab"
+]
+},
+{
+"part": "u4-man8",
+"en": "Crab starts with c!",
+"vi": "“Crab” bắt đầu bằng chữ “c”!",
+"tiengAnhTrongCauViet": [
+"Crab",
+"c"
+]
+},
+{
+"part": "u4-man8",
+"en": "Turtle starts like ten. Which letter does turtle start with?",
+"vi": "“Turtle” bắt đầu giống “ten”. “Turtle” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Turtle",
+"ten",
+"Turtle"
+]
+},
+{
+"part": "u4-man8",
+"en": "Turtle starts with t!",
+"vi": "“Turtle” bắt đầu bằng chữ “t”!",
+"tiengAnhTrongCauViet": [
+"Turtle",
+"t"
+]
+},
+{
+"part": "u4-man8",
+"en": "That letter is for turtle.",
+"vi": "Chữ đó là chữ đầu của “turtle”.",
+"tiengAnhTrongCauViet": [
+"turtle"
+]
+},
+{
+"part": "u4-man8",
+"en": "That letter is for crab.",
+"vi": "Chữ đó là chữ đầu của “crab”.",
+"tiengAnhTrongCauViet": [
+"crab"
+]
+},
+{
+"part": "u4-man8",
+"en": "The old turtle lifts her head, slowly.",
+"vi": "Bà rùa già từ từ ngẩng đầu lên."
+},
+{
+"part": "u4-man8",
+"en": "She says: your family lives in Fern Cove, just past the rocks!",
+"vi": "Bà bảo: nhà cháu ở Vịnh Dương Xỉ, ngay sau mỏm đá kia!",
+"polly": true
+},
+{
+"part": "u4-man8",
+"en": "The old turtle gives Ben a card for the Friends Book.",
+"vi": "Bà rùa già tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú."
+},
+{
+"part": "u4-man8",
+"en": "A friend card: the old turtle!",
+"vi": "Thẻ bạn thú: bà rùa già!"
+},
+{
+"part": "u4-man8",
+"en": "Play time! Tap the jumping fish!",
+"vi": "Giờ chơi rồi! Con chạm vào những con cá đang nhảy nhé!"
+},
+{
+"part": "u4-man8",
+"en": "Splash! You found eight fish.",
+"vi": "Tõm! Con tìm được tám con cá."
+},
+{
+"part": "u4-man8",
+"en": "Next is Fern Cove: Pip is almost home!",
+"vi": "Tiếp theo là Vịnh Dương Xỉ: Pip sắp về tới nhà rồi!"
+},
+{
+"part": "u4-man9",
+"en": "Past the rocks: giant ferns, a quiet cove, and big footprints.",
+"vi": "Qua mỏm đá: dương xỉ khổng lồ, một cái vịnh yên ả và những dấu chân to."
+},
+{
+"part": "u4-man9",
+"en": "Pip calls: pip, pip!",
+"vi": "Pip gọi: píp, píp!"
+},
+{
+"part": "u4-man9",
+"en": "Pip, my little Pip!",
+"vi": "Pip, Pip bé bỏng của mẹ!"
+},
+{
+"part": "u4-man9",
+"en": "It is Pip’s mum, and she was looking for Pip, too!",
+"vi": "Đó là mẹ của Pip, mẹ cũng đang đi tìm Pip!"
+},
+{
+"part": "u4-man9",
+"en": "Pip is home, and I feel happy.",
+"vi": "Pip về tới nhà rồi, mình thấy vui.",
+"who": "Lam"
+},
+{
+"part": "u4-man9",
+"en": "I feel happy.",
+"vi": "Mình thấy vui.",
+"who": "Lam"
+},
+{
+"part": "u4-man9",
+"en": "When mum ran to look for Pip, six eggs rolled out of the nests.",
+"vi": "Lúc mẹ chạy đi tìm Pip, sáu quả trứng đã lăn ra khỏi tổ."
+},
+{
+"part": "u4-man9",
+"en": "We can put them back!",
+"vi": "Tụi mình xếp lại giúp mẹ nhé!",
+"who": "Na"
+},
+{
+"part": "u4-man9",
+"en": "Put the eggs back: the same number in each nest.",
+"vi": "Con xếp trứng về tổ nhé: hai tổ phải có số trứng bằng nhau."
+},
+{
+"part": "u4-man9",
+"en": "Two equal groups: three eggs, and three eggs!",
+"vi": "Hai nhóm bằng nhau: ba quả, và ba quả!"
+},
+{
+"part": "u4-man9",
+"en": "Two groups of three!",
+"vi": "Hai nhóm, mỗi nhóm ba quả!"
+},
+{
+"part": "u4-man9",
+"en": "Two groups of eggs. How many eggs in each group?",
+"vi": "Có hai nhóm trứng. Mỗi nhóm có mấy quả?"
+},
+{
+"part": "u4-man9",
+"en": "Two is the number of nests.",
+"vi": "Hai là số tổ."
+},
+{
+"part": "u4-man9",
+"en": "Six is all the eggs together.",
+"vi": "Sáu là tất cả số trứng."
+},
+{
+"part": "u4-man9",
+"en": "A new little one! It thinks Polly is its mum.",
+"vi": "Một em bé mới nở! Em tưởng Polly là mẹ."
+},
+{
+"part": "u4-man9",
+"en": "Not me! Not me!",
+"vi": "Không phải mình! Không phải mình!",
+"polly": true
+},
+{
+"part": "u4-man9",
+"en": "Four fern leaves for two little ones. Make two equal groups!",
+"vi": "Bốn chiếc lá dương xỉ cho hai em nhỏ. Con chia thành hai nhóm bằng nhau nhé!"
+},
+{
+"part": "u4-man9",
+"en": "Two equal groups: two leaves, and two leaves!",
+"vi": "Hai nhóm bằng nhau: hai lá, và hai lá!"
+},
+{
+"part": "u4-man9",
+"en": "Mum makes a thank-you feast for all the friends.",
+"vi": "Mẹ Pip mở tiệc cảm ơn tất cả các bạn."
+},
+{
+"part": "u4-man9",
+"en": "Give each friend the food it eats.",
+"vi": "Con đưa cho mỗi bạn món mà bạn ấy ăn nhé."
+},
+{
+"part": "u4-man9",
+"en": "Everyone has the food they eat!",
+"vi": "Bạn nào cũng có món của mình rồi!"
+},
+{
+"part": "u4-man9",
+"en": "The rabbit eats carrots.",
+"vi": "Bạn thỏ ăn cà rốt."
+},
+{
+"part": "u4-man9",
+"en": "The monkey eats bananas.",
+"vi": "Chú khỉ ăn chuối."
+},
+{
+"part": "u4-man9",
+"en": "The cat eats fish.",
+"vi": "Cô mèo ăn cá."
+},
+{
+"part": "u4-man9",
+"en": "Pip eats leaves.",
+"vi": "Pip ăn lá cây."
+},
+{
+"part": "u4-man9",
+"en": "The cow came, too! What does the cow eat?",
+"vi": "Cô bò cũng tới dự tiệc! Cô bò ăn gì nhỉ?"
+},
+{
+"part": "u4-man9",
+"en": "The cow eats grass!",
+"vi": "Cô bò ăn cỏ!"
+},
+{
+"part": "u4-man9",
+"en": "And what does Pip’s mum eat?",
+"vi": "Còn mẹ của Pip ăn gì?"
+},
+{
+"part": "u4-man9",
+"en": "Pip’s mum eats leaves!",
+"vi": "Mẹ của Pip ăn lá cây!"
+},
+{
+"part": "u4-man9",
+"en": "That is grass.",
+"vi": "Đó là cỏ."
+},
+{
+"part": "u4-man9",
+"en": "Those are fern leaves.",
+"vi": "Đó là lá dương xỉ."
+},
+{
+"part": "u4-man9",
+"en": "More friends are coming. Who swims here?",
+"vi": "Còn nhiều bạn đang tới nữa. Bạn nào bơi tới?"
+},
+{
+"part": "u4-man9",
+"en": "The turtle swims!",
+"vi": "Bà rùa bơi tới!"
+},
+{
+"part": "u4-man9",
+"en": "Who flies here?",
+"vi": "Bạn nào bay tới?"
+},
+{
+"part": "u4-man9",
+"en": "The bird flies!",
+"vi": "Con chim bay tới!"
+},
+{
+"part": "u4-man9",
+"en": "And who hops here?",
+"vi": "Còn bạn nào nhảy tới?"
+},
+{
+"part": "u4-man9",
+"en": "The frog hops!",
+"vi": "Chú ếch nhảy tới!"
+},
+{
+"part": "u4-man9",
+"en": "The bird flies.",
+"vi": "Con chim thì bay."
+},
+{
+"part": "u4-man9",
+"en": "The turtle swims.",
+"vi": "Bà rùa thì bơi."
+},
+{
+"part": "u4-man9",
+"en": "The frog hops.",
+"vi": "Chú ếch thì nhảy."
+},
+{
+"part": "u4-man9",
+"en": "I like leaves, too!",
+"vi": "Mình cũng thích lá cây!",
+"who": "Lam"
+},
+{
+"part": "u4-man9",
+"en": "Yuck, so bitter!",
+"vi": "Eo ơi, đắng quá!",
+"who": "Lam"
+},
+{
+"part": "u4-man9",
+"en": "Pip’s mum wants ten leaves for the feast. Give her ten, then ring the bell!",
+"vi": "Mẹ Pip cần mười chiếc lá cho bữa tiệc. Con đưa mẹ mười chiếc, xong thì rung chuông nhé!"
+},
+{
+"part": "u4-man9",
+"en": "You gave Pip’s mum ten leaves!",
+"vi": "Con đưa mẹ Pip đúng mười chiếc lá!"
+},
+{
+"part": "u4-man9",
+"en": "You looked again, and gave Pip’s mum ten leaves!",
+"vi": "Con nhìn lại và đưa mẹ Pip đúng mười chiếc lá!"
+},
+{
+"part": "u4-man9",
+"en": "Not ten yet! Count, and give some more.",
+"vi": "Chưa đủ mười đâu! Con đếm rồi đưa thêm nhé."
+},
+{
+"part": "u4-man9",
+"en": "Ten is enough! Now ring the bell.",
+"vi": "Mười chiếc là đủ rồi! Giờ con rung chuông nhé."
+},
+{
+"part": "u4-man9",
+"en": "The little ones play with the number stones. Tap them in order, from one to ten!",
+"vi": "Hai em nhỏ lấy đá số ra chơi. Con chạm theo thứ tự, từ một tới mười nhé!"
+},
+{
+"part": "u4-man9",
+"en": "From one to ten: in order!",
+"vi": "Từ một tới mười: đúng thứ tự rồi!"
+},
+{
+"part": "u4-chung",
+"en": "Look for the next number.",
+"vi": "Con tìm số tiếp theo nhé."
+},
+{
+"part": "u4-man9",
+"en": "We followed the water. Where did we go first?",
+"vi": "Mình đã đi theo dòng nước. Mình tới đâu trước tiên?"
+},
+{
+"part": "u4-man9",
+"en": "First, we went to the farm!",
+"vi": "Trước tiên, mình tới nông trại!"
+},
+{
+"part": "u4-man9",
+"en": "And where did we go last?",
+"vi": "Còn cuối cùng mình tới đâu?"
+},
+{
+"part": "u4-man9",
+"en": "Last, we came to the ocean!",
+"vi": "Cuối cùng, mình ra tới biển!"
+},
+{
+"part": "u4-man9",
+"en": "Where does the frog live?",
+"vi": "Chú ếch sống ở đâu?"
+},
+{
+"part": "u4-man9",
+"en": "That is the ocean.",
+"vi": "Đó là biển."
+},
+{
+"part": "u4-man9",
+"en": "Pip is home, with mum and the new little ones.",
+"vi": "Pip đã về nhà, bên mẹ và các em mới nở."
+},
+{
+"part": "u4-man9",
+"en": "Mum says: thank you, friends, stay for the party!",
+"vi": "Mẹ Pip bảo: cảm ơn các bạn, ở lại dự tiệc nhé!",
+"polly": true
+},
+{
+"part": "u4-man9",
+"en": "Pip’s mum gives Ben the last card for the Friends Book.",
+"vi": "Mẹ Pip tặng Ben tấm thẻ cuối cùng để dán vào Sổ Bạn Thú."
+},
+{
+"part": "u4-man9",
+"en": "The last friend card: Pip’s mum!",
+"vi": "Thẻ bạn thú cuối cùng: mẹ của Pip!"
+},
+{
+"part": "u4-man9",
+"en": "The little ones are hiding. Tap the rocks!",
+"vi": "Các em Pip đang trốn. Con chạm vào các tảng đá nhé!"
+},
+{
+"part": "u4-man9",
+"en": "Peekaboo! You found Pip’s little ones!",
+"vi": "Ú oà! Con tìm ra các em của Pip rồi!"
+},
+{
+"part": "u4-man9",
+"en": "Next: a party at the cove!",
+"vi": "Tiếp theo: mở tiệc bên vịnh nào!"
+},
+{
+"part": "u4-man10",
+"en": "Evening at Fern Cove: a party for Pip!",
+"vi": "Buổi chiều ở Vịnh Dương Xỉ: mở tiệc mừng Pip!"
+},
+{
+"part": "u4-man10",
+"en": "All our animal friends are here.",
+"vi": "Các bạn thú của tụi mình tới đủ cả rồi.",
+"who": "Lam"
+},
+{
+"part": "u4-man10",
+"en": "Say hello to Pip’s mum, one at a time. Tap a friend!",
+"vi": "Từng bạn chào mẹ Pip nhé. Con chạm vào một bạn!"
+},
+{
+"part": "u4-man10",
+"en": "My turn: hello, I am Lam.",
+"vi": "Tới lượt cháu: cháu chào cô, cháu là Lam.",
+"who": "Lam"
+},
+{
+"part": "u4-man10",
+"en": "My turn: hello, I am Na.",
+"vi": "Tới lượt cháu: cháu chào cô, cháu là Na.",
+"who": "Na"
+},
+{
+"part": "u4-man10",
+"en": "My turn: hello, I am Ben.",
+"vi": "Tới lượt cháu: cháu chào cô, cháu là Ben.",
+"who": "Ben"
+},
+{
+"part": "u4-man10",
+"en": "Hello, Pip’s mum!",
+"vi": "Cháu chào mẹ của Pip ạ!",
+"who": "Na"
+},
+{
+"part": "u4-man10",
+"en": "Every guest gets a name card. Which letter does monkey start with?",
+"vi": "Khách nào cũng có thẻ tên. “Monkey” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Monkey"
+]
+},
+{
+"part": "u4-man10",
+"en": "Monkey starts with m!",
+"vi": "“Monkey” bắt đầu bằng chữ “m”!",
+"tiengAnhTrongCauViet": [
+"Monkey",
+"m"
+]
+},
+{
+"part": "u4-man10",
+"en": "Which letter does goat start with?",
+"vi": "“Goat” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Goat"
+]
+},
+{
+"part": "u4-man10",
+"en": "And which letter does dog start with?",
+"vi": "Còn “dog” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"dog"
+]
+},
+{
+"part": "u4-man10",
+"en": "Dog starts with d!",
+"vi": "“Dog” bắt đầu bằng chữ “d”!",
+"tiengAnhTrongCauViet": [
+"Dog",
+"d"
+]
+},
+{
+"part": "u4-man10",
+"en": "Write the monkey’s letter on its name card: m!",
+"vi": "Con viết chữ của chú khỉ lên thẻ tên nhé: chữ “m”!",
+"tiengAnhTrongCauViet": [
+"m"
+]
+},
+{
+"part": "u4-man10",
+"en": "Count back from ten to start the music! Tap ten, then nine, and on down to one.",
+"vi": "Mình đếm lùi từ mười để mở nhạc nhé! Con chạm số mười, rồi chín, cứ thế tới một."
+},
+{
+"part": "u4-man10",
+"en": "Ten down to one: music!",
+"vi": "Từ mười về một: mở nhạc nào!"
+},
+{
+"part": "u4-man10",
+"en": "Count back: ten, nine, eight, and on down.",
+"vi": "Đếm lùi nhé: mười, chín, tám, cứ thế đi xuống."
+},
+{
+"part": "u4-man10",
+"en": "Six!",
+"vi": "Sáu!"
+},
+{
+"part": "u4-man10",
+"en": "Seven!",
+"vi": "Bảy!"
+},
+{
+"part": "u4-man10",
+"en": "Eight!",
+"vi": "Tám!"
+},
+{
+"part": "u4-man10",
+"en": "Nine!",
+"vi": "Chín!"
+},
+{
+"part": "u4-man10",
+"en": "Ten!",
+"vi": "Mười!"
+},
+{
+"part": "u4-man10",
+"en": "Six cakes, two plates. Make two equal groups!",
+"vi": "Sáu cái bánh, hai cái đĩa. Con chia thành hai nhóm bằng nhau nhé!"
+},
+{
+"part": "u4-man10",
+"en": "Two equal groups of three!",
+"vi": "Hai nhóm bằng nhau, mỗi nhóm ba cái!"
+},
+{
+"part": "u4-man10",
+"en": "Party game: take each animal home. Farm, or ocean?",
+"vi": "Trò của bữa tiệc: con đưa từng bạn về nhà. Nông trại hay biển?"
+},
+{
+"part": "u4-man10",
+"en": "The horse lives on the farm.",
+"vi": "Chú ngựa sống ở nông trại."
+},
+{
+"part": "u4-man10",
+"en": "The crab lives in the ocean.",
+"vi": "Chú cua sống ở biển."
+},
+{
+"part": "u4-man10",
+"en": "The turtle lives in the ocean.",
+"vi": "Bà rùa sống ở biển."
+},
+{
+"part": "u4-man10",
+"en": "The monkey wants eight bananas for the party. Give eight, then ring the bell!",
+"vi": "Chú khỉ muốn tám quả chuối cho bữa tiệc. Con đưa tám quả, xong thì rung chuông nhé!"
+},
+{
+"part": "u4-man10",
+"en": "You gave the monkey eight bananas!",
+"vi": "Con đưa chú khỉ đúng tám quả chuối!"
+},
+{
+"part": "u4-man10",
+"en": "You looked again, and gave the monkey eight bananas!",
+"vi": "Con nhìn lại và đưa chú khỉ đúng tám quả chuối!"
+},
+{
+"part": "u4-man10",
+"en": "Eight is enough! Now ring the bell.",
+"vi": "Tám quả là đủ rồi! Giờ con rung chuông nhé."
+},
+{
+"part": "u4-man10",
+"en": "The friends sing! Who says moo?",
+"vi": "Các bạn hát lên nào! Ai kêu “moo”?",
+"tiengAnhTrongCauViet": [
+"moo"
+]
+},
+{
+"part": "u4-man10",
+"en": "You found the cow!",
+"vi": "Con tìm ra cô bò rồi!"
+},
+{
+"part": "u4-man10",
+"en": "You looked again, and found the cow!",
+"vi": "Con nhìn lại và tìm ra cô bò rồi!"
+},
+{
+"part": "u4-man10",
+"en": "Who says quack?",
+"vi": "Ai kêu “quack”?",
+"tiengAnhTrongCauViet": [
+"quack"
+]
+},
+{
+"part": "u4-man10",
+"en": "And tap the monkey!",
+"vi": "Con chạm vào chú khỉ nữa nhé!"
+},
+{
+"part": "u4-man10",
+"en": "A race to the cake! First tap the bird, then the frog, last the turtle.",
+"vi": "Thi chạy tới chỗ bánh! Trước tiên con chạm con chim, sau đó chú ếch, cuối cùng bà rùa."
+},
+{
+"part": "u4-man10",
+"en": "Not yet! First the bird, then the frog, last the turtle.",
+"vi": "Chưa đúng! Trước tiên con chim, sau đó chú ếch, cuối cùng bà rùa."
+},
+{
+"part": "u4-man10",
+"en": "Presents for Pip! Tap the box.",
+"vi": "Quà cho Pip đây! Con chạm vào cái hộp nhé."
+},
+{
+"part": "u4-man10",
+"en": "Tap the can!",
+"vi": "Con chạm vào cái lon nhé!"
+},
+{
+"part": "u4-man10",
+"en": "And tap the ball!",
+"vi": "Con chạm vào quả bóng nữa nhé!"
+},
+{
+"part": "u4-man10",
+"en": "Two cakes here, and two cakes there. Count them all!",
+"vi": "Bên này hai cái bánh, bên kia hai cái. Con đếm tất cả nhé!"
+},
+{
+"part": "u4-man10",
+"en": "Two and two make four!",
+"vi": "Hai với hai là bốn!"
+},
+{
+"part": "u4-man10",
+"en": "Name cards for the party! Which letter does duck start with?",
+"vi": "Làm thẻ tên cho bữa tiệc nào! “Duck” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Duck"
+]
+},
+{
+"part": "u4-man10",
+"en": "Duck starts with d!",
+"vi": "“Duck” bắt đầu bằng chữ “d”!",
+"tiengAnhTrongCauViet": [
+"Duck",
+"d"
+]
+},
+{
+"part": "u4-man10",
+"en": "Which letter does goose start with?",
+"vi": "“Goose” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"Goose"
+]
+},
+{
+"part": "u4-man10",
+"en": "Goose starts with g!",
+"vi": "“Goose” bắt đầu bằng chữ “g”!",
+"tiengAnhTrongCauViet": [
+"Goose",
+"g"
+]
+},
+{
+"part": "u4-man10",
+"en": "And which letter does cow start with?",
+"vi": "Còn “cow” bắt đầu bằng chữ nào?",
+"tiengAnhTrongCauViet": [
+"cow"
+]
+},
+{
+"part": "u4-man10",
+"en": "Cow starts with c!",
+"vi": "“Cow” bắt đầu bằng chữ “c”!",
+"tiengAnhTrongCauViet": [
+"Cow",
+"c"
+]
+},
+{
+"part": "u4-man10",
+"en": "It has four legs, and it can hop. Who is it?",
+"vi": "Nó có bốn chân và biết nhảy. Đó là ai?"
+},
+{
+"part": "u4-man10",
+"en": "The frog has four legs, and it can hop!",
+"vi": "Chú ếch có bốn chân và biết nhảy!"
+},
+{
+"part": "u4-man10",
+"en": "It has wings. It can fly. Who is it?",
+"vi": "Nó có cánh. Nó biết bay. Đó là ai?"
+},
+{
+"part": "u4-man10",
+"en": "The bird has wings, and it can fly!",
+"vi": "Con chim có cánh và biết bay!"
+},
+{
+"part": "u4-man10",
+"en": "The bird has wings, and it can fly.",
+"vi": "Con chim có cánh và biết bay."
+},
+{
+"part": "u4-man10",
+"en": "The fish has no legs, and it can swim.",
+"vi": "Con cá không có chân và biết bơi."
+},
+{
+"part": "u4-man10",
+"en": "The frog has four legs, and it can hop.",
+"vi": "Chú ếch có bốn chân và biết nhảy."
+},
+{
+"part": "u4-man10",
+"en": "The number stones! Tap them in order, from one to five.",
+"vi": "Đá số đây! Con chạm theo thứ tự, từ một tới năm nhé."
+},
+{
+"part": "u4-man10",
+"en": "From one to five: in order!",
+"vi": "Từ một tới năm: đúng thứ tự rồi!"
+},
+{
+"part": "u4-man10",
+"en": "Time to eat! What does the monkey eat?",
+"vi": "Tới giờ ăn rồi! Chú khỉ ăn gì nhỉ?"
+},
+{
+"part": "u4-man10",
+"en": "The monkey eats bananas!",
+"vi": "Chú khỉ ăn chuối!"
+},
+{
+"part": "u4-man10",
+"en": "What does the rabbit eat?",
+"vi": "Bạn thỏ ăn gì?"
+},
+{
+"part": "u4-man10",
+"en": "The rabbit eats carrots!",
+"vi": "Bạn thỏ ăn cà rốt!"
+},
+{
+"part": "u4-man10",
+"en": "And what does the cat eat?",
+"vi": "Còn cô mèo ăn gì?"
+},
+{
+"part": "u4-man10",
+"en": "The cat eats fish!",
+"vi": "Cô mèo ăn cá!"
+},
+{
+"part": "u4-man10",
+"en": "Those are carrots.",
+"vi": "Đó là cà rốt."
+},
+{
+"part": "u4-man10",
+"en": "Those are bananas.",
+"vi": "Đó là chuối."
+},
+{
+"part": "u4-man10",
+"en": "So many eggs at the cove! Tap each one, and count.",
+"vi": "Ở vịnh nhiều trứng quá! Con chạm vào từng quả và đếm nhé."
+},
+{
+"part": "u4-man10",
+"en": "You counted nine eggs!",
+"vi": "Con đếm được chín quả trứng!"
+},
+{
+"part": "u4-man10",
+"en": "You looked again, and counted nine eggs!",
+"vi": "Con nhìn lại và đếm được chín quả trứng!"
+},
+{
+"part": "u4-man10",
+"en": "You found the number nine!",
+"vi": "Con tìm ra số chín rồi!"
+},
+{
+"part": "u4-man10",
+"en": "You looked again, and found the number nine!",
+"vi": "Con nhìn lại và tìm ra số chín rồi!"
+},
+{
+"part": "u4-man10",
+"en": "Which number is nine?",
+"vi": "Số nào là số chín?"
+},
+{
+"part": "u4-man10",
+"en": "That is eight.",
+"vi": "Đó là số tám."
+},
+{
+"part": "u4-man10",
+"en": "Sing and dance with us!",
+"vi": "Con hát và nhảy cùng cả đội nhé!"
+},
+{
+"part": "u4-man10",
+"en": "You sang and danced with everyone!",
+"vi": "Con hát và nhảy cùng mọi người rồi!"
+},
+{
+"part": "u4-man10",
+"en": "You looked again, and sang and danced with everyone!",
+"vi": "Con nhìn lại và hát và nhảy cùng mọi người rồi!"
+},
+{
+"part": "u4-man10",
+"en": "Old MacDonald had a farm, E-I-E-I-O!",
+"vi": "“Old MacDonald had a farm, E-I-E-I-O!”",
+"tiengAnhTrongCauViet": [
+"Old MacDonald had a farm, E-I-E-I-O!"
+]
+},
+{
+"part": "u4-man10",
+"en": "And on that farm he had a cow: moo, moo!",
+"vi": "“And on that farm he had a cow: moo, moo!”",
+"tiengAnhTrongCauViet": [
+"And on that farm he had a cow: moo, moo!"
+]
+},
+{
+"part": "u4-man10",
+"en": "We took Pip home, and I feel proud.",
+"vi": "Tụi mình đưa được Pip về nhà, mình thấy tự hào.",
+"who": "Lam"
+},
+{
+"part": "u4-man10",
+"en": "I feel proud.",
+"vi": "Mình thấy tự hào.",
+"who": "Lam"
+},
+{
+"part": "u4-man10",
+"en": "Pip’s mum gives the team a bag of seeds from the cove.",
+"vi": "Mẹ Pip tặng cả đội một túi hạt giống của vịnh."
+},
+{
+"part": "u4-man10",
+"en": "We will plant them at the Playground!",
+"vi": "Tụi mình sẽ gieo ở Sân chơi!",
+"who": "Na"
+},
+{
+"part": "u4-man10",
+"en": "Ben puts a photo of Pip’s family in the Friends Book.",
+"vi": "Ben dán ảnh cả nhà Pip vào Sổ Bạn Thú."
+},
+{
+"part": "u4-man10",
+"en": "Pip yawns, and curls up next to mum.",
+"vi": "Pip ngáp rồi cuộn mình nằm cạnh mẹ."
+},
+{
+"part": "u4-man10",
+"en": "Good night, Pip: you are home.",
+"vi": "Chúc Pip ngủ ngon: Pip về nhà rồi."
+},
+{
+"part": "u4-man10",
+"en": "Pip will come and play again soon.",
+"vi": "Pip sẽ sớm quay lại chơi với tụi mình.",
+"who": "Ben"
+},
+{
+"part": "u4-man10",
+"en": "And what will grow from the seeds?",
+"vi": "Còn túi hạt giống kia sẽ mọc lên cây gì nhỉ?"
+},
+{
+"part": "u4-man10",
+"en": "A photo for the Friends Book: Pip’s family!",
+"vi": "Tấm ảnh dán vào Sổ Bạn Thú: cả nhà Pip!"
+},
+{
+"part": "u4-man10",
+"en": "Play time! Tap the sky, and make fireworks!",
+"vi": "Giờ chơi rồi! Con chạm lên trời để bắn pháo hoa nhé!"
+},
+{
+"part": "u4-man10",
+"en": "Boom! What a party for Pip!",
+"vi": "Bùm! Bữa tiệc của Pip vui quá!"
+},
+{
+"part": "u4-man10",
+"en": "See you soon, Pip!",
+"vi": "Hẹn sớm gặp lại nhé, Pip!"
+}
+]

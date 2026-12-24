@@ -14,21 +14,21 @@ try:
         D = pg.evaluate("""()=>({common:U4.COMMON, levels:window.__u4.L.map((L,i)=>({i,key:L.key,en:L.en,vi:L.vi,clue:L.clue,pool:L.pool||null,lines:window.__u4.lines(L),pages:window.__u4.walk(L,!!L.pool)}))})"""); b.close()
 finally:
     srv.terminate()
-KIND = {'doc': 'Đọc', 'xem': 'Xem', 'lam': 'Làm', 'the': 'Thẻ'}; WHO = {'C': 'Chồi', 'P': 'Polly', 'Lam': 'Lam', 'Na': 'Na', 'Ben': 'Ben', 'Bac': 'Bác'}
+KIND = {'doc': 'Đọc', 'xem': 'Xem', 'lam': 'Làm', 'the': 'Thẻ'}; WHO = {'C': 'Chồi', 'P': 'Polly', 'Lam': 'Lam', 'Na': 'Na', 'Ben': 'Ben', 'Bac': 'Bác', 'Mum': 'Mẹ Pip', 'Dog': 'Chó', 'Cat': 'Mèo', 'Bird': 'Chim', 'Cow': 'Bò', 'Pig': 'Lợn', 'Horse': 'Ngựa', 'Duck': 'Vịt'}
 def head(li):   # what the chapter teaches: the comment at the top of its file
     src = open(os.path.join(ROOT, 'u4-thu', 'src', f'man-{li:02d}.js'), encoding='utf-8').read(); m = re.match(r'/\*(.*?)\*/', src, re.S)
     return [x.strip() for x in m.group(1).strip().split('\n')] if m else []
 out = os.path.join(ROOT, 'docs', 'u4', 'huong-a-trang'); os.makedirs(out, exist_ok=True)
 for f in os.listdir(out):
     if f.startswith('man-'): os.remove(os.path.join(out, f))
-idx = ['# Hướng A · Dấu chân trên đồi: truyện chia trang', '',
+idx = ['# Hướng A · Theo dòng nước về nhà: truyện chia trang', '',
        'Các file trong thư mục này do `tools/u4/xuat.py` viết ra từ chính dữ liệu màn của bản thử (`u4-thu/src/man-NN.js`), nên lời ở đây luôn trùng với lời trong app. Sửa lời thì sửa trong file màn, rồi chạy `python3 tools/u4/build.py && python3 tools/u4/xuat.py`.', '',
        '## Cách đọc', '',
        '- **Đọc**: trang truyện, tối đa 2 câu, bé nghe rồi lật trang. **Xem**: trang chỉ xem (cảnh chuyển động, cảnh hài). **Làm**: bé làm việc của trang, làm xong góc lật trang mới hiện.',
        '- Mỗi dòng lời: người nói, câu tiếng Anh, rồi câu tiếng Việt in nghiêng. Từ mới của màn nằm giữa hai dấu sao trong file màn và được tô trên màn hình.',
        '- "→ Bé …" là một lần bé làm. Trước mỗi lần bé làm có tối đa 2 câu (kiểm bằng `tools/u4/kiem_cau.py`).',
        '- "Nếu chọn sai" là câu Chồi chỉ nói khi bé chọn sai lựa chọn đó.', '',
-       '## Đúng, sai chung cho mọi trang Làm (luật phiếu #6)', '',
+       '## Đúng, sai chung cho mọi trang Làm (luật phiếu #6, giữ nguyên ở phiếu #9)', '',
        '- Lựa chọn chạm được ngay khi câu hỏi bắt đầu. Bé chọn đúng trước khi câu hỏi hết: câu hỏi dừng, Chồi khen luôn.',
        '- Bé chọn sai trước khi câu hỏi hết: không tính là sai. Chồi nói "Listen!" rồi đọc lại câu hỏi.',
        '- Bé chọn sai sau khi câu hỏi hết: Chồi nói lựa chọn đó là gì, rồi "Try again!". Sai lần thứ hai: bàn tay tới chỉ đáp án và ở lại đó.',
@@ -43,10 +43,10 @@ for L in D['levels']:
     if L['pool']: note = f"{len([P for P in pages if not P['n'].startswith('Trạm theo')])} trang cố định + 2 trong {len(L['pool'])} trạm theo dữ liệu"
     else: note = f"{len(pages)} ({cnt['doc']} / {cnt['xem']} / {cnt['lam']})"; tot.update(cnt)
     idx.append(f"| {li} | {L['vi']} · {L['en']} | {note} | {H[1] if len(H) > 1 else ''} | [{fn}]({fn}) |")
-    md = [f"# Màn {li} · {L['vi']} ({L['en']})", ''] + [h for h in H[1:]] + ['', f"Thẻ manh mối cuối màn: “{L['clue'][1]}” · *{L['clue'][2]}*", '']
+    md = [f"# Màn {li} · {L['vi']} ({L['en']})", ''] + [h for h in H[1:]] + ['', f"Thẻ bạn thú cuối màn: “{L['clue'][1]}” · *{L['clue'][2]}*", '']
     if L['pool']: md += ['Màn ôn: bốn trạm đầu luôn có. Hai trạm tiếp theo app chọn theo những điều bé chọn sai nhiều nhất ở Màn 0–9 (chưa có dữ liệu thì lấy "giác quan" và "đếm"). Dưới đây in đủ mọi trạm có thể gặp.', '']
     for pi, P in enumerate(L['pages']):
-        t = '## Thẻ manh mối' if P['t'] == 'the' else ('## ' + P['n'] + ' (chơi tự do, không có đúng sai)') if P['t'] == 'thuong' else f"## Trang {pi + 1} · {KIND[P['t']]} · {P['n']}" + (' · cảnh hài' if P.get('funny') else '')
+        t = '## Thẻ bạn thú' if P['t'] == 'the' else ('## ' + P['n'] + ' (chơi tự do, không có đúng sai)') if P['t'] == 'thuong' else f"## Trang {pi + 1} · {KIND[P['t']]} · {P['n']}" + (' · cảnh hài' if P.get('funny') else '')
         md.append(t)
         if P['sk']: md.append('Kỹ năng: ' + ', '.join(f'`{k}`' for k in P['sk']))
         md.append('')
