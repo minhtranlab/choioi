@@ -270,7 +270,7 @@ async function u6tapAll(els,onTap,{inOrder=false,kind='tap',think=false}={}){ co
 U6.lastW=-1e9; const u6burstW=()=>{ const now=performance.now(); if(now-U6.lastW<1500*Math.max(.05,SPEED)) return true; U6.lastW=now; return false };
 const u6lab=(m,id)=>m?(Array.isArray(m)?m:m[id]):null;
 /* lines the frame itself says (for voice/pending-unit6.json) */
-U6.SIGN_T=[['Trace the first letter of your name, from the green dot!','Con tô chữ đầu của tên mình nhé, bắt đầu từ chấm xanh!'],['Sign the ticket: trace your letter!','Con ký tên lên tấm vé nhé: tô chữ của con!'],['You wrote the first letter of your name!','Con viết được chữ đầu của tên mình rồi!']];
+U6.SIGN_T=[['Sign the ticket: trace your name, from the green dot!','Con ký tên lên tấm vé nhé: tô tên mình, bắt đầu từ chấm xanh!'],['Sign the ticket: trace your name!','Con ký tên lên tấm vé nhé: tô tên của con!'],['You wrote your name!','Con viết được tên mình rồi!']];
 U6.COMMON=[['C','Listen!','Con nghe nhé!'],['C','Try again!','Con thử lại nhé!'],['C','Turn the page!','Con lật trang nhé!'],['C','Tap the microphone, and say it!','Con chạm vào micro rồi nói nhé!'],['C','Let’s say it together!','Mình cùng nói nhé!'],['C','Listen! That’s you!','Nghe này, giọng của con đấy!'],
   ['C','This is your name! Tap your name.','Đây là tên của con! Con chạm vào tên mình nhé.'],['C','Now tap your name!','Giờ con chạm vào tên mình nhé!'],['C','That is a friend’s name.','Đó là tên của một bạn khác.'],['C','You found your name!','Con tìm ra tên mình rồi!'],['C','You looked again, and found your name!','Con nhìn lại và tìm ra tên mình rồi!'],
   ['P','Hello! Hello!','Xin chào! Xin chào!'],['Lam','Hi! I’m Lam!','Chào bạn! Mình là Lam!'],['Na','Hi! I’m Na!','Chào bạn! Mình là Na!'],['Ben','Hi! I’m Ben!','Chào bạn! Mình là Ben!'],['C','Keep your finger on it. Hold, hold, hold!','Con giữ ngón tay thật lâu nhé. Giữ, giữ, giữ!'],
@@ -396,12 +396,14 @@ const U6DO={
     const i=await u6tapOnce(els); els.forEach(e=>e.classList.remove('zoomme')); const it=D.items[i], e=els[i]; SFX.chime(); burst(center(e),{n:8}); e.classList.add('right'); if(D.onPick) await u6anim(sc,D.onPick.map(o=>o.map(v=>v==='$'?it[0]:v)));
     const en=D.frame[0].replace('{x}',it[1]), vi=D.frame[1].replace('{x}',it[2]); u6rec(D.sk,D.c||'like',true);
     await say(en,vi,{who:D.who||'C',q:false}); if(D.mic!==0) await U6.micRaw.call(U6DO,sc,{who:D.who&&D.who!=='C'?D.who:null,model:[en,vi],kws:[...(D.kw||[]),it[1].split(' ').pop()],x:D.x,b:D.b,sk:D.sk}); e.classList.remove('right') },
-  /* sign: the first letter of the child's own name (WR.05, the same habit as Unit 6), on a card. Chồi never reads the name. {at, size} */
-  async sign(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), ch=u6initial(me), G=u6chu(ch)||u6chu('B'), n=u6S().signs||0, k=D.size||.56, [cx,cy]=D.at||[50,34], M=p=>[cx+(p[0]-50)*k/2,cy+(p[1]-58)*k/1.4];
-    const card=el(`<div class="u6signcard" style="left:${cx}%;top:${cy}%"><b><span>${esc(me.slice(0,1))}</span>${esc(me.slice(1))}</b></div>`); card.dataset.on='*'; sc.box.append(card);
+  /* sign: the child's whole name, letter by letter (WR.07: Unit 5 grew the signature from the first letter to the whole name; Unit 6 keeps it whole),
+     on a ticket card. Capitals, no marks (Ánh → ANH, Đ stays Đ), at most 6 letters. Chồi never reads the name. {at} */
+  async sign(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), L=u6letters(me), N=L.length, n=u6S().signs||0, k=N<=2?.5:N<=4?.4:.3, gap=k*31, [cx,cy]=D.at||[50,34], cw=Math.max(34,N*gap+10);
+    const card=el(`<div class="u6signcard" style="left:${cx}%;top:${cy}%;width:${cw}%"><b>${esc(me)}</b></div>`); card.dataset.on='*'; sc.box.append(card);
     const ask=n===0?U6.SIGN[0]:U6.SIGN[1]; RUN.qfn=()=>say(ask[0],ask[1],{replay:true}); await say(ask[0],ask[1],{q:true});
-    for(const st of G){ chk(); await U6DO.trace(sc,{path:st.p.map(M),smooth:!!st.s,col:'#C2315A',keepLine:1}); await sleep(160) }
-    u6rec('L2.E.WR.05','sign',true); u6S().signs=n+1; save() ; await u6praise(U6.SIGN[2],true) },
+    for(const [j,ch] of L.entries()){ const G=u6chu(ch)||u6chu('B'), ox=cx+(j-(N-1)/2)*gap, M=p=>[ox+(p[0]-50)*k/2,cy+(p[1]-58)*k/1.4];
+      for(const st of G){ chk(); await U6.traceRaw.call(U6DO,sc,{path:st.p.map(M),smooth:!!st.s,col:'#C2315A',keepLine:1}); await sleep(120) } }
+    u6rec('L2.E.WR.07','sign:name',true); u6S().signs=n+1; save() ; await u6praise(U6.SIGN[2],true) },
   /* name: find your own name in print (PH.04). Chồi never reads the name. {others:[names]} */
   async name(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), first=!u6S().names, pool=(D.others||['Lam','Polly','Ben','Na']).filter(n=>n.toLowerCase()!==me.toLowerCase()), names=first?[me]:shuffle([me,...shuffle(pool).slice(0,2)]);
     const row=el('<div class="u6row top"></div>'); const opts=names.map(n=>{ const b=el(`<button class="u6opt wide u6name">${esc(n)}</button>`); row.append(b); return b }); sc.pg.append(row);
@@ -410,6 +412,8 @@ const U6DO={
     await u6pick(sc,opts,ok,ask,{sk:'L2.E.PH.04',c:'name',lab:names.map(()=>['That is a friend’s name.','Đó là tên của một bạn khác.']),pr:['You found your name!','Con tìm ra tên mình rồi!']});
     u6S().names=(u6S().names||0)+1; save(); row.remove() },
 };
+/** the letters of a name as capitals that can be traced: marks are taken off, Đ stays Đ, at most 6 */
+function u6letters(name){ const out=[]; for(const c of String(name||'').trim()){ if(c==='Đ'||c==='đ'){ out.push('Đ'); continue } const b=c.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase(); if(/^[A-Z]$/.test(b)) out.push(b) } return out.length?out.slice(0,6):['B'] }
 U6.traceRaw=U6DO.trace; U6.micRaw=U6DO.mic;   // the plain ones, for tasks made of several strokes (the page-capture tool wraps U6DO.*)
 /** points of a path: a few given points, made round (smooth) and cut into small steps */
 function u6path(P,smooth){ let pts=P.map(p=>p.slice());
@@ -475,7 +479,7 @@ function u6walk(L,all){ if(L.build) L.build(L,all); const pages=[];
       if(d.k==='tap'||d.k==='order'){ if(d.bad) pair('react',d.bad); for(const id of d.ids){ act(d.k==='order'?'chạm theo thứ tự':'chạm'); if(d.then&&d.then[id]) ops(d.then[id]); const e=d.each&&d.each[id]; if(e) add('story',e[2],e[0],e[1]) } }
       else if(d.k==='pick'){ for(const R of d.rounds||[d]){ ops(R.pre); pair('cmd',R.ask||d.ask); (R.lab||d.lab||[]).forEach(x=>pair('react',x)); act('chọn'); pair('praise',R.pr); ops(R.then) } }
       else if(d.k==='mic'){ pair('cmd',U6.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U6.COMMON[5].slice(1)) }
-      else if(d.k==='sign'){ pair('cmd',U6.SIGN[1]); act('tô chữ đầu của tên mình'); pair('praise',U6.SIGN[2]) }
+      else if(d.k==='sign'){ pair('cmd',U6.SIGN[1]); act('tô tên mình'); pair('praise',U6.SIGN[2]) }
       else if(d.k==='like'){ act('chọn tuỳ thích'); const it=d.items[0]; add('story',d.who,d.frame[0].replace('{x}',it[1]),d.frame[1].replace('{x}',it[2])); if(d.mic!==0){ pair('cmd',U6.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U6.COMMON[5].slice(1)) } }
       else if(d.k==='name'){ pair('cmd',U6.NAMEASK); act('chọn tên'); pair('praise',['You found your name!','Con tìm ra tên mình rồi!']) }
       else { if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair('react',x)); pair('react',d.first); pair('react',d.second); pair('react',d.third); pair('react',d.few); pair('react',d.many);

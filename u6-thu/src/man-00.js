@@ -1,23 +1,24 @@
 /* MÀN 0 · Sân chơi buổi sáng (The Playground)
    🟡 tên xe quen: car, bus, bike, motorbike · ⭐ xếp thứ tự một chuyến đi: first, next, last
    🔁 sáng/chiều/tối (Unit 1) · first, then (Unit 4, lệnh hai bước) · cây cần nước, nắng (Unit 5) · đếm ra 6 (Unit 4) · "I feel excited" (Unit 1)
-   Trang 1–2 nối với cuối Unit 5 (cây mọc từ hạt giống mẹ Pip tặng; Pip sang thăm). */
-(()=>{ const {A,KIDS,pip,SK,sign}=U6.H, G='san-choi', T='san-choi-tron', PL=['Polly',78,4,{w:8}], POT=A('chau','chau-cay',66,4,{w:8});
+   Trang 1 nối đúng hai câu cuối của Unit 5 (docs/u5/bang-man-xoan-oc.md, mục "Unit 5 kết thúc ở đâu"): sáu chậu hướng dương con là quà cho mẹ Pip,
+   Pip còn ở Sân chơi với cả đội, vịnh thì xa, chậu thì nặng: "How will we get there?". */
+(()=>{ const {A,KIDS,pip,SK,sign}=U6.H, G='san-choi', T='san-choi-tron', PL=['Polly',78,4,{w:8}], POT=A('chau','khay-chau',67,4,{w:15});
  const CARD=(id,art,x,b)=>[id,'ve:do/'+art,x,b,18,{on:'nen'}];
 U6.L[0]={key:'san-choi',en:'The Playground',vi:'Sân chơi buổi sáng',bg0:'san-choi',
  clue:['ve:do/ban-do-cuon','Your first ticket: the map of the trip!','Tấm vé đầu tiên: bản đồ của chuyến đi!'],
  bye:[['C','Next, we walk to the bus stop.','Tiếp theo, mình đi bộ ra trạm xe buýt nhé.']],
  pages:[
- {t:'doc',n:'Cây mọc từ hạt giống của mẹ Pip',bg:G,go:1,cast:[...KIDS],props:[pip(52),POT],
-  say:[['C','This morning, the seeds from Pip’s mum are a little plant.','Sáng nay, hạt giống mẹ Pip tặng đã thành một cái cây nhỏ.'],['C','Pip is here to see it.','Pip sang đây để ngắm cây.']]},
+ {t:'doc',n:'Sáu chậu hướng dương con: quà cho mẹ Pip',bg:G,go:1,cast:[...KIDS],props:[pip(52),POT],
+  say:[['C','Six little sunflower pots are ready: a gift for Pip’s mum.','Sáu chậu hướng dương con đã sẵn sàng: quà tặng mẹ Pip.'],['Na','But Fern Cove is far away, and the pots are heavy.','Nhưng Vịnh Dương Xỉ xa lắm, mà mấy cái chậu thì nặng.']]},
  {t:'doc',n:'Polly mang về lá thư của mẹ Pip',bg:G,cast:[...KIDS,['Polly',112,60,{w:8,pose:'bay-1'}]],props:[pip(52,'pip-o'),POT,A('thu','thu-la',90,4,{w:12,hide:1})],
   pre:[['fly','polly',78,4,900],['show','thu'],['sfx','tweet']],
   say:[['C','Polly brings a leaf letter from Pip’s mum.','Polly mang về một lá thư của mẹ Pip.'],['P','Firefly Night is tonight: come home before sunset!','Tối nay là Đêm Đom Đóm: nhớ về trước khi mặt trời lặn!']]},
  {t:'lam',n:'Ôn Unit 1: sáng, chiều, tối',bg:G,cast:[...KIDS,PL],props:[pip(52),POT,A('thu','thu-la',90,4,{w:12})],
   do:{k:'pick',cards:[['mot-ngay-sang'],['mot-ngay-chieu'],['mot-ngay-toi']],rowAt:'top',ok:2,sk:'L2.M.POS.02',c:'day:night',ask:['It is morning now, and we must be there before night. Tap the night!','Bây giờ là buổi sáng, và mình phải tới nơi trước buổi tối. Con chạm vào buổi tối nhé!'],
    lab:[['That is the morning. It is morning now!','Đó là buổi sáng. Bây giờ đang là buổi sáng!'],['That is the afternoon.','Đó là buổi chiều.'],null],pr:['You found the night!','Con tìm ra buổi tối rồi!']}},
- {t:'doc',n:'Vịnh Dương Xỉ xa lắm',bg:G,cast:[...KIDS,PL],props:[pip(52,'pip-so'),POT,A('thu','thu-la',90,4,{w:12})],
-  say:[['Lam','Fern Bay is far away: we cannot walk there in one day!','Vịnh Dương Xỉ xa lắm: đi bộ một ngày không tới được đâu!'],['Na','Then we go by bus, by train, and by boat!','Vậy mình đi xe buýt, đi tàu hoả, rồi đi thuyền!']]},
+ {t:'doc',n:'Đi bằng gì cho kịp',bg:G,cast:[...KIDS,PL],props:[pip(52,'pip-so'),POT,A('thu','thu-la',90,4,{w:12})],
+  say:[['Lam','We cannot walk so far in one day: how will we get there?','Đi bộ một ngày không tới được đâu: mình tới đó bằng cách nào?'],['Na','Then we go by bus, by train, and by boat!','Vậy mình đi xe buýt, đi tàu hoả, rồi đi thuyền!']]},
  {t:'lam',n:'Mầm: car, bus, bike, motorbike (Pip chưa thấy xe bao giờ)',bg:'pho-tron',cast:[],props:[A('oto','o-to',13,5),A('bus','xe-buyt',44,5,{w:36}),A('dap','xe-dap',74,5),A('may','xe-may',91,5)],
   do:{k:'pick',opts:['oto','bus','dap','may'],sk:SK.t1,lab:[['That is the car.','Đó là chiếc ô tô.'],['That is the bus.','Đó là chiếc xe buýt.'],['That is the bike.','Đó là chiếc xe đạp.'],['That is the motorbike.','Đó là chiếc xe máy.']],rounds:[
    {ok:'bus',c:'name:bus',pre:[['sfx','beep']],ask:['Outside the gate, Pip sees things it has never seen. Tap the *bus*!','Ngoài cổng, Pip thấy những thứ chưa thấy bao giờ. Con chạm vào “bus”, chiếc xe buýt, nhé!'],pr:['You found the bus!','Con tìm ra chiếc xe buýt rồi!']},
@@ -32,7 +33,7 @@ U6.L[0]={key:'san-choi',en:'The Playground',vi:'Sân chơi buổi sáng',bg0:'sa
   say:[['Ben','I know the way: look at my map!','Mình biết đường: các bạn xem bản đồ của mình này!'],['C','Ben draws the trip: three rides, one after another.','Ben vẽ chuyến đi: ba chặng xe, chặng này nối chặng kia.']]},
  {t:'lam',n:'Mới: chặng nào đầu tiên, cuối cùng, tiếp theo',bg:'ban-do',cast:[],props:[CARD('c1','xe-buyt',29,14),CARD('c2','dau-tau',50,14),CARD('c3','thuyen',71,14)],
   do:{k:'pick',opts:['c1','c2','c3'],sk:SK.pos6,lab:[['That one comes first.','Chặng đó ở đầu tiên.'],['That one is in the middle: it comes next.','Chặng đó ở giữa: nó là chặng tiếp theo.'],['That one comes last.','Chặng đó ở cuối cùng.']],rounds:[
-   {ok:'c1',c:'trip:first',ask:['This is our trip, from the playground to Fern Bay. Tap what comes *first*!','Đây là chuyến đi của mình, từ sân chơi tới Vịnh Dương Xỉ. Con chạm vào chặng *đầu tiên* nhé!'],pr:['First, the bus!','Đầu tiên là xe buýt!']},
+   {ok:'c1',c:'trip:first',ask:['This is our trip, from the playground to Fern Cove. Tap what comes *first*!','Đây là chuyến đi của mình, từ sân chơi tới Vịnh Dương Xỉ. Con chạm vào chặng *đầu tiên* nhé!'],pr:['First, the bus!','Đầu tiên là xe buýt!']},
    {ok:'c3',c:'trip:last',ask:['Now tap what comes *last*!','Giờ con chạm vào chặng *cuối cùng* nhé!'],pr:['Last, the boat!','Cuối cùng là thuyền!']},
    {ok:'c2',c:'trip:next',ask:['After the bus, what comes *next*?','Sau xe buýt, chặng *tiếp theo* là gì?'],pr:['Next, the train!','Tiếp theo là tàu hoả!']}]}},
  {t:'xem',n:'Cảnh hài: Polly đậu giữa bản đồ, quạt bay hết thẻ',funny:1,bg:'ban-do',cast:[['Polly',112,70,{w:9,pose:'bay-1'}]],props:[CARD('c1','xe-buyt',29,14),CARD('c2','dau-tau',50,14),CARD('c3','thuyen',71,14)],
@@ -43,20 +44,19 @@ U6.L[0]={key:'san-choi',en:'The Playground',vi:'Sân chơi buổi sáng',bg0:'sa
   do:{k:'drag',items:[['c1','z1'],['c2','z2'],['c3','z3']],at:{c1:[29,14],c2:[50,14],c3:[71,14]},sk:SK.pos6,c:'trip:order',
    cmd:['Put the trip back on the map: first the bus, next the train, last the boat.','Con xếp lại chuyến đi lên bản đồ nhé: đầu tiên xe buýt, tiếp theo tàu hoả, cuối cùng thuyền.'],
    bad:{c1:['The bus comes first.','Xe buýt ở đầu tiên.'],c2:['The train comes next, in the middle.','Tàu hoả là chặng tiếp theo, ở giữa.'],c3:['The boat comes last.','Thuyền ở cuối cùng.']},pr:['You put the trip in order!','Con xếp đúng thứ tự chuyến đi rồi!']}},
- {t:'lam',n:'Ôn Unit 4, 5: trước tiên bình tưới, sau đó cái cây; cây cần nắng',bg:T,cast:[],props:[A('binh','binh-tuoi',26,5,{w:16}),A('chau','chau-cay',62,5,{w:13}),A('g1','giot-nuoc',56,30,{w:3,hide:1}),A('g2','giot-nuoc',62,34,{w:3,hide:1}),A('g3','giot-nuoc',68,30,{w:3,hide:1})],
-  do:[{k:'seq',steps:['binh','chau'],sk:'L2.E.LS.04',c:'twostep:water',cmd:['The plant is a gift for Pip’s mum, and it is thirsty. First tap the watering can, then tap the plant!','Cái cây là quà cho mẹ Pip, và nó đang khát. Trước tiên con chạm vào bình tưới, sau đó chạm vào cái cây nhé!'],
-    first:['First the watering can!','Trước tiên là bình tưới!'],second:['Then the plant!','Sau đó là cái cây!'],
-    thenStep:[[['mv','binh',48,24,500,{arc:6}],['rot','binh',28,250]],[['par',[['show','g1'],['show','g2'],['show','g3'],['sfx','drip']]],['par',[['mv','g1',56,20,400],['mv','g2',62,22,400],['mv','g3',68,20,400]]],['par',[['hide','g1'],['hide','g2'],['hide','g3'],['sfx','drip']]],['rot','binh',0,250],['mv','binh',26,5,400,{arc:6}]]],pr:['You watered the plant!','Con tưới cây rồi!']},
+ {t:'lam',n:'Ôn Unit 4, 5: trước tiên bình tưới, sau đó các chậu cây; cây cần nắng',bg:T,cast:[],props:[A('binh','binh-tuoi',24,5,{w:16}),A('chau','khay-chau',64,5,{w:26}),A('g1','giot-nuoc',56,34,{w:3,hide:1}),A('g2','giot-nuoc',64,38,{w:3,hide:1}),A('g3','giot-nuoc',72,34,{w:3,hide:1})],
+  do:[{k:'seq',steps:['binh','chau'],sk:'L2.E.LS.04',c:'twostep:water',cmd:['The little plants are thirsty before the trip. First tap the watering can, then tap the pots!','Trước chuyến đi, mấy cây con đang khát. Trước tiên con chạm vào bình tưới, sau đó chạm vào các chậu cây nhé!'],
+    first:['First the watering can!','Trước tiên là bình tưới!'],second:['Then the pots!','Sau đó là các chậu cây!'],
+    thenStep:[[['mv','binh',46,30,500,{arc:6}],['rot','binh',28,250]],[['par',[['show','g1'],['show','g2'],['show','g3'],['sfx','drip']]],['par',[['mv','g1',56,22,400],['mv','g2',64,24,400],['mv','g3',72,22,400]]],['par',[['hide','g1'],['hide','g2'],['hide','g3'],['sfx','drip']]],['rot','binh',0,250],['mv','binh',24,5,400,{arc:6}]]],pr:['You watered the little plants!','Con tưới cho mấy cây con rồi!']},
    {k:'pick',cards:[['do/mat-troi'],['do/xo']],rowAt:'top',ok:0,sk:'L2.W.PLANT.02',c:'needs:sun',ask:['A plant needs water. What else does it need: the sun, or a bucket?','Cây cần nước. Cây còn cần gì nữa: mặt trời hay cái xô?'],lab:[null,['A plant does not need a bucket.','Cây không cần cái xô.']],pr:['A plant needs water and sun!','Cây cần nước và nắng!']}]},
  {t:'lam',n:'Ôn Unit 4: đếm ra 6 quả chuối cho chuyến đi',bg:T,cast:[],props:[A('gio','gio',76,4,{w:30,z:1}),['chuong','do/chuong',95,5,8,{}],...[...Array(8).keys()].map(i=>A('c'+(i+1),'chuoi',8+(i%4)*11,6+Math.floor(i/4)*17,{w:7.4,on:'gio'}))],de:'chuối nằm trong giỏ',
   do:{k:'give',items:[...Array(8).keys()].map(i=>'c'+(i+1)),zone:'gio',bell:'chuong',n:6,per:3,spread:8,lift:8,rowUp:7,sk:'L2.M.NUM.10',c:'give:6',
    cmd:['Pack *six* bananas for the trip. Then ring the bell!','Con xếp *sáu* quả chuối vào giỏ cho chuyến đi. Xong thì rung chuông nhé!'],few:['Not six yet! Count, and put in some more.','Chưa đủ sáu đâu! Con đếm rồi bỏ thêm vào nhé.'],many:['Six is enough! Now ring the bell.','Sáu quả là đủ rồi! Giờ con rung chuông nhé.'],
    pr:['You packed six bananas!','Con xếp đủ sáu quả chuối rồi!']}},
  {t:'lam',n:'Ôn Unit 1: "I feel excited!"',bg:G,cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15,f:'excited'}],['Ben',36,4,{w:15}]],props:[pip(52,'pip-vui'),POT,A('gio','gio',80,4,{w:14})],
-  say:[['Na','The map, the plant and the bananas are ready: I feel excited!','Bản đồ, cái cây và chuối đủ cả rồi: mình thấy hào hứng quá!']],
+  say:[['Na','The map, the pots and the bananas are ready: I feel excited!','Bản đồ, chậu cây và chuối đủ cả rồi: mình thấy hào hứng quá!']],
   do:{k:'mic',who:'Na',model:['I feel excited!','Mình thấy hào hứng quá!'],kws:['excited','feel'],x:66,b:87,sk:'L2.E.LS.03'}},
- {t:'doc',n:'Lên đường',bg:G,cast:[...KIDS],props:[pip(52,'pip-chao'),POT,A('balo','ba-lo',76,4,{w:9})],
-  pre:[['par',[['mv','chau',76,7,500,{arc:8}],['sfx','pop']]],['hide','chau']],
-  say:[['C','The plant rides in Na’s bag, and Ben has the map.','Cái cây nằm trong ba lô của Na, còn Ben cầm bản đồ.'],['C','The sun is still low: off we go!','Mặt trời còn thấp: mình lên đường thôi!']]},
+ {t:'doc',n:'Lên đường',bg:G,cast:[['Lam',8,4,{w:15,pose:'khieng-1'}],['Na',22,4,{w:15}],['Ben',36,4,{w:15}]],props:[pip(52,'pip-chao'),A('chau','khay-chau',11,12,{w:12,z:4,on:'lam'})],
+  say:[['C','Lam carries the tray of pots, and Ben has the map.','Lam bê khay chậu cây, còn Ben cầm bản đồ.'],['C','The sun is still low: off we go!','Mặt trời còn thấp: mình lên đường thôi!']]},
  sign(G,'bản đồ chuyến đi','Polly, the conductor, gives you a ticket for the Ticket Book.','Polly, người soát vé, tặng con một tấm vé để dán vào Sổ Vé.'),
 ]}; })();

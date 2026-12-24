@@ -48,9 +48,9 @@ U6.L[6]={key:'tren-song',en:'Down the River',vi:'Xuôi dòng sông',bg0:'song-ch
  {t:'lam',n:'Ôn Unit 5: tả tranh bằng hai câu',bg:W,cast:[],props:[A('mb','may-bay',50,60,{w:40}),A('th','thuyen',50,7,{w:36,on:'nen'})],
   do:[{k:'mic',who:'Lam',model:['I see a plane.','Mình thấy một chiếc máy bay.'],kws:['plane','see'],x:16,b:44,sk:'L2.E.LS.07'},
    {k:'mic',who:'Lam',model:['It is in the sky.','Nó ở trên trời.'],kws:['sky'],x:16,b:44,sk:'L2.E.LS.07'}]},
- {t:'lam',n:'Ôn Unit 5: chữ đầu của net và kite',bg:W,cast:[],props:[A('luoi','luoi-ca',26,9,{w:17,on:'nen'}),A('dieu','dieu',76,34,{w:14})],
-  do:{k:'pick',cards:[['ltr:i'],['ltr:n'],['ltr:o'],['ltr:k']],rowAt:'top',sk:'L2.E.PH.10',lab:[['That letter is for insect.','Chữ đó là chữ đầu của “insect”.'],['That letter is for net.','Chữ đó là chữ đầu của “net”.'],['That letter is for orange.','Chữ đó là chữ đầu của “orange”.'],['That letter is for kite.','Chữ đó là chữ đầu của “kite”.']],rounds:[
-   {ok:1,c:'ltr:n',ask:['By the bank, a fishing *net* dries in the sun. Tap the first letter of net!','Bên bờ sông, một tấm “net”, lưới đánh cá, đang phơi nắng. Con chạm vào chữ đầu của “net” nhé!'],pr:['Net starts with n!','“Net” bắt đầu bằng chữ “n”!']},
+ {t:'lam',n:'Ôn Unit 5: chữ đầu của nest và kite',bg:W,cast:[],props:[A('to','to',26,9,{w:18,on:'nen'}),A('chim','chim',26,20,{w:9,on:'to',z:3}),A('dieu','dieu',76,34,{w:14})],
+  do:{k:'pick',cards:[['ltr:i'],['ltr:n'],['ltr:o'],['ltr:k']],rowAt:'top',sk:'L2.E.PH.10',lab:[['That letter is for insect.','Chữ đó là chữ đầu của “insect”.'],['That letter is for nest.','Chữ đó là chữ đầu của “nest”.'],['That letter is for orange.','Chữ đó là chữ đầu của “orange”.'],['That letter is for kite.','Chữ đó là chữ đầu của “kite”.']],rounds:[
+   {ok:1,c:'ltr:n',ask:['A bird floats by in its *nest*. Tap the first letter of nest!','Một chú chim trôi ngang qua trong cái “nest”, cái tổ. Con chạm vào chữ đầu của “nest” nhé!'],pr:['Nest starts with n!','“Nest” bắt đầu bằng chữ “n”!']},
    {ok:3,c:'ltr:k',ask:['And a *kite* flies in the sky. Tap the first letter of kite!','Còn một con “kite”, con diều, đang bay trên trời. Con chạm vào chữ đầu của “kite” nhé!'],pr:['Kite starts with k!','“Kite” bắt đầu bằng chữ “k”!']}]}},
  {t:'doc',n:'Nắng chiều, sông rộng dần',bg:W,de:'các bạn ngồi trong thuyền',cast:[...CREW],props:[...BOAT,PIPB('pip')],
   say:[['C','The afternoon sun turns orange, and the river grows wide.','Nắng chiều ngả màu cam, và dòng sông rộng dần ra.'],['Ben','I can see the dock: we are nearly there!','Mình thấy bến cảng rồi: sắp tới nơi rồi!']]},

@@ -4,14 +4,14 @@
 (()=>{ const {A,KIDS,pip,SK,sign}=U6.H, D='duong-bien', T='duong-bien-tron', X6=[10,26,42,58,74,90];
  const TRUCK=A('xe','xe-tai',50,5,{w:70,z:2,on:'nen'}), CREW=[['Lam',24,30,{w:11.5,z:1,on:'xe'}],['Na',35,30,{w:11.5,z:1,on:'xe'}],['Ben',46,30,{w:11.5,z:1,on:'xe'}],['Polly',76,48.5,{w:7,z:4,on:'xe'}]], PIPT=a=>pip(56,a||'pip',{b:30,w:9.4,z:1,on:'xe'});
  const LAB={s:['That letter is for sun.','Chữ đó là chữ đầu của “sun”.'],a:['That letter is for apple.','Chữ đó là chữ đầu của “apple”.'],t:['That letter is for truck.','Chữ đó là chữ đầu của “truck”.'],p:['That letter is for plane.','Chữ đó là chữ đầu của “plane”.'],d:['That letter is for dog.','Chữ đó là chữ đầu của “dog”.'],g:['That letter is for goose.','Chữ đó là chữ đầu của “goose”.'],
-  c:['That letter is for car.','Chữ đó là chữ đầu của “car”.'],m:['That letter is for motorbike.','Chữ đó là chữ đầu của “motorbike”.'],i:['That letter is for insect.','Chữ đó là chữ đầu của “insect”.'],n:['That letter is for net.','Chữ đó là chữ đầu của “net”.'],o:['That letter is for orange.','Chữ đó là chữ đầu của “orange”.'],k:['That letter is for kite.','Chữ đó là chữ đầu của “kite”.']};
+  c:['That letter is for car.','Chữ đó là chữ đầu của “car”.'],m:['That letter is for motorbike.','Chữ đó là chữ đầu của “motorbike”.'],i:['That letter is for insect.','Chữ đó là chữ đầu của “insect”.'],n:['That letter is for nest.','Chữ đó là chữ đầu của “nest”.'],o:['That letter is for orange.','Chữ đó là chữ đầu của “orange”.'],k:['That letter is for kite.','Chữ đó là chữ đầu của “kite”.']};
  const signs=L=>L.map((c,i)=>['b'+c,'bien:'+c,X6[i],4,11.4,{}]);
  const ask=(c,en,vi)=>({ok:'b'+c,c:'ltr:'+c,ask:[en,vi],pr:[`You found the letter ${c}!`,`Con tìm ra chữ “${c}” rồi!`]});
  const label=(art,w,x,word,vi,c,others)=>[{k:'pick',cards:[c,...others].sort().map(l=>['ltr:'+l]),rowAt:'top',ok:[c,...others].sort().indexOf(c),sk:SK.wr9,c:'label:'+word,ask:[`This drawing is the *${word}*. Which letter does ${word} start with?`,`Hình vẽ này là “${word}”, ${vi}. “${word}” bắt đầu bằng chữ nào?`],lab:[c,...others].sort().map(l=>l===c?null:LAB[l]),pr:[`${word[0].toUpperCase()+word.slice(1)} starts with ${c}!`,`“${word}” bắt đầu bằng chữ “${c}”!`]},
    {k:'write',ch:c,at:[x,70],size:46,col:'#C2315A',sk:SK.wr9,c:'label:write:'+c,cmd:[`Write *${c}* under the ${word}!`,`Con viết chữ “${c}” dưới hình ${vi} nhé!`],pr:[`You labelled the ${word}!`,`Con ghi được chữ cho hình ${vi} rồi!`]}];
 U6.L[8]={key:'duong-bien',en:'The Coast Road',vi:'Đường ven biển',bg0:'duong-bien',
  clue:['ve:bien:t','A ticket for the Ticket Book: the letter sign!','Một tấm vé cho Sổ Vé: tấm biển chữ!'],
- bye:[['C','Next: Fern Bay, at last!','Tiếp theo: cuối cùng cũng tới Vịnh Dương Xỉ!']],
+ bye:[['C','Next: Fern Cove, at last!','Tiếp theo: cuối cùng cũng tới Vịnh Dương Xỉ!']],
  pages:[
  {t:'doc',n:'Xe tải leo dốc',bg:D,de:'cả đội ngồi trên thùng xe',cast:[...CREW],props:[TRUCK,PIPT('pip-vui')],pre:[['sfx','vroom']],
   say:[['C','The truck climbs the hill road, slow and steady.','Xe tải leo lên con đường đồi, chậm mà chắc.'],['C','Far below, the sea shines, and the sun is low.','Phía dưới xa, mặt biển lấp lánh, và mặt trời đã xuống thấp.']]},
@@ -28,7 +28,7 @@ U6.L[8]={key:'duong-bien',en:'The Coast Road',vi:'Đường ven biển',bg0:'duo
  {t:'lam',n:'Mới: 12 chữ hỏi lẫn (t, m, k, n, a)',bg:T,cast:[],props:signs(['k','t','a','n','m','s']),
   do:{k:'pick',opts:['k','t','a','n','m','s'].map(c=>'b'+c),sk:SK.ph11,lab:['k','t','a','n','m','s'].map(c=>LAB[c]),rounds:[
    ask('t','Six signs go by. Tap the letter *t*, for truck!','Sáu tấm biển lướt qua. Con chạm vào chữ “t”, chữ đầu của “truck”, nhé!'),ask('m','Tap *m*, for motorbike!','Con chạm vào chữ “m”, chữ đầu của “motorbike”, nhé!'),ask('k','Tap *k*, for kite!','Con chạm vào chữ “k”, chữ đầu của “kite”, nhé!'),
-   ask('n','Tap *n*, for net!','Con chạm vào chữ “n”, chữ đầu của “net”, nhé!'),ask('a','And tap *a*, for apple!','Còn chữ “a”, chữ đầu của “apple”, con chạm vào nhé!')]}},
+   ask('n','Tap *n*, for nest!','Con chạm vào chữ “n”, chữ đầu của “nest”, nhé!'),ask('a','And tap *a*, for apple!','Còn chữ “a”, chữ đầu của “apple”, con chạm vào nhé!')]}},
  {t:'lam',n:'Mới: 12 chữ hỏi lẫn (p, o, i, g); bé đọc ba chữ',bg:T,cast:[],props:signs(['o','g','p','d','i','c']),
   do:[{k:'pick',opts:['o','g','p','d','i','c'].map(c=>'b'+c),sk:SK.ph11,lab:['o','g','p','d','i','c'].map(c=>LAB[c]),rounds:[
     ask('p','Six more signs! Tap the letter *p*, for plane.','Thêm sáu tấm biển nữa! Con chạm vào chữ “p”, chữ đầu của “plane”, nhé.'),ask('o','Tap *o*, for orange!','Con chạm vào chữ “o”, chữ đầu của “orange”, nhé!'),
@@ -50,6 +50,6 @@ U6.L[8]={key:'duong-bien',en:'The Coast Road',vi:'Đường ven biển',bg0:'duo
  {t:'doc',n:'Cột số mười: sắp tới nơi',bg:D,de:'cả đội ngồi trên thùng xe',cast:[...CREW],props:[TRUCK,PIPT('pip-vui')],
   say:[['Na','Stone number ten: we are nearly there!','Cột đá số mười: mình sắp tới nơi rồi!'],['C','The sky turns orange and pink.','Bầu trời ngả sang màu cam và hồng.']]},
  {t:'doc',n:'Trên đỉnh dốc: Vịnh Dương Xỉ',bg:'vinh-chieu',cast:[...KIDS],props:[pip(52,'pip-chao')],pre:[['sfx','brake']],
-  say:[['C','At the top of the hill, the truck stops.','Lên tới đỉnh dốc, xe tải dừng lại.'],['C','Down there, in the last light: Fern Bay!','Phía dưới kia, trong ánh nắng cuối ngày: Vịnh Dương Xỉ!']]},
+  say:[['C','At the top of the hill, the truck stops.','Lên tới đỉnh dốc, xe tải dừng lại.'],['C','Down there, in the last light: Fern Cove!','Phía dưới kia, trong ánh nắng cuối ngày: Vịnh Dương Xỉ!']]},
  sign(T,'tấm biển chữ','Polly gives you the ticket of the coast road.','Polly tặng con tấm vé của đường ven biển.'),
 ]}; })();
