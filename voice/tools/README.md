@@ -79,6 +79,19 @@ Mỗi nhóm là các file ghi trong `p`, mỗi file khoảng 400 KB: sau `pack -
 2. Tải ngầm theo thứ tự: phần còn lại của màn đang chơi, rồi `sothu`, rồi file đầu của màn kế tiếp. `ngoai` tải khi vào Fun Mix / My Games / hộp nhạc, hoặc sau cùng. Không tải trước `cu`.
 3. Câu nằm ở file chưa tải: tải ngay file đó (app hiện đã làm vậy, chờ 1,5 giây rồi hiện chữ).
 
+### Unit 2 (phiếu #8, 24/12)
+
+Câu của bản thử Unit 2 (`u2-thu/`) lấy từ `voice/pending-unit2.json` (xuất bằng `python3 tools/u2/xuat.py`, không sửa tay). `lines` đọc cả file này; `pack` xếp mỗi phần vào nhóm riêng: `u2-chung`, `u2-man0` … `u2-man10`, theo thứ tự trong file. Câu trùng hệt một câu Unit 1 (vd. "Great job!") giữ bản ghi cũ ở chỗ cũ; app tìm được câu ở bất kỳ file nào. Cùng cấu hình giọng như Unit 1 (Chồi, Lam, Na, Ben; Polly là bản ghi của Chồi phát nhanh 1,32; từ tiếng Anh trong câu Việt của Chồi theo `tiengAnhTrongCauViet`). Pip không có câu nói: tiếng "pip" là âm thanh tổng hợp trong app (`SFX.pip`).
+
+```bash
+python3 tools/u2/xuat.py                            # pending-unit2.json mới nhất
+python3 voice/tools/tao_giong.py lines && python3 voice/tools/tao_giong.py make && python3 voice/tools/tao_giong.py pack
+python3 tools/test/u2_giong_that.py --lang en && python3 tools/test/u2_giong_that.py --lang vi   # 11 màn, bé tên Na: 0 câu im, 0 câu về giọng máy
+python3 voice/tools/tao_giong.py page              # voice/nghe-thu.html (?unit=2: chỉ Unit 2); câu máy nghe chưa khớp: can-nghe.json
+```
+
+Lưu ý: một màn Unit 2 chỉ phát giọng ghi âm khi **mọi** câu của màn có bản ghi (`u2allRecorded`); thiếu một câu là cả màn về giọng máy. Mỗi lần chat U2 sửa lời, chạy lại cả chuỗi trên.
+
 ## Phần trong index.html (đã làm 21/10, commit 186183a; chat U1 sửa lại 22/10, commit 1c80eaf)
 1. **Tải trước theo màn, có màn chờ.** Màn có `I.p['chung']` và `I.p['man'+li]`: app chỉ chờ `p.chung` và file đầu `p['man'+li][0]` (22/10 tối, chat U1), màn chờ có thanh "Đang tải giọng nói của bài" với bóng bay và trò chạm bong bóng. Sau đó tải ngầm lần lượt: phần còn lại của màn, `sothu`, file đầu của màn kế tiếp, rồi `ngoai`; vào thành phố thì tải `sothu`, vào My Games / Fun Mix / hộp nhạc thì tải `ngoai`. Không tải trước `cu`. Giọng đã tải được giữ trong máy (Cache Storage, theo `h`).
 2. **Không lẫn giọng máy.** Câu thiếu bản ghi hoặc chưa tải kịp chỉ hiện chữ; không bao giờ đọc cả màn bằng giọng máy (bỏ từ 22/10).

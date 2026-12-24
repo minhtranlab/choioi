@@ -381,7 +381,8 @@ def kbps(lang):
     k = CFG.get('mp3_kbps', 48); return int(k.get(lang, 48) if isinstance(k, dict) else k)
 def mp3(path, lang):
     return subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', path, '-ac', '1', '-ar', str(SR_OUT), '-c:a', 'libmp3lame', '-b:a', f'{kbps(lang)}k', '-f', 'mp3', '-'], capture_output=True, check=True).stdout
-ORDER = {p: i for i, p in enumerate(['chung'] + [f'man{i}' for i in range(8)])}
+U2 = ['u2-chung'] + [f'u2-man{i}' for i in range(11)]   # Unit 2 (u2-thu/): its own groups, after Unit 1's
+ORDER = {p: i for i, p in enumerate(['chung'] + [f'man{i}' for i in range(8)] + U2)}
 
 # ---------------------------------------------------------------- pack (the files the app reads)
 # Gói theo nhóm (khoá p trong en.json / vi.json), mỗi nhóm là các file mp3 liền nhau, theo thứ tự câu được nói:
@@ -389,9 +390,10 @@ ORDER = {p: i for i, p in enumerate(['chung'] + [f'man{i}' for i in range(8)])}
 #   man0 … man7   câu chỉ màn đó dùng (kể cả câu Polly, câu bạn nhỏ chỉ có ở màn đó), theo thứ tự nói (file đầu = đầu màn)
 #   sothu   phần cuối mỗi màn: thành phố, sở thú, cho thú ăn (Chồi và các bạn nhỏ)
 #   ngoai   câu các lần máy tự chơi 8 màn không gặp: câu ít gặp (giảng lại khi bé sai nhiều…), Fun Mix, My Games, hộp nhạc…
+#   u2-chung, u2-man0 … u2-man10   Unit 2 (u2-thu/, voice/pending-unit2.json): mỗi phần một nhóm riêng, theo thứ tự trong file; câu đã có ở Unit 1 giữ chỗ cũ
 #   cu      giọng cũ chưa được thay, và giọng bạn nhỏ chung cũ (@câu): không tải trước, chỉ tải khi cần
 LEVELS = [f'man{i}' for i in range(8)]
-GROUPS = ['chung'] + LEVELS + ['sothu', 'ngoai', 'cu']
+GROUPS = ['chung'] + LEVELS + ['sothu', 'ngoai', 'cu'] + U2
 MAXB = 400_000           # bytes per file: a level's first file holds its first minutes
 MAXB_CU = 1_000_000
 TAIL = 'This is your city!'   # a level's last part (the city and the zoo) starts with this line
@@ -429,7 +431,8 @@ def layout(lang, M):
     G = {g: [] for g in GROUPS}; seen = {}
     for idx, (h, m) in enumerate(M.items()):
         k = m['k']; kid = bool(re.match(r'^@[A-Za-z]+:', k)); text = KEYPFX.sub('', k)
-        if k in FIX: g = FIX[k]; seen[h] = (-1, 0)                   # nhom-co-dinh.json: a line whose place is known (the greeting of every level: chung, first)
+        if str(m.get('part', '')).startswith('u2-'): g = m['part']   # Unit 2: the part xuat.py gave it, in the order of pending-unit2.json
+        elif k in FIX: g = FIX[k]; seen[h] = (-1, 0)                   # nhom-co-dinh.json: a line whose place is known (the greeting of every level: chung, first)
         elif k.startswith('@') and not kid: g = 'cu'                   # the old shared kid voice: never asked for now
         elif not U.get(h) and (h in T or text in zoo): g = 'sothu'; seen[h] = (0, T.get(h, 9))
         elif U.get(h):
@@ -505,6 +508,7 @@ def cmd_pack(a):
         if not a.compact:   # a group's files in the order their lines are said (a regrouped group is already in order) (its first file stays first: the start of the level)
             for g, fs in I['p'].items():
                 if g in regroup: continue
+                if not any(f >= start for f in fs): continue   # no new file in this group: its order stays as it was (24/12)
                 rank = {}
                 for i, h in enumerate(G[g]):
                     f = I['c'][h][0] if h in I['c'] else None
@@ -535,8 +539,22 @@ def cmd_page(a):
     for lang in ('en', 'vi'):
         M = manifest(lang)
         for h, m in M['c'].items(): rows.setdefault(m['part'], []).append([lang, h, m['k'], m['who']])
+    # lines the recognizer heard less well when they were made (score < 0.8): listed first, for Minh to listen to (kept in can-nghe.json)
+    cp = os.path.join(HERE, 'can-nghe.json'); flag = json.load(open(cp, encoding='utf-8')) if os.path.exists(cp) else {}
+    for lang in ('en', 'vi'):
+        M = manifest(lang)
+        for d in (os.path.join(CACHE, lang), os.path.join(CACHE, lang, 'packed')):
+            if not os.path.isdir(d): continue
+            for f in os.listdir(d):
+                if not f.endswith('.json'): continue
+                j = json.load(open(os.path.join(d, f), encoding='utf-8')); h = vhash(j['key'])
+                if h not in M['c'] or M['c'][h]['k'] != j['key']: continue
+                if min(x[0] for x in j['info']) < 0.8: flag[f'{lang}|{h}'] = [lang, h, j['key'], j['who'], M['c'][h]['part'], ' / '.join(x[2] for x in j['info'])]
+                else: flag.pop(f'{lang}|{h}', None)
+    json.dump(flag, open(cp, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     tpl = open(os.path.join(HERE, 'nghe-thu.tpl.html'), encoding='utf-8').read()
-    open(os.path.join(VOICE, 'nghe-thu.html'), 'w', encoding='utf-8').write(tpl.replace('/*ROWS*/null', json.dumps(rows, ensure_ascii=False)))
+    open(os.path.join(VOICE, 'nghe-thu.html'), 'w', encoding='utf-8').write(tpl.replace('/*ROWS*/null', json.dumps(rows, ensure_ascii=False)).replace('/*FLAG*/[]', json.dumps(list(flag.values()), ensure_ascii=False)))
+    print('cần nghe', collections.Counter((v[0], v[4]) for v in flag.values()))
     print('voice/nghe-thu.html', {k: len(v) for k, v in rows.items()})
 
 if __name__ == '__main__':

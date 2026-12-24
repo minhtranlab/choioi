@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Giọng Chồi · nghe thử Màn 0–1</title>
+<title>Giọng Chồi · nghe thử Unit 1 và Unit 2</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap">
 <style>
 :root{--bg:#f6f8f1;--card:#fff;--fg:#2b2340;--muted:#6b6680;--green:#3f9b3a;--soft:#e3f1df;--yellow:#ffc928;--purple:#4b2a7b;--line:#e2e4da;--f:'Nunito',ui-rounded,system-ui,sans-serif}
@@ -29,7 +29,7 @@ section{background:var(--card);border:1px solid var(--line);border-radius:16px;p
 <body>
 <main>
 <header class="bar" style="justify-content:space-between">
- <div><h1>Giọng Chồi: Màn 0–1</h1><p class="muted">Mọi câu giọng mới. Bấm ▶ để nghe một câu, hoặc nghe liền cả phần.</p></div>
+ <div><h1>Giọng Chồi: nghe thử</h1><p class="muted">Mọi câu giọng mới. Bấm ▶ để nghe một câu, hoặc nghe liền cả phần. Mục đầu: những câu máy nghe chưa khớp chữ, Minh nên nghe. Chỉ Unit 2: thêm <code>?unit=2</code>.</p></div>
  <a href="../#">Mở app ▸</a>
 </header>
 <div class="bar"><span class="muted">Tiếng:</span><button data-lang="en" class="on">English</button><button data-lang="vi">Tiếng Việt</button></div>
@@ -37,7 +37,12 @@ section{background:var(--card);border:1px solid var(--line);border-radius:16px;p
 </main>
 <script>
 const ROWS=/*ROWS*/null;
-const NAMES={chung:'Cơ chế chung',man0:'Màn 0',man1:'Màn 1',man2:'Màn 2',man3:'Màn 3',man4:'Màn 4',man5:'Màn 5',man6:'Màn 6',man7:'Màn 7'};
+const FLAG=/*FLAG*/[];
+const U2N={'u2-chung':'Unit 2 · Cơ chế chung'}; for(let i=0;i<=10;i++) U2N['u2-man'+i]='Unit 2 · Màn '+i;
+const U1N={chung:'Unit 1 · Cơ chế chung',man0:'Unit 1 · Màn 0',man1:'Unit 1 · Màn 1',man2:'Unit 1 · Màn 2',man3:'Unit 1 · Màn 3',man4:'Unit 1 · Màn 4',man5:'Unit 1 · Màn 5',man6:'Unit 1 · Màn 6',man7:'Unit 1 · Màn 7',sothu:'Unit 1 · Thành phố, sở thú',ngoai:'Unit 1 · Ngoài màn'};
+const UNIT=new URLSearchParams(location.search).get('unit');
+const NAMES=Object.assign({nghe:'Minh nên nghe (máy nghe chưa khớp chữ)'},UNIT==='1'?U1N:UNIT==='2'?U2N:Object.assign({},U2N,U1N));
+const ROWS2=()=>Object.assign({nghe:FLAG.filter(r=>UNIT!=='1'&&UNIT!=='2'||(UNIT==='2')===r[4].startsWith('u2-')).map(r=>[r[0],r[1],r[2]+'   · '+(NAMES[r[4]]||r[4])+' · máy nghe: '+r[5],r[3]])},ROWS);
 let LANG='en', ctx=null, cur=null, idx={}, bundles={}, stopAll=false;
 const ac=()=>ctx||(ctx=new (window.AudioContext||window.webkitAudioContext)());
 async function index(lang){ return idx[lang]||(idx[lang]=fetch(`${lang}.json`).then(r=>r.json())) }
@@ -48,10 +53,10 @@ async function play(lang,h,btn){ const I=await index(lang); const e=I.c[h]; if(!
   return new Promise(res=>{ const s=ctx.createBufferSource(); s.buffer=ab; s.connect(ctx.destination); cur=s; btn&&btn.classList.add('on');
     s.onended=()=>{ btn&&btn.classList.remove('on'); res() }; s.start() }) }
 function render(){ const L=document.getElementById('list'); L.innerHTML='';
-  for(const part of Object.keys(NAMES)){ const rows=(ROWS[part]||[]).filter(r=>r[0]===LANG); if(!rows.length) continue;
+  for(const part of Object.keys(NAMES)){ const rows=(ROWS2()[part]||[]).filter(r=>r[0]===LANG); if(!rows.length) continue;
     const sec=document.createElement('section'); sec.innerHTML=`<div class="bar" style="justify-content:space-between"><h2>${NAMES[part]} · ${rows.length} câu</h2><button class="all">▶ Nghe liền</button></div>`;
     rows.forEach(([lang,h,k,who])=>{ const d=document.createElement('div'); d.className='row';
-      d.innerHTML=`<button class="pb" aria-label="Nghe">▶</button><span class="k">${who==='kid'?'bạn nhỏ':''}</span><span class="t"></span>`; d.querySelector('.t').textContent=k.replace(/^~/,'(chậm) ');
+      d.innerHTML=`<button class="pb" aria-label="Nghe">▶</button><span class="k">${who==='kid'?'bạn nhỏ':who&&who!=='chồi'?who:''}</span><span class="t"></span>`; d.querySelector('.t').textContent=k.replace(/^~/,'(chậm) ');
       d.querySelector('.pb').onclick=e=>{ stopAll=true; play(lang,h,e.currentTarget) }; sec.append(d) });
     sec.querySelector('.all').onclick=async e=>{ const b=e.currentTarget; if(b.classList.contains('on')){ stopAll=true; return } stopAll=false; b.classList.add('on');
       const btns=[...sec.querySelectorAll('.pb')]; for(let i=0;i<rows.length&&!stopAll;i++){ await play(rows[i][0],rows[i][1],btns[i]); await new Promise(r=>setTimeout(r,650)) } b.classList.remove('on') };
