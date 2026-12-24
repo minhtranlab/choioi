@@ -14,6 +14,7 @@ body.u2 #card{padding:0;gap:0;background:#FFF8E6;perspective:2200px}
 .u2p[data-live]{cursor:pointer}
 .u2p[data-live]::before,.u2z[data-live]::before,.u2opt::before,.u2p[data-zone]::before,.u2zone[data-zone]::before{content:'';position:absolute;left:50%;top:50%;translate:-50% -50%;width:max(100%,var(--hit,64px));height:max(100%,var(--hit,64px));border-radius:16px}
 .u2z{position:absolute;translate:-50% -50%;border:0;background:none;padding:0;z-index:6;border-radius:50%;-webkit-tap-highlight-color:transparent}
+.u2z[data-live]:not(.u2sky)::before{border-radius:50%}   /* a round touch area: two spots that sit diagonally (knee, toes) never reach into each other */
 .u2z.show{background:radial-gradient(circle,rgba(255,210,31,.75) 0 42%,rgba(255,210,31,0) 70%);animation:u2pulse 1s ease-in-out infinite}
 .u2guide .u2z.ring,.u2z.hint{box-shadow:0 0 0 3px rgba(255,255,255,.95),0 0 0 5px rgba(58,27,73,.35)}
 .u2z.hide{display:none}

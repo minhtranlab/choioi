@@ -6,7 +6,7 @@
  const TEAM=[['Lam',9,4,{w:15}],['Na',23,4,{w:15}],['Ben',91,4,{w:15,dir:'trai'}],PT];
  // tấm ván to đứng trên đất: mép trái 19, mép phải 81, mép dưới 7.5, mép trên 51.7 (phần trăm của khung)
  const SH=`<svg viewBox="0 0 124 8"><path class="hl0" d="M5 4 H119" stroke-width="7.5"/><path class="hl" d="M5 4 H119" stroke-width="4.4"/></svg>`, SV=`<svg viewBox="0 0 8 64"><path class="hl0" d="M4 5 V59" stroke-width="7.5"/><path class="hl" d="M4 5 V59" stroke-width="4.4"/></svg>`, DOT=`<svg viewBox="0 0 20 20"><circle class="hl0" cx="10" cy="10" r="8.6"/><circle class="hl" cx="10" cy="10" r="6"/></svg>`;
- const SIDES=[['s1',SH,50,48.75,64],['s2',SV,81,6,4.13],['s3',SH,50,4.55,64],['s4',SV,19,6,4.13]].map(p=>[...p,{z:5,on:'vt'}]), CORN=[['c1',19,48.1],['c2',81,48.1],['c3',81,3.9],['c4',19,3.9]].map(([id,x,b])=>[id,DOT,x,b,5,{z:6,on:'vt'}]);
+ const SIDES=[['s1',SH,50,48.75,64],['s3',SH,50,4.55,64],['s2',SV,81,6,4.13],['s4',SV,19,6,4.13]].map(p=>[...p,{z:5,on:'vt'}]), CORN=[['c1',19,48.1],['c2',81,48.1],['c3',81,3.9],['c4',19,3.9]].map(([id,x,b])=>[id,DOT,x,b,5,{z:6,on:'vt'}]);
 U2.L[3]={key:'cong-go',en:'The Old Gate',vi:'Cổng gỗ cũ',bg0:'hang-rao',
  clue:['do/vo-trung','Clue four: it came out of a smooth egg!','Manh mối số bốn: nó nở ra từ một quả trứng trơn!'],
  bye:[['C','Up the hill, a rope bridge is waiting.','Trên đồi có một cây cầu dây đang chờ.']],
@@ -45,7 +45,7 @@ U2.L[3]={key:'cong-go',en:'The Old Gate',vi:'Cổng gỗ cũ',bg0:'hang-rao',
    {k:'pick',opts:['vc','vt'],sk:'L2.W.BODY.05',lab:[['The old wood feels rough.','Miếng gỗ cũ thì sần.'],['The eggshell feels smooth.','Vỏ trứng thì trơn.']],rounds:[
     {ok:'vt',c:'smooth',pre:[['untag','t1'],['untag','t2']],ask:['Tap the smooth one!','Con chạm vào cái trơn nhé!'],pr:['You found the smooth one: the eggshell!','Con tìm ra cái trơn: vỏ trứng!']},
     {ok:'vc',c:'rough',ask:['Now tap the rough one!','Giờ con chạm vào cái sần nhé!'],pr:['You found the rough one: the old wood!','Con tìm ra cái sần: miếng gỗ cũ!']}]}]},
- {t:'lam',n:'Luyện: xếp đồ sần, đồ trơn',cast:[PG],props:[['kl','do/khay',20,4,34],['kr','do/khay',80,4,34],['zr','zone',20,4,34,{ar:2.2}],['zs','zone',80,4,34,{ar:2.2}],['mr','do/vo-cay',9.5,8.5,9,{on:'kl'}],['ms','do/vo-trung',69.5,8.5,9,{on:'kr'}],
+ {t:'lam',n:'Luyện: xếp đồ sần, đồ trơn',cast:[PG],props:[['kl','do/khay',20,4,34],['kr','do/khay',80,4,34],['zr','zone',20,4,34,{ar:3.1}],['zs','zone',80,4,34,{ar:3.1}],['mr','do/vo-cay',9.5,8.5,9,{on:'kl'}],['ms','do/vo-trung',69.5,8.5,9,{on:'kr'}],
    ['i1','do/qua-thong',30,23,6,{on:'kl'}],['i2','do/soi',43,23,8,{on:'kr'}],['i3','do/van-cu',58,23,13,{on:'kl'}],['i4','do/tay-vin',75,23,12,{on:'kr'}]],
   do:{k:'drag',items:[['i1','zr'],['i2','zs'],['i3','zr'],['i4','zs']],at:{i1:[19.5,8.5],i3:[30,8.5],i2:[79.5,8.5],i4:[90.5,8.5]},think:1,sk:'L2.W.BODY.05',c:'roughsmooth',spread:7,cmd:['Rough things go with the old wood, smooth things with the eggshell. Put each thing in its place!','Đồ sần để cạnh miếng gỗ cũ, đồ trơn để cạnh vỏ trứng. Con đặt mỗi thứ vào đúng chỗ nhé!'],
    bad:{i1:['The pine cone feels rough.','Quả thông thì sần.'],i2:['The pebble feels smooth.','Viên sỏi thì trơn.'],i3:['The old board feels rough.','Tấm ván cũ thì sần.'],i4:['The handle feels smooth.','Cái tay vịn thì trơn.']},

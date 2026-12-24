@@ -9,6 +9,9 @@ hiện 0,55 giây và đã đứng yên, hoặc ngay trước lượt app tự c
   - vùng chạm: từ tâm đi ra bốn phía tới chỗ elementFromPoint không còn là nó;
   - bị đè: 9 điểm trong hình của nó, điểm nào mà thứ trên cùng không phải nó.
 Màn 10 mở đủ mọi trạm ôn (tram=all).
+Từ 24/12: thứ đang bay trong trò thưởng (.u2fly) được đo lúc nó đã vào hẳn trong trang, kể cả khi đang bay; thứ đã bay ra khỏi trang thì không đo.
+Không tính là bị đè: chỗ hứng cú chạm trượt (zm) nằm dưới các chỗ chạm thật (cố ý); góc khung của một hình tròn hoặc hình nghiêng mà bên dưới chỉ có trang;
+hai thứ đang bay đi ngang qua nhau.
     python3 tools/test/u2_vung_cham.py                              # 11 màn · ipad10, ipadmini (~25 phút)
     python3 tools/test/u2_vung_cham.py --levels 0,5 --sizes ipad10
 Thoát mã 1 khi có vùng chạm nhỏ hơn 64×64 hoặc bị đè."""
@@ -22,7 +25,14 @@ ap.add_argument('--jobs', type=int, default=2); ap.add_argument('--toc', type=fl
 HOOK = r"""()=>{ if(window.__T) return; window.__T=[]; const oc=HTMLElement.prototype.click;
   const name=e=>(e.dataset&&e.dataset.id?'#'+e.dataset.id+' ':'')+e.tagName.toLowerCase()+'.'+String(e.className&&e.className.baseVal!=null?e.className.baseVal:e.className).trim().replace(/\s+/g,'.').slice(0,50);
   window.__measure=e=>{ try{ const r=e.getBoundingClientRect(); if(!r.width) return; const P=[.5,.15,.85]; let cov=0; const by={};
-      for(const a of P) for(const b of P){ const t=document.elementFromPoint(r.left+r.width*a,r.top+r.height*b); if(!t||!(t===e||e.contains(t))){ cov++; const k=t?name(t):'(ngoài màn hình)'; by[k]=(by[k]||0)+1 } }
+      const box=e.closest('.u2box'), fly=e.classList.contains('u2fly'), miss=/^zm/.test(e.dataset.id||'');
+      if(box){ const q=box.getBoundingClientRect(), m=fly?40:0, cx0=r.left+r.width/2, cy0=r.top+r.height/2;   // a thing that has left the page is not waiting for a touch; a flying thing is measured once it is well inside the page
+        if(fly?(cx0<q.left+m||cx0>q.right-m||cy0<q.top+m||cy0>q.bottom-m):(r.right<q.left||r.left>q.right||r.bottom<q.top||r.top>q.bottom)) return false }
+      for(const a of P) for(const b of P){ const t=document.elementFromPoint(r.left+r.width*a,r.top+r.height*b); if(!t||!(t===e||e.contains(t))){
+          if(t&&t===box) continue;                              // the page itself: this corner of the frame is not on the shape (a round or tilted thing), nothing lies over it
+          if(t&&miss&&t.closest('.u2z')) continue;              // the catch-all spot zm lies under the real spots on purpose
+          if(t&&fly&&t.closest('.u2fly')) continue;             // two flying things crossing
+          cov++; const k=t?name(t):'(ngoài màn hình)'; by[k]=(by[k]||0)+1 } }
       const cx=r.left+r.width/2, cy=r.top+r.height/2, on=(x,y)=>{ const t=document.elementFromPoint(x,y); return !!t&&(t===e||e.contains(t)) };
       const ext=(dx,dy)=>{ let k=0; while(k<160&&on(cx+dx*(k+1),cy+dy*(k+1))) k++; return k };
       const ew=on(cx,cy)?ext(-1,0)+ext(1,0)+1:0, eh=on(cx,cy)?ext(0,-1)+ext(0,1)+1:0;
@@ -32,8 +42,8 @@ HOOK = r"""()=>{ if(window.__T) return; window.__T=[]; const oc=HTMLElement.prot
   setInterval(()=>{ if(!RUN) return; const now=performance.now();
     for(const e of document.querySelectorAll('[data-live],[data-hold],[data-zone],.nextbtn.show,.mic')){
       if(seen.has(e)||e.dataset.used||!e.getClientRects().length||getComputedStyle(e).visibility==='hidden') continue;
-      if(!first.has(e)){ first.set(e,now); continue } if(now-first.get(e)<550||moving(e)) continue; seen.add(e); window.__measure(e) } },100);
-  HTMLElement.prototype.click=function(){ if(RUN&&this.isConnected&&!seen.has(this)&&!moving(this)){ seen.add(this); window.__measure(this) } return oc.call(this) } }"""
+      if(!first.has(e)){ first.set(e,now); continue } if(now-first.get(e)<(e.classList.contains('u2fly')?250:550)||(moving(e)&&!e.classList.contains('u2fly'))) continue; if(window.__measure(e)!==false) seen.add(e) } },100);
+  HTMLElement.prototype.click=function(){ if(RUN&&this.isConnected&&!seen.has(this)&&!moving(this)){ if(window.__measure(this)!==false) seen.add(this) } return oc.call(this) } }"""
 s = socket.socket(); s.bind(('127.0.0.1', 0)); port = s.getsockname()[1]; s.close()
 srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(port), '--bind', '127.0.0.1'], cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL); time.sleep(1)
 def one(job):

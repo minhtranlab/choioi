@@ -79,7 +79,7 @@
    end:[['C','You danced with Pip!','Con nhảy cùng Pip rồi!']]}},
  {t:'lam',n:'Nói: I feel proud.',bg:N,cast:[['Lam',14,4,{w:18,f:'proud',pose:'deo-huy-chuong'}],['Na',78,4,{w:15}],['Ben',92,4,{w:15,dir:'trai'}],['Polly',30,4,{w:8,dir:'phai'}]],props:[],
   say:[['Lam','I feel proud.','Mình thấy tự hào.']],
-  do:{k:'mic',who:'Lam',model:['I feel proud.','Mình thấy tự hào.'],kws:['proud','feel'],x:50,b:78,sk:'L2.E.LS.03'}},
+  do:{k:'mic',who:'Lam',model:['I feel proud.','Mình thấy tự hào.'],kws:['proud','feel'],x:50,b:87,sk:'L2.E.LS.03'}},
  {t:'lam',n:'Ảnh đêm hội vào sổ, bé tìm tên mình',bg:N,cast:[['Ben',8,4,{w:15,pose:'cam-do'}],['Na',22,4,{w:15}],['Lam',92,4,{w:15,dir:'trai'}],['Polly',40,4,{w:8}]],props:[['so','do/so-manh-moi',8,14,7.5,{z:4,on:'ben'}],['pip','do/pip-tiec',66,4,20,{z:3}]],
   say:[['C','Ben puts a photo of Pip in the Clue Book.','Ben dán ảnh của Pip vào Sổ Manh Mối.']],do:{k:'name'}},
  {t:'xem',n:'Pháo hoa, Pip ngủ trong hố cát',bg:N,cast:TEAM,props:[['f1','do/phao-hoa',30,75,13,{hide:1,z:1}],['f2','do/phao-hoa',54,73,17,{hide:1,z:1}],['f3','do/phao-hoa',76,76,12,{hide:1,z:1}],['pip','do/pip-tiec',70,4,20,{z:3}]],

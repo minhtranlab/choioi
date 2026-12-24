@@ -88,11 +88,16 @@ Góp ý của Minh và việc đã sửa:
 | Chọn cạnh thì cạnh phải sáng vàng, chọn đỉnh thì đỉnh sáng | Cạnh và đỉnh là hình riêng đặt trên mép tấm ván; chạm vào là sáng vàng (Màn 3). |
 | Ô vuông gợi ý chỉ nên hiện lần đầu, lần sau bé tự làm | Ô chỉ hiện ở ba trang giới thiệu (Màn 1, 4, 8) và tắt ngay sau lượt đúng đầu tiên. Các trang ôn không còn vòng, không còn ô. |
 | Vẽ khủng long đẹp hơn | Vẽ lại Pip ở mọi dáng: đầu to, mắt to có ánh sáng, má hồng, bụng kem, gai lưng tròn, đuôi mập. |
+| Lỗi kiểu này đã góp ý ở Unit 1 | Soát lại cả 11 màn theo 11 luật cùng loại trong tài liệu thiết kế Unit 1 (`docs/u2/luat-hinh-va-bo-cuc.md`, mục 6). Lượt soát cuối tìm thêm và sửa ba chỗ: mặt trời ở chòi ngắm nằm dưới hàng thẻ (dời về góc trái trên), nhãn từ nằm trên hàng rào ở trang bài hát Màn 0 (đưa lên trời), hàng dâu trên chạm mép thảm ở Màn 5 (thảm to hơn). |
 | Màn phần thưởng sau khi chơi | Mỗi màn thêm một trò thưởng chơi tự do sau thẻ manh mối (`u2-thu/src/tro-thuong.js`). |
 
 Luật rút ra, dùng cho các unit sau: `docs/u2/luat-hinh-va-bo-cuc.md`.
 
-Cách kiểm mới: `tools/u2/chup.py` chụp mọi trang lúc bé đang làm và lúc trang xong, ghép thành tờ để xem bằng mắt, và in ra từng cặp hình đè nhau chưa khai báo. Lần chạy cuối: 0 cặp. Tớ cũng đã xem hết các tờ ghép của cả 11 màn.
+Cách kiểm mới: `tools/u2/chup.py` chụp mọi trang lúc bé đang làm và lúc trang xong, ghép thành tờ để xem bằng mắt, và in ra từng cặp hình đè nhau chưa khai báo. Lần chạy cuối trên bản đã đẩy: 306 ảnh ở 11 màn, 0 cặp; Màn 10 mở đủ 11 trạm: 46 ảnh, 0 cặp. Tớ đã xem hết 20 tờ ghép của lần chạy áp chót (ba chỗ ở trên là từ lượt xem đó), rồi xem lại riêng các trang vừa sửa.
+
+Máy không thấy được: hình trong nền nằm dưới thẻ hay nhãn (ba chỗ vừa kể đều thuộc loại này), và thứ gì đang lơ lửng. Hai loại này vẫn phải xem bằng mắt.
+
+Một chỗ tớ để nguyên: ở trang "I feel proud." của Màn 10, mép dưới của nút micro nằm trước sợi dây treo đèn lồng (không che chiếc đèn nào).
 
 Điểm cả chương sau vòng 4 (tự chấm lại, lần này đã xem từng trang):
 

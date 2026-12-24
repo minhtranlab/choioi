@@ -27,6 +27,8 @@ Nền của mọi cảnh chia ba dải (khung 200 × 140):
 - Trang đếm và trang kéo thả dùng cảnh cận của chính nơi đó (suối: `bo-suoi-gan`, cầu: `cau-day-gan`): đồ vật to, cách nhau, không có ai đứng chen vào.
 - Thẻ chọn nằm ở dải trên. Riêng cảnh đỉnh đồi (cái cây cao tới dải trên) thì thẻ nằm dưới, chỗ cỏ trống.
 - Tên của các bạn không hiện dưới chân nữa (các bạn đã quen từ Unit 1); số trang nằm ở góc dưới bên trái, ngoài chỗ chơi.
+- Micro và ô chữ của trang nói nằm giữa trời. Micro là nút bấm: nó có thể nằm trước cảnh xa (đồi, sợi dây đèn), không nằm trước một bạn hay một đồ vật của trang.
+- Mặt trời ban ngày và mặt trăng nằm ở góc trái trên, thay cho đám mây (chòi ngắm ban ngày, sân chơi buổi tối). Mặt trời buổi chiều nằm sát đường chân trời, ở dải giữa.
 
 Những chỗ hình được phép chạm nhau, và phải khai báo trong file màn:
 
@@ -53,3 +55,21 @@ python3 tools/u2/chup.py --out /tmp/chup --to    # chụp mọi trang lúc bé �
 ```
 
 `chup.py` in ra từng cặp hình đè nhau (theo khung vừa khít nét vẽ) mà không được khai báo `on` hay `de`. Kết quả phải là 0 cặp. Sau đó vẫn phải xem các tờ ghép bằng mắt: máy không thấy được hình trong nền đè nhau, cũng không thấy được thứ gì đang lơ lửng.
+
+## 6. Luật cùng loại Minh đã góp ý ở Unit 1 (vẫn áp dụng)
+
+Minh nhắc: các lỗi kiểu này đã được góp ý ở Unit 1. Đây là những luật cùng loại trong tài liệu thiết kế (Project: `claude/thiet-ke-app-dong-hanh-choi.md`, số mục trong ngoặc). Unit 2 đã được soát lại theo từng dòng; unit sau soát theo danh sách này trước khi giao.
+
+| Luật từ Unit 1 | Ở Unit 2 |
+|---|---|
+| Vật lý hợp lý: dây nối liền vào đồ được buộc, đồ rơi thì rơi xuống, không ai lơ lửng (86, 94, 79, 119) | Mục 1 ở trên. Sổ nằm trên tay Ben, Polly đậu hoặc đứng, đá nằm trong nước, ếch ngồi trên đá hoặc trên mũ Lam. |
+| Đồ đặt trên bàn thì nằm trên mặt bàn (97, 128) | Dâu, bánh, đĩa nằm trên thảm picnic hoặc trên bàn tiệc (`on`). |
+| Các bạn cùng cỡ, chân cùng một mặt đất (79, 97) | Các bạn rộng 15%, cùng đứng cách đáy 4%. |
+| Đồ cầm trên tay ở ngang bụng, không che mặt; đồ đã đưa thì nằm trên tay người nhận, cùng cỡ (100, 106, 115) | Sổ của Ben, tấm ván của Lam, thẻ manh mối. |
+| Polly và bong bóng lời không che mặt bạn nào (70, 122) | Polly có chỗ đậu riêng ở từng cảnh. |
+| Ô số đếm nằm ở chỗ trống, không đè lên mây hay đồ vật; đồ đã đếm có viền vàng (86) | Ô số nằm ở dải trên; nền chỉ có một đám mây ở góc trái. |
+| Hàng thẻ chọn nằm ở chỗ tranh không có chi tiết chính (110, 112) | Thẻ nằm ở dải trên; cảnh đỉnh đồi thì nằm dưới. |
+| Micro đặt thấp, không dính vào đồ vật; mũi tên vàng không bao giờ bị che (101, 132) | `chup.py` tính cả micro và thẻ tên khi dò hình đè. |
+| Chỗ bé cần chạm thì chính đồ vật nổi lên; quầng vàng chỉ để "nhìn đây" và báo đúng (120, 121) | Mục 3 ở trên: cạnh, đỉnh sáng vàng khi bé chạm. |
+| Chỗ thả có viền trắng nét đứt (120) | Đổi theo góp ý 24/12: chỉ hiện ở lượt giới thiệu (mục 4 ở trên). |
+| Đồ để chạm rộng khoảng 12% khung, vùng chạm ít nhất 64×64 px, không lớp nào đè (110, 132) | Đo bằng `tools/test/u2_vung_cham.py`. |

@@ -126,7 +126,7 @@ do('la-giot', 40, 64, f'<path d="M9 64 Q5 40 10 17" fill="none" stroke="{PL}" st
 def choi_ngam(sunset=False, plain=False):
     b = sky('#FFC98A' if sunset else '#7FD0F5')
     if sunset: b += f'<rect x="-400" y="-300" width="1000" height="330" fill="#FF9F7A" opacity=".55"/><circle cx="150" cy="54" r="12" fill="#FFE27A" {S()}/>' + cloud_tl('#FFE3D0')
-    else: b += cloud_tl() + sun(146, 20, 7)
+    else: b += cloud(-130, 14, .8, '#fff') + cloud(262, 10, .8, '#fff') + sun(20, 21, 7)   # the sun takes the cloud's corner: cards and the words to say sit in the middle of the sky
     if not plain: b += far_band('#C9B99A' if sunset else '#BFE8CF', '#9FB08A' if sunset else '#8FD3A6', 76, ((-60, 60, .34), (30, 62, .3), (64, 58, .34), (118, 62, .3), (186, 58, .34), (250, 62, .3)))
     b += f'<rect x="-400" y="92" width="1000" height="260" fill="{WOOD3}"/>' + ''.join(f'<path d="M-400 {y} H600" stroke="{WOOD}" stroke-width="1.4"/>' for y in (104, 120)) + ''.join(f'<path d="M{x} 92 V104 M{x+50} 104 V120 M{x+20} 120 V142" stroke="{WOOD}" stroke-width="1.4"/>' for x in range(-380, 600, 100))
     if not plain:
