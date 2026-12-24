@@ -25641,6 +25641,5025 @@
 "who": "chồi",
 "g": "u3-man10"
 },
+"ux45zt": {
+"k": "Con tô chữ đầu của tên mình nhé, bắt đầu từ chấm xanh!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1stu9mk": {
+"k": "Con ký tên lên thẻ bạn thú nhé: tô chữ của con!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"4fbw84": {
+"k": "Con tìm ra con cá rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1uhn1gw": {
+"k": "Con nhìn lại và tìm ra con cá rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1rjwn2": {
+"k": "Đó là con cá.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1e2twh7": {
+"k": "Con chó kêu “woof”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"f6vo7u": {
+"k": "Con mèo kêu “meow”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1wex85q": {
+"k": "Con chim kêu “tweet”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"12vj3od": {
+"k": "“Woof, woof!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"p8jjp3": {
+"k": "“Tweet, tweet!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"s4b00k": {
+"k": "“Neigh!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"ku5pwi": {
+"k": "“Oink!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"zt9use": {
+"k": "Chữ đó là chữ đầu của “sun”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1xwbj3j": {
+"k": "Chữ đó là chữ đầu của “ten”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"15b88u0": {
+"k": "Chữ đó là chữ đầu của “pig”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1qgi72r": {
+"k": "Con tìm ra chữ “d” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1kbqto7": {
+"k": "Con nhìn lại và tìm ra chữ “d” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1oi59rm": {
+"k": "Đó là bạn thỏ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"ctyeis": {
+"k": "Con tìm ra cái lon rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"16xraww": {
+"k": "Con nhìn lại và tìm ra cái lon rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1itnchf": {
+"k": "Con tìm ra quả bóng rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"ob4n2f": {
+"k": "Con nhìn lại và tìm ra quả bóng rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1hidnx4": {
+"k": "Con tìm ra cái hộp rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"e4hlgc": {
+"k": "Con nhìn lại và tìm ra cái hộp rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1lvagxo": {
+"k": "Đó là cái hộp.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"q2xq98": {
+"k": "Đó là cái lon.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"en9lex": {
+"k": "Đó là quả bóng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"16w4pyd": {
+"k": "Chưa đủ tám đâu! Con đếm rồi cho thêm nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1a65r4k": {
+"k": "Trước tiên, sau đó, cuối cùng: con làm đúng thứ tự rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1fi6v03": {
+"k": "Chữ đó là chữ đầu của “duck”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"17zd3a6": {
+"k": "Con tìm ra cô vịt rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1nl355u": {
+"k": "Con nhìn lại và tìm ra cô vịt rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"12nhbfy": {
+"k": "Con đưa bạn nào về nhà bạn nấy rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"rr1et6": {
+"k": "Con nhìn lại và đưa bạn nào về nhà bạn nấy rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1jtpjmv": {
+"k": "Cô bò sống ở nông trại.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"bljvy0": {
+"k": "Chú lợn sống ở nông trại.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1oknxkq": {
+"k": "Chú ếch sống ở ao.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"10wj87k": {
+"k": "Chữ đó là chữ đầu của “cat”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1kyt3k3": {
+"k": "Chú ếch sống ở ao!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"3tgryp": {
+"k": "Con tìm ra chú khỉ rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"mmft2d": {
+"k": "Con nhìn lại và tìm ra chú khỉ rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1hmzqfx": {
+"k": "Đó là chú khỉ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"ea5blq": {
+"k": "Đó là chú rắn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"16h7ko3": {
+"k": "Đó là nông trại.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"14gtf4h": {
+"k": "Đó là cái ao.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"16pkusc": {
+"k": "Đó là khu rừng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1k755n7": {
+"k": "Chữ đó là chữ đầu của “goose”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1jv8alf": {
+"k": "Chữ đó là chữ đầu của “monkey”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"f2dg1": {
+"k": "Con viết được chữ “m” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"6sioa5": {
+"k": "Con nhìn lại và viết được chữ “m” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"138m8e9": {
+"k": "Đó là cô bò.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1ye3ark": {
+"k": "“Goat” bắt đầu bằng chữ “g”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"1n0dz1h": {
+"k": "Chữ đó là chữ đầu của “goat”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"lov7u1": {
+"k": "Con tìm số tiếp theo nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-chung",
+"who": "chồi",
+"g": "u4-chung"
+},
+"l9ngnl": {
+"k": "Sáng nay Pip hết đói rồi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1gnsbst": {
+"k": "Nhưng Pip ôm một miếng bánh và cứ nhìn về phía ngọn đồi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1s9dwts": {
+"k": "Con nhìn mặt Pip nhé. Pip đang thấy thế nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"17651b1": {
+"k": "Con tìm ra rồi: Pip đang buồn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1se9ej5": {
+"k": "Con nhìn lại và tìm ra rồi: Pip đang buồn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1jfp4z5": {
+"k": "Lam, Na và Ben nói cùng một lúc.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"jv8xud": {
+"k": "Ồn quá, Pip không nghe ra ai nói gì.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1reek4n": {
+"k": "Từng bạn nói một nhé! Con chạm vào một bạn rồi nghe.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1v179kv": {
+"k": "Giờ thì Pip nghe rõ từng bạn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1ab1tly": {
+"k": "@Lam:Tới lượt mình: Pip ơi, bạn sao thế?",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man0",
+"who": "Lam",
+"g": "u4-man0"
+},
+"1w9gpzk": {
+"k": "@Na:Tới lượt mình: Pip ơi, bạn lạnh à?",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man0",
+"who": "Na",
+"g": "u4-man0"
+},
+"7z199s": {
+"k": "@Ben:Tới lượt mình: Pip ơi, bạn bị lạc à?",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man0",
+"who": "Ben",
+"g": "u4-man0"
+},
+"3zvl9g": {
+"k": "Giờ tới lượt của con.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"15let7w": {
+"k": "@Lam:Pip ơi, bạn sao thế?",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man0",
+"who": "Lam",
+"g": "u4-man0"
+},
+"4xael9": {
+"k": "Pip vẽ lên cát: một con to, hai con nhỏ, và nước thật là to.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"12bgzit": {
+"k": "@Na:Đó là gia đình của Pip: miếng bánh là để dành cho mẹ!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man0",
+"who": "Na",
+"g": "u4-man0"
+},
+"jkpk8x": {
+"k": "Pip lắc đầu: không phải, không phải.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"s386n1": {
+"k": "Ben cho Pip xem hình các con vật. Con chạm vào con chó nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"hk7v7y": {
+"k": "Con tìm ra con chó rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"hub0ea": {
+"k": "Con nhìn lại và tìm ra con chó rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"17hxfvp": {
+"k": "Nhà Pip có phải là cá không? Con chạm vào con cá nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1y4xr3k": {
+"k": "Giờ con chạm vào con mèo nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"85udp8": {
+"k": "Con tìm ra con mèo rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1qost1s": {
+"k": "Con nhìn lại và tìm ra con mèo rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"svsgtm": {
+"k": "Con chạm vào con chim nữa nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1447lvz": {
+"k": "Con tìm ra con chim rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"okwmzn": {
+"k": "Con nhìn lại và tìm ra con chim rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"csn5ni": {
+"k": "Đó là con chó.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1xbjdjw": {
+"k": "Đó là con mèo.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"orbecp": {
+"k": "Đó là con chim.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"wito2q": {
+"k": "Chó mẹ, mèo mẹ và chim mẹ đang gọi con.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"19nnyli": {
+"k": "Con chạm vào từng bạn mẹ rồi nghe nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"u0s4p1": {
+"k": "“Meow, meow!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"fsyllp": {
+"k": "Con nghe nhé: Con gì kêu “meow”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"v0euof": {
+"k": "Con tìm ra rồi: con mèo kêu “meow”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"gavrf": {
+"k": "Con nhìn lại và tìm ra rồi: con mèo kêu “meow”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"cnj6m1": {
+"k": "“Meow!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1mrhztt": {
+"k": "Con gì kêu “woof”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"zdr37i": {
+"k": "Con tìm ra rồi: con chó kêu “woof”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1pvcrtm": {
+"k": "Con nhìn lại và tìm ra rồi: con chó kêu “woof”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"j29hg6": {
+"k": "“Woof!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1er7tve": {
+"k": "Còn con gì kêu “tweet”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1g84x6z": {
+"k": "Con tìm ra rồi: con chim kêu “tweet”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1fn8dp3": {
+"k": "Con nhìn lại và tìm ra rồi: con chim kêu “tweet”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"2y83wi": {
+"k": "“Tweet!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1cbigax": {
+"k": "Con nghe bằng tai nhé! Con chạm vào bạn kêu to.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1s65k6e": {
+"k": "Con tìm ra bạn kêu to: chú chó to!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"11yf31u": {
+"k": "Con nhìn lại và tìm ra bạn kêu to: chú chó to!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1so6k6z": {
+"k": "Giờ con chạm vào bạn kêu khẽ nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1swcy1o": {
+"k": "Con tìm ra bạn kêu khẽ: chim con!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"nehnn4": {
+"k": "Con nhìn lại và tìm ra bạn kêu khẽ: chim con!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"19xt6q1": {
+"k": "Chú chó to kêu to tiếng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1sirn02": {
+"k": "Chim con kêu khe khẽ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1juhjph": {
+"k": "Pip cũng gọi: píp, píp!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"ietals": {
+"k": "Không ai trả lời cả.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1skc7ts": {
+"k": "“Meow! Meow!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"cs5i5r": {
+"k": "@Lam:Polly ơi, bạn có phải mèo đâu!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man0",
+"who": "Lam",
+"g": "u4-man0"
+},
+"ast2ph": {
+"k": "Chú chim nhỏ chỉ về con suối: nước chảy xuống chân đồi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"475tw1": {
+"k": "@Ben:Cứ đi theo dòng nước là mình sẽ tìm ra chỗ nước thật to!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man0",
+"who": "Ben",
+"g": "u4-man0"
+},
+"1ju1kgm": {
+"k": "Có mấy bạn đi tìm nhà cho Pip? Con chạm vào từng bạn và đếm nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"11llyh0": {
+"k": "Con đếm được sáu bạn!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"uvh85s": {
+"k": "Con nhìn lại và đếm được sáu bạn!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"17fsm7e": {
+"k": "Số nào là số sáu?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1kl0cmj": {
+"k": "Chú chim nhỏ tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"12p77w7": {
+"k": "Thẻ bạn thú: chú chim nhỏ!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"oim6ig": {
+"k": "Tiếp theo, mình đi theo dòng nước xuống nông trại nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"3l5gmn": {
+"k": "Dòng nước chảy xuống chân đồi, tới một nông trại.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1ow6awk": {
+"k": "@Lam:Đây có phải nhà của bạn không, Pip?",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man1",
+"who": "Lam",
+"g": "u4-man1"
+},
+"s9ayi8": {
+"k": "Con nghe nhé: Ai ở sau hàng rào thế?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1o2vq7v": {
+"k": "Còn đây là ai?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1f74tp": {
+"k": "Cổng mở ra: ai sống ở nông trại thế nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1g0nr93": {
+"k": "Một cô bò, một chú lợn, một chú ngựa và một cô vịt!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1181jji": {
+"k": "Con chạm vào từng con vật rồi nghe nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"isumgr": {
+"k": "“Cow”, con bò, kêu “moo”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"i44yg3": {
+"k": "“Pig”, con lợn, kêu “oink”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"zqwgzi": {
+"k": "“Horse”, con ngựa, kêu “neigh”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"secrkq": {
+"k": "“Duck”, con vịt, kêu “quack”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"fstmqq": {
+"k": "“Moo!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"g2uig9": {
+"k": "“Oink, oink!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"qfq0b7": {
+"k": "“Quack, quack!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1u208n6": {
+"k": "Con nghe nhé: Con gì kêu “oink”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1gmcumj": {
+"k": "Con tìm ra rồi: con lợn kêu “oink”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1a7tnw7": {
+"k": "Con nhìn lại và tìm ra rồi: con lợn kêu “oink”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1je2olj": {
+"k": "Con gì kêu “moo”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1tj5jfw": {
+"k": "Con tìm ra rồi: con bò kêu “moo”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"lpwxps": {
+"k": "Con nhìn lại và tìm ra rồi: con bò kêu “moo”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"m6115l": {
+"k": "Con gì kêu “neigh”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"5va0g1": {
+"k": "Con tìm ra rồi: con ngựa kêu “neigh”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"r01dqt": {
+"k": "Con nhìn lại và tìm ra rồi: con ngựa kêu “neigh”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"b48kg3": {
+"k": "Còn bây giờ, con chạm vào con vịt nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"ds323o": {
+"k": "Con tìm ra con vịt rồi: “quack, quack”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"drzte8": {
+"k": "Con nhìn lại và tìm ra con vịt rồi: “quack, quack”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"10kfqph": {
+"k": "Con bò kêu “moo”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"11qoila": {
+"k": "Con lợn kêu “oink”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"rfr2kg": {
+"k": "Con ngựa kêu “neigh”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"wcatey": {
+"k": "Con vịt kêu “quack”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"vtzzpg": {
+"k": "@Na:Tới lượt mình: Cô bò sống ở nông trại.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man1",
+"who": "Na",
+"g": "u4-man1"
+},
+"13ajw32": {
+"k": "@Na:Nó sống ở nông trại.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man1",
+"who": "Na",
+"g": "u4-man1"
+},
+"cgg0b8": {
+"k": "Pip thử kêu “moo”: píp, píp!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"16h4ejg": {
+"k": "Ở đây không con vật nào giống Pip, vậy đây không phải nhà của Pip.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"18gv64v": {
+"k": "Cô vịt có nhiều con lắm. Con chạm vào từng chú vịt con và đếm nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1qozn6a": {
+"k": "Con đếm được bảy chú vịt con!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1xfmj1q": {
+"k": "Con nhìn lại và đếm được bảy chú vịt con!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"17kbrw9": {
+"k": "Bảy chú vịt con. Số nào là số bảy?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1klhof7": {
+"k": "Mặt trời lên trên nông trại rồi. “Sun” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"17i59jj": {
+"k": "Con tìm ra chữ đầu của “sun” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1uumi4z": {
+"k": "Con nhìn lại và tìm ra chữ đầu của “sun” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1z0cyu9": {
+"k": "Còn “pig” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1x9rh8x": {
+"k": "Con tìm ra chữ đầu của “pig” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"s6h8t9": {
+"k": "Con nhìn lại và tìm ra chữ đầu của “pig” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"56h6fd": {
+"k": "Nhìn kìa, trên chuồng vịt có một chữ: chữ “d”, chữ đầu của “duck”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"14fx46e": {
+"k": "“Duck”, “dog”: hai từ bắt đầu giống nhau!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"j4jn60": {
+"k": "Từ nào bắt đầu giống “duck”: “dog” hay “cat”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"abm2bq": {
+"k": "“Duck”, “cat”: hai từ này bắt đầu không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"kbrzkg": {
+"k": "“Dog” và “duck” bắt đầu bằng chữ “d”. Con chạm vào chữ “d” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"74w4el": {
+"k": "Mưa làm trôi mất chữ rồi. Con viết chữ “d” cho chuồng vịt nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1yvdal6": {
+"k": "Con viết được chữ “d” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"dv1kly": {
+"k": "Con nhìn lại và viết được chữ “d” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1kp04yi": {
+"k": "@Ben:Ối! Giờ mình cũng thành lợn lấm bùn rồi!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man1",
+"who": "Ben",
+"g": "u4-man1"
+},
+"1sexui": {
+"k": "Cô bò hất mũi chỉ đường: dòng nước chảy ngang qua cái chuồng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"55jb0x": {
+"k": "Cô ấy bảo: chú ngựa biết đường đấy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"152qau3": {
+"k": "Cô bò tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"z8w8dn": {
+"k": "Thẻ bạn thú: cô bò!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"cszp80": {
+"k": "Ai đang trốn thế? Con chạm vào các đống cỏ khô nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"b3wad2": {
+"k": "Tiếp theo, mình vào chuồng giúp một tay nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man1",
+"who": "chồi",
+"g": "u4-man1"
+},
+"1ez672u": {
+"k": "Trong chuồng, chú ngựa và bạn thỏ giậm chân thình thịch.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"19vlh01": {
+"k": "Các bạn ấy đói rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"hxbcg8": {
+"k": "Con nghe nhé: Con gì kêu “neigh”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1pi1684": {
+"k": "Con tìm ra chú ngựa rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"uthlio": {
+"k": "Con nhìn lại và tìm ra chú ngựa rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"8sthq": {
+"k": "Bạn thỏ có đôi tai dài. Con chạm vào bạn thỏ nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"zbvwfa": {
+"k": "Con tìm ra bạn thỏ rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1918v42": {
+"k": "Con nhìn lại và tìm ra bạn thỏ rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1c873se": {
+"k": "Còn con gì kêu “oink”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1o14fo0": {
+"k": "Con tìm ra chú lợn rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"9p4rd0": {
+"k": "Con nhìn lại và tìm ra chú lợn rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1kkf1se": {
+"k": "Đó là chú ngựa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"pq2jjs": {
+"k": "Đó là chú lợn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"9pe4xa": {
+"k": "“Neigh” nghĩa là: cho xin bảy củ cà rốt!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"wd9clq": {
+"k": "@Na:Cho mình xin bảy củ cà rốt nhé?",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man2",
+"who": "Na",
+"g": "u4-man2"
+},
+"tsh8bc": {
+"k": "Con tìm ra củ cà rốt rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"65mv4s": {
+"k": "Con nhìn lại và tìm ra củ cà rốt rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"ist9f7": {
+"k": "Chú ngựa thích cà rốt. Con chạm vào củ cà rốt nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"clyd4y": {
+"k": "Chú ngựa muốn bảy củ. Số nào là số bảy?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1aewsoq": {
+"k": "Con cho chú ngựa bảy củ cà rốt. Xong thì rung chuông nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"laxmte": {
+"k": "Con cho chú ngựa đúng bảy củ cà rốt!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"jca4a6": {
+"k": "Con nhìn lại và cho chú ngựa đúng bảy củ cà rốt!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"j680tx": {
+"k": "Chưa đủ bảy đâu! Con đếm rồi cho thêm nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"jcf1wr": {
+"k": "Bảy củ là đủ rồi! Giờ con rung chuông nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1qzhot": {
+"k": "@Ben:Ơ kìa! Ai tắt đèn thế?",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man2",
+"who": "Ben",
+"g": "u4-man2"
+},
+"8soz5n": {
+"k": "Giờ mình cho thỏ ăn. Trước tiên, con mở cửa nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"18u3nv2": {
+"k": "Sau đó, con đưa đồ ăn cho thỏ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"13dmhok": {
+"k": "Cuối cùng, con đóng cửa lại nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"a7w8n7": {
+"k": "Trước tiên, sau đó, cuối cùng: con cho thỏ ăn xong rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1cyebel": {
+"k": "Tiếp theo mình cho lợn ăn. Mình làm gì trước tiên?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1arpgy3": {
+"k": "Trước tiên, mình mở cửa!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1xwj9x": {
+"k": "Còn cuối cùng mình làm gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1mwh7fe": {
+"k": "Cuối cùng, mình đóng cửa!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"5jh5dh": {
+"k": "Đó là: mở cửa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"fpodxj": {
+"k": "Đó là: cho ăn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"27dbug": {
+"k": "Đó là: đóng cửa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"cs8cid": {
+"k": "Lam mở cửa rồi cho chú lợn một quả táo.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1w7bz86": {
+"k": "@Na:Lam ơi, cuối cùng phải đóng cửa chứ!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man2",
+"who": "Na",
+"g": "u4-man2"
+},
+"wfnrce": {
+"k": "Con làm mẫu cho Lam nhé: trước tiên là cửa, sau đó là quả táo, cuối cùng là cửa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1k2i7lg": {
+"k": "Con làm đúng thứ tự rồi: trước tiên, sau đó, cuối cùng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"v3vl7c": {
+"k": "Con nhìn lại và làm đúng thứ tự rồi: trước tiên, sau đó, cuối cùng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"pe9o4l": {
+"k": "Trước tiên, con mở cửa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"b0p1f7": {
+"k": "Sau đó là quả táo.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"17mh7bk": {
+"k": "Cuối cùng, con đóng cửa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1a42ksg": {
+"k": "Đàn lợn về chuồng rồi. Con cho các bạn ấy sáu quả táo, xong thì rung chuông nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1vvcbsg": {
+"k": "Con cho đàn lợn đúng sáu quả táo!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"13c2xx8": {
+"k": "Con nhìn lại và cho đàn lợn đúng sáu quả táo!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"17m0rey": {
+"k": "Chưa đủ sáu đâu! Con đếm rồi cho thêm nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"8q2qld": {
+"k": "Sáu quả là đủ rồi! Giờ con rung chuông nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"9jlw5a": {
+"k": "“Duck”, “door”: hai từ bắt đầu giống nhau!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"14d5oi7": {
+"k": "Từ nào bắt đầu giống “duck”: “door” hay “carrot”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1wa6vpp": {
+"k": "“Duck”, “carrot”: hai từ này bắt đầu không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"jcoc94": {
+"k": "Con chạm vào chữ đầu của “door” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1n3zckq": {
+"k": "Chú ngựa no bụng và vui lắm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1s29m3r": {
+"k": "Bạn ấy bảo: đi qua sân kho là tới cái ao đấy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"2rb5u8": {
+"k": "Chú ngựa tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"s2l6o6": {
+"k": "Thẻ bạn thú: chú ngựa!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"1jq8umw": {
+"k": "Giờ chơi rồi! Con bắt bảy củ cà rốt và quả táo nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"16glaz9": {
+"k": "Ngon quá! Con bắt được bảy cái!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"3hgfgj": {
+"k": "Tiếp theo, mình đi qua sân kho nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man2",
+"who": "chồi",
+"g": "u4-man2"
+},
+"90cnbp": {
+"k": "Lối ra ao đi ngang qua sân kho.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"6bojdh": {
+"k": "Ôi không, chú bê con đá đổ hết mọi thứ rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1ojh5ix": {
+"k": "Con nhìn ba thứ này nhé. Thứ nào có góc, giống hình vuông?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"omkq2w": {
+"k": "Con tìm ra thứ có góc rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"yzeb44": {
+"k": "Con nhìn lại và tìm ra thứ có góc rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1k8m13f": {
+"k": "Thứ nào tròn khắp mọi phía, giống hình tròn?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1scll4d": {
+"k": "Con tìm ra thứ tròn rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"14fwdld": {
+"k": "Con nhìn lại và tìm ra thứ tròn rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"jn03s7": {
+"k": "Thứ đó tròn khắp mọi phía.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"13y6rzl": {
+"k": "Thứ đó có góc.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"17gfcqs": {
+"k": "Thứ đó tròn ở trên và cao.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"fagx6u": {
+"k": "Con chạm vào từng thứ rồi nghe tên của nó nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"e8p5hr": {
+"k": "Đây là “ball”, quả bóng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1b1iziq": {
+"k": "Đây là “box”, cái hộp.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"14jo7wb": {
+"k": "Đây là “can”, cái lon.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"dbow5v": {
+"k": "Đây là ba thứ khác. Con chạm vào cái “can” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"16tyww": {
+"k": "Con chạm vào quả “ball” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"4a8jpq": {
+"k": "Con chạm vào cái “box” nữa nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1ikma5k": {
+"k": "Mình dọn sân nào! Bóng vào rổ, hộp lên kệ, lon lên xe đẩy.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"xjfizl": {
+"k": "Con cất hết bóng, hộp và lon rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1yopohx": {
+"k": "Con nhìn lại và cất hết bóng, hộp và lon rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1nk3ci6": {
+"k": "Quả bóng thì cho vào rổ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1hr0s0r": {
+"k": "Cái hộp thì để lên kệ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"yuhsq3": {
+"k": "Cái lon thì để lên xe đẩy.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"hw8kh3": {
+"k": "Quả bóng! Quả bóng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"16wu5u3": {
+"k": "@Lam:Polly đang làm xiếc kìa!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man3",
+"who": "Lam",
+"g": "u4-man3"
+},
+"1npcjp": {
+"k": "Mèo mẹ có đàn con đang đói. Con cho mèo mẹ tám con cá, xong thì rung chuông nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"ofg85i": {
+"k": "Con cho mèo mẹ đúng tám con cá!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"50kliq": {
+"k": "Con nhìn lại và cho mèo mẹ đúng tám con cá!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1ygh10n": {
+"k": "Tám con là đủ rồi! Giờ con rung chuông nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"2i8vpq": {
+"k": "Các bạn thú chào tạm biệt. Trước tiên con chạm con mèo, sau đó con bò, cuối cùng con vịt.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1yy98go": {
+"k": "Chưa đúng! Trước tiên con mèo, sau đó con bò, cuối cùng con vịt.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"2gugeb": {
+"k": "Trên xe có năm cái lon, một cái rơi xuống! Giờ trên xe còn mấy cái?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"ngxoqf": {
+"k": "Năm, bớt một, còn bốn!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"kpe1j2": {
+"k": "Đó là số năm. Có một cái rơi mất rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"b1zpen": {
+"k": "Trên chuồng bò có một chữ: chữ “c”, chữ đầu của “cow”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"6xz82w": {
+"k": "“Cow”, “cat”: hai từ bắt đầu giống nhau!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"2rmcmb": {
+"k": "Từ nào bắt đầu giống “cow”: “cat” hay “horse”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1hw0b1l": {
+"k": "“Cow”, “horse”: hai từ này bắt đầu không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1n3aymt": {
+"k": "“Cat”, “can”: hai từ bắt đầu giống nhau!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"18v1do8": {
+"k": "Từ nào bắt đầu giống “cat”: “ball” hay “can”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1rjtmqu": {
+"k": "“Cat”, “ball”: hai từ này bắt đầu không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1u4fyn2": {
+"k": "Con tìm ra chữ “c” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"q5938a": {
+"k": "Con nhìn lại và tìm ra chữ “c” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"hna11b": {
+"k": "“Cow”, “cat” và “can” bắt đầu bằng chữ “c”. Con chạm vào chữ “c” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1lumhxu": {
+"k": "Ổ của mèo mẹ cần một chữ. Con viết chữ “c” cho mèo nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"185mgon": {
+"k": "Con viết được chữ “c” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"ftlnor": {
+"k": "Con nhìn lại và viết được chữ “c” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"w9q7lu": {
+"k": "@Na:Cứu với, cái hộp biết đi kìa!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man3",
+"who": "Na",
+"g": "u4-man3"
+},
+"8wcv03": {
+"k": "Hoá ra là Pip trốn trong hộp.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1st6g7r": {
+"k": "Sân đã gọn, lối đi đã thông.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1uxp1p6": {
+"k": "Mèo mẹ bảo: ra ao thì đi lối này!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"11y3fy0": {
+"k": "Mèo mẹ tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"148utlv": {
+"k": "Thẻ bạn thú: cô mèo mẹ!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"ng135s": {
+"k": "Giờ chơi rồi! Con chạm vào các cái lon để chơi nhạc nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"upvqa7": {
+"k": "Tinh, tinh! Bài nhạc vui quá!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"11590i5": {
+"k": "Tiếp theo, mình đi xuống cái ao nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man3",
+"who": "chồi",
+"g": "u4-man3"
+},
+"1sdq3e3": {
+"k": "Dòng nước chảy vào một cái ao.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"j0msfj": {
+"k": "@Lam:Nước to chưa này: đây có phải nhà của bạn không, Pip?",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man4",
+"who": "Lam",
+"g": "u4-man4"
+},
+"vpnz6z": {
+"k": "Pip lắc đầu: nhà Pip còn nhiều nước hơn thế, nhiều hơn nhiều.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"md904b": {
+"k": "@Na:Vậy thì mình phải sang bên kia ao.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man4",
+"who": "Na",
+"g": "u4-man4"
+},
+"apy4tb": {
+"k": "Ai sống ở ao thế nhỉ? Con chạm vào từng con vật rồi nghe nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1n2we6t": {
+"k": "Đây là “frog”, chú ếch: ộp, ộp!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"f8a0o7": {
+"k": "Đây là “fish”, con cá.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"17t20ho": {
+"k": "“Duck”, cô vịt, đang bơi trong ao.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"seqbud": {
+"k": "Con nghe nhé: Con gì kêu “ộp ộp”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"atpyh1": {
+"k": "Con tìm ra chú ếch rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1os4fpd": {
+"k": "Con nhìn lại và tìm ra chú ếch rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"198ncf7": {
+"k": "Con chạm vào con cá nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"jwvbo8": {
+"k": "Còn con gì kêu “quack”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1k4qzk5": {
+"k": "@Ben:Tới lượt mình: Chú ếch sống ở ao.",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man4",
+"who": "Ben",
+"g": "u4-man4"
+},
+"16q4dvf": {
+"k": "@Ben:Nó sống ở ao.",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man4",
+"who": "Ben",
+"g": "u4-man4"
+},
+"1tmoqx0": {
+"k": "Các bạn ấy sống ở đâu? Con đưa từng bạn về nông trại hoặc về ao nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"30r2i7": {
+"k": "Con cá sống ở ao.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"18k1cjw": {
+"k": "Có một khúc gỗ bắc qua ao, nhưng năm chú ếch đang ngồi kín.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"s4pb9p": {
+"k": "@Lam:Các bạn ếch ơi, cho tụi mình qua với nhé?",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man4",
+"who": "Lam",
+"g": "u4-man4"
+},
+"hxvp1j": {
+"k": "Số bốn đứng ngay trước số năm!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"9qn5kh": {
+"k": "Con nhìn các số trên khúc gỗ nhé. Số nào đứng ngay trước số năm?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1b9j214": {
+"k": "Mình đếm lùi từ năm nhé! Con chạm chú ếch số năm, rồi bốn, ba, hai, một.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1hel31k": {
+"k": "Năm, bốn, ba, hai, một: khúc gỗ trống rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"19inavi": {
+"k": "Đếm lùi nhé: năm, bốn, ba, hai, một.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1qjtwc2": {
+"k": "Giờ con đếm lùi cùng cả đội, đếm xong thì nhảy nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"42sxfl": {
+"k": "Con đếm lùi từ năm rồi đấy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1psv4ph": {
+"k": "Con nhìn lại và đếm lùi từ năm rồi đấy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1316228": {
+"k": "Năm, bốn, ba, hai, một, nhảy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"i9j2sr": {
+"k": "@Na:Năm, bốn, ba, hai, một, nhảy!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man4",
+"who": "Na",
+"g": "u4-man4"
+},
+"gbbhk7": {
+"k": "Ộp! Ộp!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"18d7paj": {
+"k": "Đồ ở sân kho trôi ra ao rồi. Con chạm vào quả bóng nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1xjzafb": {
+"k": "Con chạm vào cái hộp nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1e51y7u": {
+"k": "Cái gì ở trên khúc gỗ? Con chạm vào nó nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1rlpfgn": {
+"k": "Cái lon ở trên khúc gỗ!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1gb9cj1": {
+"k": "Cô vịt vẫy chào tạm biệt. “Duck” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"17024r2": {
+"k": "Con tìm ra chữ đầu của “duck” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"45x5nu": {
+"k": "Con nhìn lại và tìm ra chữ đầu của “duck” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"13wewr0": {
+"k": "Mèo mẹ cũng ra vẫy chào. “Cat” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"170wxip": {
+"k": "Con tìm ra chữ đầu của “cat” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1w6vvbh": {
+"k": "Con nhìn lại và tìm ra chữ đầu của “cat” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1rt1slz": {
+"k": "Qua khỏi ao, dòng nước chảy tiếp vào đám lau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1puobox": {
+"k": "@Ben:Chú ếch chỉ lối kia kìa: mình đi thôi!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man4",
+"who": "Ben",
+"g": "u4-man4"
+},
+"x6bjvv": {
+"k": "Chú ếch tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1lkn0v": {
+"k": "Thẻ bạn thú: chú ếch!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"8kfmqo": {
+"k": "Giờ chơi rồi! Con chạm vào lá súng cho chú ếch nhảy nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"1jxa74a": {
+"k": "Tiếp theo, mình đi dọc bờ lau nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man4",
+"who": "chồi",
+"g": "u4-man4"
+},
+"xxvlla": {
+"k": "Trong đám lau, một cô ngỗng mẹ chạy tới chạy lui.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"dik1o": {
+"k": "Quác, quác: cô ấy không tìm thấy các con.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1pxlbww": {
+"k": "Pip hiểu cảm giác ấy lắm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"4v9bfs": {
+"k": "@Na:Tụi mình sẽ giúp cô, ngỗng mẹ ơi!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man5",
+"who": "Na",
+"g": "u4-man5"
+},
+"vgs8jw": {
+"k": "“Goose”, cô ngỗng, có cái cổ dài và kêu “honk”. Con chạm vào cô ngỗng nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"ul100k": {
+"k": "Con tìm ra cô ngỗng rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1xi1as0": {
+"k": "Con nhìn lại và tìm ra cô ngỗng rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"w7qn73": {
+"k": "Bạn nào sống ở ao và kêu “ộp ộp”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"7tdos6": {
+"k": "Đó là cô ngỗng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1jn2b5h": {
+"k": "Mấy chú ngỗng con vừa ló ra? Con chạm vào thẻ chấm nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1d9639t": {
+"k": "Con nhìn ra hai chú ngỗng con thật nhanh!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"on7p6d": {
+"k": "Con nhìn lại và nhìn ra hai chú ngỗng con thật nhanh!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1hewlxs": {
+"k": "Còn bên này mấy chú?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"13vgow6": {
+"k": "Con nhìn ra ba chú ngỗng con thật nhanh!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"qxmw1u": {
+"k": "Con nhìn lại và nhìn ra ba chú ngỗng con thật nhanh!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1t0upxd": {
+"k": "Ngỗng con chui ra rồi. Con chạm vào nhóm có nhiều ngỗng con hơn nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"moxpm1": {
+"k": "Ba thì nhiều hơn hai!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1o9gqv2": {
+"k": "Nhóm đó có hai chú: ít hơn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1c557jl": {
+"k": "Nhóm đó có ba chú: nhiều hơn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"u0g553": {
+"k": "Bên này hai chú ngỗng con, bên kia ba chú.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"8tmctl": {
+"k": "Giờ các chú đứng chung một chỗ: con chạm vào từng chú và đếm tất cả nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1v32tvt": {
+"k": "Hai với ba là năm!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1uz6oxj": {
+"k": "Năm chú ngỗng con: các con của cô đủ cả rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"12mgx9d": {
+"k": "Pip nhìn theo và nhớ tới mẹ của mình.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"wuu9yf": {
+"k": "Một với bốn là năm!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"15jpsgw": {
+"k": "Một chú ngồi trên lưng mẹ, bốn chú dưới nước. Tất cả là mấy chú?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1j7gqas": {
+"k": "Đó là số ba. Con đếm tất cả xem!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1n41oza": {
+"k": "Đó là số bốn. Con đếm cả chú trên lưng mẹ nữa nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"awpwfs": {
+"k": "@Lam:Mình không phải mẹ các bạn! Mình là Lam mà!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man5",
+"who": "Lam",
+"g": "u4-man5"
+},
+"1nnsfbe": {
+"k": "Năm, bốn, ba, hai!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"2t1xxh": {
+"k": "Đếm lùi cùng ngỗng con: năm, bốn, ba, rồi tới số mấy?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"b9mbsq": {
+"k": "Số bốn ở phía trước rồi. Đếm lùi nhé: năm, bốn, ba…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"171k3ub": {
+"k": "Chưa tới! Đếm lùi nhé: năm, bốn, ba…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1ux6fa0": {
+"k": "Ngỗng mẹ muốn có một chữ cho tổ của mình: chữ “g”, chữ đầu của “goose”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"nlcxkr": {
+"k": "“Goose”, “goat”: hai từ bắt đầu giống nhau!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"11dd1r8": {
+"k": "Từ nào bắt đầu giống “goose”: “goat” hay “duck”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"y8ok1v": {
+"k": "“Goose”, “duck”: hai từ này bắt đầu không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"174oesy": {
+"k": "Con tìm ra chữ “g” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1keht5y": {
+"k": "Con nhìn lại và tìm ra chữ “g” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"on4n6x": {
+"k": "“Goose” và “goat” bắt đầu bằng chữ “g”. Con chạm vào chữ “g” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"74g9be": {
+"k": "Tổ ngỗng cần có chữ. Con viết chữ “g” cho ngỗng nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"w2s0aj": {
+"k": "Con viết được chữ “g” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"13d18pz": {
+"k": "Con nhìn lại và viết được chữ “g” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"skqnu7": {
+"k": "@Ben:Dừng lại, dê ơi: đó không phải cỏ, đó là chữ “g”!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4|en:af_heart",
+"part": "u4-man5",
+"who": "Ben",
+"g": "u4-man5"
+},
+"xc8ubm": {
+"k": "Ngỗng mẹ giơ cánh chỉ đường.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"sqv4tf": {
+"k": "Cô ấy bảo: cứ theo con sông mà vào rừng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1ou87mv": {
+"k": "Ngỗng mẹ tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1qb5rt6": {
+"k": "Thẻ bạn thú: cô ngỗng mẹ!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1dgorjk": {
+"k": "Tiếp theo, mình đi theo con sông vào rừng nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man5",
+"who": "chồi",
+"g": "u4-man5"
+},
+"1wz3g3g": {
+"k": "Con sông chảy vào một khu rừng toàn cây thật to.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"nynck6": {
+"k": "Pip nhảy lên mừng rỡ: nhà Pip cũng có cây to!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1iabsz0": {
+"k": "@Lam:Nhưng nước to ở đâu nhỉ?",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man6",
+"who": "Lam",
+"g": "u4-man6"
+},
+"mxa04b": {
+"k": "Có gì đó động đậy sau những thân cây.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"ly4uc2": {
+"k": "Ai đang nấp phía sau cái cây? Con chạm vào nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"h0f0as": {
+"k": "Một chú khỉ ở phía sau cái cây!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1ur0m25": {
+"k": "Còn ai ở bên cạnh cái cây?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1h714de": {
+"k": "Một chú rắn ở bên cạnh cái cây!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"14yctkz": {
+"k": "Bạn đó ở phía sau cái cây.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"9lkeno": {
+"k": "Bạn đó ở bên cạnh cái cây.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"tmmc9e": {
+"k": "Ai sống trong rừng thế nhỉ? Con chạm vào từng con vật rồi nghe nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"pemhx7": {
+"k": "Đây là “monkey”, chú khỉ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"px185o": {
+"k": "Đây là “snake”, chú rắn: xì!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"153o2fw": {
+"k": "Đây là “elephant”, bà voi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1c9r448": {
+"k": "Đây là “lion”, bác sư tử: gừ!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"yi5wfl": {
+"k": "Con nghe nhé: Con gì kêu “xì”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"umn7ji": {
+"k": "Con tìm ra chú rắn rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1a2ba76": {
+"k": "Con nhìn lại và tìm ra chú rắn rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"12o80b4": {
+"k": "Ai có cái mũi thật là dài? Con chạm vào bà voi nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"q42suk": {
+"k": "Con tìm ra bà voi rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"uecg0o": {
+"k": "Con nhìn lại và tìm ra bà voi rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1rfk1bq": {
+"k": "Con chạm vào chú khỉ nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1ps7dzb": {
+"k": "Con chạm vào bác sư tử nữa nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1a2anvm": {
+"k": "Con tìm ra bác sư tử rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1czxkee": {
+"k": "Con nhìn lại và tìm ra bác sư tử rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1x9px3a": {
+"k": "Đó là bà voi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1sthn92": {
+"k": "Đó là bác sư tử.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"vr3nsz": {
+"k": "@Lam:Tới lượt mình: Chú khỉ sống trong rừng.",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man6",
+"who": "Lam",
+"g": "u4-man6"
+},
+"2c1r01": {
+"k": "@Lam:Nó sống trong rừng.",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man6",
+"who": "Lam",
+"g": "u4-man6"
+},
+"1r4by01": {
+"k": "Cả ba cùng sống trong rừng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1509z01": {
+"k": "Chú khỉ, chú rắn và bác sư tử: cả ba cùng sống ở đâu?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"iz4yin": {
+"k": "Cả ba cùng sống ở nông trại!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"16ev0nc": {
+"k": "Còn cô bò, chú lợn và chú ngựa: cả ba cùng sống ở đâu?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"i9nif8": {
+"k": "Ba chú khỉ trên khúc gỗ, một chú dưới đất. Con đếm tất cả nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1bqdqfs": {
+"k": "Ba với một là bốn!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"d0b1hn": {
+"k": "Đàn khỉ muốn ăn chuối. Con cho các bạn ấy chín quả chuối, xong thì rung chuông nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"r9dizq": {
+"k": "Con cho đàn khỉ đúng chín quả chuối!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"xy7i2y": {
+"k": "Con nhìn lại và cho đàn khỉ đúng chín quả chuối!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"vvvrc9": {
+"k": "Chưa đủ chín đâu! Con đếm rồi cho thêm nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"51v1vk": {
+"k": "Chín quả là đủ rồi! Giờ con rung chuông nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1ellza1": {
+"k": "@Ben:Này! Đó là sổ của mình, đâu phải cái mũ!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man6",
+"who": "Ben",
+"g": "u4-man6"
+},
+"eje22b": {
+"k": "Chú khỉ con mê chữ lắm: chữ của bạn ấy là “m”, chữ đầu của “monkey”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1024paq": {
+"k": "“Monkey”, “mango”: hai từ bắt đầu giống nhau!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1inqvnp": {
+"k": "Từ nào bắt đầu giống “monkey”: “mango” hay “banana”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1vc1t87": {
+"k": "“Monkey”, “banana”: hai từ này bắt đầu không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1otp4b0": {
+"k": "Con tìm ra chữ “m” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1m5qro0": {
+"k": "Con nhìn lại và tìm ra chữ “m” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1yuev3w": {
+"k": "“Monkey” và “mango” bắt đầu bằng chữ “m”. Con chạm vào chữ “m” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1ss23j6": {
+"k": "Con tìm ra chữ đầu của “goose” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1dhicfa": {
+"k": "Con nhìn lại và tìm ra chữ đầu của “goose” rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"aq3r68": {
+"k": "Ngỗng mẹ vẫy chào từ ngoài sông. “Goose” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1229rat": {
+"k": "Mình làm biển cho cây của khỉ nhé. Con viết chữ “m” cho khỉ nào!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"ra8jdd": {
+"k": "Mưa! Mưa!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"i1nv5o": {
+"k": "@Lam:Không phải đâu Polly: voi tắm cho bạn đấy!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man6",
+"who": "Lam",
+"g": "u4-man6"
+},
+"jzs9uh": {
+"k": "Chú khỉ con đu cành đi trước.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"ca0dwp": {
+"k": "Bạn ấy bảo: tới gặp bà voi già đi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"19tlk8b": {
+"k": "Chú khỉ con tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"yxpxsn": {
+"k": "Thẻ bạn thú: chú khỉ con!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"a20fpr": {
+"k": "Tiếp theo, mình tới gặp bà voi già nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man6",
+"who": "chồi",
+"g": "u4-man6"
+},
+"1l8ne48": {
+"k": "Bên sông có một bà voi già thông thái.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"y97uz2": {
+"k": "Bà hỏi: Pip ơi, nhà con trông thế nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1s4oizt": {
+"k": "Muốn tả một con vật thì mình gọi tên các bộ phận. Con chạm vào chân của Lam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"jzp6d9": {
+"k": "Giờ con chạm vào tay của Lam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"na2x69": {
+"k": "Con tìm ra tay của Lam rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"11v6j6t": {
+"k": "Con nhìn lại và tìm ra tay của Lam rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"15rx32z": {
+"k": "Đó là chân.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"tpdc98": {
+"k": "Đó là tay.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"zx6hg7": {
+"k": "Bà voi bày một trò chơi. Nó có cánh: đó là ai?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"159yo5j": {
+"k": "Con chim có cánh!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1o25yqs": {
+"k": "Nó có cái đuôi dài: đó là ai?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"13gvpj2": {
+"k": "Chú khỉ có cái đuôi dài!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"15wt2om": {
+"k": "Nó không có chân: đó là ai?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1w7xkp5": {
+"k": "Con cá không có chân!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"12831iu": {
+"k": "Con chim có cánh.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"122xp27": {
+"k": "Chú khỉ có cái đuôi dài.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1yptzxw": {
+"k": "Con cá không có chân.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"vf531l": {
+"k": "Nó biết bay: đó là ai?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1fcpbbt": {
+"k": "Con chim biết bay!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1ds4myf": {
+"k": "Nó biết nhảy: đó là ai?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"fz715h": {
+"k": "Chú ếch biết nhảy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1rumxix": {
+"k": "Nó biết bơi: đó là ai?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"15owl92": {
+"k": "Đúng rồi, bạn ấy biết bơi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1hulqkk": {
+"k": "Con chim biết bay.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"10n6xp5": {
+"k": "Con cá biết bơi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"g96mug": {
+"k": "Chú ếch biết nhảy.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1m62cvw": {
+"k": "Nó có cánh và biết bơi. Đó là ai?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"sttmmy": {
+"k": "Cô vịt có cánh và biết bơi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1c9dkbh": {
+"k": "Nó có đôi tai dài và biết nhảy. Đó là ai?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"ouxq3z": {
+"k": "Bạn thỏ có đôi tai dài và biết nhảy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"zjekim": {
+"k": "Nó không có chân và sống trong rừng. Đó là ai?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"dlltf7": {
+"k": "Chú rắn không có chân!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"14y4hod": {
+"k": "@Na:Tới lượt mình: Mẹ của Pip có cái đuôi dài, và mẹ biết nhảy.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man7",
+"who": "Na",
+"g": "u4-man7"
+},
+"1pjmt0g": {
+"k": "@Na:Nó có cái đuôi dài.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man7",
+"who": "Na",
+"g": "u4-man7"
+},
+"12tuh0t": {
+"k": "Bà voi già vẫy đôi tai to: bà biết rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"plgz6b": {
+"k": "Bà bảo: những con to có đuôi dài sống ở phía biển!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"ad85vf": {
+"k": "Mình biết bay!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"14cddyy": {
+"k": "@Lam:Mình cũng biết bay!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man7",
+"who": "Lam",
+"g": "u4-man7"
+},
+"67tn10": {
+"k": "Lối đi rẽ làm ba, mà tranh trên các tấm biển rơi mất hết.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1g2vu5t": {
+"k": "@Ben:Tranh nào thì gắn vào chữ đầu của nó!",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man7",
+"who": "Ben",
+"g": "u4-man7"
+},
+"ufaw84": {
+"k": "Con gắn mỗi bức tranh vào tấm biển có chữ đầu của nó nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"4uutsb": {
+"k": "“Monkey” ở chữ “m”, “duck” ở chữ “d”, “sun” ở chữ “s”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"14i2ge6": {
+"k": "“Duck” bắt đầu bằng chữ “d”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"182q2hl": {
+"k": "“Monkey” bắt đầu bằng chữ “m”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1y4jn9": {
+"k": "Còn tranh nữa này! “Goat” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"5fwk00": {
+"k": "“Cat” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"grxyr3": {
+"k": "“Cat” bắt đầu bằng chữ “c”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1rftxz": {
+"k": "Còn “mango” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"eh6xcf": {
+"k": "“Mango” bắt đầu bằng chữ “m”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"17u7204": {
+"k": "Trước khi đi, con đưa từng bạn về nhà nhé: nông trại, ao, hay rừng?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"78ht10": {
+"k": "Bác sư tử sống trong rừng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"9yw0fz": {
+"k": "Chú khỉ sống trong rừng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"164kr0w": {
+"k": "“Sea” bắt đầu giống “sun”: đi lối này!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"q7ax3c": {
+"k": "Mình muốn ra biển. Tấm biển nào có chữ đầu của “sea”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"10arys": {
+"k": "@Na:Lộn ngược lại vẫn là chữ “s” kìa!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4|en:af_heart",
+"part": "u4-man7",
+"who": "Na",
+"g": "u4-man7"
+},
+"1ual0qw": {
+"k": "Bà voi già tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"180fy4m": {
+"k": "Thẻ bạn thú: bà voi già!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1q8vipi": {
+"k": "Giờ chơi rồi! Con chạm vào các tấm biển chữ để chơi nhạc nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1feani3": {
+"k": "Mỗi tấm biển hát một nốt riêng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1wop5wb": {
+"k": "Tiếp theo, mình chạy ra biển nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man7",
+"who": "chồi",
+"g": "u4-man7"
+},
+"1r7161m": {
+"k": "Hết rừng rồi, và kia rồi: biển!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1rc7q1h": {
+"k": "Pip nhảy múa trên cát: nước thật là to!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"cg7vu9": {
+"k": "Giống dấu chân của Pip, nhưng to hơn nhiều!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1t94qzd": {
+"k": "Nó có ba ngón và biết nhảy. Giống ai nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"wendit": {
+"k": "Vịt cũng nhảy được, nhưng chân vịt bé thôi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"19fp2on": {
+"k": "Ngựa không có ngón chân như thế này.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1uighnb": {
+"k": "Dấu chân đi qua vũng đá, nhưng sóng đã xô lệch hết các tảng đá.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1acf1a6": {
+"k": "@Ben:Đá có số kìa, mình xếp lại theo thứ tự được.",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man8",
+"who": "Ben",
+"g": "u4-man8"
+},
+"1xq3hlo": {
+"k": "Số bảy đứng ngay sau số sáu!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1s7bjtt": {
+"k": "Đây là tảng đá số sáu. Số nào đứng ngay sau số sáu?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1hxqc4f": {
+"k": "Số năm đứng trước số sáu.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"18xpfkk": {
+"k": "Số chín ở xa hơn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"s96q1z": {
+"k": "Con xếp đá theo thứ tự nhé: một, hai, ba, bốn, năm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"kggh68": {
+"k": "Một, hai, ba, bốn, năm: đúng thứ tự rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"r3gmr2": {
+"k": "Con nhìn số nhé: một, hai, ba, bốn, năm.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"qm10md": {
+"k": "Giờ tới các tảng đá tiếp theo: sáu, bảy, tám, chín, mười.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"aruswi": {
+"k": "Sáu, bảy, tám, chín, mười: đúng thứ tự rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1fsf2q": {
+"k": "Con nhìn số nhé: sáu, bảy, tám, chín, mười.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1sxnsgs": {
+"k": "Một, hai, ba, bốn, năm: nhảy, nhảy qua vũng đá nào!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1ckim0n": {
+"k": "Ai sống ở biển thế nhỉ? Con chạm vào từng con vật rồi nghe nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1odyri5": {
+"k": "Đây là “crab”, chú cua.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"apzwvp": {
+"k": "Đây là “turtle”, bà rùa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"16nfmfq": {
+"k": "Cá cũng sống ở biển nữa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"19dpaq1": {
+"k": "Ai cõng cái nhà trên lưng? Con chạm vào bà rùa nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"8lhps2": {
+"k": "Con tìm ra bà rùa rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"7952ry": {
+"k": "Con nhìn lại và tìm ra bà rùa rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"kbcxfd": {
+"k": "Con chạm vào chú cua nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"11qcyym": {
+"k": "Con tìm ra chú cua rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"qski2y": {
+"k": "Con nhìn lại và tìm ra chú cua rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1f0k776": {
+"k": "Đó là chú cua.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1obp9vg": {
+"k": "Đó là bà rùa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"17s39y6": {
+"k": "@Na:Tới lượt mình: Bà rùa sống ở biển.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man8",
+"who": "Na",
+"g": "u4-man8"
+},
+"1u2nb19": {
+"k": "@Na:Nó sống ở biển.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man8",
+"who": "Na",
+"g": "u4-man8"
+},
+"1onv3x3": {
+"k": "Ui! Ui!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"171gdvx": {
+"k": "@Lam:Polly ơi, bạn chở chú cua đi chơi một vòng rồi kìa!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man8",
+"who": "Lam",
+"g": "u4-man8"
+},
+"elgjkt": {
+"k": "Mười, chín, tám, bảy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1947izw": {
+"k": "Một con sóng to đang tới! Mười, chín, tám, rồi tới số mấy?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"ju0as6": {
+"k": "Chưa tới! Đếm lùi nhé: mười, chín, tám…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"qke5hi": {
+"k": "Số chín ở phía trước rồi. Đếm lùi nhé: mười, chín, tám…",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"m9ux02": {
+"k": "Con đếm lùi từ mười cùng cả đội, rồi nhảy qua sóng nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1cthapg": {
+"k": "Con đếm lùi từ mười rồi đấy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"sm9uxc": {
+"k": "Con nhìn lại và đếm lùi từ mười rồi đấy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"17ibh54": {
+"k": "Mười, chín, tám, bảy, sáu, năm, bốn, ba, hai, một, nhảy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1vkojbj": {
+"k": "Bên này ba chú cua, bên kia hai chú. Con đếm tất cả nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1ijcyod": {
+"k": "Ba với hai là năm!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"obtct6": {
+"k": "“Crab” bắt đầu giống “cat”. “Crab” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"5bznnz": {
+"k": "“Crab” bắt đầu bằng chữ “c”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"tuxiyb": {
+"k": "“Turtle” bắt đầu giống “ten”. “Turtle” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"spu92i": {
+"k": "“Turtle” bắt đầu bằng chữ “t”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1vc6sfc": {
+"k": "Chữ đó là chữ đầu của “turtle”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"xx7wp8": {
+"k": "Chữ đó là chữ đầu của “crab”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"sn444j": {
+"k": "Bà rùa già từ từ ngẩng đầu lên.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"xrjwpm": {
+"k": "Bà bảo: nhà cháu ở Vịnh Dương Xỉ, ngay sau mỏm đá kia!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"12b9yc6": {
+"k": "Bà rùa già tặng Ben một tấm thẻ để dán vào Sổ Bạn Thú.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"1iof774": {
+"k": "Thẻ bạn thú: bà rùa già!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"9qy7db": {
+"k": "Giờ chơi rồi! Con chạm vào những con cá đang nhảy nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"avi4zi": {
+"k": "Tõm! Con tìm được tám con cá.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"11uef2i": {
+"k": "Tiếp theo là Vịnh Dương Xỉ: Pip sắp về tới nhà rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man8",
+"who": "chồi",
+"g": "u4-man8"
+},
+"s6hff8": {
+"k": "Qua mỏm đá: dương xỉ khổng lồ, một cái vịnh yên ả và những dấu chân to.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1pzlgkw": {
+"k": "Pip gọi: píp, píp!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1t9c9r0": {
+"k": "Pip, Pip bé bỏng của mẹ!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"thjwit": {
+"k": "Đó là mẹ của Pip, và Pip tặng mẹ miếng bánh để dành!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"d4n0m6": {
+"k": "@Lam:Pip về tới nhà rồi, mình thấy vui.",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man9",
+"who": "Lam",
+"g": "u4-man9"
+},
+"1up9oj4": {
+"k": "@Lam:Mình thấy vui.",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man9",
+"who": "Lam",
+"g": "u4-man9"
+},
+"1bcre6d": {
+"k": "Lúc mẹ chạy đi tìm Pip, sáu quả trứng đã lăn ra khỏi tổ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"tem7uo": {
+"k": "@Na:Tụi mình xếp lại giúp mẹ nhé!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man9",
+"who": "Na",
+"g": "u4-man9"
+},
+"wuor98": {
+"k": "Con xếp trứng về tổ nhé: hai tổ phải có số trứng bằng nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"17w4l10": {
+"k": "Hai nhóm bằng nhau: ba quả, và ba quả!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1a4kz6v": {
+"k": "Hai nhóm, mỗi nhóm ba quả!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1q6q5d7": {
+"k": "Có hai nhóm trứng. Mỗi nhóm có mấy quả?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"16s0h2q": {
+"k": "Hai là số tổ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1xpgzw1": {
+"k": "Sáu là tất cả số trứng.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"28ozyr": {
+"k": "Một em bé mới nở! Em tưởng Polly là mẹ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1q7urlf": {
+"k": "Không phải mình! Không phải mình!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"ppfz5g": {
+"k": "Bốn chiếc lá dương xỉ cho hai em nhỏ. Con chia thành hai nhóm bằng nhau nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1uwh5a2": {
+"k": "Hai nhóm bằng nhau: hai lá, và hai lá!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1uqsddg": {
+"k": "Mẹ Pip mở tiệc cảm ơn tất cả các bạn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1a1i9zf": {
+"k": "Con đưa cho mỗi bạn món mà bạn ấy ăn nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"f321nd": {
+"k": "Bạn nào cũng có món của mình rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"14kvb26": {
+"k": "Bạn thỏ ăn cà rốt.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"n021n7": {
+"k": "Chú khỉ ăn chuối.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"gwdutj": {
+"k": "Cô mèo ăn cá.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"15x3chv": {
+"k": "Mẹ của Pip ăn lá cây.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"oy6mo5": {
+"k": "Cô bò cũng tới dự tiệc! Cô bò ăn gì nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1e1uwpa": {
+"k": "Cô bò ăn cỏ!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"18r9qax": {
+"k": "Còn mẹ của Pip ăn gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"19iy6ii": {
+"k": "Mẹ của Pip ăn lá cây!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"bwjbec": {
+"k": "Đó là cỏ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"j40hho": {
+"k": "Đó là lá dương xỉ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"gnc7pu": {
+"k": "Còn nhiều bạn đang tới nữa. Bạn nào bơi tới?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"vtysn2": {
+"k": "Bà rùa bơi tới!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"19hetsu": {
+"k": "Bạn nào bay tới?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"8e4ia7": {
+"k": "Con chim bay tới!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1ynyptr": {
+"k": "Còn bạn nào nhảy tới?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"t5jnh3": {
+"k": "Chú ếch nhảy tới!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"a4nru": {
+"k": "Con chim thì bay.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1od2d5v": {
+"k": "Bà rùa thì bơi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"16lg07m": {
+"k": "Chú ếch thì nhảy.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1jd4159": {
+"k": "@Lam:Mình cũng thích lá cây!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man9",
+"who": "Lam",
+"g": "u4-man9"
+},
+"1r5fl7g": {
+"k": "@Lam:Eo ơi, đắng quá!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man9",
+"who": "Lam",
+"g": "u4-man9"
+},
+"mc5koh": {
+"k": "Mẹ Pip cần mười chiếc lá cho bữa tiệc. Con đưa mẹ mười chiếc, xong thì rung chuông nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"13szwhj": {
+"k": "Con đưa mẹ Pip đúng mười chiếc lá!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"ph63rn": {
+"k": "Con nhìn lại và đưa mẹ Pip đúng mười chiếc lá!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"mmrohc": {
+"k": "Chưa đủ mười đâu! Con đếm rồi đưa thêm nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1932ck4": {
+"k": "Mười chiếc là đủ rồi! Giờ con rung chuông nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"cod6xz": {
+"k": "Hai em nhỏ lấy đá số ra chơi. Con chạm theo thứ tự, từ một tới mười nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1sa121o": {
+"k": "Từ một tới mười: đúng thứ tự rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"uij69s": {
+"k": "Mình đã đi theo dòng nước. Mình tới đâu trước tiên?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"7ebr2h": {
+"k": "Trước tiên, mình tới nông trại!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1ljzba1": {
+"k": "Còn cuối cùng mình tới đâu?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1069kx1": {
+"k": "Cuối cùng, mình ra tới biển!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1z0ir97": {
+"k": "Chú ếch sống ở đâu?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"pwq2fa": {
+"k": "Đó là biển.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"16g1o66": {
+"k": "Pip đã về nhà, bên mẹ và các em mới nở.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1svhe8d": {
+"k": "Mẹ Pip bảo: cảm ơn các bạn, ở lại dự tiệc nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1u3mf86": {
+"k": "Mẹ Pip tặng Ben tấm thẻ cuối cùng để dán vào Sổ Bạn Thú.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1lrqc4f": {
+"k": "Thẻ bạn thú cuối cùng: mẹ của Pip!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1lmdoq": {
+"k": "Các em Pip đang trốn. Con chạm vào các tảng đá nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"ardi7b": {
+"k": "Ú oà! Con tìm ra các em của Pip rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"nznhb5": {
+"k": "Tiếp theo: mở tiệc bên vịnh nào!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1jef54s": {
+"k": "Tổ số một có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Tổ số hai nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"1wydr3w": {
+"k": "Tổ số hai có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Tổ số một nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"t9vlvf": {
+"k": "Em chấm hồng có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Em chấm xanh nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"18cqg41": {
+"k": "Em chấm xanh có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Em chấm hồng nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "chồi",
+"g": "u4-man9"
+},
+"13tpatr": {
+"k": "Buổi chiều ở Vịnh Dương Xỉ: mở tiệc mừng Pip!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1lrn3hz": {
+"k": "@Lam:Các bạn thú của tụi mình tới đủ cả rồi.",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man10",
+"who": "Lam",
+"g": "u4-man10"
+},
+"1t11uus": {
+"k": "Từng bạn chào mẹ Pip nhé. Con chạm vào một bạn!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1w58hrq": {
+"k": "@Lam:Tới lượt cháu: cháu chào cô, cháu là Lam.",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man10",
+"who": "Lam",
+"g": "u4-man10"
+},
+"1fvmgqs": {
+"k": "@Na:Tới lượt cháu: cháu chào cô, cháu là Na.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man10",
+"who": "Na",
+"g": "u4-man10"
+},
+"cdxwho": {
+"k": "@Ben:Tới lượt cháu: cháu chào cô, cháu là Ben.",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man10",
+"who": "Ben",
+"g": "u4-man10"
+},
+"1529me1": {
+"k": "@Na:Cháu chào mẹ của Pip ạ!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man10",
+"who": "Na",
+"g": "u4-man10"
+},
+"jumie5": {
+"k": "Khách nào cũng có thẻ tên. “Monkey” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1akmhqc": {
+"k": "“Monkey” bắt đầu bằng chữ “m”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1mtsjwr": {
+"k": "“Goat” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1hyfxgj": {
+"k": "Còn “dog” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"14im154": {
+"k": "“Dog” bắt đầu bằng chữ “d”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1lc6b8g": {
+"k": "Con viết chữ của chú khỉ lên thẻ tên nhé: chữ “m”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"18vseqq": {
+"k": "Mình đếm lùi từ mười để mở nhạc nhé! Con chạm số mười, rồi chín, cứ thế tới một.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"5u9q6w": {
+"k": "Từ mười về một: mở nhạc nào!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"mclxub": {
+"k": "Đếm lùi nhé: mười, chín, tám, cứ thế đi xuống.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"fjiiml": {
+"k": "Sáu cái bánh, hai cái đĩa. Con chia thành hai nhóm bằng nhau nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1az7495": {
+"k": "Hai nhóm bằng nhau, mỗi nhóm ba cái!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"jbvnpn": {
+"k": "Trò của bữa tiệc: con đưa từng bạn về nhà. Nông trại hay biển?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"zej7yg": {
+"k": "Chú ngựa sống ở nông trại.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1eqf7ah": {
+"k": "Chú cua sống ở biển.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"81tq0t": {
+"k": "Bà rùa sống ở biển.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"96jzmr": {
+"k": "Chú khỉ muốn tám quả chuối cho bữa tiệc. Con đưa tám quả, xong thì rung chuông nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"c67z3q": {
+"k": "Con đưa chú khỉ đúng tám quả chuối!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"l02fm": {
+"k": "Con nhìn lại và đưa chú khỉ đúng tám quả chuối!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1acaiqk": {
+"k": "Tám quả là đủ rồi! Giờ con rung chuông nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1crj4sb": {
+"k": "Các bạn hát lên nào! Ai kêu “moo”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"12aea8h": {
+"k": "Con tìm ra cô bò rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"13el1z1": {
+"k": "Con nhìn lại và tìm ra cô bò rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1f27v22": {
+"k": "Ai kêu “quack”?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1lp7z60": {
+"k": "Con chạm vào chú khỉ nữa nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1gttwt5": {
+"k": "Thi chạy tới chỗ bánh! Trước tiên con chạm con chim, sau đó chú ếch, cuối cùng bà rùa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"bnsqen": {
+"k": "Chưa đúng! Trước tiên con chim, sau đó chú ếch, cuối cùng bà rùa.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"aq91u4": {
+"k": "Quà cho Pip đây! Con chạm vào cái hộp nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"jqmiuj": {
+"k": "Con chạm vào cái lon nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1nm48mq": {
+"k": "Con chạm vào quả bóng nữa nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1hc2xju": {
+"k": "Bên này hai cái bánh, bên kia hai cái. Con đếm tất cả nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"scof4t": {
+"k": "Hai với hai là bốn!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1vm5bre": {
+"k": "Làm thẻ tên cho bữa tiệc nào! “Duck” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1344fxb": {
+"k": "“Duck” bắt đầu bằng chữ “d”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1biqns9": {
+"k": "“Goose” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1xvawja": {
+"k": "“Goose” bắt đầu bằng chữ “g”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1wr9ceg": {
+"k": "Còn “cow” bắt đầu bằng chữ nào?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1fkzy9i": {
+"k": "“Cow” bắt đầu bằng chữ “c”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"10pfzp0": {
+"k": "Nó có bốn chân và biết nhảy. Đó là ai?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"xsdes5": {
+"k": "Chú ếch có bốn chân và biết nhảy!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"erzgzn": {
+"k": "Nó có cánh. Nó biết bay. Đó là ai?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"z2mwbn": {
+"k": "Con chim có cánh và biết bay!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"12ohqca": {
+"k": "Con chim có cánh và biết bay.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1np1d0g": {
+"k": "Con cá không có chân và biết bơi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"y2d0h4": {
+"k": "Chú ếch có bốn chân và biết nhảy.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"pgtlqc": {
+"k": "Đá số đây! Con chạm theo thứ tự, từ một tới năm nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"lxthjh": {
+"k": "Từ một tới năm: đúng thứ tự rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1t9egs7": {
+"k": "Tới giờ ăn rồi! Chú khỉ ăn gì nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"qlwvnu": {
+"k": "Chú khỉ ăn chuối!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"gbhz9o": {
+"k": "Bạn thỏ ăn gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"136xalb": {
+"k": "Bạn thỏ ăn cà rốt!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"19ivjl8": {
+"k": "Còn cô mèo ăn gì?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"dui86u": {
+"k": "Cô mèo ăn cá!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"uhgw4e": {
+"k": "Đó là cà rốt.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1wxxaey": {
+"k": "Đó là chuối.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"y61ab8": {
+"k": "Ở vịnh nhiều trứng quá! Con chạm vào từng quả và đếm nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"54rd7j": {
+"k": "Con đếm được chín quả trứng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"rx1b2b": {
+"k": "Con nhìn lại và đếm được chín quả trứng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1hk6kij": {
+"k": "Số nào là số chín?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"lpxt8s": {
+"k": "Con hát và nhảy cùng cả đội nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1wizb1g": {
+"k": "Con hát và nhảy cùng mọi người rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1t26vxs": {
+"k": "Con nhìn lại và hát và nhảy cùng mọi người rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1b9x9lm": {
+"k": "“Old MacDonald had a farm, E-I-E-I-O!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"qfvszy": {
+"k": "“And on that farm he had a cow: moo, moo!”",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"xq0d92": {
+"k": "@Lam:Tụi mình đưa được Pip về nhà, mình thấy tự hào.",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man10",
+"who": "Lam",
+"g": "u4-man10"
+},
+"1axnug5": {
+"k": "Mẹ Pip tặng cả đội một túi hạt giống của vịnh.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"6b2omx": {
+"k": "@Na:Tụi mình sẽ gieo ở Sân chơi!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man10",
+"who": "Na",
+"g": "u4-man10"
+},
+"vrb09r": {
+"k": "Ben dán ảnh cả nhà Pip vào Sổ Bạn Thú.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"15yooha": {
+"k": "Pip ngáp rồi cuộn mình nằm cạnh mẹ.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"m66l9c": {
+"k": "Chúc Pip ngủ ngon: Pip về nhà rồi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1aizq20": {
+"k": "@Ben:Pip sẽ sớm quay lại chơi với tụi mình.",
+"s": "vieneu_clone|kid-ref/vi-Ben.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man10",
+"who": "Ben",
+"g": "u4-man10"
+},
+"1uosoun": {
+"k": "Còn túi hạt giống kia sẽ mọc lên cây gì nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1rzhyxt": {
+"k": "Tấm ảnh dán vào Sổ Bạn Thú: cả nhà Pip!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"1olvl8n": {
+"k": "Bùm! Bữa tiệc của Pip vui quá!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"11g9clw": {
+"k": "Hẹn sớm gặp lại nhé, Pip!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"8pe4bs": {
+"k": "Đĩa số một có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Đĩa số hai nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
+"jj53js": {
+"k": "Đĩa số hai có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Đĩa số một nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man10",
+"who": "chồi",
+"g": "u4-man10"
+},
 "1xayhga": {
 "k": "Bụi cây!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
