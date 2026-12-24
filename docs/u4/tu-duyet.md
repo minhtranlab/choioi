@@ -82,8 +82,19 @@ Không còn tiêu chí nào dưới 4.
 | Máy tự chơi (`tools/u4/tu_choi.py`) | 56 lượt, 0 lỗi, không kẹt: chơi thẳng, chọn sai 60%, tiếng Việt, WebKit, giảm chuyển động (mỗi kiểu 11/11 màn); Màn 10 mở đủ 11 trạm có chọn sai |
 | Luật 2 câu (`tools/u4/kiem_cau.py`) | 408 lần bé làm, nhiều nhất 2 câu, 0 chỗ quá |
 | Giọng máy (`tools/test/u4_giong_may.py`) | 1519 câu hiện chữ (EN và VI, bé tên Na), 0 câu im |
-| Bé chạm liên tục (`tools/test/u4_be_cham.py`) | 965 câu, 2955 cú chạm, 0 câu bị cắt |
+| Bé chạm liên tục (`tools/test/u4_be_cham.py`) | 963 câu, 2999 cú chạm, 0 câu bị cắt |
 | Vùng chạm (`tools/test/u4_vung_cham.py`, WebKit, iPad 10 và iPad mini) | 1491 chỗ đo, 0 chỗ dưới 64×64; 8 chỗ bị đè (Lam, Na, Ben đứng sát nhau ở trang "chạm một bạn" của Màn 0 và Màn 10). Sửa: ba bạn đứng cách nhau 19% bề ngang. Đo lại hai màn đó: 335 chỗ, 0 chỗ chưa đạt |
 | Hình đè nhau (`tools/u4/chup.py`) | 326 ảnh, 0 cặp chưa khai báo |
 
-Lượt đo vùng chạm đầy đủ chạy trước lần sửa hai trang nói trên và trước khi đổi sang trang ký tên có thẻ trắng; sau đó chỉ đo lại Màn 0 và Màn 10. Chín màn còn lại không đổi bố cục chỗ chạm sau lượt đo.
+## Vòng 4 · đọc lại lần cuối khi Unit 3 đã xong (16 giờ 24/12)
+
+Đọc `docs/u3/tu-duyet.md`, `docs/bao-cao/7_2026-12-24.md` và trang cuối của Màn 10 Unit 3. `docs/u2/gop-y-minh-24-12.md` vẫn chưa có trong repo.
+
+- Unit 3 kết bằng câu "Pip để dành miếng bánh cuối cùng: cho ai thế nhỉ? Biết đâu Pip có một gia đình ở đâu đó." Trang 1 và trang 6 của Màn 0 Unit 4 trả lời đúng câu đó ("The cake is for mum!"). Không phải sửa.
+- Bài học hình của Unit 3 (đồ cầm che mặt bạn, chữ thò ra khỏi mép, đồ lơ lửng trên bàn): soát lại Unit 4, không có chỗ nào như thế; túi hạt giống Na cầm ở ngang ngực, sổ của Ben như Unit 2.
+- Unit 3 tìm ra phần mở đầu (`pre`) của một câu hỏi đơn bị chạy hai lần: máy Unit 4 chép từ Unit 2 nên cũng có lỗi này (một trang ở Màn 6). Đã sửa như Unit 3.
+- Unit 3 có bộ kiểm chạm sai dồn dập: chép thành `tools/test/u4_cham_don_dap.py` và chạy. Lượt đầu CHƯA ĐẠT: cú chạm sai lúc Chồi đang trả lời bị giữ lại và tính thành lần sai thứ hai sau đó (4 câu trả lời thay vì 2). Sửa cách tính trong `u4pick` (ghi giờ từng cú chạm), chạy lại: ĐẠT. Chạy lại máy tự chơi (thẳng và chọn sai, 22/22) và bộ bé chạm liên tục.
+
+Điểm vòng 4 không đổi so với vòng 3 (4 · 4 · 4 · 4 · 4 · 4).
+
+Thứ tự chạy, để biết số nào đo trên bản nào: bộ giọng máy và lượt đo vùng chạm đầy đủ chạy trước ba sửa cuối (giãn ba bạn ở hai trang, phần mở đầu câu hỏi đơn, cách tính cú chạm lúc Chồi đang trả lời); ba sửa này không đổi lời nào. Máy tự chơi, luật 2 câu, bé chạm liên tục, chạm sai dồn dập chạy lại trên bản cuối. Lượt đo vùng chạm đầy đủ chạy trước lần sửa hai trang nói trên và trước khi đổi sang trang ký tên có thẻ trắng; sau đó chỉ đo lại Màn 0 và Màn 10. Chín màn còn lại không đổi bố cục chỗ chạm sau lượt đo.

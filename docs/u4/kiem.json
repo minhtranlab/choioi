@@ -20,15 +20,15 @@
   ],
   [
    "Bé chạm liên tục (u4_be_cham.py)",
-   "965 câu, 2955 cú chạm, 0 câu của Chồi bị cắt"
+   "963 câu, 2999 cú chạm, 0 câu của Chồi bị cắt"
   ],
   [
    "Vùng chạm ≥ 64×64 px (u4_vung_cham.py, WebKit giả iPad)",
    "1491 chỗ đo trên iPad 10 và iPad mini: 0 chỗ dưới 64 px; 8 chỗ bị bạn bên cạnh đè (ba bạn đứng sát nhau ở hai trang “chạm một bạn”), đã dời; đo lại hai màn đó: 335 chỗ, 0 chỗ chưa đạt"
   ],
   [
-   "Chạm sai dồn dập",
-   "các cú sai trong 1,5 giây chỉ tính và trả lời một lần ở cả năm kiểu việc có đúng sai (chọn, kéo thả, chạm các bước, chạm theo thứ tự, đếm ra); chưa có bộ kiểm riêng đo luật này, mới kiểm qua lượt “bé chạm liên tục” và máy tự chơi chọn sai"
+   "Chạm sai dồn dập (u4_cham_don_dap.py)",
+   "ĐẠT: 6 cú chạm sai trong 1 giây, Chồi trả lời 1 câu; thêm 4 cú sau hơn 1,5 giây, tổng 2 câu, rồi bàn tay chỉ đáp án. Lượt chạy đầu của bộ kiểm này bắt được một lỗi (cú chạm lúc Chồi đang trả lời bị tính lại sau đó), đã sửa trong máy. Luật áp dụng cho chọn, kéo thả, chạm các bước, chạm theo thứ tự, đếm ra"
   ],
   [
    "Hình đè nhau (chup.py)",
@@ -75,10 +75,9 @@
  "con_mo": [
   "Chưa thử trên iPad thật: giọng máy của iPad (cả tiếng Việt), micro và phát lại giọng bé, kéo thả và tô chữ bằng ngón tay, vuốt lật trang.",
   "Chưa thử với bé thật: việc “rung chuông khi đủ”, lệnh ba bước, tô chữ g và m một nét liền.",
-  "docs/u3/tu-duyet.md, docs/u2/gop-y-minh-24-12.md và báo cáo phiếu #7 chưa có trong repo lúc làm; khi có cần soát lại Unit 4 theo các file đó.",
-  "Unit 3 mới xong tới Màn 7 lúc tớ khớp; nếu Màn 8–10 của Unit 3 đổi cách kết thì sửa hai câu ở trang 1 và trang 6 của Màn 0.",
+  "docs/u2/gop-y-minh-24-12.md chưa có trong repo lúc làm (đã đọc docs/u3/tu-duyet.md và báo cáo phiếu #7 lúc 16 giờ); khi file đó có thì soát lại Unit 4 theo góp ý.",
+  "Video A quay trước hai sửa cuối (ba bạn đứng giãn ra ở hai trang “chạm một bạn”, và cách tính cú chạm lúc Chồi đang trả lời); các trang trong video không thuộc hai chỗ đó, nên chưa quay lại.",
   "Giọng thật: chạy voice/tools/tao_giong.py với voice/pending-unit4.json; cần ghi thêm âm rời của d, c, g, m và tiếng kêu con vật.",
-  "Chưa có bộ kiểm riêng cho luật “chạm sai dồn dập 1,5 giây”.",
   "Chuyển u4-thu/ thành Unit 4 thật trong app chính (bản đồ, mở khoá, gửi tiến độ, Fun Mix)."
  ]
 }

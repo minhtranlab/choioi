@@ -12312,17 +12312,18 @@ async function u4pick(sc,opts,ok,ask,{lab=null,sk=null,c='',pr=null,again=null,r
   const OK=oks&&oks.length?oks:[ok]; ok=OK[0];
   opts.forEach((o,i)=>{ delete o.dataset.ok; o.classList.remove('hint','nope','right'); if(OK.includes(i)) o.dataset.ok='1' });
   let wrong=0, phase='ask', gen=0; const asking=()=>{ const my=++gen; phase='ask'; return say(ask[0],ask[1],{q:true}).then(()=>{ if(my===gen) phase='wait' }) };
-  RUN.qfn=()=>say(ask[0],ask[1],{replay:true}); let tapP=u4tapOnce(opts), askP=asking().catch(e=>{ if(e===ABORT) throw e });
+  RUN.qfn=()=>say(ask[0],ask[1],{replay:true}); const stamp=q=>q.then(i=>({i,t:performance.now()})); let fbEnd=-1e9, lastW=-1e9;   /* when each tap came: a tap made while Chồi was answering, or within 1.5 s of the last counted wrong one, is not a new wrong answer */
+  let tapP=stamp(u4tapOnce(opts)), askP=asking().catch(e=>{ if(e===ABORT) throw e });
   let over=false; const auto=async()=>{ if(!AUTO) return; try{ await askP }catch(e){} for(let k=0;k<60&&!over;k++){ await u4wait(u4kidMs()); if(!RUN||RUN.aborted||over) return; if(k<2&&u4wrongNow()){ const w=opts.findIndex((o,i)=>!OK.includes(i)); if(w>=0){ opts[w].click(); await u4wait(u4kidMs()*2+400*SPEED); continue } } opts[ok].click(); await u4wait(600*SPEED+60) } }; auto();
-  for(;;){ const i=await tapP; unpinHand();
+  for(;;){ const {i,t}=await tapP; unpinHand();
     if(OK.includes(i)){ over=true; const early=phase==='ask'; if(early) u4stop(); SFX.chime(); burst(center(opts[i])); opts[i].classList.add('right'); sc.box.classList.remove('u4guide'); if(wrong===0) u4rec(sk,c,true); try{ await askP }catch(e){ if(e===ABORT) throw e } if(pr) await u4praise(pr,wrong===0); return wrong===0 }
-    opts[i].classList.remove('nope'); void opts[i].offsetWidth; opts[i].classList.add('nope'); tapP=u4tapOnce(opts); if(u4burstW()) continue;
-    if(phase==='ask'){ u4stop(); try{ await askP }catch(e){ if(e===ABORT) throw e } tone(520,.12,'triangle',.08,0,700); await say('Listen!','Con nghe nhé!',{gap:120}); askP=asking().catch(e=>{ if(e===ABORT) throw e }); continue }
+    opts[i].classList.remove('nope'); void opts[i].offsetWidth; opts[i].classList.add('nope'); tapP=stamp(u4tapOnce(opts)); if(t<fbEnd||t-lastW<1500*Math.max(.05,SPEED)) continue; lastW=t;
+    if(phase==='ask'){ u4stop(); try{ await askP }catch(e){ if(e===ABORT) throw e } tone(520,.12,'triangle',.08,0,700); await say('Listen!','Con nghe nhé!',{gap:120}); fbEnd=performance.now(); askP=asking().catch(e=>{ if(e===ABORT) throw e }); continue }
     if(phase==='fb') continue;   // a tap while Chồi is answering the last one: not counted
     boing(); wrong++; if(wrong===1) u4rec(sk,c,false); phase='fb';
     const L=lab&&lab[i]; if(L) await say(L[0],L[1],{gap:200}); if(again) await again();
     if(wrong===1){ if(retry) await say(retry[0],retry[1],{gap:150}) } else { opts[ok].classList.add('hint'); await pinHand(opts[ok]) }
-    phase='wait' } }
+    fbEnd=performance.now(); phase='wait' } }
 /** tap every one of these (any order, or in order). onTap(el, n) may be async; it is awaited before the last one ends the task */
 async function u4tapAll(els,onTap,{inOrder=false,kind='tap',think=false}={}){ const g=gate(); let n=0, busy=Promise.resolve(); const left=()=>els.filter(e=>!e.dataset.used);
   els.forEach(e=>{ delete e.dataset.used; e.dataset.live='1'; e.dataset.ok='1' }); RUN.gate=true;
@@ -12355,7 +12356,7 @@ const U4DO={
     u4rec(D.sk,D.c||('count:'+els.length),true); await sleep(250) },
   /* pick: one right answer. {opts:[ids] | cards:[[art,label]…], ok, ask, lab, rounds:[{ok,ask,lab,pr,then}]} */
   async pick(sc,D){ let opts; if(D.cards){ const row=el(`<div class="u4row ${D.rowAt||''}"></div>`); opts=D.cards.map(([art,lb],i)=>{ const b=el(`<button class="u4opt ${D.optCls||''}" data-id="k${i}">${u4art(art)}</button>`); row.append(b); sc.ids['k'+i]=b; return b }); sc.pg.append(row) } else opts=D.opts.map(i=>sc.ids[i]);
-    const rounds=D.rounds||[D];
+    const rounds=D.rounds||[{...D,pre:null}];   // a single question: its 'pre' was already played by the page (Unit 3 found it played twice)
     opts.forEach(o=>{ delete o.dataset.used; o.classList.remove('counted','used','zoomme') }); if(D.ring) opts.forEach(o=>{ if(!/^zm/.test(o.dataset.id||'')) o.classList.add('ring') });
     for(const R of rounds){ if(R.pre) await u4anim(sc,R.pre);
       const ok=typeof R.ok==='number'?R.ok:(D.opts||[]).indexOf(R.ok); const first=await u4pick(sc,opts,ok,R.ask,{lab:R.lab||D.lab,sk:R.sk||D.sk,c:R.c||D.c,pr:R.pr,again:R.replay&&R.pre?()=>u4anim(sc,R.pre):null,oks:R.oks?R.oks.map(x=>(D.opts||[]).indexOf(x)):null});
