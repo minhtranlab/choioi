@@ -2,14 +2,14 @@
  "ngay": "24/12/2026",
  "so_cau": 855,
  "kiem": {
-  "tu_choi": "CHỜ",
-  "hai_cau": "CHỜ",
-  "giong": "CHỜ",
-  "cham": "CHỜ",
-  "vung": "CHỜ",
-  "anh": "CHỜ",
-  "nguyen": "CHỜ",
-  "diem": "CHỜ"
+  "tu_choi": "11/11 màn chơi hết, không lỗi, không kẹt ở cả 5 kiểu: chơi thẳng, 50% lượt đầu cố ý sai, tiếng Việt, WebKit, giảm chuyển động. Màn 10 mở đủ 9 trạm theo dữ liệu cũng chơi hết.",
+  "hai_cau": "424 lần bé làm, chỗ nhiều nhất là 2 câu, 0 chỗ quá 2 câu.",
+  "giong": "1.539 câu hiện, 0 câu câm; trong câu tiếng Việt, từ tiếng Anh trong “ ” do giọng Anh đọc.",
+  "cham": "988 câu, 3.111 cú chạm và vuốt xen vào, 0 câu của Chồi bị cắt. Chạm sai dồn dập: 6 cú sai trong 1 giây chỉ tính 1 lần sai và 1 câu trả lời; lần sai thứ hai tới sau 1,5 giây mới tính, rồi bàn tay gợi ý hiện ở đáp án.",
+  "vung": "Đo 1.462 chỗ chạm trên hai cỡ iPad. Lần đầu có 8 chỗ dưới 64 px trên iPad mini (Màn 0, Màn 4); đã giãn hàng và đo lại hai màn đó: 0 chỗ dưới 64×64, 0 chỗ bị đè.",
+  "anh": "Lần chụp cuối 339 ảnh của 11 màn và 38 ảnh Màn 10 đủ trạm; 0 cặp hình đè nhau chưa khai báo. Tính cả các lần chụp lại, tớ đã nhìn khoảng 550 ảnh và sửa khoảng 30 chỗ về hình.",
+  "nguyen": "Không commit nào của tớ đụng index.html ở gốc, u2-thu/, art/u2/, tools/u2/, docs/u2/, gói giọng Unit 1. 301 file của Unit 2 và index.html khớp từng byte với lúc bắt đầu.",
+  "diem": "Cả chương: truyện trôi 5 · logic 4 · giáo dục 5 · bé hiểu và chơi được 4 · hấp dẫn 4. Từng màn: không tiêu chí nào dưới 4."
  },
  "quyet_dinh": [
   "Chương có 11 màn (0–9 và một màn ôn), như Unit 2.",

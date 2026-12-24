@@ -74,13 +74,27 @@ Sau mỗi màn và sau cả chương, tớ làm ba việc:
 
 ## Ảnh đã xem
 
-{ANH}
+Mỗi màn dựng xong, tớ chụp mọi trang (lúc bé đang làm và lúc trang xong), ghép thành tờ 16 ảnh và nhìn từng tờ; sửa xong thì chụp và nhìn lại màn đó.
+
+| Màn | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | Màn 10 đủ 9 trạm |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Ảnh ở lần chụp cuối | 26 | 30 | 30 | 33 | 32 | 32 | 35 | 29 | 34 | 34 | 24 | 38 |
+
+Lần chụp cuối: 339 ảnh của 11 màn, thêm 38 ảnh của Màn 10 khi mở đủ trạm. Tính cả những lần chụp lại sau khi sửa, tớ đã nhìn khoảng 550 ảnh. Ở lần chụp cuối tớ nhìn lại 7 trong 25 tờ (các màn sửa sau cùng và Màn 10 đủ trạm); những tờ còn lại tớ đã nhìn ở lần chụp ngay sau khi sửa màn đó. Máy dò hình đè nhau chưa khai báo: 0 cặp. Số chỗ đã sửa vì nhìn ảnh hoặc vì máy dò báo: khoảng 30 (kể ở mục "Đã sửa sau vòng 1").
 
 Những lỗi hình tìm ra nhờ nhìn ảnh (đều đã sửa, liệt kê ở trên): đồ cầm che mặt bạn (Màn 0, 4, 5), nhãn và chữ nằm xa thứ nó nói tới hoặc bị cắt ở mép (Màn 3, 9), đồ lơ lửng trên mặt bàn (Màn 6, 8), bạn bị biển che (Màn 9), hai nhóm đồ không cùng cỡ (Màn 7), trang thừa hưởng đồ vật của trang trước (Màn 5).
 
 ## Kiểm thử bằng máy (lần chạy cuối)
 
-{KIEM}
+| Bộ kiểm | Kết quả |
+|---|---|
+| Máy tự chơi (`tools/u3/tu_choi.py`) | 11/11 màn chơi hết, không lỗi, không kẹt: chơi thẳng, 50% lượt đầu cố ý sai, tiếng Việt, WebKit, giảm chuyển động. Màn 10 đủ 9 trạm cũng chơi hết. |
+| Luật 2 câu (`kiem_cau.py`) | 424 lần bé làm, nhiều nhất 2 câu, 0 chỗ quá 2 câu. |
+| Giọng máy, bé tên Na (`u3_giong_may.py`) | 1.539 câu hiện (tiếng Anh và tiếng Việt), 0 câu câm. |
+| Bé chạm liên tục (`u3_be_cham.py`) | 988 câu, 3.111 cú chạm, 0 câu của Chồi bị cắt. |
+| Chạm sai dồn dập (`u3_cham_don_dap.py`) | 6 cú sai trong 1 giây: 1 lần sai, 1 câu trả lời. Sai lần hai sau hơn 1,5 giây: tính lần hai, bàn tay gợi ý hiện ở đáp án. |
+| Vùng chạm iPad 10 và iPad mini (`u3_vung_cham.py`) | 1.462 chỗ chạm. Lần đầu 8 chỗ dưới 64 px trên iPad mini; sau khi sửa, đo lại Màn 0 và Màn 4: 0. |
+| Unit 1 và Unit 2 | `index.html` ở gốc và 301 file của Unit 2 khớp từng byte với lúc bắt đầu; không commit nào của tớ đụng tới. |
 
 ## Chỗ phải có bé thật hoặc iPad thật mới biết
 
