@@ -21,7 +21,7 @@ from playwright.sync_api import sync_playwright
 def head(li):
     src = open(os.path.join(ROOT, 'u5-thu', 'src', f'man-{li:02d}.js'), encoding='utf-8').read(); m = re.match(r'/\*(.*?)\*/', src, re.S); ln = m.group(1).strip().split('\n')
     t = ln[1].strip() if len(ln) > 1 else ''
-    return t.replace('⭐', 'Mới:').replace('➕', 'Mới phụ:').replace('🔁', 'Ôn:').replace('🟡', 'Mầm:')
+    return t.replace('⭐', 'Mới:').replace('➕', 'Mới phụ:').replace('🔁', 'Ôn:').replace('🟡 Mầm:', 'Mầm:').replace('🟡', 'Mầm:')
 TITLE = """([a,b,c])=>{ const d=document.createElement('div'); d.id='vtitle'; d.style.cssText='position:fixed;inset:0;z-index:99999;background:#FFB81C;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:Nunito,system-ui,sans-serif;color:#3A1B49;text-align:center;padding:0 60px';
   d.innerHTML=`<div style="position:absolute;left:0;top:0;width:28px;height:28px;background:#FF00FF" id="vmark"></div><div style="font-size:64px;font-weight:900">${a}</div><div style="font-size:34px;font-weight:800;opacity:.85">${b}</div><div style="font-size:24px;font-weight:700;background:#FFF6E0;border:3px solid #3A1B49;border-radius:18px;padding:10px 22px;max-width:980px">${c}</div>`;
   document.body.append(d); setTimeout(()=>{ const m=document.getElementById('vmark'); if(m) m.remove() },400); return performance.now() }"""

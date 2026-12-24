@@ -1,0 +1,82 @@
+{
+ "ngay": "24/12/2026",
+ "video": {
+  "a": "11 phút 9 giây, 13,7 MB. Bản thử chạy thật trong WebKit giả iPad nằm ngang, tốc độ thật, máy tự chơi. Mỗi màn có tên màn, 4 trang (truyện, cách chơi, cảnh hài; Màn 9 có 5 trang) và trang nhật ký cuối màn; ở Màn 4 máy cố ý chọn sai một lượt. Lời tiếng Anh do giọng máy Kokoro đọc lại theo nhật ký từng câu, ghép cùng tiếng động của app. Quay sau lượt sửa cuối cùng.",
+  "b": "2 phút 56 giây, 9,4 MB. Truyện tranh động, kể bằng tiếng Việt (giọng máy Piper): mở đầu, thứ thu thập, 9 cảnh cho Màn 0–9, 4 trang Làm chơi thật (tìm cái rễ, xếp tiếp mẫu vàng hồng, thiếu số nào, số nào nhiều hơn), và nhận xét cuối.",
+  "c": "2 phút 59 giây, 10 MB. Truyện tranh động, kể bằng tiếng Việt: mở đầu, thứ thu thập, 8 cảnh cho Màn 0–9, 4 trang Làm chơi thật (khám cái lá, cây này cần gì, cây nào thiếu nắng, sáu que và bốn que), và nhận xét cuối."
+ },
+ "kiem": [
+  [
+   "Máy tự chơi 10 màn",
+   "51 lượt, 0 lỗi, không kẹt: chơi thẳng, cố tình chọn sai 60%, tiếng Việt, WebKit, giảm chuyển động (mỗi kiểu 10/10 màn), và Màn 9 mở đủ 10 trạm theo dữ liệu có chọn sai"
+  ],
+  [
+   "Luật 2 câu (kiem_cau.py)",
+   "344 lần bé làm, nhiều nhất 2 câu trước một lần làm, 0 chỗ quá (lượt đầu có 13 chỗ, đã viết lại)"
+  ],
+  [
+   "Giọng máy (u5_giong_may.py)",
+   "bé tên Na, tiếng Anh và tiếng Việt: 1282 câu hiện chữ, 0 câu im"
+  ],
+  [
+   "Bé chạm liên tục (u5_be_cham.py)",
+   "797 câu, 2610 cú chạm, 0 câu của Chồi bị cắt"
+  ],
+  [
+   "Vùng chạm ≥ 64×64 px (u5_vung_cham.py, WebKit giả iPad 10 và iPad mini)",
+   "lượt đầu đo 1155 chỗ ở 10 màn: 45 chỗ chưa đạt, nằm ở 5 màn (thân cây mảnh, chỗ đặt hình của bù nhìn và bông hoa chồng nhau, khung hộp bút sáp). Sửa rồi đo lại 5 màn đó: 635 chỗ, còn 3; sửa tiếp, đo lại Màn 7 và 8: 236 chỗ, 0 chỗ chưa đạt. Năm màn còn lại đạt từ lượt đầu và không đổi sau đó"
+  ],
+  [
+   "Chạm sai dồn dập (u5_cham_don_dap.py)",
+   "ĐẠT: 6 cú chạm sai trong 1 giây, Chồi trả lời 1 câu; thêm 4 cú sau hơn 1,5 giây, tổng 2 câu, rồi bàn tay chỉ đáp án"
+  ],
+  [
+   "Hình đè nhau (chup.py)",
+   "286 ảnh của bản cuối, 0 cặp chưa khai báo; đã tự xem khoảng 630 ảnh qua hai vòng, sửa 35 chỗ bố cục"
+  ],
+  [
+   "Không đổi unit khác",
+   "7 lần đẩy của phiếu này chỉ chạm file trong u5-thu/, art/u5/, tools/u5/, tools/test/u5_*, docs/u5/, docs/bao-cao/13_*, voice/pending-unit5.json. So với trước phiếu: index.html ở gốc, u2-thu/, u3-thu/, u4-thu/, art, tools, docs của Unit 2–4, voice/tools/ và pending-unit1.json giống hệt từng byte"
+  ],
+  [
+   "Tự duyệt vòng cuối",
+   "truyện trôi 4 · logic 4 · giáo dục 4 · bé hiểu và chơi được 4 · hấp dẫn 4 · nối với Unit 4: 4"
+  ]
+ ],
+ "quyet_dinh": [
+  "10 màn (Màn 0–8 và màn ôn 9), không phải 11: Chương 5 có 17 điều mới, vừa đủ 9 màn; thêm một màn thì có màn không có gì mới.",
+  "Chọn Hướng A “Hạt to bí ẩn” (tự chấm 19/20; B 15, C 14).",
+  "Thứ thu thập duy nhất: trang Nhật ký cây. Cuối chương thành cuốn nhật ký có bìa mang tên bé.",
+  "Hạt to là hạt hướng dương, tới Màn 8 mới lộ ra. Trên trang chủ, hình cái cây lớn dần theo số màn đã xong.",
+  "Mở đầu nối Unit 4: cả đội đã về Sân chơi với túi hạt mẹ Pip tặng; đường về chỉ kể bằng một câu.",
+  "Pip vắng ở Màn 0–5, tới thăm cùng mẹ ở Màn 6. Mẹ Pip về vịnh ngay trong màn đó, Pip ở lại (để khớp chỗ mở của Unit 6).",
+  "Chỗ kết để ngỏ cho Unit 6: sáu chậu hướng dương con tặng mẹ Pip, vịnh thì xa, chậu thì nặng, “How will we get there?”. Không nhắc tên xe nào.",
+  "Giữ đúng khung Đọc 5 / Xem 2 / Làm 7–8. Đổi lại, mỗi màn chỉ còn 2 trang ôn, mỗi trang gộp hai lượt hỏi.",
+  "Vì khung đó, bỏ trang ôn đếm lùi (Màn 3) và trang “I feel sad” (Màn 4); xếp số chỉ ôn với 1–5.",
+  "Chữ ký lớn dần để dẫn tới WR.07: chữ đầu của tên (Màn 0–4), hai chữ đầu (Màn 5–7), cả tên (Màn 8, 9).",
+  "Tên có dấu thì tô chữ không dấu, đ tô như d, tên dài thì tô 6 chữ đầu. Chồi không đọc tên bé.",
+  "Thứ tự bốn chữ: o (Màn 1), n (Màn 3), k (Màn 5), i (Màn 7), từ một nét tới hai nét.",
+  "Vòng hỏi của chữ k không dùng từ bắt đầu bằng c làm đáp án sai, vì c và k cùng một âm.",
+  "Tách số (ADD.04): cách nào cũng đúng miễn hai chỗ đều có. Lượt hai phải ra cách khác; lặp lại cách cũ thì Chồi nhắc, không tính sai.",
+  "Tả tranh (LS.07): nghe Na tả hai câu rồi chọn tranh (có chấm); rồi bé nói câu một, câu hai, cả hai câu vào micro (không chấm, phát lại giọng bé).",
+  "Ghi nhật ký (PLANT.04): phần có chấm là “hôm nay có gì mới”; phần vẽ là vẽ tự do bằng bút sáp, không chấm.",
+  "Dì Sáu (bán rau ở chợ của Unit 3) bán cây ở chợ hoa và có lời nói: khi ghi giọng thật cần một giọng người lớn (who = DiSau).",
+  "Bù nhìn là một người bạn: chim sẻ đậu lên mũ, không con nào bị đuổi.",
+  "Hình chữ nhật của bù nhìn dày hơn bản vẽ đầu, để chỗ đặt nó đủ 64 px trên iPad mini.",
+  "Kéo thả vào các chỗ xếp sát nhau (bù nhìn): thả lệch sang chỗ ngay bên cạnh vẫn nhận.",
+  "Ba từ tree, plant, grow không có bài riêng, bé chỉ gặp trong lời kể và trên trang nhật ký.",
+  "Lớp đời thực: chợ hoa có chậu hoa vàng, hồng và cây cam; đậu gieo trong ly nhựa trong; công viên có hàng cây cao. Vivaldi và “Lý cây bông” để dành cho Music box.",
+  "Bài vè có động tác “I am a seed” là tớ tự viết, hai câu.",
+  "Màn 9: 6 trạm luôn có + 2 trạm chọn theo dữ liệu của bé trong 10 nhóm; chưa có dữ liệu thì “cây cần gì” và “thiếu số nào”.",
+  "Video B và C: mỗi video 4 trang Làm chơi thật, kể bằng tiếng Việt, dài gần 3 phút.",
+  "Trang ký tên của Màn 9 đứng trước hai trang kết, để câu cuối của Unit 5 là câu hỏi dẫn sang Unit 6."
+ ],
+ "con_mo": [
+  "Chưa thử trên iPad thật: tiếng, micro, ngón tay bé, giọng máy của Safari.",
+  "Chưa có bé thật thử ba việc mới về cách chơi: tách 5 theo hai cách, viết chữ k hai nét, tự nói hai câu liền.",
+  "Giọng máy đọc tên chữ, chưa đọc âm của o, n, k, i (giống Unit 3, 4). Chờ giọng thật: voice/pending-unit5.json có 683 câu, có cả giọng dì Sáu.",
+  "Video B và C quay trước lượt sửa vùng chạm, nên bù nhìn và cái cây trong hai video đó còn là hình cũ (hai hướng so sánh, không ảnh hưởng bản chơi).",
+  "Cây hướng dương lớn và nở nhanh hơn thật; truyện không nói bao nhiêu ngày trôi qua. Nếu Minh muốn, thêm một câu “Many days later” ở đầu Màn 5 và Màn 8.",
+  "docs/u2/soat-cheo.md, docs/u2/gop-y-minh-24-12.md và báo cáo #11 chưa có trên main lúc làm; khi có cần soát lại Unit 5 theo đó."
+ ]
+}

@@ -47,7 +47,7 @@ H = f'''<!DOCTYPE html>
 <h2><span>1</span>Bảng màn xoắn ốc Unit 5 (gọn)</h2>
 <p class="note">15 kỹ năng của Chương 5 (14 chính + 1 Mầm). Chạm tên màn để chơi màn đó. Mỗi màn truyện có 14–15 trang: Đọc 5, Xem 2, Làm 7–8 (đúng khung đã chốt). Bảng đầy đủ, bảng đối chiếu kỹ năng và lịch ôn Unit 1–4: <code>docs/u5/bang-man-xoan-oc.md</code>.</p>
 <div class="tbl"><table>
-<thead><tr><th class="n">Màn</th><th>Nơi</th><th>⭐ Mới chính</th><th>➕ Mới phụ</th><th>🔁 Ôn</th><th>Trang nhật ký</th></tr></thead>
+<thead><tr><th class="n">Màn</th><th>Tên màn</th><th>⭐ Mới chính</th><th>➕ Mới phụ</th><th>🔁 Ôn</th><th>Trang nhật ký</th></tr></thead>
 <tbody>{rows}</tbody></table></div>
 
 <h2><span>2</span>Ba video</h2>
