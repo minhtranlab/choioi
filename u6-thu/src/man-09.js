@@ -37,7 +37,7 @@ U6.L[9]={key:'vinh',en:'Fern Cove at Sunset',vi:'Vịnh Dương Xỉ lúc hoàng
   do:{k:'like',items:[['oto','car','ô tô'],['bus','bus','xe buýt'],['dap','bike','xe đạp'],['may','motorbike','xe máy']],frame:['I go to school by {x}.','Con đi học bằng {x}.'],auto:3,sk:SK.t5,c:'goby:school',x:50,b:90,
    cmd:['How do you go to school? Tap your ride!','Con đi học bằng gì? Con chạm vào chiếc xe của mình nhé!']}},
  {t:'lam',n:'Mới phụ: nghe "I go to ___ by ___", chọn đúng tấm vé; bé nói một câu',bg:T,cast:[],props:[],
-  do:[{k:'pick',cards:[['ve:do/xe-buyt'],['ve:do/thuyen'],['ve:do/dau-tau']],rowAt:'top',keep:1,optCls:'wide',sk:SK.t5,rounds:[
+  do:[{k:'pick',cards:[['ve:do/xe-buyt'],['ve:do/thuyen'],['ve:do/dau-tau']],rowAt:'top',keep:1,optCls:'wide w4',sk:SK.t5,rounds:[
     {ok:0,c:'goby:bus',ask:['Lam says: I go to the station by bus. Tap Lam’s ticket!','Lam nói: mình ra ga bằng xe buýt. Con chạm vào tấm vé của Lam nhé!'],lab:[null,['That is the boat ticket.','Đó là vé đi thuyền.'],['That is the train ticket.','Đó là vé tàu hoả.']],pr:['Lam goes by bus!','Lam đi xe buýt!']},
     {ok:1,c:'goby:boat',ask:['Na says: I go down the river by boat. Tap Na’s ticket!','Na nói: mình xuôi dòng sông bằng thuyền. Con chạm vào tấm vé của Na nhé!'],lab:[['That is the bus ticket.','Đó là vé xe buýt.'],null,['That is the train ticket.','Đó là vé tàu hoả.']],pr:['Na goes by boat!','Na đi thuyền!']},
     {ok:2,sk:SK.t3,c:'on:track',ask:['And which ticket is for a ride on the track?','Còn tấm vé nào là của chặng chạy trên đường ray?'],lab:[['A bus goes on the road.','Xe buýt đi trên đường.'],['A boat goes in the water.','Thuyền đi dưới nước.'],null],pr:['The train goes on the track!','Tàu hoả chạy trên đường ray!']}]},

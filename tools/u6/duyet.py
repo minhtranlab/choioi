@@ -5,17 +5,17 @@ import os, re, json, html
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 css = re.search(r'<style>.*?</style>', open(os.path.join(ROOT, 'u2-thu', 'duyet.html'), encoding='utf-8').read(), re.S).group(0)
 K = json.load(open(os.path.join(ROOT, 'docs', 'u6', 'kiem.json'), encoding='utf-8'))
-LV = [(0, 'Sân chơi buổi sáng', 'xếp thứ tự chuyến đi: first, next, last', '–', 'car, bus, bike, motorbike · buổi sáng, chiều, tối · I feel happy · cây cần nước', 'bản đồ'),
-      (1, 'Ngã tư', 'fast / slow', 'truck · It goes on the road', 'bốn xe Unit 1 · đèn đỏ dừng, đèn xanh đi · big / small · đếm ra 6', 'xe đạp'),
-      (2, 'Xe buýt số 8', 'gộp hai nhóm đến 10', 'viết số 1–5', 'bus · đếm ra · số liền sau · Can I have ___, please?', 'xe buýt'),
-      (3, 'Nhà ga', 'train · It goes on the track', 'viết số 6–10', 'fast / slow · gộp đến 10 · xếp số 1–10 · âm đầu t', 'tàu hoả'),
-      (4, 'Đường hầm', 'phần còn thiếu (trong 5)', 'đếm thành tiếng 11–20', 'train · viết số · đếm lùi · I feel scared / brave', 'đường hầm'),
-      (5, 'Bến sông', 'boat · It goes in the water', 'bằng nhau / không bằng nhau', 'phần còn thiếu · đếm 11–20 · road hay water · chia đều', 'thuyền'),
-      (6, 'Xuôi dòng sông', 'plane, helicopter · It goes in the sky · ba nơi đi', 'wheels, wings, engine', 'boat · bằng nhau · con vật ở ao · chữ i, n, o, k (Unit 5)', 'máy bay'),
-      (7, 'Bến cảng', 'xếp khối: lăn, chồng, nằm phẳng', 'because', 'truck · wheels · ba nơi đi · đếm 11–20 · tròn, có góc', 'xe tải'),
-      (8, 'Đường ven biển', '12 chữ trộn lẫn (chữ đầu của từ)', 'ghi chữ đầu lên hình vẽ: c, t, p, m', 'because · fast / slow · truck · nét dích dắc', 'biển chữ'),
-      (9, 'Vịnh Dương Xỉ lúc hoàng hôn', 'kể lại chuyến đi bằng các tấm vé', 'I go to ___ by ___.', 'xếp thứ tự · 12 chữ · gộp đến 10 · I feel happy', 'hoàng hôn'),
-      (10, 'Đêm Đom Đóm (ôn)', '–', '–', '3 trạm luôn có + 2 trạm theo dữ liệu của bé (11 nhóm)', 'đom đóm')]
+LV = [(0, 'Sân chơi buổi sáng', 'xếp thứ tự chuyến đi: first, next, last', '– (Mầm: car, bus, bike, motorbike)', 'first, then · đếm ra 6 · cây cần nước và nắng · sáng, chiều, tối · I feel excited', 'bản đồ'),
+      (1, 'Ngã tư', 'fast / slow', 'truck · It goes on the road', 'bốn xe quen · first, next, last · đếm lùi từ 5 · mẫu AB · to tiếng / khẽ', 'xe tải'),
+      (2, 'Xe buýt số 8', 'gộp hai nhóm đến 10', 'tô số 1–5', 'fast / slow · truck · gộp đến 5 · mặt số 6–10 · 6 hay 9 số nào nhiều hơn · nét lượn', 'xe buýt'),
+      (3, 'Nhà ga', 'train · It goes on the track', 'tô số 6–10', 'gộp đến 10 · tô số 1–5 · thiếu số nào · mẫu AB · fast / slow · Can I have ___, please?', 'tàu hoả'),
+      (4, 'Đường hầm', 'phần còn thiếu (trong 5)', 'đếm thành tiếng 11–20', 'train · tô số 6–10 · tách 5 thành hai phần · đếm lùi từ 10 · sợ, nắm tay bạn · bớt một', 'đường hầm'),
+      (5, 'Bến sông', 'boat · It goes in the water · đường hay nước', 'bằng nhau / không bằng nhau', 'phần còn thiếu · đếm đến 20 · chia đều · nặng / nhẹ · train, truck', 'thuyền'),
+      (6, 'Xuôi dòng sông', 'plane, helicopter · It goes in the sky · đường, nước, trời', 'wheels, wings, engine · It has ___', 'boat · bằng nhau · It has, It can · tả tranh bằng hai câu · chữ i, n, o, k', 'máy bay'),
+      (7, 'Bến cảng', 'xếp khối: lăn, chồng, mặt phẳng', 'because', 'plane, helicopter · đường, nước, trời · wheels, wings · ball, box, can · ghép hình xe tải · đếm 13 thùng', 'bến cảng'),
+      (8, 'Đường ven biển', '12 chữ hỏi lẫn (chữ đầu của từ)', 'ghi chữ đầu lên hình vẽ: c, t, p, m', 'xếp khối · because · hình và chữ đầu · tô số 10 · fast / slow', 'biển chữ'),
+      (9, 'Vịnh Dương Xỉ lúc hoàng hôn', 'kể lại chuyến đi bằng các tấm vé', 'I go to ___ by ___.', '12 chữ · ghi chữ đầu · first, next, last · because · gộp đến 10 · tối, I feel happy', 'Vịnh Dương Xỉ'),
+      (10, 'Đêm Đom Đóm (ôn)', '–', '–', '3 trạm luôn có + 2 trạm theo dữ liệu của bé (11 nhóm) · bài “Off We Go”', 'Đêm Đom Đóm')]
 QD = K['quyet_dinh']
 def e(s): return html.escape(str(s))
 rows = ''.join(f'<tr><td class="n">{i}</td><td class="lv"><a href="index.html?man={i}">{e(n)}</a></td><td>{e(a)}</td><td>{e(b)}</td><td>{e(c)}</td><td>{e(d)}</td></tr>' for i, n, a, b, c, d in LV)

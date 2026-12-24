@@ -1,0 +1,78 @@
+{
+ "ngay": "24/12/2026",
+ "video": {
+  "a": "11 phút 42 giây, 14,8 MB. Bản thử chạy thật trong WebKit giả iPad nằm ngang, tốc độ thật, máy tự chơi; mỗi màn có tên màn, 2–4 trang (truyện, điều mới, cảnh hài) và tấm vé cuối màn; Màn 3 có một lượt cố ý chọn sai. Tiếng Anh do giọng máy Kokoro đọc lại theo nhật ký từng câu, ghép cùng tiếng động của app.",
+  "b": "2 phút 58 giây, 9,6 MB. Truyện tranh động, kể bằng tiếng Việt (giọng máy Piper, từ tiếng Anh do giọng Anh đọc): đủ 11 màn gộp thành 5 cảnh, 3 cảnh hài, 3 trang Làm chơi thật (xe nào nhanh, gộp 6 gói và 3 gói, chữ đầu của plane và truck), chỗ nối với Unit 5 và Unit 7, nhận xét cuối.",
+  "c": "2 phút 58 giây, 9,7 MB. Truyện tranh động, kể bằng tiếng Việt: đủ 11 màn gộp thành 6 cảnh, 3 cảnh hài, 3 trang Làm chơi thật (lắp xe tải từ các hình, viết số 7, mấy toa đang trốn trong hầm), chỗ nối với Unit 5 và Unit 7, nhận xét cuối."
+ },
+ "kiem": [
+  [
+   "Máy tự chơi 11 màn (tools/u6/tu_choi.py)",
+   "56 lượt, 0 lỗi, không kẹt: chơi thẳng (175 trang), cố tình chọn sai 60% (75 lượt sai), tiếng Việt có chọn sai (49 lượt sai), WebKit có chọn sai (50 lượt sai), giảm chuyển động (đủ 175 trang), mỗi kiểu 11/11 màn; Màn 10 mở đủ 11 trạm ôn có chọn sai: 24 trang, 12 lượt sai. Sau hai lượt sửa hình cuối cùng chạy lại Màn 7 và Màn 9: thêm 6 lượt, 0 lỗi"
+  ],
+  [
+   "Luật 2 câu (tools/u6/kiem_cau.py)",
+   "387 lần bé làm, nhiều nhất 2 câu trước một lần làm, 0 chỗ quá (ba lượt đầu có 7, 1, 4 chỗ, đã viết lại)"
+  ],
+  [
+   "Giọng thiết bị (u6_giong_may.py)",
+   "bé tên Na, tiếng Anh 737 câu và tiếng Việt 736 câu hiện chữ: 0 câu im; 78 câu Việt có từ tiếng Anh, đều do giọng Anh đọc"
+  ],
+  [
+   "Bé chạm liên tục (u6_be_cham.py)",
+   "957 câu, 3273 cú chạm và 293 lần vuốt: 0 câu của Chồi bị cắt (146 câu hỏi dừng vì bé chọn sớm, đúng luật)"
+  ],
+  [
+   "Vùng chạm ≥ 64×64 px (u6_vung_cham.py, WebKit giả iPad 10,9\" và iPad mini)",
+   "Bản cuối, 11 màn × 2 cỡ: đo 1385 chỗ chạm, 0 chỗ bị đè, 1 chỗ chưa đủ (quả dưa hấu ở Màn 7 trang 7 trên iPad mini: 62×64 px); đã dãn chỗ và đo lại Màn 7 trên hai cỡ: 140 chỗ, 0 chỗ chưa đạt. Lượt đo đầu trong ngày: 1379 chỗ, 3 chỗ chưa đạt, cũng ở trang đó (hộp chồng lên nhau), đã cho hộp to lên"
+  ],
+  [
+   "Chạm sai dồn dập (u6_cham_don_dap.py)",
+   "ĐẠT: 6 cú chạm sai trong 1 giây, Chồi trả lời 1 câu; thêm 4 cú sau hơn 1,5 giây, tổng 2 câu, rồi bàn tay chỉ đáp án"
+  ],
+  [
+   "Hình đè nhau (tools/u6/chup.py)",
+   "294 ảnh của bản cuối (mọi trang của 11 màn) và 43 ảnh Màn 10 mở đủ trạm: 0 cặp chưa khai báo. Đã tự xem 1031 ảnh qua bốn lượt, sửa 43 chỗ bố cục"
+  ],
+  [
+   "Tự duyệt vòng cuối",
+   "truyện trôi 4 · logic 4 · giáo dục 4 · bé hiểu và chơi được 4 · hấp dẫn 4 · nối với Unit 5: 4"
+  ],
+  [
+   "Unit 1 và các unit khác",
+   "index.html ở gốc, u2-thu/, u3-thu/, u4-thu/, art/u2–u4, art/props, tools/u2–u4, docs/u2–u4, voice/tools: giống hệt từng byte so với lúc bắt đầu phiếu (8c1f72c). Các lần đẩy của phiếu này chỉ thêm file trong u6-thu/, art/u6/, tools/u6/, docs/u6/, năm file tools/test/u6_*.py và voice/pending-unit6.json (754 câu)"
+  ]
+ ],
+ "quyet_dinh": [
+  "11 màn (Màn 0–9 và màn ôn 10), cùng số màn với Unit 2, 3, 4.",
+  "Chọn Hướng A “Kịp hoàng hôn ở Vịnh Dương Xỉ” (19/20; Hướng B 16, Hướng C 13).",
+  "Giữ đúng khung đã chốt: mỗi màn 15 trang (Đọc 5, Xem 2, Làm 8); màn ôn 14 trang (Đọc 5, Xem 2, Làm 7), mở đủ trạm thì 23 trang.",
+  "Thứ thu thập là tấm vé dán vào Sổ Vé, mỗi màn một tấm; trang cuối mỗi màn bé ký tên lên tấm vé.",
+  "Truyện mở đúng chỗ Unit 5 dừng (sáu chậu hướng dương con, vịnh thì xa, chậu thì nặng). Lá thư của mẹ Pip mời Đêm Đom Đóm tối nay làm hạn chót “trước hoàng hôn”; mặt trời và màu trời đổi dần qua từng màn.",
+  "Không vẽ người lớn có lời: Polly làm người soát vé, nói lại lời bác tài và lời mẹ Pip. Pip không nói. Khách trên xe buýt là những hình người nhỏ ngồi ghế, không có lời.",
+  "Hình tàu hoả và thuyền có trên bản đồ ở Màn 0 trước khi được dạy tên (Màn 3, Màn 5): Màn 0 chỉ chấm thứ tự đầu tiên, tiếp theo, cuối cùng.",
+  "Nhanh / chậm dạy ở Màn 1 bằng các xe bé đã biết, trước khi học hết tên xe mới.",
+  "Đếm 11–20 (kỹ năng Búp): bé chạm từng cái đèn hầm, đếm tiếp sau 10, rồi nói ba số cuối vào micro. Không chấm việc đếm đồ vật 11–20 (để cho Chương 7). Màn 7 đếm 13 thùng hàng.",
+  "12 chữ: hỏi bằng “chữ đầu của từ ___” vì giọng máy không đọc được âm chữ. Ghi chữ đầu lên hình vẽ chỉ dùng bốn từ car, train, plane, motorbike (c, t, p, m).",
+  "Chữ ký: cả tên, chữ đầu in hoa, các chữ sau in thường, bỏ dấu, tối đa 6 chữ, nét chữ chép từ Unit 5 (tên hai tiếng “Giang Đức” tô “Giangd”, như Unit 5).",
+  "“I go to school by ___.”: bé tự chọn xe mình đi, không có đúng sai, rồi nói vào micro.",
+  "Bài hát: không chép lời “The Wheels on the Bus” (bài có sẵn, chưa chắc dùng tự do). Màn 10 dùng bài đồng thanh tự viết “Off We Go”. Minh quyết: giữ bài tự viết, hay dùng bài của giáo trình sau khi kiểm tra quyền.",
+  "Chế độ tiếng Việt: từ tiếng Anh mới được giữ trong câu Việt ở lúc dạy (“fast”, đi nhanh) và do giọng Anh đọc.",
+  "Màn ôn: 3 trạm luôn có (kể lại bốn chặng, đường / nước / trời và 12 chữ, đếm tới 20) + 2 trạm theo dữ liệu của bé trong 11 nhóm; chưa có dữ liệu thì ôn gộp đến 10 và phần còn thiếu.",
+  "Ô gợi ý chỗ đặt chỉ hiện ở ba trang giới thiệu (Màn 0 trang 10, Màn 5 trang 6, Màn 7 trang 10). Tấm vé và đồ để kéo chờ ở dải trên như hàng thẻ.",
+  "Tên tiếng Anh của vịnh là “Fern Cove”, theo Unit 4 và Unit 5.",
+  "Phần ôn Unit 5 dùng đúng từ và cách hỏi của Unit 5 (insect, nest, orange, kite; 6 hay 9 số nào nhiều hơn; hai phần của 5).",
+  "Cảnh đêm ở vịnh là cảnh vịnh buổi chiều của Unit 4 phủ màn tối, có trăng sao, không có đám mây góc; chữ và số ban đêm đặt trên thẻ sáng.",
+  "Tiếng xe (còi, tàu, máy thuyền, máy bay, trực thăng) là tiếng tổng hợp trong máy, không dùng file ghi âm.",
+  "11 trò thưởng cuối màn, bốn kiểu như Unit 2 (chọc vỡ, đàn, ú oà, pháo hoa), hình của Unit 6.",
+  "Video A rút mỗi màn còn 2–4 trang để vừa 12 phút; Video B và C kể bằng tiếng Việt, giọng máy."
+ ],
+ "con_mo": [
+  "Chưa thử trên iPad thật: tiếng, micro, viết số và tô tên bằng ngón tay (nét cong của 2, 3, 5, 6, 8, 9), kéo thả tấm vé. Chưa có bé thật chơi.",
+  "Chat Giọng: voice/tools/tao_giong.py cần đọc thêm voice/pending-unit6.json (754 câu, có cột who). Tớ không sửa voice/tools. Từ giờ đổi lời nào của Unit 6 thì phải xuất lại bằng tools/u6/xuat.py.",
+  "Unit 7 (phiếu #15): Màn 0 của u7-thu/ đang viết “Fern Bay” (theo bản đầu của tớ), cần sửa thành “Fern Cove”; Unit 7 ký chữ đầu của tên, còn Unit 5 và Unit 6 đã ký cả tên.",
+  "Unit 5 và Unit 6 do hai chat vẽ hình chậu hướng dương riêng: nên chọn một hình chung khi ghép hai unit.",
+  "Video B, cảnh hài gói hàng to: gói che gần hết Na, chỉ thấy gói đang đi. Là video phác để so sánh, chưa sửa.",
+  "Bài hát của chương và bản thu nhạc (William Tell, Hall of the Mountain King trong kế hoạch “Thế giới quanh bé”) chưa đưa vào."
+ ]
+}
