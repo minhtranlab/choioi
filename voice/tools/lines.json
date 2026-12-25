@@ -30079,6 +30079,66 @@
 },
 {
 "lang": "en",
+"key": "Eleven.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "en",
+"key": "Twelve.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "en",
+"key": "Thirteen.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "en",
+"key": "Fourteen.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "en",
+"key": "Fifteen.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "en",
+"key": "Sixteen.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "en",
+"key": "Seventeen.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "en",
+"key": "Eighteen.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "en",
+"key": "Nineteen.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "en",
+"key": "Twenty.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "en",
 "key": "Six little sunflower pots are ready: a gift for Pip’s mum.",
 "who": "chồi",
 "part": "u6-man0"
@@ -64603,6 +64663,66 @@
 },
 {
 "lang": "vi",
+"key": "Mười một.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "vi",
+"key": "Mười hai.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "vi",
+"key": "Mười ba.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "vi",
+"key": "Mười bốn.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "vi",
+"key": "Mười lăm.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "vi",
+"key": "Mười sáu.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "vi",
+"key": "Mười bảy.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "vi",
+"key": "Mười tám.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "vi",
+"key": "Mười chín.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "vi",
+"key": "Hai mươi.",
+"who": "chồi",
+"part": "u6-chung"
+},
+{
+"lang": "vi",
 "key": "Sáu chậu hướng dương con đã sẵn sàng: quà tặng mẹ Pip.",
 "who": "chồi",
 "part": "u6-man0"
@@ -68668,126 +68788,6 @@
 "key": "Giờ chơi trò Chú ếch qua đường!",
 "who": "chồi",
 "part": "ngoai"
-},
-{
-"lang": "en",
-"key": "Eleven.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "vi",
-"key": "Mười một.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "en",
-"key": "Twelve.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "vi",
-"key": "Mười hai.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "en",
-"key": "Thirteen.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "vi",
-"key": "Mười ba.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "en",
-"key": "Fourteen.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "vi",
-"key": "Mười bốn.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "en",
-"key": "Fifteen.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "vi",
-"key": "Mười lăm.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "en",
-"key": "Sixteen.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "vi",
-"key": "Mười sáu.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "en",
-"key": "Seventeen.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "vi",
-"key": "Mười bảy.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "en",
-"key": "Eighteen.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "vi",
-"key": "Mười tám.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "en",
-"key": "Nineteen.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "vi",
-"key": "Mười chín.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "en",
-"key": "Twenty.",
-"who": "chồi",
-"part": "u6-chung"
-},
-{
-"lang": "vi",
-"key": "Hai mươi.",
-"who": "chồi",
-"part": "u6-chung"
 },
 {
 "lang": "en",
