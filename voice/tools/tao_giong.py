@@ -325,6 +325,14 @@ def cmd_lines(a):
             if who == 'kid':                          # and Chồi's version too, for an app that has no kid voice yet
                 if en: add('en', en, slow, 'chồi', part)
                 if vi: add('vi', vi, slow, 'chồi', part)
+    # a line an app builds while running (u*-cau-ghep.json) that a later unit also lists: it belongs to the first unit that says it
+    # (its own files load before its levels; a later unit's files would not), as long as it is not packed yet
+    unum = lambda p: int(re.match(r'u(\d+)-', p).group(1)) if re.match(r'u(\d+)-', p or '') else 0
+    for f in logs:
+        for li, en, vi, *_ in json.load(open(f, encoding='utf-8')):
+            for lang, t in (('en', en), ('vi', vi)):
+                o = out.get((lang, vhash(vkey(t))))
+                if o and unum(o['part']) > unum(li) > 0 and vhash(o['key']) not in manifest(lang)['c']: o['part'] = li
     VI = re.compile(r'[ăâđêôơưàáảãạèéẻẽẹìíỉĩịòóỏõọùúủũụỳýỷỹỵằắẳẵặầấẩẫậềếểễệồốổỗộờớởỡợừứửữự]', re.I)
     # an English line with Vietnamese words in it (other than Chồi) is only the subtitle of a Vietnamese-mode line: never spoken
     L = [o for o in out.values() if spoken(o['key'], o['lang']) and not (o['lang'] == 'en' and VI.search(o['key'].replace('Chồi', '')))]

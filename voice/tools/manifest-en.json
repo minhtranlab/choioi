@@ -34608,6 +34608,4822 @@
 "who": "chồi",
 "g": "u5-man9"
 },
+"qpkypg": {
+"k": "Sign the ticket: trace your name, from the green dot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1v8dyil": {
+"k": "Sign the ticket: trace your name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"8klw44": {
+"k": "You found the car!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"hyu39t": {
+"k": "You looked again, and found the car!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1rapc6u": {
+"k": "You found the motorbike!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1v5j0cr": {
+"k": "You looked again, and found the motorbike!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1b6u5hp": {
+"k": "That is the car.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1sqza85": {
+"k": "That is the bus.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"7vrj4y": {
+"k": "That is the bike.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"m3y5lv": {
+"k": "That is the motorbike.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1etg57r": {
+"k": "You put the trip in order!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"13p1k5y": {
+"k": "You looked again, and put the trip in order!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1vf7i9r": {
+"k": "You found the truck!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"mz6c6y": {
+"k": "You looked again, and found the truck!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"9vuzaj": {
+"k": "The bike is slow!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1qmgyvk": {
+"k": "The motorbike is fast.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"ac4e0w": {
+"k": "You wrote the number five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1kwc065": {
+"k": "You looked again, and wrote the number five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"3rjfy5": {
+"k": "That is nine. Count them all!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1skzio4": {
+"k": "That is eight. Count them all!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"v03nv0": {
+"k": "You found the train!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1kdpobh": {
+"k": "You looked again, and found the train!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"kjpngx": {
+"k": "You wrote the number seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1im1j5y": {
+"k": "You looked again, and wrote the number seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"nlscpb": {
+"k": "You wrote the number eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1k219io": {
+"k": "You looked again, and wrote the number eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1o1rf28": {
+"k": "You wrote the number nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"19gchwt": {
+"k": "You looked again, and wrote the number nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1sm4wvv": {
+"k": "You wrote the number ten!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1z38fo": {
+"k": "You looked again, and wrote the number ten!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"yb6ffy": {
+"k": "You counted all the way to twenty!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1wnsenn": {
+"k": "You looked again, and counted all the way to twenty!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"4gsnoz": {
+"k": "Which one is the truck?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"jlajj": {
+"k": "That is the boat.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1cjbigc": {
+"k": "The train goes on the track!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"14oxcjr": {
+"k": "A truck goes on the road.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1ovipmn": {
+"k": "A boat goes in the water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"13sm4zy": {
+"k": "You put them all in the right place!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"xwf44f": {
+"k": "You looked again, and put them all in the right place!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1evjpxm": {
+"k": "A car goes on the road.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"15cxyd3": {
+"k": "Two and two: equal!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1se7az2": {
+"k": "The boat goes in the water!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1p3b9ci": {
+"k": "A bus goes on the road.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1h6ds9z": {
+"k": "You found the helicopter!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1ogmdj0": {
+"k": "You looked again, and found the helicopter!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"cgvhox": {
+"k": "That is the plane.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"ue87pm": {
+"k": "That is the helicopter.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1e2kcox": {
+"k": "A plane goes in the sky.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"7m33ic": {
+"k": "A helicopter goes in the sky.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"c27wif": {
+"k": "It has wheels!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"fddqrn": {
+"k": "It has wings!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"zugf6e": {
+"k": "Those are wheels.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"h6j56": {
+"k": "Those are wings.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1ssakmj": {
+"k": "That is an engine.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1vu114i": {
+"k": "The box cannot roll: it has flat sides!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"xvbvbo": {
+"k": "The watermelon rolls.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1btji2y": {
+"k": "The can rolls on its side.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"sh9bpn": {
+"k": "Boxes stack well: they are flat.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"y26lct": {
+"k": "A can stands on its flat end: it can stack.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1qxy80f": {
+"k": "Why does the watermelon roll: because it is round, or because it is flat?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1668ota": {
+"k": "It rolls because it is round!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"xjw32a": {
+"k": "Flat things do not roll.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"cnaz65": {
+"k": "@Ben:Because it is round.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-chung",
+"who": "Ben",
+"g": "u6-chung"
+},
+"116o6tt": {
+"k": "That letter is for dog.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"72g186": {
+"k": "That letter is for truck.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"2gdym8": {
+"k": "The bus came first.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"ucmpu9": {
+"k": "The train came next.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"qgoxca": {
+"k": "The boat came last.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"wjdjrw": {
+"k": "That letter is for Pip.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"rrxuh6": {
+"k": "Eleven.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"lgrrm6": {
+"k": "Twelve.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"64mrc8": {
+"k": "Thirteen.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"12h18cd": {
+"k": "Fourteen.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1bfc2r0": {
+"k": "Fifteen.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1h6jcvz": {
+"k": "Sixteen.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1h088hk": {
+"k": "Seventeen.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"wvhjqy": {
+"k": "Eighteen.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1rxtywd": {
+"k": "Nineteen.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1e4smxe": {
+"k": "Twenty.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-chung",
+"who": "chồi",
+"g": "u6-chung"
+},
+"1sahx57": {
+"k": "Six little sunflower pots are ready: a gift for Pip’s mum.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1r2gcsd": {
+"k": "@Na:But Fern Cove is far away, and the pots are heavy.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man0",
+"who": "Na",
+"g": "u6-man0"
+},
+"97rmf9": {
+"k": "Polly brings a leaf letter from Pip’s mum.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"17lulc4": {
+"k": "Firefly Night is tonight: come home before sunset!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"o2nlyk": {
+"k": "You found the night!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"hg4xpd": {
+"k": "You looked again, and found the night!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1plkhtt": {
+"k": "It is morning now, and we must be there before night. Tap the night!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"qj559z": {
+"k": "That is the morning. It is morning now!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"19q1ua3": {
+"k": "That is the afternoon.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"yjeye8": {
+"k": "@Lam:We cannot walk so far in one day: how will we get there?",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man0",
+"who": "Lam",
+"g": "u6-man0"
+},
+"105w1e8": {
+"k": "@Na:Let’s go by bus, by train, and by boat!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man0",
+"who": "Na",
+"g": "u6-man0"
+},
+"1qi3rdd": {
+"k": "Outside the gate, Pip sees things it has never seen. Tap the bus!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"jvfmqc": {
+"k": "You found the bus!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"w33n0p": {
+"k": "You looked again, and found the bus!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"vymiom": {
+"k": "Ring, ring! Tap the bike!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"2c8en3": {
+"k": "You found the bike!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"j4zzps": {
+"k": "You looked again, and found the bike!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1fmak8q": {
+"k": "Now tap the car!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"18ev9ry": {
+"k": "Vroom! Tap the motorbike!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1lsbpd0": {
+"k": "@Lam:Pip, that is a bucket, not a helmet!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man0",
+"who": "Lam",
+"g": "u6-man0"
+},
+"neia05": {
+"k": "@Ben:I know the way: look at my map!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man0",
+"who": "Ben",
+"g": "u6-man0"
+},
+"wzcotv": {
+"k": "Ben draws the trip: three rides, one after another.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1uxakl4": {
+"k": "This is our trip, from the playground to Fern Cove. Tap what comes first!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"14qperd": {
+"k": "First, the bus!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1g1txkq": {
+"k": "Now tap what comes last!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1iue7oh": {
+"k": "Last, the boat!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"jkd25": {
+"k": "After the bus, what comes next?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"16h5i7c": {
+"k": "Next, the train!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"18smzxv": {
+"k": "That one comes first.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"avgpnq": {
+"k": "That one is in the middle: it comes next.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"ahgusf": {
+"k": "That one comes last.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1o8o3yb": {
+"k": "@Ben:Polly, we cannot see the trip!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man0",
+"who": "Ben",
+"g": "u6-man0"
+},
+"1dmx9vn": {
+"k": "Oops! Sorry!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"14k6arp": {
+"k": "Put the trip back on the map: first the bus, next the train, last the boat.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"12bvvhh": {
+"k": "The bus comes first.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"t0qgq5": {
+"k": "The train comes next, in the middle.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1tnu7jx": {
+"k": "The boat comes last.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"h04l1n": {
+"k": "The little plants are thirsty before the trip. First tap the watering can, then tap the pots!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"y2gi1m": {
+"k": "You watered the little plants!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"15u94uv": {
+"k": "You looked again, and watered the little plants!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"164p6yw": {
+"k": "First the watering can!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1ale9eu": {
+"k": "Then the pots!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1peucgb": {
+"k": "A plant needs water and sun!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1fuxwjk": {
+"k": "A plant needs water. What else does it need: the sun, or a bucket?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"5seu0a": {
+"k": "A plant does not need a bucket.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1iwka1t": {
+"k": "Pack six bananas for the trip. Then ring the bell!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1vh4h1t": {
+"k": "You packed six bananas!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1ty4p4u": {
+"k": "You looked again, and packed six bananas!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"10v4d57": {
+"k": "@Na:The map, the pots and the bananas are ready: I feel excited!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man0",
+"who": "Na",
+"g": "u6-man0"
+},
+"pnodm9": {
+"k": "Lam carries the tray of pots, and Ben has the map.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"17f6r12": {
+"k": "The sun is still low: off we go!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"vdp8n2": {
+"k": "Polly, the conductor, gives you a ticket for the Ticket Book.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"188p1jd": {
+"k": "Your first ticket: the map of the trip!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"b4nlkx": {
+"k": "Next, we walk to the bus stop.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man0",
+"who": "chồi",
+"g": "u6-man0"
+},
+"1w76qv1": {
+"k": "The team walks down the street to the bus stop.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"g2p3z7": {
+"k": "So many things on the road: Pip looks left and right!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1qx80nl": {
+"k": "Pip wants to know them all. Which one is the motorbike?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"7ux1ol": {
+"k": "And which one is the car?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1h6vvc6": {
+"k": "At the crossroads, the light is red.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1vs5wjb": {
+"k": "@Na:Red means stop, Pip!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man1",
+"who": "Na",
+"g": "u6-man1"
+},
+"cumhyk": {
+"k": "The red light counts back. Tap five, four, three, two, one!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"18g1hix": {
+"k": "Green light: now we can go!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"ibn650": {
+"k": "Count back: which number comes next?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"115pw4b": {
+"k": "Honk, this big one is a truck: it carries heavy things. Tap the truck!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1572m4b": {
+"k": "The truck is loud. Which one is quiet?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"tj8t1u": {
+"k": "The bike is quiet!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1j6ne0u": {
+"k": "The truck is loud!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"11vn4r3": {
+"k": "The car is not so quiet.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1uzfmyq": {
+"k": "That is the truck.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"7bbipu": {
+"k": "@Lam:It goes on the road.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man1",
+"who": "Lam",
+"g": "u6-man1"
+},
+"osvx3r": {
+"k": "Too loud! Too loud!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"13qgyz8": {
+"k": "@Lam:Trucks, cars and buses all go on the road.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man1",
+"who": "Lam",
+"g": "u6-man1"
+},
+"9fedpw": {
+"k": "The team crosses on the white stripes.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1qxu1ix": {
+"k": "Look: the bike is slow.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1hzs8we": {
+"k": "And the motorbike is fast!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"fy7vot": {
+"k": "Which one is fast?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1usb0a5": {
+"k": "The motorbike is fast!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"cxfvyb": {
+"k": "And which one is slow?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"91w67m": {
+"k": "The bike is slow.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"c88vzy": {
+"k": "The truck is heavy. Tap the slow one!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"12i1a6l": {
+"k": "The truck is slow!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1ut0x8g": {
+"k": "Now tap the fast one!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"n4v3yv": {
+"k": "The car is fast!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1lcobb6": {
+"k": "The truck is slow: it is heavy.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"k2zhc6": {
+"k": "The car is fast.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"q1y4yb": {
+"k": "@Na:The car is fast.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man1",
+"who": "Na",
+"g": "u6-man1"
+},
+"1ogw0vn": {
+"k": "@Na:It is so slow!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man1",
+"who": "Na",
+"g": "u6-man1"
+},
+"270qdz": {
+"k": "Slow! Slow!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"b21iu0": {
+"k": "Blue comes next!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"hv8ov4": {
+"k": "Cones by the road: orange, blue, orange, blue, orange. What comes next?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"mmfod2": {
+"k": "Look again: orange, blue, orange, blue…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"n0c6za": {
+"k": "@Ben:First the bus, next the train, last the boat.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man1",
+"who": "Ben",
+"g": "u6-man1"
+},
+"dksb8f": {
+"k": "Tap them in that order!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1yh1qbz": {
+"k": "You told the trip in order!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"hjs4y4": {
+"k": "You looked again, and told the trip in order!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1445ilj": {
+"k": "First the bus, next the train, last the boat.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"178lu04": {
+"k": "First, the bus.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1675wid": {
+"k": "Next, the train.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1gwgzto": {
+"k": "Last, the boat.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"rz8w29": {
+"k": "There is the bus stop, and a bus is coming fast.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"zcyy8o": {
+"k": "@Na:Walk fast, or we miss the bus!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man1",
+"who": "Na",
+"g": "u6-man1"
+},
+"1p92kr0": {
+"k": "Polly gives you the ticket of the crossroads.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1a9m6v4": {
+"k": "A ticket for the Ticket Book: the truck!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"shdcnc": {
+"k": "Play time! Tap the cars and bikes: beep, beep!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"10dq183": {
+"k": "Beep, beep! You tapped six.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"fpvh1a": {
+"k": "Next, we get on the bus.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man1",
+"who": "chồi",
+"g": "u6-man1"
+},
+"1ab0cd8": {
+"k": "At the bus stop, three buses come by.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1ljqrr7": {
+"k": "@Ben:We need bus number eight: it goes to the train station.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man2",
+"who": "Ben",
+"g": "u6-man2"
+},
+"1xp79fn": {
+"k": "Which bus is number eight?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1gbo52j": {
+"k": "You found bus number eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1tbrpfk": {
+"k": "You looked again, and found bus number eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"176cyrv": {
+"k": "That is bus number six.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"qkaqsd": {
+"k": "That is bus number nine.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1wa4ebc": {
+"k": "Look at bus six and bus nine. Which number is more?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"10ezahi": {
+"k": "Nine is more than six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1xic93": {
+"k": "Six is less than nine.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1cd95jh": {
+"k": "Look at six and nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"q08krt": {
+"k": "@Na:Wait! Pip’s tail is still outside!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man2",
+"who": "Na",
+"g": "u6-man2"
+},
+"1pzcb7q": {
+"k": "The team is on bus number eight.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"lyepop": {
+"k": "Tickets, please: every ticket needs a number!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"mw6nsz": {
+"k": "Warm up your finger: trace the bumpy road on the ticket!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"y176zp": {
+"k": "You traced the road!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"u538r4": {
+"k": "You looked again, and traced the road!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"15zatsb": {
+"k": "Lam’s ticket is number one. Start at the green dot, and write one!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"o60dra": {
+"k": "You wrote the number one!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1q7awr9": {
+"k": "You looked again, and wrote the number one!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"dh4twp": {
+"k": "Na’s ticket is number two. Write two!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"jbeeh0": {
+"k": "You wrote the number two!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1hfbq2f": {
+"k": "You looked again, and wrote the number two!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1kbfjtj": {
+"k": "Ben’s ticket is number three. Write three!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"17ky51e": {
+"k": "You wrote the number three!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1e1km6l": {
+"k": "You looked again, and wrote the number three!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1f6yv39": {
+"k": "Pip’s ticket is number four. Write four!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"7ovjkg": {
+"k": "You wrote the number four!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"gyyjmt": {
+"k": "You looked again, and wrote the number four!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1jtvscd": {
+"k": "And Polly’s ticket is number five. Write five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"g5xabf": {
+"k": "Now everyone has a ticket, and the bus goes.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"81cp7a": {
+"k": "At every stop, more people get on.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"vteqjn": {
+"k": "Two people sit on the bus, and three more get on.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1nkdjmr": {
+"k": "Tap each one, and count them all!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"zzvbej": {
+"k": "Five people are on the bus, and two more get on.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1cjcl8g": {
+"k": "Five and two make seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1abvji4": {
+"k": "@Na:Pip, the bell means stop!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man2",
+"who": "Na",
+"g": "u6-man2"
+},
+"1arkbwi": {
+"k": "Pip says sorry!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"gwm8wf": {
+"k": "Seven and three make ten!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"eb824k": {
+"k": "Seven people, and our three friends sit down. How many altogether?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"n8d4i1": {
+"k": "Ten seats, ten people: the bus is full!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"e78979": {
+"k": "The bus rolls on through the busy town, and the whole team hums a song.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1tpkvyj": {
+"k": "Look out of the window! Which one is the truck?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1suju6y": {
+"k": "That is our bus.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"jw3zqz": {
+"k": "Now, which one is fast?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"4lzsjo": {
+"k": "Our bus is fast!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"yc78s0": {
+"k": "The truck is slow.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"pcofsh": {
+"k": "Last stop: the train station!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1a1e3aq": {
+"k": "The bus goes no farther, and the sun is climbing.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"1x6yuy9": {
+"k": "Polly gives you the bus ticket.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"ubrm2r": {
+"k": "A ticket for the Ticket Book: the bus!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"193izbd": {
+"k": "Play time! Ring the bus bells, and make music!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"flvtyn": {
+"k": "Ding, ding! What a happy song!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"r6kp8": {
+"k": "Next, we look for our train at the station.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man2",
+"who": "chồi",
+"g": "u6-man2"
+},
+"92vhrt": {
+"k": "The station is big, and the clock says: hurry!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"31m5uy": {
+"k": "@Ben:Next on my map: the train!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man3",
+"who": "Ben",
+"g": "u6-man3"
+},
+"10gm6rx": {
+"k": "Five friends need five tickets.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"511em5": {
+"k": "@Na:Can I have five tickets, please?",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man3",
+"who": "Na",
+"g": "u6-man3"
+},
+"d1y3n6": {
+"k": "Three is the missing number!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"d6lk9j": {
+"k": "Our train stops at the platform with no number. One, two, then four, five: which number is missing?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1umt18l": {
+"k": "Six comes after five. Count: one, two…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1i3p75e": {
+"k": "Eight is too far. Count: one, two…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1rlv1ig": {
+"k": "Toot, toot: here comes the train!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1abt35b": {
+"k": "It is long, and it goes on the track.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"li7vgk": {
+"k": "Tap the picture of the train!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"17r4n3h": {
+"k": "That is a bus.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"xsapju": {
+"k": "That is a bike.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"14gokgc": {
+"k": "A train goes on the track. Tap one that goes on the road!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1tpeilw": {
+"k": "Yes, it goes on the road!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1eh8qb5": {
+"k": "The train goes on the track.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"14tmo67": {
+"k": "The train is fast. Which one is slow?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"53ve7g": {
+"k": "The bus is fast, too.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"h05ws3": {
+"k": "The train is fast!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"16xys3e": {
+"k": "@Ben:It goes on the track.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man3",
+"who": "Ben",
+"g": "u6-man3"
+},
+"1f6coq2": {
+"k": "Pip thinks the train is a long-neck cousin.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"95mwgo": {
+"k": "@Lam:It is a train, Pip, not a dinosaur!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man3",
+"who": "Lam",
+"g": "u6-man3"
+},
+"11s281x": {
+"k": "A blue wagon comes next!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"2toeor": {
+"k": "Look at the wagons: red, blue, red, blue, red. What comes next?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"pqhjw8": {
+"k": "Look again: red, blue, red, blue…",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"fayx5d": {
+"k": "Five and four make nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"6yvjdx": {
+"k": "Five red wagons, and four blue wagons join them. How many wagons altogether?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1j37vq0": {
+"k": "That is ten. Count them all!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1f3hiq5": {
+"k": "All aboard: show me your seat numbers!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1q1kxof": {
+"k": "Oh no: these tickets have no seat numbers yet.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"gcywsn": {
+"k": "Lam sits in seat six. Start at the green dot, and write six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1cp0dsi": {
+"k": "You wrote the number six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1gscgdh": {
+"k": "You looked again, and wrote the number six!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1l3ogy7": {
+"k": "Na sits in seat seven. Write seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"7f9ipl": {
+"k": "Ben sits in seat eight. Write eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1g5o4bt": {
+"k": "Pip sits in seat nine. Write nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1330l1x": {
+"k": "Polly sits in seat ten: a one, and a zero. Write ten!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1dfzu4l": {
+"k": "The train leaves at five. Write five again!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"yaz1vr": {
+"k": "@Ben:My ticket!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man3",
+"who": "Ben",
+"g": "u6-man3"
+},
+"1sgwre3": {
+"k": "Ticket checked!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1kzglf3": {
+"k": "Six, seven, eight, nine, ten: everyone has a seat.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1o62j0k": {
+"k": "@Na:A train is fast: we will get there in time!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man3",
+"who": "Na",
+"g": "u6-man3"
+},
+"1cgr3q4": {
+"k": "All aboard!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"b0yn9x": {
+"k": "The train rolls out of the station, faster and faster.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"19wbzbd": {
+"k": "Polly gives you the train ticket.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"lneplb": {
+"k": "A ticket for the Ticket Book: the train!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"i2pzf8": {
+"k": "Play time! The wind takes the tickets: catch them!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"phlyac": {
+"k": "Click! You caught six tickets.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"sveo9e": {
+"k": "Next, the train goes into a tunnel.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man3",
+"who": "chồi",
+"g": "u6-man3"
+},
+"1nrkvrf": {
+"k": "Clickety-clack: the train runs past fields and hills.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"uc098c": {
+"k": "@Lam:We go so fast: the trees fly by!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man4",
+"who": "Lam",
+"g": "u6-man4"
+},
+"puj7of": {
+"k": "The number on Na’s seat rubbed off. Start at the green dot, and write seven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1f291uc": {
+"k": "Pip’s seat is number nine. Write nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"8trl7u": {
+"k": "Suddenly, everything goes dark: a tunnel!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"3fygy": {
+"k": "Pip does not like the dark at all.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1q2t1el": {
+"k": "Pip feels scared.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"ye77af": {
+"k": "Look at Pip. How does Pip feel?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1kveku4": {
+"k": "A friend’s hand helps!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"tvmldh": {
+"k": "When we are scared, we hold a friend’s hand. Tap a friend to hold Pip’s hand!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"38kfj8": {
+"k": "In the dark, we only see eyes.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"152aosu": {
+"k": "@Ben:Polly, that is Pip’s head, not your seat!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man4",
+"who": "Ben",
+"g": "u6-man4"
+},
+"7swjg1": {
+"k": "@Na:Let’s count the tunnel lamps: then we feel brave.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man4",
+"who": "Na",
+"g": "u6-man4"
+},
+"17hl76": {
+"k": "Ten lamps have gone by: after ten comes eleven.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1lbc1q7": {
+"k": "Ten more lamps! Tap each one, and count on from eleven.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1604irb": {
+"k": "@Na:Eighteen, nineteen, twenty!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man4",
+"who": "Na",
+"g": "u6-man4"
+},
+"1yvj8ys": {
+"k": "Grrr: is there a monster in the tunnel?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"359tcs": {
+"k": "@Ben:That is your tummy, Pip: you are hungry!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man4",
+"who": "Ben",
+"g": "u6-man4"
+},
+"afd0m6": {
+"k": "Count back to get out of the tunnel: ten, nine, eight, and what comes next?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1k0rt86": {
+"k": "Ten take away one is nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"isvdpm": {
+"k": "Ten lamps, and one goes out. How many lamps are left?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"kw69lg": {
+"k": "Ten was before. One lamp went out.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"7z7ylk": {
+"k": "Eight is too few. Count the lamps!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1nq3p4h": {
+"k": "Light again: the train is out of the tunnel!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"obxq0z": {
+"k": "Out of the window, a little train rolls into another tunnel.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"25qsft": {
+"k": "Five wagons split into two parts. Tap the part with two wagons!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"ynejfp": {
+"k": "This part has two wagons.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"r6yjgo": {
+"k": "That part has three wagons.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"vw9wyz": {
+"k": "And tap the part with three wagons!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"131fvq3": {
+"k": "Two and three are the parts of five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1irtrm": {
+"k": "That part has two wagons.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"2ut1p8": {
+"k": "Three wagons roll to the tunnel. I see two: how many are hiding?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1k14r5f": {
+"k": "One wagon was hiding: two and one make three!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1kmrx8h": {
+"k": "Two is what I see. How many do I not see?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"snwr01": {
+"k": "Three is all of them. How many do I not see?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1mg8hjv": {
+"k": "Now four wagons. I see two: how many are hiding?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1r1eyya": {
+"k": "Two wagons were hiding: two and two make four!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1jgwhxh": {
+"k": "Look: two are out, and four went in all.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"sm0889": {
+"k": "Three is too many. Two are out here!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1hv9jf2": {
+"k": "Five wagons this time. I see three: how many are hiding?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"pwddcg": {
+"k": "Two wagons were hiding: three and two make five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1saqsf0": {
+"k": "One is too few. Five went in all!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1t34dkj": {
+"k": "Three is what I see. How many do I not see?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1makdop": {
+"k": "Five wagons again. I see four: how many are hiding?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1jp6yf3": {
+"k": "One wagon was hiding: four and one make five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"pubom1": {
+"k": "Two is too many. Four are out here!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1jts7q7": {
+"k": "Three is too many. Four are out here!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"10a3tnv": {
+"k": "The train slows down, and stops by a wide river.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1s78gyl": {
+"k": "@Ben:The track ends here: there is no bridge!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man4",
+"who": "Ben",
+"g": "u6-man4"
+},
+"12bi2pr": {
+"k": "Polly gives you the ticket of the tunnel.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"1k7ik4b": {
+"k": "A ticket for the Ticket Book: the tunnel!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"p3e2gs": {
+"k": "Play time! Tap the wagons, and the train will sing!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"2pqpmj": {
+"k": "Toot, toot! What a happy song!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"17qzdvk": {
+"k": "Next, the track ends at a river.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man4",
+"who": "chồi",
+"g": "u6-man4"
+},
+"vawj4a": {
+"k": "No bridge, but look: something waits on the water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"fh85xr": {
+"k": "@Ben:Last on my map: the boat!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man5",
+"who": "Ben",
+"g": "u6-man5"
+},
+"1ani20": {
+"k": "Steps go down to the boat. Tap each step, and count past ten!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"u7pdc7": {
+"k": "Ten, eleven, twelve: twelve steps!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"foxfag": {
+"k": "This is a boat: it floats on the water. Tap the picture of the boat!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"1afmhiy": {
+"k": "You found the boat!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"19cy0gp": {
+"k": "You looked again, and found the boat!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"1vki3ay": {
+"k": "That is a truck.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"h1rc65": {
+"k": "That is a train.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"5nkn29": {
+"k": "And which one goes on the track?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"xf76ov": {
+"k": "@Lam:It goes in the water.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man5",
+"who": "Lam",
+"g": "u6-man5"
+},
+"146jpdw": {
+"k": "No ticket, no ride!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"fnci2d": {
+"k": "@Na:A boat cannot go on the road, and a bus cannot go in the water!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man5",
+"who": "Na",
+"g": "u6-man5"
+},
+"sobi58": {
+"k": "Pip laughs: a bus in the water, what a funny idea.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"10nwyyt": {
+"k": "On the road, or in the water? Put each one where it goes!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"11eba48": {
+"k": "The boat is small, and Pip is heavy.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"sdra1w": {
+"k": "@Lam:Careful, Pip: step in slowly!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man5",
+"who": "Lam",
+"g": "u6-man5"
+},
+"701a6i": {
+"k": "@Lam:Pip, do not eat them all!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man5",
+"who": "Lam",
+"g": "u6-man5"
+},
+"1j2pl2n": {
+"k": "Pip’s side is heavy!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"1kf65od": {
+"k": "The boat tips to one side. Tap the heavy side!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"r8fpl1": {
+"k": "That side is light: it goes up.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"rik7tz": {
+"k": "Two bags on each side: the two sides are equal. Tap the boat with equal sides!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"1tkoo2g": {
+"k": "Three on one side, one on the other: not equal.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"lhdf9e": {
+"k": "Now tap the boat with sides that are not equal!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"13m7pmj": {
+"k": "Three and one: not equal, so the boat tips!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"1rpvxji": {
+"k": "Two and two are equal.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"1dx23il": {
+"k": "Load six bags so that the two sides are equal: the same on each side!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"7yw1ni": {
+"k": "Three and three: the two sides are equal!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"xcu9u2": {
+"k": "Pip was hiding two: three and two make five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"v45uhw": {
+"k": "Five bananas were in the basket. Now I see three: how many is Pip hiding?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"1p2e5gp": {
+"k": "One is too few. Five were in the basket!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"1q3zc7h": {
+"k": "Now both sides are equal, and the boat sits flat on the water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"3nkzs": {
+"k": "Captain Polly says: go!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"bzso8p": {
+"k": "Putt, putt: the engine starts.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"1temnyj": {
+"k": "The sun is high now: half the day is gone.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"1f6gb43": {
+"k": "Polly gives you the boat ticket.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"1vk6zh3": {
+"k": "A ticket for the Ticket Book: the boat!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"9s55uf": {
+"k": "Next, we ride down the river.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"b8dc6y": {
+"k": "The left side has more. That is not fair! Move one to the right side.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"1rvh8cw": {
+"k": "the right side has more. That is not fair! Move one to The left side.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man5",
+"who": "chồi",
+"g": "u6-man5"
+},
+"1f7ace7": {
+"k": "Putt, putt: the boat goes down the river.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1d6xx0h": {
+"k": "The sun starts to go down, little by little.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"ag62eo": {
+"k": "Two boats go by. Which one goes in the water: the bus, the train, or the boat?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1em1e5d": {
+"k": "A train goes on the track.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"3ne6zb": {
+"k": "Look at their bags. Tap the boat with equal sides!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"11uima3": {
+"k": "One and two: not equal.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"18009cx": {
+"k": "Whoosh: something big flies over, and Pip thinks it is a giant bird.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1ouzt62": {
+"k": "@Na:It is a plane, Pip: it goes in the sky!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man6",
+"who": "Na",
+"g": "u6-man6"
+},
+"17500ru": {
+"k": "Tap the plane!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1tinpc8": {
+"k": "You found the plane!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1w4yex1": {
+"k": "You looked again, and found the plane!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"287pr5": {
+"k": "Chop, chop, chop: this one is a helicopter. Tap the helicopter!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1k9nnq9": {
+"k": "Two go in the sky. Which one goes in the water?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"5kf8oh": {
+"k": "The plane goes in the sky.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"8b3e8k": {
+"k": "The helicopter goes in the sky.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"tlog6w": {
+"k": "@Na:It goes in the sky.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man6",
+"who": "Na",
+"g": "u6-man6"
+},
+"nchvt7": {
+"k": "Pip wants to fly like the plane.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"159fga1": {
+"k": "@Lam:Pip, you have no wings!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man6",
+"who": "Lam",
+"g": "u6-man6"
+},
+"1gm00uk": {
+"k": "On the road, in the water, or in the sky? Put each one where it goes!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1isqp38": {
+"k": "Who has wings, and can fly?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"h0ple2": {
+"k": "The bird has wings: it can fly!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"f5q9hy": {
+"k": "And who can swim, like our boat?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1ivmfqn": {
+"k": "The frog can swim too, but find the one with a tail!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"skexzn": {
+"k": "That is the fish: it has no wings.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"6uaagv": {
+"k": "That is the frog: it has no wings.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"16pjqag": {
+"k": "A bus has wheels: they roll on the road. Tap the wheels!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1noff2h": {
+"k": "A plane has wings, so it can fly. Tap the wings!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1vnyku6": {
+"k": "Our boat has an engine: putt, putt, it makes the boat go. Tap the engine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"25lz3a": {
+"k": "It has an engine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1qd8kin": {
+"k": "@Ben:It has wings.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man6",
+"who": "Ben",
+"g": "u6-man6"
+},
+"1aef5bq": {
+"k": "@Lam:Wheels roll on the road, and wings fly in the sky!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man6",
+"who": "Lam",
+"g": "u6-man6"
+},
+"jiqvzp": {
+"k": "@Ben:And our boat needs no wheels at all.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man6",
+"who": "Ben",
+"g": "u6-man6"
+},
+"18l8skh": {
+"k": "I am a helicopter!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1e460mm": {
+"k": "@Lam:I see a plane.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man6",
+"who": "Lam",
+"g": "u6-man6"
+},
+"1q9j7qv": {
+"k": "@Lam:It is in the sky.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man6",
+"who": "Lam",
+"g": "u6-man6"
+},
+"1boyr24": {
+"k": "A bird floats by in its nest. Tap the first letter of nest!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1iwvc6n": {
+"k": "And a kite flies in the sky. Tap the first letter of kite!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1smv4zb": {
+"k": "The afternoon sun turns orange, and the river grows wide.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"nllzzw": {
+"k": "@Ben:I can see the dock: we are nearly there!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man6",
+"who": "Ben",
+"g": "u6-man6"
+},
+"1ges7d5": {
+"k": "But from the dock to the bay, the road climbs a big hill.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"ealora": {
+"k": "@Lam:How will we get up there before sunset?",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man6",
+"who": "Lam",
+"g": "u6-man6"
+},
+"kyf2hw": {
+"k": "Polly gives you the ticket of the sky.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"rj96oz": {
+"k": "A ticket for the Ticket Book: the plane!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"1sanohw": {
+"k": "Play time! Tap the planes and the helicopters in the sky!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"ryayo0": {
+"k": "Whoosh! You waved to six of them.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"124h0zr": {
+"k": "Next, the boat stops at the dock.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man6",
+"who": "chồi",
+"g": "u6-man6"
+},
+"14lmxyu": {
+"k": "At the dock, a truck is going up to the bay, with boxes for the village.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"e59pol": {
+"k": "The driver says: help me load, and hop on!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1myoqk6": {
+"k": "So many things to load! Tap the box.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"whrc5l": {
+"k": "Tap the milk can!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1rmr3e1": {
+"k": "And which one is round like a ball?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"141a1dm": {
+"k": "The watermelon is round like a ball!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"vbi8ns": {
+"k": "That one is a box.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1xsno5": {
+"k": "That one is round, like a ball.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1wq7zsl": {
+"k": "That one is a can.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1vqx1ut": {
+"k": "Does it roll down the ramp? Tap each one, and see!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"vdfg2x": {
+"k": "The watermelon rolls!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1kulv0n": {
+"k": "The can rolls, too!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"rlq2dn": {
+"k": "The box does not roll: its sides are flat.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1wt110p": {
+"k": "Which one cannot roll?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1qi5x44": {
+"k": "Flat things can stack. Which one cannot stack?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"k6o1nn": {
+"k": "The round watermelon cannot stack: it rolls away!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"6ey0vc": {
+"k": "Strike! Because it is round!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1udiuqe": {
+"k": "@Na:Why did the watermelon fall down?",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man7",
+"who": "Na",
+"g": "u6-man7"
+},
+"cqjgl8": {
+"k": "@Ben:Because it is round: round things roll!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man7",
+"who": "Ben",
+"g": "u6-man7"
+},
+"1eyxufi": {
+"k": "Why can the boxes stack: because they are round, or because they are flat?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1ko2sdj": {
+"k": "They stack because they are flat!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1vbcr": {
+"k": "Round things roll away.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1qj62ym": {
+"k": "@Na:Why does the watermelon roll?",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man7",
+"who": "Na",
+"g": "u6-man7"
+},
+"lyremj": {
+"k": "Stack the flat boxes on the truck. Put the round watermelons in the basket, so they cannot roll away!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"14bavt2": {
+"k": "You stacked the boxes, and the watermelons are safe!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"mu7mnz": {
+"k": "You looked again, and stacked the boxes, and the watermelons are safe!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1dd8a6d": {
+"k": "A watermelon rolls off the truck: put it in the basket.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1rr34ui": {
+"k": "Boxes are flat: stack them on the truck.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1rk003o": {
+"k": "More boxes for the village! Tap each box, and count past ten.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1awmy7p": {
+"k": "Eleven, twelve, thirteen: thirteen boxes!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1pgsw0q": {
+"k": "@Ben:I want to draw this truck in the Ticket Book.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man7",
+"who": "Ben",
+"g": "u6-man7"
+},
+"nwb20v": {
+"k": "A truck is easy to draw: it is made of shapes.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"14kfslj": {
+"k": "Make a truck from shapes: the long rectangle, the square, and two circles for wheels!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"tf73ra": {
+"k": "You made a truck from shapes!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"xi2jn9": {
+"k": "You looked again, and made a truck from shapes!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1vvachg": {
+"k": "The long rectangle is the back of the truck.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"qmrljw": {
+"k": "The square is the front of the truck.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1ibv56h": {
+"k": "The circles are the wheels, at the bottom.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"4inn67": {
+"k": "Chop, chop! Tap the helicopter.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1mz4qf9": {
+"k": "Which one has long wings?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"joldc1": {
+"k": "The plane has wings!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"okhsuv": {
+"k": "Which one has wheels?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1j70rew": {
+"k": "The truck has wheels!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1dxef83": {
+"k": "And which one goes in the water?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"3mlfzp": {
+"k": "@Na:Lam, you cannot see: I will steer you!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man7",
+"who": "Na",
+"g": "u6-man7"
+},
+"lr6mij": {
+"k": "Left! Right! Stop!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1p79fk2": {
+"k": "The driver says: thank you, now hop on!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"izoeao": {
+"k": "There is room for everyone, right between the boxes.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"icjbep": {
+"k": "@Lam:Why do we go by truck?",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man7",
+"who": "Lam",
+"g": "u6-man7"
+},
+"2d0pco": {
+"k": "@Na:Because the hill is steep, and the sun is going down!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man7",
+"who": "Na",
+"g": "u6-man7"
+},
+"171xej4": {
+"k": "Polly gives you the ticket of the dock.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1v32wa8": {
+"k": "A ticket for the Ticket Book: the dock!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"4vnehw": {
+"k": "Play time! Tap the cans and the boxes, and make music!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"stz7vd": {
+"k": "Ting, tong! What a happy song!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"nlloks": {
+"k": "Next, the truck climbs the hill road.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man7",
+"who": "chồi",
+"g": "u6-man7"
+},
+"1ymnxhb": {
+"k": "The truck climbs the hill road, slow and steady.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1crw045": {
+"k": "Far below, the sea shines, and the sun is low.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1khhqch": {
+"k": "The truck is slow, because it is heavy!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1n7m0hb": {
+"k": "A motorbike goes by. Which one is slow on the hill?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"dumwt": {
+"k": "The watermelon can roll, because it is round!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"5gc99t": {
+"k": "The road is bumpy. Which one can roll off the truck?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1wz532t": {
+"k": "A box has flat sides: it stays.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"gh718b": {
+"k": "@Lam:Look, letter signs by the road: let’s play a game!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man8",
+"who": "Lam",
+"g": "u6-man8"
+},
+"1jhizp9": {
+"k": "Every sign shows one of the letters we know.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1cszux2": {
+"k": "A dog runs after the truck. Tap the first letter of dog!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"xea3ef": {
+"k": "A cat sits by the road. Tap the first letter of cat!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"hyu1id": {
+"k": "And the sun is going down. Tap the first letter of sun!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"15y9b7y": {
+"k": "Sun starts with s!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1dnud4h": {
+"k": "That letter is for car.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1asm6sf": {
+"k": "That letter is for motorbike.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"zfyj0d": {
+"k": "Six signs go by. Tap the letter t, for truck!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"15tvv7o": {
+"k": "You found the letter t!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"fgqsqr": {
+"k": "You looked again, and found the letter t!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1jhu1bz": {
+"k": "Tap m, for motorbike!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"14eg96g": {
+"k": "Tap k, for kite!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"fnt9mi": {
+"k": "Tap n, for nest!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1hn3zxa": {
+"k": "And tap a, for apple!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"g8vl3h": {
+"k": "You found the letter a!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1mpxp96": {
+"k": "You looked again, and found the letter a!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1vho99z": {
+"k": "That letter is for apple.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"v9a4t4": {
+"k": "Six more signs! Tap the letter p, for plane.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1yobpr4": {
+"k": "You found the letter p!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1lnf06f": {
+"k": "You looked again, and found the letter p!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"jbk38b": {
+"k": "Tap o, for orange!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"xeco57": {
+"k": "Tap i, for insect!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"cv07kl": {
+"k": "And tap g, for goose!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"18mjhp9": {
+"k": "That letter is for plane.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1hmt9it": {
+"k": "@Na:p, d, c.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man8",
+"who": "Na",
+"g": "u6-man8"
+},
+"1ops2qq": {
+"k": "Bump: the truck jumps, and so does Ben’s pencil.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"syf9mc": {
+"k": "@Na:It is a road: draw a car on it!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man8",
+"who": "Na",
+"g": "u6-man8"
+},
+"bllmy8": {
+"k": "Ben draws every ride of the trip in the Ticket Book.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1ymew5": {
+"k": "@Ben:But my drawings have no letters yet!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man8",
+"who": "Ben",
+"g": "u6-man8"
+},
+"pwnebi": {
+"k": "Car starts with c!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"fi7v7h": {
+"k": "This drawing is the car. Which letter does car start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"16myekd": {
+"k": "Write c under the car!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1ff0qgd": {
+"k": "You labelled the car!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"13dxle": {
+"k": "You looked again, and labelled the car!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1p200p": {
+"k": "Train starts with t!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"19wueul": {
+"k": "This drawing is the train. Which letter does train start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"k9yjgm": {
+"k": "Write t under the train!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1ieig0p": {
+"k": "You labelled the train!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"g4sek2": {
+"k": "You looked again, and labelled the train!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1td45nd": {
+"k": "Plane starts with p!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"su9lhh": {
+"k": "This drawing is the plane. Which letter does plane start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1nwjvoq": {
+"k": "Write p under the plane!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"18gey2x": {
+"k": "You labelled the plane!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"7hdzea": {
+"k": "You looked again, and labelled the plane!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1yvc5b2": {
+"k": "Motorbike starts with m!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1c2xhcx": {
+"k": "This drawing is the motorbike. Which letter does motorbike start with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"14n10w5": {
+"k": "Write m under the motorbike!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"7wjpsv": {
+"k": "You labelled the motorbike!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1p4drvc": {
+"k": "You looked again, and labelled the motorbike!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"zq7mfd": {
+"k": "Pip wants to draw a plane, too.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"re5xpl": {
+"k": "P for Pip’s banana!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"gfr687": {
+"k": "The stones count the way: eight, nine, and then? Write ten on the big stone!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"xnd6ab": {
+"k": "@Na:Stone number ten: we are nearly there!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man8",
+"who": "Na",
+"g": "u6-man8"
+},
+"dt1loa": {
+"k": "The sky turns orange and pink.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1h4g988": {
+"k": "At the top of the hill, the truck stops.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1si0yjc": {
+"k": "Down there, in the last light: Fern Cove!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1krvgot": {
+"k": "Polly gives you the ticket of the coast road.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"142qxeu": {
+"k": "A ticket for the Ticket Book: the letter sign!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"dohh04": {
+"k": "Next: Fern Cove, at last!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man8",
+"who": "chồi",
+"g": "u6-man8"
+},
+"1s2f0yu": {
+"k": "The sun touches the sea, and there is Fern Cove.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1nzgrq8": {
+"k": "Pip’s mum waits on the sand: the team is just in time!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"18lo58r": {
+"k": "The night comes next!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"znwiqw": {
+"k": "The sun is going down. What comes after sunset?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1akcxoq": {
+"k": "Morning was long ago, at the playground.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"m9cq1z": {
+"k": "The afternoon is ending now.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"jen3bo": {
+"k": "Pip feels happy!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"h88fdz": {
+"k": "Pip is home with Mum. How does Pip feel?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"6n2te7": {
+"k": "That face is sad.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"2cma31": {
+"k": "That face is scared.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1d8zhca": {
+"k": "Pip’s mum asks: how did you come so far in one day?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1je5pwj": {
+"k": "@Ben:Our tickets can tell the story!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man9",
+"who": "Ben",
+"g": "u6-man9"
+},
+"jeqpzf": {
+"k": "Tell the trip with the tickets: put them on the stones, first, next, last!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"g0hn0l": {
+"k": "You put the tickets in order!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"16huvw2": {
+"k": "You looked again, and put the tickets in order!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"wdefke": {
+"k": "Now tap each ticket, and we tell the story!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1c79ih7": {
+"k": "You told the whole trip!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1vpbe16": {
+"k": "You looked again, and told the whole trip!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"17hm4za": {
+"k": "Start with the first ticket, on stone one.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1eg1pgm": {
+"k": "First, we go by bus.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"u0hipx": {
+"k": "Next, we go by train.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1mth4q2": {
+"k": "Last, we go by boat.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1rhbfne": {
+"k": "@Lam:First, by bus.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man9",
+"who": "Lam",
+"g": "u6-man9"
+},
+"krw0p8": {
+"k": "@Na:Next, by train.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man9",
+"who": "Na",
+"g": "u6-man9"
+},
+"cxsdlz": {
+"k": "@Ben:Last, by boat.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man9",
+"who": "Ben",
+"g": "u6-man9"
+},
+"wiudt8": {
+"k": "Pip tells the trip too, with no words at all.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1tti8dh": {
+"k": "@Lam:No, Pip, we did not come by plane!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man9",
+"who": "Lam",
+"g": "u6-man9"
+},
+"2m18jj": {
+"k": "@Ben:And the truck up the hill makes four rides!",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man9",
+"who": "Ben",
+"g": "u6-man9"
+},
+"8qekrr": {
+"k": "Pip’s mum claps her big hands: what a trip, all in one day.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1poiytq": {
+"k": "@Na:We go to Fern Cove by bus, by train, by boat and by truck!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man9",
+"who": "Na",
+"g": "u6-man9"
+},
+"3qcnil": {
+"k": "And you: how do you go to school?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1u2i67g": {
+"k": "How do you go to school? Tap your ride!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"15gda2i": {
+"k": "I go to school by car.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"mo2mvu": {
+"k": "I go to school by bus.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1simoaf": {
+"k": "I go to school by bike.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1pgom6c": {
+"k": "I go to school by motorbike.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1bfbyrr": {
+"k": "Lam says: I go to the station by bus. Tap Lam’s ticket!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1yix6vf": {
+"k": "Lam goes by bus!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"12bg451": {
+"k": "That is the boat ticket.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"3xdp1j": {
+"k": "That is the train ticket.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"4u1cj4": {
+"k": "Na says: I go down the river by boat. Tap Na’s ticket!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1kieb82": {
+"k": "Na goes by boat!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"vlxhcn": {
+"k": "That is the bus ticket.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"14o2ow5": {
+"k": "And which ticket is for a ride on the track?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"hnvq7a": {
+"k": "@Ben:I go to Fern Cove by truck.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man9",
+"who": "Ben",
+"g": "u6-man9"
+},
+"gwsvhp": {
+"k": "Mum starts with m!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"109tn2e": {
+"k": "The gift needs a tag: it is for Mum. Tap the first letter of Mum!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"16s98m": {
+"k": "Write m on the tag!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"13xjoeb": {
+"k": "You labelled the gift for Mum!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"8e7hgq": {
+"k": "You looked again, and labelled the gift for Mum!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"n7lajm": {
+"k": "Six and four make ten!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"4wgk9p": {
+"k": "Six little lights wake up, and four more fly in. How many lights altogether?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"cshd5h": {
+"k": "Pip is happy because Pip is home!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1vuy31m": {
+"k": "Why is Pip so happy: because Pip is home with Mum, or because Pip has a banana?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"ctuxn7": {
+"k": "A banana is nice, but look who is here!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1ihp0jt": {
+"k": "Pip’s little brothers and sisters make a train behind Pip.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1c1jo7c": {
+"k": "Choo, choo!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"jmwzc6": {
+"k": "Pip gives Mum the six little sunflowers, grown from her own seeds.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"1xdx3a8": {
+"k": "And one by one, tiny lights wake up: the fireflies!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"ffegem": {
+"k": "Polly gives you the ticket of Fern Cove.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"vyinuk": {
+"k": "A ticket for the Ticket Book: Fern Cove!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"jmlqll": {
+"k": "Next: the Firefly Night!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man9",
+"who": "chồi",
+"g": "u6-man9"
+},
+"12sqzzy": {
+"k": "Night falls on Fern Cove, and the fireflies light up.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"ola7fv": {
+"k": "Mum says: every light is a little game!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"py8po9": {
+"k": "Tell Mum the whole trip. Tap the four tickets in order!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"hm2uc2": {
+"k": "You told the whole trip in order!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"4a6n1d": {
+"k": "You looked again, and told the whole trip in order!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"r41gfi": {
+"k": "Think of our trip: bus, train, boat, truck.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1n3bqfw": {
+"k": "First, by bus.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"3yxinr": {
+"k": "Next, by train.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"k0qar7": {
+"k": "Then, by boat.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1i1h5yb": {
+"k": "Last, by truck.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"zbruks": {
+"k": "Tap the ride you like best for the way home!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1o91sx2": {
+"k": "I go home by bus.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"9gg6pe": {
+"k": "I go home by train.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1qo2kyq": {
+"k": "I go home by boat.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"jbd15t": {
+"k": "I go home by truck.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"xrl7vg": {
+"k": "The little ones chase the lights, round and round.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1cdzbhi": {
+"k": "@Lam:Look: the fireflies sit on the letter signs from the road!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man10",
+"who": "Lam",
+"g": "u6-man10"
+},
+"1906977": {
+"k": "Time for the next little game.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1d79zyo": {
+"k": "Which one goes in the water?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1r704t2": {
+"k": "Which one goes in the sky?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"3mi0to": {
+"k": "The plane goes in the sky!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"jwen38": {
+"k": "And which one goes on the road?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1294m8r": {
+"k": "The bus goes on the road!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"5wlpal": {
+"k": "Now letters! Tap the first letter of Pip.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"139jxfo": {
+"k": "Pip starts with p!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"czmcff": {
+"k": "Pip is a little dinosaur. Tap the first letter of dinosaur!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"uuunxg": {
+"k": "Dinosaur starts with d!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"19si0e7": {
+"k": "And tap the first letter of truck!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1i5niwm": {
+"k": "Truck starts with t!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"15co1iq": {
+"k": "That letter is for sea.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1piy17s": {
+"k": "That letter is for dinosaur.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"18ieuq0": {
+"k": "Six fireflies here, and three fireflies there. Tap each one, and count them all!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"ommjfn": {
+"k": "Six and three make nine!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1k2zoj1": {
+"k": "@Na:More and more lights: I cannot count them all!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u6-man10",
+"who": "Na",
+"g": "u6-man10"
+},
+"tac3us": {
+"k": "Yes, you can: we know the numbers after ten.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"grya3x": {
+"k": "Three were hiding: two and three make five!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"liitb3": {
+"k": "Five fireflies play hide and seek. I see two: how many are hiding in the jar?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"8vg107": {
+"k": "Four is too many. Two are out here!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"n05rt5": {
+"k": "Mum wants to know every ride. Which one is the train?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"185vlok": {
+"k": "And which one is the helicopter?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"iarfdh": {
+"k": "That is the train.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"mppfvc": {
+"k": "A race on the sand! Which one is fast?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1igqht6": {
+"k": "The firefly is fast!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"3i9y8g": {
+"k": "The little one is slow!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"7o3zn1": {
+"k": "The little one is slow.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1euvnsj": {
+"k": "The firefly is fast.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"vlr3f": {
+"k": "A game on Mum’s sand map: on the road, in the water, or in the sky? Put each one where it goes!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"114qcbr": {
+"k": "Pip draws a plane in the sand. What does a plane fly with? Tap the wings!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"82ro9o": {
+"k": "And what does a bus roll on? Tap the wheels!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"5lzrhd": {
+"k": "The little ones mixed up the tickets. Put them back: first the bus, next the train, last the boat.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"16dgcm6": {
+"k": "The last ticket has no number yet. Start at the green dot, and write eight!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1egy1hq": {
+"k": "Two jars, six fireflies. Make the two jars equal!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"7wa4hb": {
+"k": "Three and three: equal!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"yudnj1": {
+"k": "Gifts from the truck! Which one cannot roll?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"2av6wr": {
+"k": "And which one cannot stack?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"12bstzo": {
+"k": "The round watermelon cannot stack!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"knug1j": {
+"k": "Ten fireflies are in the jar already. Tap each new one, and count on from eleven!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1ajf2tm": {
+"k": "@Lam:We got Pip home before sunset.",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u6-man10",
+"who": "Lam",
+"g": "u6-man10"
+},
+"q37c64": {
+"k": "Sing with us, and roll your arms like wheels!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1yhjc0o": {
+"k": "You sang and rolled with everyone!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"186cmop": {
+"k": "You looked again, and sang and rolled with everyone!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"hln2dz": {
+"k": "By bus, by train, by boat, by truck: off we go, off we go!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1obsx7e": {
+"k": "From the playground to the cove: home before the sun is low!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1qj2gbc": {
+"k": "@Ben:The Ticket Book is full of tickets, but the last pages are still empty.",
+"s": "kokoro_kid|bf_isabella|1.0|gap0.6|v3|formant1.12|pitch1.25|gap0.4",
+"part": "u6-man10",
+"who": "Ben",
+"g": "u6-man10"
+},
+"1s6w1w": {
+"k": "What will go on them: tomorrow will tell.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1n2ocgx": {
+"k": "Polly gives you the last ticket: the Firefly Night.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"4n6ydo": {
+"k": "Pip yawns, and curls up next to Mum.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"6gb2v1": {
+"k": "Good night, Pip: you got home in time.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1e7nonp": {
+"k": "Mum says: what a journey, you should put it in a book!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1da9gck": {
+"k": "A book: that is a story for tomorrow.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1pmwyvt": {
+"k": "The last ticket: the Firefly Night!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"rad21": {
+"k": "Play time! Tap the sky, and the fireflies will light up!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"ynwjhf": {
+"k": "So many lights! What a Firefly Night!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"piqz81": {
+"k": "Good night, Fern Cove!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"1he3pzl": {
+"k": "The first jar has more. That is not fair! Move one to the second jar.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
+"jz3mjp": {
+"k": "the second jar has more. That is not fair! Move one to The first jar.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u6-man10",
+"who": "chồi",
+"g": "u6-man10"
+},
 "3ekiml": {
 "k": "A bush!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
