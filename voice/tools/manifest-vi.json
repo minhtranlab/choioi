@@ -21070,6 +21070,34 @@
 "who": "chồi",
 "g": "u3-man0"
 },
+"8ufy1r": {
+"k": "Pip thích trái cây lắm, nhưng Pip chưa biết tên các loại quả.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"p8s43e": {
+"k": "@Na:Đó là quả lê: “pear”!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4|en:af_heart",
+"part": "u3-man0",
+"who": "Na",
+"g": "u3-man0"
+},
+"1pfaq8c": {
+"k": "Pip liếm quả lê. Ưm, ngon quá!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"32cqdd": {
+"k": "Pip nếm quả lê. Pip nếm bằng gì nhỉ?",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
 "2jlmn7": {
 "k": "Đây là sạp trái cây của cô Ba.",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -26908,6 +26936,20 @@
 "who": "chồi",
 "g": "u4-man0"
 },
+"og5s9": {
+"k": "Pip vẽ lên cát: một con thật to, và nước thật là to.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"1q2g33d": {
+"k": "@Na:Đó là mẹ của Pip: miếng bánh là để dành cho mẹ!",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u4-man0",
+"who": "Na",
+"g": "u4-man0"
+},
 "3l5gmn": {
 "k": "Dòng nước chảy xuống chân đồi, tới một nông trại.",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -30504,6 +30546,13 @@
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
 "part": "u4-man9",
 "who": "chồi",
+"g": "u4-man9"
+},
+"14e1o77": {
+"k": "@Mum:Pip, Pip bé bỏng của mẹ!",
+"s": "vieneu|Ngọc Trân|1|gap0.6|v3",
+"part": "u4-man9",
+"who": "Mum",
 "g": "u4-man9"
 },
 "13tpatr": {
@@ -34930,6 +34979,13 @@
 "who": "chồi",
 "g": "u5-man8"
 },
+"17f7uc8": {
+"k": "@Lam:Sắp tới mình mở tiệc vườn nhé!",
+"s": "vieneu_clone|kid-ref/vi-Lam.wav|1|gap0.6|v3|gap0.4",
+"part": "u5-man8",
+"who": "Lam",
+"g": "u5-man8"
+},
 "2mfs84": {
 "k": "Buổi chiều ở khu vườn: mở tiệc mừng bông hướng dương, trước khi Pip về nhà!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -35520,6 +35576,13 @@
 },
 "1g33stx": {
 "k": "Hẹn gặp con trên đường tới Vịnh Dương Xỉ nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"4hx9yg": {
+"k": "Mấy hôm sau: cả đội mở tiệc trong vườn, trước khi Pip về nhà!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
 "part": "u5-man9",
 "who": "chồi",
@@ -41580,6 +41643,20 @@
 "who": "chồi",
 "g": "u7-chung"
 },
+"1mfytv1": {
+"k": "Con ký tên lên cuốn sách nhé: tô tên mình, bắt đầu từ chấm xanh!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u7-chung",
+"who": "chồi",
+"g": "u7-chung"
+},
+"7hmy0": {
+"k": "Con ký tên lên cuốn sách nhé: tô tên của con!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u7-chung",
+"who": "chồi",
+"g": "u7-chung"
+},
 "1r44bx6": {
 "k": "Chào buổi sáng, Vịnh Dương Xỉ!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -43906,6 +43983,13 @@
 },
 "szmprt": {
 "k": "Tiếp theo: xe buýt tới nhà hát.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u7-man5",
+"who": "chồi",
+"g": "u7-man5"
+},
+"1awrq54": {
+"k": "Nó mọc lên từ hạt to mà mẹ Pip tặng.",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
 "part": "u7-man5",
 "who": "chồi",

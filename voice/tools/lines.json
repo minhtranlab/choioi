@@ -13933,6 +13933,84 @@
 },
 {
 "lang": "en",
+"key": "Lam touches things with his hands. Tap Lam’s hand!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "Touch! Touch!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "His skin feels hot and cold, rough and smooth. Tap the skin on Lam’s arm!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "You found Lam’s hand, and his skin!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "You looked again, and found Lam’s hand, and his skin!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "Skin! Skin!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "It feels smooth: a shiny scale!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "You found the smooth one: the shiny scale!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "You looked again, and found the smooth one: the shiny scale!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "The scale feels smooth.",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "Rough things go with the old wood, smooth things with the shiny scale. Put each thing in its place!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "Ben draws the shiny scale in the Clue Book.",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "Clue four: it left a smooth, shiny scale!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
 "key": "A rope bridge, long and very thin!",
 "who": "chồi",
 "part": "u2-man4"
@@ -14877,6 +14955,12 @@
 "lang": "en",
 "key": "Ben has more. That is not fair! Move one to Na.",
 "who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "en",
+"key": "@Na:This is my nose.",
+"who": "Na",
 "part": "u2-man6"
 },
 {
@@ -50977,6 +51061,42 @@
 },
 {
 "lang": "vi",
+"key": "Cái đầu: “head”. Con chạm vào đầu của Lam nhé!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "vi",
+"key": "Cánh tay: “arm”. Con chạm vào cánh tay của Lam nhé!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "vi",
+"key": "Cái chân: “leg”. Con chạm vào chân của Lam nhé!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "vi",
+"key": "Đây là vai của Lam: “shoulder”. Con chạm vào vai của Lam nhé!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "vi",
+"key": "Đây là đầu gối của Lam: “knee”. Con chạm vào đầu gối của Lam nhé!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "vi",
+"key": "Ngón chân của Lam ở trong giày: “toes”. Con chạm vào ngón chân của Lam nhé!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "vi",
 "key": "Dấu chân đi xuống một con suối.",
 "who": "chồi",
 "part": "u2-man1"
@@ -51260,6 +51380,54 @@
 {
 "lang": "vi",
 "key": "Ộp ộp! Bài nhạc vui quá!",
+"who": "chồi",
+"part": "u2-man1"
+},
+{
+"lang": "vi",
+"key": "Con chạm từng viên và đếm được sáu viên đá: “six”!",
+"who": "chồi",
+"part": "u2-man1"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và chạm từng viên và đếm được sáu viên đá: “six”!",
+"who": "chồi",
+"part": "u2-man1"
+},
+{
+"lang": "vi",
+"key": "Sáu viên đá, thêm một viên nữa: “one more”.",
+"who": "chồi",
+"part": "u2-man1"
+},
+{
+"lang": "vi",
+"key": "Con đếm được bảy viên đá: “seven”! Sáu thêm một là bảy.",
+"who": "chồi",
+"part": "u2-man1"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và đếm được bảy viên đá: “seven”! Sáu thêm một là bảy.",
+"who": "chồi",
+"part": "u2-man1"
+},
+{
+"lang": "vi",
+"key": "Cái ao tròn: “circle”. Con vẽ một vòng tròn quanh ao nhé!",
+"who": "chồi",
+"part": "u2-man1"
+},
+{
+"lang": "vi",
+"key": "Con suối uốn qua uốn lại: “curvy”. Con vẽ một đường cong nhé!",
+"who": "chồi",
+"part": "u2-man1"
+},
+{
+"lang": "vi",
+"key": "Lối mòn lên đồi, rẽ trái, rẽ phải: “zigzag”. Con vẽ một đường zigzag nhé!",
 "who": "chồi",
 "part": "u2-man1"
 },
@@ -51698,6 +51866,42 @@
 {
 "lang": "vi",
 "key": "Ú oà! Con tìm ra hết các bạn rồi!",
+"who": "chồi",
+"part": "u2-man2"
+},
+{
+"lang": "vi",
+"key": "Hòn đá chúi xuống, nó nặng: “heavy”!",
+"who": "chồi",
+"part": "u2-man2"
+},
+{
+"lang": "vi",
+"key": "Chiếc lá vẫn ở trên cao, nó nhẹ: “light”!",
+"who": "chồi",
+"part": "u2-man2"
+},
+{
+"lang": "vi",
+"key": "Cái ổ nóng quá: “hot”!",
+"who": "chồi",
+"part": "u2-man2"
+},
+{
+"lang": "vi",
+"key": "Brr, nước lạnh quá: “cold”!",
+"who": "chồi",
+"part": "u2-man2"
+},
+{
+"lang": "vi",
+"key": "Con chạm từng hạt và đếm được tám hạt dẻ: “eight”!",
+"who": "chồi",
+"part": "u2-man2"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và chạm từng hạt và đếm được tám hạt dẻ: “eight”!",
 "who": "chồi",
 "part": "u2-man2"
 },
@@ -52183,6 +52387,102 @@
 },
 {
 "lang": "vi",
+"key": "Tấm ván có các cạnh: “sides”. Con chạm vào từng cạnh và đếm nhé!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Giờ con chạm vào từng góc, “corners”, và đếm nhé!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Lam sờ mọi thứ bằng bàn tay: “touch”. Con chạm vào bàn tay của Lam nhé!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Sờ! Sờ!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Da của bạn ấy biết nóng, lạnh, sần, trơn: “skin”. Con chạm vào da trên cánh tay của Lam nhé!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Con tìm ra bàn tay và làn da của Lam rồi!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và tìm ra bàn tay và làn da của Lam rồi!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Da! Da!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Nó sần, ram ráp: “rough”!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Nó trơn, “smooth”: một chiếc vảy bóng!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Con tìm ra cái trơn: chiếc vảy bóng!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và tìm ra cái trơn: chiếc vảy bóng!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Chiếc vảy thì trơn.",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Đồ sần để cạnh miếng gỗ cũ, đồ trơn để cạnh chiếc vảy bóng. Con đặt mỗi thứ vào đúng chỗ nhé!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Ben vẽ chiếc vảy bóng vào Sổ Manh Mối.",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Manh mối số bốn: nó để lại một chiếc vảy bóng, trơn!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
 "key": "Một cây cầu dây, dài mà hẹp lắm!",
 "who": "chồi",
 "part": "u2-man4"
@@ -52561,6 +52861,42 @@
 },
 {
 "lang": "vi",
+"key": "Con chạm từng tấm và đếm được chín tấm ván: “nine”!",
+"who": "chồi",
+"part": "u2-man4"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và chạm từng tấm và đếm được chín tấm ván: “nine”!",
+"who": "chồi",
+"part": "u2-man4"
+},
+{
+"lang": "vi",
+"key": "Lam đi trước. Con đặt Na ở phía sau Lam: “behind”!",
+"who": "chồi",
+"part": "u2-man4"
+},
+{
+"lang": "vi",
+"key": "Polly dẫn đường. Con đặt Polly ở phía trước Lam: “in front”!",
+"who": "chồi",
+"part": "u2-man4"
+},
+{
+"lang": "vi",
+"key": "Lam bám dây bằng các ngón tay: “fingers”. Con chạm vào ngón tay của Lam nhé!",
+"who": "chồi",
+"part": "u2-man4"
+},
+{
+"lang": "vi",
+"key": "Cánh tay bạn ấy gập lại ở khuỷu tay: “elbow”. Con chạm vào khuỷu tay của Lam nhé!",
+"who": "chồi",
+"part": "u2-man4"
+},
+{
+"lang": "vi",
 "key": "Một bãi cỏ đầy nắng: tới giờ ăn trưa rồi!",
 "who": "chồi",
 "part": "u2-man5"
@@ -52849,6 +53185,36 @@
 },
 {
 "lang": "vi",
+"key": "Con chạm từng quả và đếm được mười quả dâu: “ten”!",
+"who": "chồi",
+"part": "u2-man5"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và chạm từng quả và đếm được mười quả dâu: “ten”!",
+"who": "chồi",
+"part": "u2-man5"
+},
+{
+"lang": "vi",
+"key": "Con chia đều rồi, “fair”: Lam năm quả, Na năm quả!",
+"who": "chồi",
+"part": "u2-man5"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và chia đều rồi, “fair”: Lam năm quả, Na năm quả!",
+"who": "chồi",
+"part": "u2-man5"
+},
+{
+"lang": "vi",
+"key": "Lam nếm quả dâu bằng lưỡi: “tongue”. Con chạm vào lưỡi của Lam nhé!",
+"who": "chồi",
+"part": "u2-man5"
+},
+{
+"lang": "vi",
 "key": "Một ngọn đồi đầy hoa!",
 "who": "chồi",
 "part": "u2-man6"
@@ -53115,6 +53481,18 @@
 "lang": "vi",
 "key": "Ben có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Na nhé.",
 "who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "Na ngửi hoa hồng bằng mũi: “nose”. Con chạm vào mũi của Na nhé!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "@Na:Đây là mũi của mình.",
+"who": "Na",
 "part": "u2-man6"
 },
 {
@@ -53503,6 +53881,24 @@
 },
 {
 "lang": "vi",
+"key": "Ben nghe tiếng thác bằng tai: “ears”. Con chạm vào tai của Ben nhé!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Thác nước kêu to lắm: “loud”!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Tí tách, chiếc lá kêu khẽ thôi: “quiet”.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
 "key": "Chòi ngắm, ngay trên đầu bậc thang!",
 "who": "chồi",
 "part": "u2-man8"
@@ -53869,6 +54265,24 @@
 },
 {
 "lang": "vi",
+"key": "Na nhìn ra xa bằng mắt: “eyes”. Con chạm vào mắt của Na nhé!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
+"key": "Có cái gì màu cam ở bên cạnh cái cây: “next to”. Con chạm vào bên cạnh cái cây nhé!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
+"key": "Giờ nó ở giữa hai tảng đá: “between”. Con chạm vào giữa hai tảng đá nhé!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
 "key": "Cái cây to trên đỉnh đồi.",
 "who": "chồi",
 "part": "u2-man9"
@@ -54212,6 +54626,42 @@
 {
 "lang": "vi",
 "key": "Ú oà! Con tìm ra Pip và các bạn rồi!",
+"who": "chồi",
+"part": "u2-man9"
+},
+{
+"lang": "vi",
+"key": "Con tìm ra cái mũi, “nose”: Pip ngửi bằng mũi!",
+"who": "chồi",
+"part": "u2-man9"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và tìm ra cái mũi, “nose”: Pip ngửi bằng mũi!",
+"who": "chồi",
+"part": "u2-man9"
+},
+{
+"lang": "vi",
+"key": "Con tìm ra cái tai, “ears”: Pip nghe bằng tai!",
+"who": "chồi",
+"part": "u2-man9"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và tìm ra cái tai, “ears”: Pip nghe bằng tai!",
+"who": "chồi",
+"part": "u2-man9"
+},
+{
+"lang": "vi",
+"key": "Con tìm ra con mắt, “eyes”: Pip nhìn bằng mắt!",
+"who": "chồi",
+"part": "u2-man9"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và tìm ra con mắt, “eyes”: Pip nhìn bằng mắt!",
 "who": "chồi",
 "part": "u2-man9"
 },
@@ -76464,453 +76914,171 @@
 "part": "ngoai"
 },
 {
-"lang": "vi",
-"key": "Cái đầu: “head”. Con chạm vào đầu của Lam nhé!",
+"lang": "en",
+"key": "Pip loves fruit, but Pip does not know the names.",
 "who": "chồi",
-"part": "u2-man0"
+"part": "u3-man0"
 },
 {
 "lang": "vi",
-"key": "Cánh tay: “arm”. Con chạm vào cánh tay của Lam nhé!",
+"key": "Pip thích trái cây lắm, nhưng Pip chưa biết tên các loại quả.",
 "who": "chồi",
-"part": "u2-man0"
-},
-{
-"lang": "vi",
-"key": "Cái chân: “leg”. Con chạm vào chân của Lam nhé!",
-"who": "chồi",
-"part": "u2-man0"
-},
-{
-"lang": "vi",
-"key": "Đây là vai của Lam: “shoulder”. Con chạm vào vai của Lam nhé!",
-"who": "chồi",
-"part": "u2-man0"
-},
-{
-"lang": "vi",
-"key": "Đây là đầu gối của Lam: “knee”. Con chạm vào đầu gối của Lam nhé!",
-"who": "chồi",
-"part": "u2-man0"
-},
-{
-"lang": "vi",
-"key": "Ngón chân của Lam ở trong giày: “toes”. Con chạm vào ngón chân của Lam nhé!",
-"who": "chồi",
-"part": "u2-man0"
-},
-{
-"lang": "vi",
-"key": "Con chạm từng viên và đếm được sáu viên đá: “six”!",
-"who": "chồi",
-"part": "u2-man1"
-},
-{
-"lang": "vi",
-"key": "Con nhìn lại và chạm từng viên và đếm được sáu viên đá: “six”!",
-"who": "chồi",
-"part": "u2-man1"
-},
-{
-"lang": "vi",
-"key": "Sáu viên đá, thêm một viên nữa: “one more”.",
-"who": "chồi",
-"part": "u2-man1"
-},
-{
-"lang": "vi",
-"key": "Con đếm được bảy viên đá: “seven”! Sáu thêm một là bảy.",
-"who": "chồi",
-"part": "u2-man1"
-},
-{
-"lang": "vi",
-"key": "Con nhìn lại và đếm được bảy viên đá: “seven”! Sáu thêm một là bảy.",
-"who": "chồi",
-"part": "u2-man1"
-},
-{
-"lang": "vi",
-"key": "Cái ao tròn: “circle”. Con vẽ một vòng tròn quanh ao nhé!",
-"who": "chồi",
-"part": "u2-man1"
-},
-{
-"lang": "vi",
-"key": "Con suối uốn qua uốn lại: “curvy”. Con vẽ một đường cong nhé!",
-"who": "chồi",
-"part": "u2-man1"
-},
-{
-"lang": "vi",
-"key": "Lối mòn lên đồi, rẽ trái, rẽ phải: “zigzag”. Con vẽ một đường zigzag nhé!",
-"who": "chồi",
-"part": "u2-man1"
-},
-{
-"lang": "vi",
-"key": "Hòn đá chúi xuống, nó nặng: “heavy”!",
-"who": "chồi",
-"part": "u2-man2"
-},
-{
-"lang": "vi",
-"key": "Chiếc lá vẫn ở trên cao, nó nhẹ: “light”!",
-"who": "chồi",
-"part": "u2-man2"
-},
-{
-"lang": "vi",
-"key": "Cái ổ nóng quá: “hot”!",
-"who": "chồi",
-"part": "u2-man2"
-},
-{
-"lang": "vi",
-"key": "Brr, nước lạnh quá: “cold”!",
-"who": "chồi",
-"part": "u2-man2"
-},
-{
-"lang": "vi",
-"key": "Con chạm từng hạt và đếm được tám hạt dẻ: “eight”!",
-"who": "chồi",
-"part": "u2-man2"
-},
-{
-"lang": "vi",
-"key": "Con nhìn lại và chạm từng hạt và đếm được tám hạt dẻ: “eight”!",
-"who": "chồi",
-"part": "u2-man2"
-},
-{
-"lang": "vi",
-"key": "Tấm ván có các cạnh: “sides”. Con chạm vào từng cạnh và đếm nhé!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Giờ con chạm vào từng góc, “corners”, và đếm nhé!",
-"who": "chồi",
-"part": "u2-man3"
+"part": "u3-man0"
 },
 {
 "lang": "en",
-"key": "Lam touches things with his hands. Tap Lam’s hand!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Lam sờ mọi thứ bằng bàn tay: “touch”. Con chạm vào bàn tay của Lam nhé!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "en",
-"key": "Touch! Touch!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Sờ! Sờ!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "en",
-"key": "His skin feels hot and cold, rough and smooth. Tap the skin on Lam’s arm!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Da của bạn ấy biết nóng, lạnh, sần, trơn: “skin”. Con chạm vào da trên cánh tay của Lam nhé!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "en",
-"key": "You found Lam’s hand, and his skin!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Con tìm ra bàn tay và làn da của Lam rồi!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "en",
-"key": "You looked again, and found Lam’s hand, and his skin!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Con nhìn lại và tìm ra bàn tay và làn da của Lam rồi!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "en",
-"key": "Skin! Skin!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Da! Da!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Nó sần, ram ráp: “rough”!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "en",
-"key": "It feels smooth: a shiny scale!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Nó trơn, “smooth”: một chiếc vảy bóng!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "en",
-"key": "You found the smooth one: the shiny scale!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Con tìm ra cái trơn: chiếc vảy bóng!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "en",
-"key": "You looked again, and found the smooth one: the shiny scale!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Con nhìn lại và tìm ra cái trơn: chiếc vảy bóng!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "en",
-"key": "The scale feels smooth.",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Chiếc vảy thì trơn.",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "en",
-"key": "Rough things go with the old wood, smooth things with the shiny scale. Put each thing in its place!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Đồ sần để cạnh miếng gỗ cũ, đồ trơn để cạnh chiếc vảy bóng. Con đặt mỗi thứ vào đúng chỗ nhé!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "en",
-"key": "Ben draws the shiny scale in the Clue Book.",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Ben vẽ chiếc vảy bóng vào Sổ Manh Mối.",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "en",
-"key": "Clue four: it left a smooth, shiny scale!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Manh mối số bốn: nó để lại một chiếc vảy bóng, trơn!",
-"who": "chồi",
-"part": "u2-man3"
-},
-{
-"lang": "vi",
-"key": "Con chạm từng tấm và đếm được chín tấm ván: “nine”!",
-"who": "chồi",
-"part": "u2-man4"
-},
-{
-"lang": "vi",
-"key": "Con nhìn lại và chạm từng tấm và đếm được chín tấm ván: “nine”!",
-"who": "chồi",
-"part": "u2-man4"
-},
-{
-"lang": "vi",
-"key": "Lam đi trước. Con đặt Na ở phía sau Lam: “behind”!",
-"who": "chồi",
-"part": "u2-man4"
-},
-{
-"lang": "vi",
-"key": "Polly dẫn đường. Con đặt Polly ở phía trước Lam: “in front”!",
-"who": "chồi",
-"part": "u2-man4"
-},
-{
-"lang": "vi",
-"key": "Lam bám dây bằng các ngón tay: “fingers”. Con chạm vào ngón tay của Lam nhé!",
-"who": "chồi",
-"part": "u2-man4"
-},
-{
-"lang": "vi",
-"key": "Cánh tay bạn ấy gập lại ở khuỷu tay: “elbow”. Con chạm vào khuỷu tay của Lam nhé!",
-"who": "chồi",
-"part": "u2-man4"
-},
-{
-"lang": "vi",
-"key": "Con chạm từng quả và đếm được mười quả dâu: “ten”!",
-"who": "chồi",
-"part": "u2-man5"
-},
-{
-"lang": "vi",
-"key": "Con nhìn lại và chạm từng quả và đếm được mười quả dâu: “ten”!",
-"who": "chồi",
-"part": "u2-man5"
-},
-{
-"lang": "vi",
-"key": "Con chia đều rồi, “fair”: Lam năm quả, Na năm quả!",
-"who": "chồi",
-"part": "u2-man5"
-},
-{
-"lang": "vi",
-"key": "Con nhìn lại và chia đều rồi, “fair”: Lam năm quả, Na năm quả!",
-"who": "chồi",
-"part": "u2-man5"
-},
-{
-"lang": "vi",
-"key": "Lam nếm quả dâu bằng lưỡi: “tongue”. Con chạm vào lưỡi của Lam nhé!",
-"who": "chồi",
-"part": "u2-man5"
-},
-{
-"lang": "vi",
-"key": "Na ngửi hoa hồng bằng mũi: “nose”. Con chạm vào mũi của Na nhé!",
-"who": "chồi",
-"part": "u2-man6"
-},
-{
-"lang": "en",
-"key": "@Na:This is my nose.",
+"key": "@Na:It is a pear!",
 "who": "Na",
-"part": "u2-man6"
+"part": "u3-man0"
 },
 {
 "lang": "vi",
-"key": "@Na:Đây là mũi của mình.",
+"key": "@Na:Đó là quả lê: “pear”!",
 "who": "Na",
-"part": "u2-man6"
+"part": "u3-man0"
+},
+{
+"lang": "en",
+"key": "Pip licks the pear. Mmm!",
+"who": "chồi",
+"part": "u3-man0"
 },
 {
 "lang": "vi",
-"key": "Ben nghe tiếng thác bằng tai: “ears”. Con chạm vào tai của Ben nhé!",
+"key": "Pip liếm quả lê. Ưm, ngon quá!",
 "who": "chồi",
-"part": "u2-man7"
+"part": "u3-man0"
+},
+{
+"lang": "en",
+"key": "Pip tastes the pear. What does Pip taste with?",
+"who": "chồi",
+"part": "u3-man0"
 },
 {
 "lang": "vi",
-"key": "Thác nước kêu to lắm: “loud”!",
+"key": "Pip nếm quả lê. Pip nếm bằng gì nhỉ?",
 "who": "chồi",
-"part": "u2-man7"
+"part": "u3-man0"
+},
+{
+"lang": "en",
+"key": "Pip draws in the sand: a big one, and big, big water.",
+"who": "chồi",
+"part": "u4-man0"
 },
 {
 "lang": "vi",
-"key": "Tí tách, chiếc lá kêu khẽ thôi: “quiet”.",
+"key": "Pip vẽ lên cát: một con thật to, và nước thật là to.",
 "who": "chồi",
-"part": "u2-man7"
+"part": "u4-man0"
+},
+{
+"lang": "en",
+"key": "@Na:It is Pip’s mum: the cake is for mum!",
+"who": "Na",
+"part": "u4-man0"
 },
 {
 "lang": "vi",
-"key": "Na nhìn ra xa bằng mắt: “eyes”. Con chạm vào mắt của Na nhé!",
-"who": "chồi",
-"part": "u2-man8"
+"key": "@Na:Đó là mẹ của Pip: miếng bánh là để dành cho mẹ!",
+"who": "Na",
+"part": "u4-man0"
+},
+{
+"lang": "en",
+"key": "@Mum:Pip, my little Pip!",
+"who": "Mum",
+"part": "u4-man9"
 },
 {
 "lang": "vi",
-"key": "Có cái gì màu cam ở bên cạnh cái cây: “next to”. Con chạm vào bên cạnh cái cây nhé!",
-"who": "chồi",
-"part": "u2-man8"
+"key": "@Mum:Pip, Pip bé bỏng của mẹ!",
+"who": "Mum",
+"part": "u4-man9"
+},
+{
+"lang": "en",
+"key": "@Lam:And soon, a garden party!",
+"who": "Lam",
+"part": "u5-man8"
 },
 {
 "lang": "vi",
-"key": "Giờ nó ở giữa hai tảng đá: “between”. Con chạm vào giữa hai tảng đá nhé!",
+"key": "@Lam:Sắp tới mình mở tiệc vườn nhé!",
+"who": "Lam",
+"part": "u5-man8"
+},
+{
+"lang": "en",
+"key": "A few days later: a party in the garden, before Pip goes home!",
 "who": "chồi",
-"part": "u2-man8"
+"part": "u5-man9"
 },
 {
 "lang": "vi",
-"key": "Con tìm ra cái mũi, “nose”: Pip ngửi bằng mũi!",
+"key": "Mấy hôm sau: cả đội mở tiệc trong vườn, trước khi Pip về nhà!",
 "who": "chồi",
-"part": "u2-man9"
+"part": "u5-man9"
+},
+{
+"lang": "en",
+"key": "Sign your book: trace your name, from the green dot!",
+"who": "chồi",
+"part": "u7-chung"
 },
 {
 "lang": "vi",
-"key": "Con nhìn lại và tìm ra cái mũi, “nose”: Pip ngửi bằng mũi!",
+"key": "Con ký tên lên cuốn sách nhé: tô tên mình, bắt đầu từ chấm xanh!",
 "who": "chồi",
-"part": "u2-man9"
+"part": "u7-chung"
+},
+{
+"lang": "en",
+"key": "Sign your book: trace your name!",
+"who": "chồi",
+"part": "u7-chung"
 },
 {
 "lang": "vi",
-"key": "Con tìm ra cái tai, “ears”: Pip nghe bằng tai!",
+"key": "Con ký tên lên cuốn sách nhé: tô tên của con!",
 "who": "chồi",
-"part": "u2-man9"
+"part": "u7-chung"
+},
+{
+"lang": "en",
+"key": "Good morning, Fern Cove!",
+"who": "chồi",
+"part": "u7-man0"
+},
+{
+"lang": "en",
+"key": "The truck waits on the road by the cove.",
+"who": "chồi",
+"part": "u7-man1"
+},
+{
+"lang": "en",
+"key": "@Lam:Time to say goodbye, Fern Cove!",
+"who": "Lam",
+"part": "u7-man1"
+},
+{
+"lang": "en",
+"key": "It grew from the big seed from Pip’s mum.",
+"who": "chồi",
+"part": "u7-man5"
 },
 {
 "lang": "vi",
-"key": "Con nhìn lại và tìm ra cái tai, “ears”: Pip nghe bằng tai!",
+"key": "Nó mọc lên từ hạt to mà mẹ Pip tặng.",
 "who": "chồi",
-"part": "u2-man9"
+"part": "u7-man5"
 },
 {
-"lang": "vi",
-"key": "Con tìm ra con mắt, “eyes”: Pip nhìn bằng mắt!",
+"lang": "en",
+"key": "First, in the morning, we made the cover at the cove.",
 "who": "chồi",
-"part": "u2-man9"
-},
-{
-"lang": "vi",
-"key": "Con nhìn lại và tìm ra con mắt, “eyes”: Pip nhìn bằng mắt!",
-"who": "chồi",
-"part": "u2-man9"
+"part": "u7-man7"
 }
 ]

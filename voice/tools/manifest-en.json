@@ -20363,6 +20363,34 @@
 "who": "chồi",
 "g": "u3-man0"
 },
+"k2ug5l": {
+"k": "Pip loves fruit, but Pip does not know the names.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"zbpemv": {
+"k": "@Na:It is a pear!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u3-man0",
+"who": "Na",
+"g": "u3-man0"
+},
+"1tezo4b": {
+"k": "Pip licks the pear. Mmm!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
+"g1xolf": {
+"k": "Pip tastes the pear. What does Pip taste with?",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u3-man0",
+"who": "chồi",
+"g": "u3-man0"
+},
 "127idwm": {
 "k": "Here is Miss Ba’s fruit stall.",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
@@ -26138,6 +26166,20 @@
 "who": "chồi",
 "g": "u4-man0"
 },
+"1s7aouc": {
+"k": "Pip draws in the sand: a big one, and big, big water.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u4-man0",
+"who": "chồi",
+"g": "u4-man0"
+},
+"sq9p8p": {
+"k": "@Na:It is Pip’s mum: the cake is for mum!",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u4-man0",
+"who": "Na",
+"g": "u4-man0"
+},
 "1yqqscd": {
 "k": "The water runs down the hill, to a farm.",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
@@ -29720,6 +29762,13 @@
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
 "part": "u4-man9",
 "who": "chồi",
+"g": "u4-man9"
+},
+"prhmul": {
+"k": "@Mum:Pip, my little Pip!",
+"s": "kokoro|af_kore|0.8|gap0.6|v3",
+"part": "u4-man9",
+"who": "Mum",
 "g": "u4-man9"
 },
 "bgfa42": {
@@ -34125,6 +34174,13 @@
 "who": "chồi",
 "g": "u5-man8"
 },
+"uzlmpi": {
+"k": "@Lam:And soon, a garden party!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u5-man8",
+"who": "Lam",
+"g": "u5-man8"
+},
 "1xtuebs": {
 "k": "Afternoon in the garden: a party for the sunflower, before Pip goes home!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
@@ -34701,6 +34757,13 @@
 },
 "4q2o4c": {
 "k": "See you on the way to Fern Cove!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u5-man9",
+"who": "chồi",
+"g": "u5-man9"
+},
+"ksagjd": {
+"k": "A few days later: a party in the garden, before Pip goes home!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
 "part": "u5-man9",
 "who": "chồi",
@@ -40712,6 +40775,20 @@
 "who": "chồi",
 "g": "u7-chung"
 },
+"zfxmx5": {
+"k": "Sign your book: trace your name, from the green dot!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u7-chung",
+"who": "chồi",
+"g": "u7-chung"
+},
+"m2p0bw": {
+"k": "Sign your book: trace your name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u7-chung",
+"who": "chồi",
+"g": "u7-chung"
+},
 "1wpacsg": {
 "k": "Good morning, Fern Bay!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
@@ -41046,6 +41123,13 @@
 "s": "kokoro|af_kore|0.8|gap0.6|v3",
 "part": "u7-man0",
 "who": "Mum",
+"g": "u7-man0"
+},
+"gku6qb": {
+"k": "Good morning, Fern Cove!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u7-man0",
+"who": "chồi",
 "g": "u7-man0"
 },
 "1nbp36h": {
@@ -41403,6 +41487,20 @@
 "s": "kokoro|af_kore|0.8|gap0.6|v3",
 "part": "u7-man1",
 "who": "Mum",
+"g": "u7-man1"
+},
+"jmy1gm": {
+"k": "The truck waits on the road by the cove.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u7-man1",
+"who": "chồi",
+"g": "u7-man1"
+},
+"tjznyk": {
+"k": "@Lam:Time to say goodbye, Fern Cove!",
+"s": "kokoro_kid|af_river|1.0|gap0.6|v3|formant1.15|pitch1.45|gap0.4",
+"part": "u7-man1",
+"who": "Lam",
 "g": "u7-man1"
 },
 "1f92pwz": {
@@ -42903,6 +43001,13 @@
 "who": "chồi",
 "g": "u7-man5"
 },
+"1o96w0l": {
+"k": "It grew from the big seed from Pip’s mum.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u7-man5",
+"who": "chồi",
+"g": "u7-man5"
+},
 "kkwmo7": {
 "k": "At the bus stop, cars, bikes and motorbikes go by.",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
@@ -43633,6 +43738,13 @@
 },
 "5co697": {
 "k": "Next: the big show!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u7-man7",
+"who": "chồi",
+"g": "u7-man7"
+},
+"sz9rar": {
+"k": "First, in the morning, we made the cover at the cove.",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
 "part": "u7-man7",
 "who": "chồi",
