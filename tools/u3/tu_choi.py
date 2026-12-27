@@ -10,19 +10,22 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 ap = argparse.ArgumentParser(); ap.add_argument('--man', default='0-10'); ap.add_argument('--lang', default='en'); ap.add_argument('--sai', type=float, default=0)
 ap.add_argument('--browser', default='chromium'); ap.add_argument('--ten', default='Na'); ap.add_argument('--anh', default=''); ap.add_argument('--toc', type=float, default=0.3)
 ap.add_argument('--rm', action='store_true'); ap.add_argument('--size', default='1180x740'); ap.add_argument('--trang', default=''); ap.add_argument('--out', default=''); ap.add_argument('--them', default='', help='thêm vào địa chỉ, vd. tram=all (Màn 10: mở mọi trạm ôn)')
+ap.add_argument('--url', default='', help='chơi trên trang có sẵn, vd. https://minhtranlab.github.io/choioi (phiếu #27)'); ap.add_argument('--ipad', action='store_true', help='giả iPad nằm ngang')
 A = ap.parse_args()
 a, b = (A.man.split('-') + [None])[:2]; LV = list(range(int(a), int(b or a) + 1)); W, H = map(int, A.size.split('x'))
 s = socket.socket(); s.bind(('127.0.0.1', 0)); port = s.getsockname()[1]; s.close()
-srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(port), '--bind', '127.0.0.1'], cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL); time.sleep(1)
+srv = None if A.url else subprocess.Popen([sys.executable, '-m', 'http.server', str(port), '--bind', '127.0.0.1'], cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL); time.sleep(0 if A.url else 1)
+BASE = A.url.rstrip('/') if A.url else f'http://127.0.0.1:{port}'
+UA = 'Mozilla/5.0 (iPad; CPU OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1'
 res = {'levels': [], 'errors': []}; bad = 0
 try:
     with sync_playwright() as p:
         br = getattr(p, A.browser).launch()
-        ctx = br.new_context(viewport={'width': W, 'height': H}, has_touch=True, device_scale_factor=1, reduced_motion='reduce' if A.rm else 'no-preference')
+        ctx = br.new_context(viewport={'width': W, 'height': H}, has_touch=True, device_scale_factor=2 if A.ipad else 1, **({'user_agent': UA} if A.ipad else {}), reduced_motion='reduce' if A.rm else 'no-preference')
         for li in LV:
             pg = ctx.new_page(); errs = []; pg.on('pageerror', lambda e: errs.append(str(e))); pg.on('console', lambda m: errs.append('console: ' + m.text) if m.type == 'error' else None)
             hash_ = 'time' if A.anh else 'auto'
-            url = f'http://127.0.0.1:{port}/u3-thu/index.html?man={li}&lang={A.lang}&ten={A.ten}&moi=1' + (f'&sai={A.sai}' if A.sai else '') + (f'&trang={A.trang}' if A.trang else '') + ('&be=500&lat=500' if A.anh else '') + (('&' + A.them) if A.them else '') + '#' + hash_
+            url = f'{BASE}/u3-thu/index.html?man={li}&lang={A.lang}&ten={A.ten}&moi=1' + (f'&sai={A.sai}' if A.sai else '') + (f'&trang={A.trang}' if A.trang else '') + ('&be=500&lat=500' if A.anh else '') + (('&' + A.them) if A.them else '') + '#' + hash_
             t0 = time.time(); pg.goto(url)
             if A.anh: pg.evaluate(f"()=>{{ SPEED={A.toc}; window.__vrate={1/A.toc} }}")
             seen = 0; stuck = time.time(); done = False; last = -1
@@ -44,6 +47,6 @@ try:
             pg.close()
         br.close()
 finally:
-    srv.terminate()
+    if srv: srv.terminate()
 if A.out: json.dump(res, open(A.out, 'w'), ensure_ascii=False, indent=1)
 sys.exit(1 if bad else 0)
