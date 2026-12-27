@@ -291,7 +291,7 @@ const U4DO={
     const tags=plates.map((p,i)=>{ const t=el(`<div class="u4num" style="position:absolute;right:auto;top:auto;left:${u4pos(p).x}%;bottom:${u4pos(p).b+(D.numUp||24)}%;translate:-50% 0;min-width:9cqh;height:9cqh;font-size:6cqh">0</div>`); sc.box.append(t); return t });
     const count=i=>[...where.values()].filter(v=>v===i).length, upd=()=>tags.forEach((t,i)=>{ t.textContent=count(i) });
     const put=async(t,z)=>{ const i=plates.indexOf(z); if(i<0) return false; where.set(t,i); const k=count(i)-1, zp=u4pos(z), sp=D.spread||3.6; setOff(t,0,0); await u4mv(t,zp.x+((k%3)-1)*sp,zp.b+(D.lift||5)+Math.floor(k/3)*sp*.8,280,{arc:4}); SFX.pop(); upd();
-      if(where.size===items.length){ const a=count(0), b=count(1); if(a===b) g.done(); else { tries++; boing(); const more=a>b?0:1, N=D.names; say(`${N[more][0]} has more. That is not fair! Move one to ${N[1-more][0]}.`,`${N[more][1]} có nhiều hơn. Chưa đều! Con chuyển một cái sang cho ${N[1-more][1]} nhé.`,{gap:0,q:true,react:true}).catch(()=>{}) } } return true };
+      if(where.size===items.length){ const a=count(0), b=count(1); if(a===b) g.done(); else { tries++; boing(); const more=a>b?0:1, N=D.names; say(...u4shareLine(N,more),{gap:0,q:true,react:true}).catch(()=>{}) } } return true };
     holdPlace(sc.box,items,()=>plates,{put}); items.forEach(t=>{ t.dataset.live='1' });
     const hh=u4hint(()=>items.find(x=>!where.has(x)),{kind:'place',zones:()=>plates});
     if(AUTO) (async()=>{ const bad=u4wrongNow(); for(const [k,t] of items.entries()){ await u4wait(u4kidMs()); if(!RUN||RUN.aborted) return; t.click(); await u4wait(160); plates[bad&&k===items.length-1?(k+1)%2:k%2].click(); await u4wait(420*SPEED+120) }
@@ -414,16 +414,25 @@ async function u4page(L,i,old){ const P=u4resolve(L,i), sc=u4scene(P); RUN.u4.pg
     if(P.after) await u4anim(sc,P.after);
   }finally{ if(un) un() }
   await u4turn(sc); return sc }
+/** the recorded voice of Unit 4 (voice/<lang>.json, groups u4-chung and u4-man<li>): the index first (the trial never asks for it
+    otherwise), then the shared lines and the first file of the chapter; the rest of the chapter loads while the child plays (phiếu #27, as Unit 5) */
+async function u4voice(li){ if(FAST||HASH==='time'||(inDev()&&DEV.mute)) return; try{ const set=vSet(isVi()?'vi':'en'); VOICE.active=set;
+    await Promise.race([voiceInit(set),rawWait(6000)]); const P=(VOICE.idx[set]||{}).p; if(!P||!P['u4-man'+li]) return;
+    const need=[...new Set([...(P['u4-chung']||[]),...P['u4-man'+li].slice(0,1)])], rest=[...P['u4-man'+li].slice(1),...(P['u4-man'+(li+1)]||[]).slice(0,1)];
+    await Promise.race([vFetchList(set,need),rawWait(8000)]); vFetchList(set,rest) }catch(e){} }
 /** is the whole chapter recorded? (then it plays the recordings; else the device voice reads all of it: never a mix) */
 function u4allRecorded(L){ try{ const set=vSet(isVi()?'vi':'en'); if(!VOICE.idx[set]) return false; const lines=u4lines(L); return lines.length>0&&lines.every(l=>!!vEntry(set,u4clean(isVi()?l.vi:l.en),false,l.who&&l.who!=='C'&&l.who!=='P'?l.who:false)) }catch(e){ return false } }
 /** every line of a chapter: [{who,en,vi}] (also used to write voice/pending-unit4.json and the pages in docs/) */
+/* lines put together while playing (also listed by u4lines, for the recorded voice; voice/tools/cau_ghep.py looks for these two patterns) */
+const u4shareLine=(N,more)=>[`${N[more][0]} has more. That is not fair! Move one to ${N[1-more][0]}.`,`${N[more][1]} có nhiều hơn. Chưa đều! Con chuyển một cái sang cho ${N[1-more][1]} nhé.`];
+const u4likeLine=who=>[`You said it, just like ${who}!`,`Con nói giống hệt ${who}!`];   // the app says: `You said it, just like ${D.who}!`
 function u4lines(L){ if(L.build) L.build(L,true); const out=[], add=(who,en,vi)=>{ if(en) out.push({who:who||'C',en:u4clean(en),vi:u4clean(vi||'')}) }, ops=a=>{ for(const o of a||[]){ if(o[0]==='say') add(o[1],o[2],o[3]); if(o[0]==='par'||o[0]==='seq') ops(o[1]) } };
   const pair=(p,who)=>{ if(p) add(who,p[0],p[1]) };
   for(const P of L.pages){ (P.say||[]).forEach(l=>add(l[0],l[1],l[2])); ops(P.pre); ops(P.anim); ops(P.after);
     for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ pair(d.cmd); ops(d.pre); ops(Array.isArray(d.then)?d.then:null); ops(d.done); pair(d.pr); if(d.pr&&d.pr[0].startsWith('You ')) pair(again(d.pr)); (d.end||[]).forEach(l=>add(l[0],l[1],l[2])); pair(d.ask); pair(d.first); pair(d.second); pair(d.third); pair(d.few); pair(d.many);
       for(const R of d.rounds||[]){ pair(R.ask); pair(R.pr); if(R.pr&&R.pr[0].startsWith('You ')) pair(again(R.pr)); ops(R.pre); ops(R.then); (R.lab||[]).forEach(x=>pair(x)) }
       (d.lab||[]).forEach(x=>pair(x)); if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair(x));
-      Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.anim) ops(d.anim) } }
+      Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.k==='share'&&d.names) for(const m of [0,1]){ const J=u4shareLine(d.names,m); add('C',J[0],J[1]) } if(d.k==='mic'&&d.who&&d.model){ const J=u4likeLine(d.who); add('C',J[0],J[1]) } if(d.anim) ops(d.anim) } }
   if(L.clue) add('C',L.clue[1],L.clue[2]); const R=U4.RW&&U4.RW[U4.L.indexOf(L)]; if(R){ pair(R.cmd); pair(R.pr) } if(L.bye) L.bye.forEach(l=>add(l[0],l[1],l[2])); if(L.build) L.build(L);
   return out }
 /** the lines of a chapter in the order they are said, with every thing the child does in between: [{t,n,ev:[{k:'say',role,who,en,vi}|{k:'act',what}]}]
@@ -454,6 +463,7 @@ async function u4level(li,from=0,to=null,list=null){ const L=U4.L[li]; ac(); try
   try{ if(TALL.matches) onTurn() }catch(e){}
   try{ const s=window.speechSynthesis; if(s&&!AUTO){ const u=new SpeechSynthesisUtterance(' '); u.volume=0; s.speak(u) } }catch(e){}   // Safari: the first words must come from a touch
   if(L.build) L.build(L);   // the review chapter chooses its stations from what this child needs
+  await u4voice(li); if(RUN.aborted) return;   // the recorded voice, when the whole chapter has it
   RUN.u4.rec=u4allRecorded(L); u4log({ev:'level',li,rec:RUN.u4.rec,lang:S.lang,name:S.child&&S.child.name});
   let ended=false, sc=null;
   try{ $('#card').innerHTML=''; const last=to==null||to==='end'?L.pages.length-1:Math.min(to,L.pages.length-1);

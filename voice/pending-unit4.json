@@ -233,14 +233,19 @@
 "who": "Lam"
 },
 {
-"part": "u4-man0",
-"en": "Pip draws in the sand: a big one, two small ones, and big, big water.",
-"vi": "Pip vẽ lên cát: một con to, hai con nhỏ, và nước thật là to."
+"part": "u4-chung",
+"en": "You said it, just like Lam!",
+"vi": "Con nói giống hệt Lam!"
 },
 {
 "part": "u4-man0",
-"en": "It is Pip’s family: the cake is for mum!",
-"vi": "Đó là gia đình của Pip: miếng bánh là để dành cho mẹ!",
+"en": "Pip draws in the sand: a big one, and big, big water.",
+"vi": "Pip vẽ lên cát: một con thật to, và nước thật là to."
+},
+{
+"part": "u4-man0",
+"en": "It is Pip’s mum: the cake is for mum!",
+"vi": "Đó là mẹ của Pip: miếng bánh là để dành cho mẹ!",
 "who": "Na"
 },
 {
@@ -903,6 +908,11 @@
 "en": "It lives on the farm.",
 "vi": "Nó sống ở nông trại.",
 "who": "Na"
+},
+{
+"part": "u4-chung",
+"en": "You said it, just like Na!",
+"vi": "Con nói giống hệt Na!"
 },
 {
 "part": "u4-man1",
@@ -2054,6 +2064,11 @@
 "en": "It lives in the pond.",
 "vi": "Nó sống ở ao.",
 "who": "Ben"
+},
+{
+"part": "u4-man4",
+"en": "You said it, just like Ben!",
+"vi": "Con nói giống hệt Ben!"
 },
 {
 "part": "u4-man4",
@@ -3788,7 +3803,8 @@
 {
 "part": "u4-man9",
 "en": "Pip, my little Pip!",
-"vi": "Pip, Pip bé bỏng của mẹ!"
+"vi": "Pip, Pip bé bỏng của mẹ!",
+"who": "Mum"
 },
 {
 "part": "u4-man9",
@@ -3830,6 +3846,16 @@
 },
 {
 "part": "u4-man9",
+"en": "Nest one has more. That is not fair! Move one to Nest two.",
+"vi": "Tổ số một có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Tổ số hai nhé."
+},
+{
+"part": "u4-man9",
+"en": "Nest two has more. That is not fair! Move one to Nest one.",
+"vi": "Tổ số hai có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Tổ số một nhé."
+},
+{
+"part": "u4-man9",
 "en": "Two groups of three!",
 "vi": "Hai nhóm, mỗi nhóm ba quả!"
 },
@@ -3868,6 +3894,16 @@
 "part": "u4-man9",
 "en": "Two equal groups: two leaves, and two leaves!",
 "vi": "Hai nhóm bằng nhau: hai lá, và hai lá!"
+},
+{
+"part": "u4-man9",
+"en": "The pink one has more. That is not fair! Move one to The blue one.",
+"vi": "Em chấm hồng có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Em chấm xanh nhé."
+},
+{
+"part": "u4-man9",
+"en": "The blue one has more. That is not fair! Move one to The pink one.",
+"vi": "Em chấm xanh có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Em chấm hồng nhé."
 },
 {
 "part": "u4-man9",
@@ -4236,6 +4272,16 @@
 "part": "u4-man10",
 "en": "Two equal groups of three!",
 "vi": "Hai nhóm bằng nhau, mỗi nhóm ba cái!"
+},
+{
+"part": "u4-man10",
+"en": "Plate one has more. That is not fair! Move one to Plate two.",
+"vi": "Đĩa số một có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Đĩa số hai nhé."
+},
+{
+"part": "u4-man10",
+"en": "Plate two has more. That is not fair! Move one to Plate one.",
+"vi": "Đĩa số hai có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Đĩa số một nhé."
 },
 {
 "part": "u4-man10",

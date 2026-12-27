@@ -63,7 +63,7 @@ seen = collections.OrderedDict()
 def add(part, who, en, vi):
     en = en.strip(); vi = (vi or '').strip()
     if not en: return
-    w = who if who in ('Lam', 'Na', 'Ben', 'Bac') else None; k = (w, en, vi)
+    w = who if who in ('Lam', 'Na', 'Ben', 'Bac', 'DiSau', 'Mum', 'Pip') else None; k = (w, en, vi)   # phiếu #27: Pip's mum and Pip speak in their own voices
     if k in seen:
         if seen[k]['part'] != part: seen[k]['part'] = 'u4-chung'
         return

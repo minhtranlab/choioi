@@ -68,10 +68,10 @@ Kỹ năng: `L2.E.LS.06`
 
 ## Trang 6 · Đọc · Pip vẽ lên cát
 
-- **Chồi:** Pip draws in the sand: a big one, two small ones, and big, big water.  
-  *Pip vẽ lên cát: một con to, hai con nhỏ, và nước thật là to.*
-- **Na:** It is Pip’s family: the cake is for mum!  
-  *Đó là gia đình của Pip: miếng bánh là để dành cho mẹ!*
+- **Chồi:** Pip draws in the sand: a big one, and big, big water.  
+  *Pip vẽ lên cát: một con thật to, và nước thật là to.*
+- **Na:** It is Pip’s mum: the cake is for mum!  
+  *Đó là mẹ của Pip: miếng bánh là để dành cho mẹ!*
 - → **Bé lật trang.**
 
 ## Trang 7 · Làm · Mầm: tên con vật quen (dog, cat, bird, fish)

@@ -24,7 +24,7 @@ U4.L[0]={key:'san-choi',en:'The Playground at Dawn',vi:'Sân chơi lúc sáng s�
   say:[['C','Now it is your *turn*.','Giờ tới *lượt* của con.']],
   do:{k:'mic',who:'Lam',model:['What is wrong, Pip?','Pip ơi, bạn sao thế?'],kws:['wrong','pip','what'],x:57,b:87,sk:SK.ls6}},
  {t:'doc',n:'Pip vẽ lên cát',bg:'ho-cat-tron',cast:[],props:[pip(22,'pip',{w:18}),['ve','do/ve-cat',62,8,44,{on:'nen'}]],
-  say:[['C','Pip draws in the sand: a big one, two small ones, and big, big water.','Pip vẽ lên cát: một con to, hai con nhỏ, và nước thật là to.'],['Na','It is Pip’s family: the cake is for mum!','Đó là gia đình của Pip: miếng bánh là để dành cho mẹ!']]},
+  say:[['C','Pip draws in the sand: a big one, and big, big water.','Pip vẽ lên cát: một con thật to, và nước thật là to.'],['Na','It is Pip’s mum: the cake is for mum!','Đó là mẹ của Pip: miếng bánh là để dành cho mẹ!']]},
  {t:'lam',n:'Mầm: tên con vật quen (dog, cat, bird, fish)',bg:'co-tron',cast:[['Ben',14,4,{w:15,pose:'cam-do'}]],props:[['so','do/so-manh-moi',14,14,7.5,{z:4,on:'ben'}],pip(84,'pip')],
   do:{k:'pick',cards:[['do/cho'],['do/ca'],['do/meo'],['do/chim']],rowAt:'top',sk:SK.an1,lab:[['That is a dog.','Đó là con chó.'],['That is a fish.','Đó là con cá.'],['That is a cat.','Đó là con mèo.'],['That is a bird.','Đó là con chim.']],rounds:[
    {ok:0,c:'name:dog',ask:['Ben shows Pip some animals. Tap the dog!','Ben cho Pip xem hình các con vật. Con chạm vào con chó nhé!'],pr:['You found the dog!','Con tìm ra con chó rồi!']},
