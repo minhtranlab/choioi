@@ -483,13 +483,16 @@ async function u5voice(li){ if(FAST||HASH==='time'||(inDev()&&DEV.mute)) return;
 /** is the whole chapter recorded? (then it plays the recordings; else the device voice reads all of it: never a mix) */
 function u5allRecorded(L){ try{ const set=vSet(isVi()?'vi':'en'); if(!VOICE.idx[set]) return false; const lines=u5lines(L); return lines.length>0&&lines.every(l=>!!vEntry(set,u5clean(isVi()?l.vi:l.en),false,l.who&&l.who!=='C'&&l.who!=='P'?l.who:false)) }catch(e){ return false } }
 /** every line of a chapter: [{who,en,vi}] (also used to write voice/pending-unit5.json and the pages in docs/) */
+/* lines put together while playing (also listed by u5lines, for the recorded voice; voice/tools/cau_ghep.py looks for these two patterns) */
+const u5shareLine=(N,more)=>U5.unfair(N,more);
+const u5likeLine=who=>[`You said it, just like ${who}!`,`Con nói giống hệt ${who}!`];   // the app says: `You said it, just like ${D.who}!`
 function u5lines(L){ if(L.build) L.build(L,true); const out=[], add=(who,en,vi)=>{ if(en) out.push({who:who||'C',en:u5clean(en),vi:u5clean(vi||'')}) }, ops=a=>{ for(const o of a||[]){ if(o[0]==='say') add(o[1],o[2],o[3]); if(o[0]==='par'||o[0]==='seq') ops(o[1]) } };
   const pair=(p,who)=>{ if(p) add(who,p[0],p[1]) };
   for(const P of L.pages){ (P.say||[]).forEach(l=>add(l[0],l[1],l[2])); ops(P.pre); ops(P.anim); ops(P.after);
     for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ pair(d.cmd); ops(d.pre); ops(Array.isArray(d.then)?d.then:null); ops(d.done); pair(d.pr); if(d.pr&&d.pr[0].startsWith('You ')) pair(again(d.pr)); (d.end||[]).forEach(l=>add(l[0],l[1],l[2])); pair(d.ask,d.k==='pick'?d.who:null); pair(d.first); pair(d.second); pair(d.third); pair(d.few); pair(d.many); pair(d.more); pair(d.same); pair(d.empty);
       for(const R of d.rounds||[]){ pair(R.ask,R.who||d.who); pair(R.pr); if(R.pr&&R.pr[0].startsWith('You ')) pair(again(R.pr)); ops(R.pre); ops(R.then); (R.lab||[]).forEach(x=>pair(x)) }
       (d.lab||[]).forEach(x=>pair(x)); if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair(x));
-      Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.anim) ops(d.anim); if(d.k==='share'&&d.names){ pair(U5.unfair(d.names,0)); pair(U5.unfair(d.names,1)) } } }
+      Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.k==='share'&&d.names) for(const m of [0,1]){ const J=u5shareLine(d.names,m); add('C',J[0],J[1]) } if(d.k==='mic'&&d.who&&d.model){ const J=u5likeLine(d.who); add('C',J[0],J[1]) } if(d.anim) ops(d.anim); if(d.k==='share'&&d.names){ pair(U5.unfair(d.names,0)); pair(U5.unfair(d.names,1)) } } }
   if(L.clue) add('C',L.clue[1],L.clue[2]); const R=U5.RW&&U5.RW[U5.L.indexOf(L)]; if(R){ pair(R.cmd); pair(R.pr) } if(L.bye) L.bye.forEach(l=>add(l[0],l[1],l[2])); if(L.build) L.build(L);
   return out }
 /** the lines of a chapter in the order they are said, with every thing the child does in between: [{t,n,ev:[{k:'say',role,who,en,vi}|{k:'act',what}]}]

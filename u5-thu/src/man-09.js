@@ -48,8 +48,8 @@
  };
  const ORDER=['needs','missing','vocab','parts','nolight','stages','record','more','split','shapes'], group=c=>ORDER.find(g=>POOL[g].keys.some(k=>String(c).startsWith(k)));
  const HEAD=[
- {t:'doc',n:'Buổi chiều: tiệc vườn mừng bông hướng dương',bg:N,go:1,cast:[...KIDS,PL(50)],props:[pip(62,'pip-vui',{w:12}),HD(82)],
-  say:[['C','Afternoon in the garden: a party for the sunflower, before Pip goes home!','Buổi chiều ở khu vườn: mở tiệc mừng bông hướng dương, trước khi Pip về nhà!'],['Lam','Every game is a garden game.','Trò nào cũng là trò làm vườn.']]},
+ {t:'doc',n:'Mấy hôm sau: tiệc vườn mừng bông hướng dương',bg:N,go:1,cast:[...KIDS,PL(50)],props:[pip(62,'pip-vui',{w:12}),HD(82)],
+  say:[['C','A few days later: a party in the garden, before Pip goes home!','Mấy hôm sau: cả đội mở tiệc trong vườn, trước khi Pip về nhà!'],['Lam','Every game is a garden game.','Trò nào cũng là trò làm vườn.']]},
  {t:'lam',n:'Trạm 1 · tả tranh: nghe Na tả, rồi bé tự tả hai câu',bg:T,cast:[['Na',9,4,{w:14}]],props:[A('cay','tr-cay',32,3,{w:19}),A('hoa','tr-hoa',56,3,{w:19}),A('bn','tr-bu-nhin',80,3,{w:19})],
   do:[{k:'tap',ids:['na'],cmd:['First game: Na tells about a picture. Tap Na, then tap the picture she tells about!','Trò đầu tiên: Na tả một bức tranh. Con chạm vào Na, rồi chạm vào bức tranh mà Na tả nhé!']},
    {k:'pick',opts:['cay','hoa','bn'],who:'Na',sk:SK.ls7,lab:[['That picture shows the bean plant.','Bức đó vẽ cây đậu.'],['That picture shows the sunflower.','Bức đó vẽ bông hướng dương.'],['That picture shows the scarecrow.','Bức đó vẽ bạn bù nhìn.']],rounds:[

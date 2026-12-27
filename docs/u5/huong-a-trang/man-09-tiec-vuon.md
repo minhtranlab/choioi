@@ -8,10 +8,10 @@ Trang nhật ký cuối màn: “The Plant Diary is full: here is its cover!” 
 
 Màn ôn: bốn trạm đầu luôn có. Hai trạm tiếp theo app chọn theo những điều bé chọn sai nhiều nhất ở Màn 0–8 (chưa có dữ liệu thì lấy "cây cần gì" và "số còn thiếu"). Dưới đây in đủ mọi trạm có thể gặp.
 
-## Trang 1 · Đọc · Buổi chiều: tiệc vườn mừng bông hướng dương
+## Trang 1 · Đọc · Mấy hôm sau: tiệc vườn mừng bông hướng dương
 
-- **Chồi:** Afternoon in the garden: a party for the sunflower, before Pip goes home!  
-  *Buổi chiều ở khu vườn: mở tiệc mừng bông hướng dương, trước khi Pip về nhà!*
+- **Chồi:** A few days later: a party in the garden, before Pip goes home!  
+  *Mấy hôm sau: cả đội mở tiệc trong vườn, trước khi Pip về nhà!*
 - **Lam:** Every game is a garden game.  
   *Trò nào cũng là trò làm vườn.*
 - → **Bé lật trang.**

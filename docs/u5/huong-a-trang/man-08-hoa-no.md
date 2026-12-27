@@ -287,8 +287,8 @@ Kỹ năng: `L2.E.PH.10`
 
 - **Chồi:** The team plants six seeds in six little pots: a present for Pip’s mum.  
   *Cả đội gieo sáu hạt vào sáu cái chậu nhỏ: quà tặng mẹ Pip.*
-- **Lam:** And now, a garden party!  
-  *Còn bây giờ, mở tiệc vườn thôi!*
+- **Lam:** And soon, a garden party!  
+  *Sắp tới mình mở tiệc vườn nhé!*
 - → **Bé lật trang.**
 
 ## Trang nhật ký cây

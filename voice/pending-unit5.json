@@ -314,6 +314,11 @@
 ]
 },
 {
+"part": "u5-chung",
+"en": "You said it, just like Na!",
+"vi": "Con nói giống hệt Na!"
+},
+{
 "part": "u5-man0",
 "en": "We plant in a pot. Tap the pot!",
 "vi": "Mình trồng cây trong “pot”, cái chậu. Con chạm vào cái chậu nhé!",
@@ -387,6 +392,11 @@
 "en": "This is a seed.",
 "vi": "Đây là hạt giống.",
 "who": "Lam"
+},
+{
+"part": "u5-chung",
+"en": "You said it, just like Lam!",
+"vi": "Con nói giống hệt Lam!"
 },
 {
 "part": "u5-man0",
@@ -755,6 +765,11 @@
 "en": "Can I have six pots, please?",
 "vi": "Dì cho con xin sáu cái chậu ạ!",
 "who": "Ben"
+},
+{
+"part": "u5-chung",
+"en": "You said it, just like Ben!",
+"vi": "Con nói giống hệt Ben!"
 },
 {
 "part": "u5-man1",
@@ -3365,8 +3380,8 @@
 },
 {
 "part": "u5-man8",
-"en": "And now, a garden party!",
-"vi": "Còn bây giờ, mở tiệc vườn thôi!",
+"en": "And soon, a garden party!",
+"vi": "Sắp tới mình mở tiệc vườn nhé!",
 "who": "Lam"
 },
 {
@@ -3391,8 +3406,8 @@
 },
 {
 "part": "u5-man9",
-"en": "Afternoon in the garden: a party for the sunflower, before Pip goes home!",
-"vi": "Buổi chiều ở khu vườn: mở tiệc mừng bông hướng dương, trước khi Pip về nhà!"
+"en": "A few days later: a party in the garden, before Pip goes home!",
+"vi": "Mấy hôm sau: cả đội mở tiệc trong vườn, trước khi Pip về nhà!"
 },
 {
 "part": "u5-man9",

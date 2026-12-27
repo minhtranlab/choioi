@@ -1091,6 +1091,10 @@ html.tv .wrap-kid:not(.map) .ptip{display:none}
 .maptitle.t2{background:#9B6BD0}
 .mapnext{position:absolute;right:14px;bottom:14px;z-index:4;display:flex;align-items:center;gap:6px;border:4px solid var(--pl);border-radius:16px;background:#FFF4DC;box-shadow:3px 4px 0 var(--pl);padding:6px 12px 6px 8px;font:900 clamp(14px,1.8vw,19px) Nunito,sans-serif;color:var(--pl);cursor:pointer;animation:cbob 2.4s ease-in-out infinite}
 .mapnext svg{width:46px;height:auto}.mapnext.back{left:14px;right:auto;animation:none}
+/* Unit 2 (phiếu #27): the way in from the map of Unit 1: a button, and a signpost at the end of the trail */
+.mapnext.calm{animation:none}
+.u2sign{position:absolute;z-index:4;width:clamp(66px,9vw,92px);border:0;background:none;padding:0;cursor:pointer;line-height:0;-webkit-tap-highlight-color:transparent}
+.u2sign svg{width:100%;height:auto;display:block;overflow:visible}.u2sign:active{translate:0 2px}
 .node.locked.soon2 .ico{filter:none;opacity:.95}
 
 /* ---------- parent buttons on the home screen (hold 1 s) ---------- */
@@ -3214,7 +3218,7 @@ function vWantPart(...names){ if(FAST||HASH==='time') return; try{ voiceWant(); 
 const VCACHE=new Map();
 const rawWait=ms=>new Promise(r=>setTimeout(r,ms));
 /** where a line is: a kid's line (Lam, Na, Ben) in the kid's own voice is keyed "@…" (then it plays as is); else Chồi's recording */
-const VOICE_WHO=['Lam','Na','Ben','Bac'];
+const VOICE_WHO=['Lam','Na','Ben','Bac','CoBa','DiSau','BacTu','CoNam','Me','Mum','Pip'];
 function vEntry(set,text,slow,kid){ const I=VOICE.idx[set]; if(!I) return null; const ks=[...vKeys(text,slow),...(slow?vKeys(text,false):[])];   // slow first, then the usual speed
   const find=pre=>{ for(const k of ks){ const e=I.c[vHash(pre+k)]; if(e) return e } return null };
   // 22/10: each friend has a voice of their own: '@Lam:…', '@Na:…', '@Ben:…', the crane driver '@Bac:…'; then the shared kids' voice '@…'; then Chồi's (raised a little)
@@ -7440,15 +7444,21 @@ function drawMap(){
     setTimeout(()=>{ ch.classList.remove('nojump'); void ch.offsetWidth; ch.classList.add('hopping'); at(cur); SFX.pop(); setTimeout(()=>{ ch.classList.remove('hopping'); nd.classList.remove('opening'); SFX.chime() },950) },700) }
   else at(MAP_PAGE?0:cur);
   if(!Object.keys(done).length&&!MAP_PAGE){ const p=pts[cur]; pm.insertAdjacentHTML('beforeend',`<div class="maphand" style="left:${p.x}px;top:${p.y+R*.5}px">${ICON.hand}</div>`) }
-  // after Treasure Island: a button to the next map, and one back
-  if(done[LEVELS-1]||MAP_PAGE){ const nb=el(`<button class="mapnext stk${MAP_PAGE?' back':''}" aria-label="${MAP_PAGE?'Về bản đồ cũ':'Bản đồ mới'}">${MAPNEXT_ICON(!!MAP_PAGE)}<b>${MAP_PAGE?'Map 1':'New map'}</b></button>`); pm.append(nb);
-    // put it in a corner of the map where it covers no place, no label and no compass
-    { const pr=pm.getBoundingClientRect(), bw=nb.offsetWidth, bh=nb.offsetHeight, m=16;
-      const busy=[...pm.querySelectorAll('.node,.lbl,.mapchoi,.maptitle,.mcompass')].map(e=>e.getBoundingClientRect()).map(r=>({x:r.left-pr.left-6,y:r.top-pr.top-6,w:r.width+12,h:r.height+12}));
-      const cand=[[W-bw-m,H-bh-m],[m,H-bh-m],[W-bw-m,m],[m,m],[(W-bw)/2,H-bh-m],[(W-bw)/2,m],[m,(H-bh)/2],[W-bw-m,(H-bh)/2]];
-      const hit=([x,y])=>busy.reduce((t,r)=>t+Math.max(0,Math.min(x+bw,r.x+r.w)-Math.max(x,r.x))*Math.max(0,Math.min(y+bh,r.y+r.h)-Math.max(y,r.y)),0);
-      const best=cand.map(c=>[c,hit(c)]).sort((a,b)=>a[1]-b[1])[0][0]; nb.style.left=best[0]+'px'; nb.style.top=best[1]+'px'; nb.style.right='auto'; nb.style.bottom='auto' }
-    nb.onclick=()=>{ SFX.pop(); MAP_PAGE=MAP_PAGE?0:1; drawMap(); if(MAP_PAGE) say('A new map! New places are coming soon.','Một tấm bản đồ mới! Những nơi mới sắp mở rồi.',{gap:0,q:false}).catch(()=>{}) } }
+  // Unit 2 (phiếu #27, 27/12): always open. A signpost at the end of the trail and a button on the map both lead to u2-thu/ (the trial keeps its own
+  // progress; the child's name and the language go along). The old "New map" page (MAP_PAGE, "coming soon") is no longer reached.
+  if(!MAP_PAGE){ const goU2=()=>{ SFX.pop(); const nm=S.child&&S.child.name?'&ten='+encodeURIComponent(S.child.name):''; setTimeout(()=>{ location.href='u2-thu/?lang='+(isVi()?'vi':'en')+nm },160) };
+    const pr=pm.getBoundingClientRect(), m=16, busy=[...pm.querySelectorAll('.node,.lbl,.mapchoi,.maptitle,.mcompass')].map(e=>e.getBoundingClientRect()).map(r=>({x:r.left-pr.left-6,y:r.top-pr.top-6,w:r.width+12,h:r.height+12}));
+    const hitOf=(bw,bh)=>([x,y])=>busy.reduce((t,r)=>t+Math.max(0,Math.min(x+bw,r.x+r.w)-Math.max(x,r.x))*Math.max(0,Math.min(y+bh,r.y+r.h)-Math.max(y,r.y)),0);
+    const fit=(e,cand)=>{ const bw=e.offsetWidth, bh=e.offsetHeight, inside=cand.map(([x,y])=>[Math.max(m,Math.min(W-bw-m,x)),Math.max(m,Math.min(H-bh-m,y))]), hit=hitOf(bw,bh);
+      const best=inside.map(c=>[c,hit(c)]).sort((a,b)=>a[1]-b[1])[0][0]; e.style.left=best[0]+'px'; e.style.top=best[1]+'px'; e.style.right='auto'; e.style.bottom='auto'; busy.push({x:best[0]-6,y:best[1]-6,w:bw+12,h:bh+12}) };
+    // the signpost stands by the last place of the trail (the side that covers nothing)
+    const sp=el(`<button class="u2sign stk" id="unit2Sign" aria-label="Unit 2: The Footprint Trail"><svg viewBox="0 0 92 84" aria-hidden="true"><rect x="41" y="30" width="10" height="50" rx="3" fill="#B5733E" stroke="#3A1B49" stroke-width="3.5"/><path d="M6 8 H70 L88 25 L70 42 H6Z" fill="#FFD21F" stroke="#3A1B49" stroke-width="4" stroke-linejoin="round"/><text x="40" y="32" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="19" fill="#3A1B49">Unit 2</text><path d="M30 80 H62" stroke="#3A1B49" stroke-width="4" stroke-linecap="round"/></svg></button>`); pm.append(sp);
+    { const lp=pts[pts.length-1], sw=sp.offsetWidth, sh=sp.offsetHeight; fit(sp,[[lp.x+R*1.25,lp.y-sh*.5],[lp.x-R*1.25-sw,lp.y-sh*.5],[lp.x-sw/2,lp.y-R*1.3-sh],[lp.x-sw/2,lp.y+R*1.6],[lp.x+R*1.1,lp.y-R*1.2-sh],[lp.x-R*1.1-sw,lp.y-R*1.2-sh]]) }
+    sp.onclick=goU2;
+    // the button: in a corner of the map where it covers no place, no label and no compass (it bobs once Treasure Island is done)
+    const nb=el(`<button class="mapnext stk${done[LEVELS-1]?'':' calm'}" id="unit2Btn" aria-label="Unit 2: The Footprint Trail">${MAPNEXT_ICON(false)}<b>Unit 2</b></button>`); pm.append(nb);
+    { const bw=nb.offsetWidth, bh=nb.offsetHeight; fit(nb,[[W-bw-m,H-bh-m],[m,H-bh-m],[W-bw-m,m],[m,m],[(W-bw)/2,H-bh-m],[(W-bw)/2,m],[m,(H-bh)/2],[W-bw-m,(H-bh)/2]]) }
+    nb.onclick=goU2 }
   if(MAP_PAGE){ pm.querySelectorAll('.node').forEach(b=>b.onclick=()=>{ b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); SFX.soft(); say('Coming soon! Tap the back button to go to your first map.','Sắp mở rồi! Con chạm nút quay lại để về tấm bản đồ đầu tiên nhé.',{gap:0,q:false}).catch(()=>{}) }); return }
   pm.querySelectorAll('.node').forEach(b=>b.onclick=()=>{ const i=+b.dataset.i;
     if(b.classList.contains('locked')){ b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); SFX.soft(); const cb=pm.querySelector('.node.cur'); if(cb){ cb.classList.remove('nudge'); void cb.offsetWidth; cb.classList.add('nudge') } return }
@@ -12582,13 +12592,16 @@ async function u5voice(li){ if(FAST||HASH==='time'||(inDev()&&DEV.mute)) return;
 /** is the whole chapter recorded? (then it plays the recordings; else the device voice reads all of it: never a mix) */
 function u5allRecorded(L){ try{ const set=vSet(isVi()?'vi':'en'); if(!VOICE.idx[set]) return false; const lines=u5lines(L); return lines.length>0&&lines.every(l=>!!vEntry(set,u5clean(isVi()?l.vi:l.en),false,l.who&&l.who!=='C'&&l.who!=='P'?l.who:false)) }catch(e){ return false } }
 /** every line of a chapter: [{who,en,vi}] (also used to write voice/pending-unit5.json and the pages in docs/) */
+/* lines put together while playing (also listed by u5lines, for the recorded voice; voice/tools/cau_ghep.py looks for these two patterns) */
+const u5shareLine=(N,more)=>U5.unfair(N,more);
+const u5likeLine=who=>[`You said it, just like ${who}!`,`Con nói giống hệt ${who}!`];   // the app says: `You said it, just like ${D.who}!`
 function u5lines(L){ if(L.build) L.build(L,true); const out=[], add=(who,en,vi)=>{ if(en) out.push({who:who||'C',en:u5clean(en),vi:u5clean(vi||'')}) }, ops=a=>{ for(const o of a||[]){ if(o[0]==='say') add(o[1],o[2],o[3]); if(o[0]==='par'||o[0]==='seq') ops(o[1]) } };
   const pair=(p,who)=>{ if(p) add(who,p[0],p[1]) };
   for(const P of L.pages){ (P.say||[]).forEach(l=>add(l[0],l[1],l[2])); ops(P.pre); ops(P.anim); ops(P.after);
     for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ pair(d.cmd); ops(d.pre); ops(Array.isArray(d.then)?d.then:null); ops(d.done); pair(d.pr); if(d.pr&&d.pr[0].startsWith('You ')) pair(again(d.pr)); (d.end||[]).forEach(l=>add(l[0],l[1],l[2])); pair(d.ask,d.k==='pick'?d.who:null); pair(d.first); pair(d.second); pair(d.third); pair(d.few); pair(d.many); pair(d.more); pair(d.same); pair(d.empty);
       for(const R of d.rounds||[]){ pair(R.ask,R.who||d.who); pair(R.pr); if(R.pr&&R.pr[0].startsWith('You ')) pair(again(R.pr)); ops(R.pre); ops(R.then); (R.lab||[]).forEach(x=>pair(x)) }
       (d.lab||[]).forEach(x=>pair(x)); if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair(x));
-      Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.anim) ops(d.anim); if(d.k==='share'&&d.names){ pair(U5.unfair(d.names,0)); pair(U5.unfair(d.names,1)) } } }
+      Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.k==='share'&&d.names) for(const m of [0,1]){ const J=u5shareLine(d.names,m); add('C',J[0],J[1]) } if(d.k==='mic'&&d.who&&d.model){ const J=u5likeLine(d.who); add('C',J[0],J[1]) } if(d.anim) ops(d.anim); if(d.k==='share'&&d.names){ pair(U5.unfair(d.names,0)); pair(U5.unfair(d.names,1)) } } }
   if(L.clue) add('C',L.clue[1],L.clue[2]); const R=U5.RW&&U5.RW[U5.L.indexOf(L)]; if(R){ pair(R.cmd); pair(R.pr) } if(L.bye) L.bye.forEach(l=>add(l[0],l[1],l[2])); if(L.build) L.build(L);
   return out }
 /** the lines of a chapter in the order they are said, with every thing the child does in between: [{t,n,ev:[{k:'say',role,who,en,vi}|{k:'act',what}]}]
@@ -12808,7 +12821,7 @@ U5.H=(()=>{ const W={'hat-dau':6.4,'hat-to':7,chau:11,'chau-dat':11,'chau-to':15
 /* MÀN 0 · Túi hạt giống (The Seed Bag)
    ⭐ từ của việc trồng cây: seed, soil, pot; "This is a ___." · 🟡 Mầm: bộ phận của cây: flower, leaf, stem, root
    🔁 đếm ra 10 (Unit 4) · con vật ăn gì (Unit 4: chim ăn hạt) · "What is this?" (Unit 3)
-   Nối Unit 4: sáng hôm sau bữa tiệc ở Vịnh Dương Xỉ, cả đội đã về Sân chơi với túi hạt mẹ Pip tặng. */
+   Nối Unit 4: mấy hôm sau bữa tiệc ở Vịnh Dương Xỉ, cả đội đã về Sân chơi với túi hạt mẹ Pip tặng. */
 (()=>{ const {A,KIDS,PL,SK,sign}=U5.H, G='san-choi', T='san-choi-tron', XS=[30,40.4,50.8,61.2,71.6,82];
  const PLANT=(big)=>big?[['re','do/bp-re',50,1,30,{z:1}],['than','do/bp-than',50,26.5,4.6,{z:3,on:'re'}],['la','do/bp-la',62,42.5,16,{z:2,on:'than'}],['hoa','do/bp-hoa',50,64,18,{z:4,on:'than'}]]
    :[['re','do/bp-re',78,3,18,{z:1}],['than','do/bp-than',78,14.4,2.8,{z:2,on:'re'}],['la','do/bp-la',84,24,9.6,{z:3,on:'than'}],['hoa','do/bp-hoa',78,36,11,{z:4,on:'than'}]];
@@ -12816,7 +12829,7 @@ U5.L[0]={key:'tui-hat',en:'The Seed Bag',vi:'Túi hạt giống',bg0:'san-choi',
  clue:['do/nk-0','A page for the Plant Diary: the bag of seeds!','Một trang cho Nhật ký cây: túi hạt giống!'],
  bye:[['C','Next, we go to the flower market for pots and soil.','Tiếp theo, mình ra chợ hoa mua chậu và đất nhé.']],
  pages:[
- {t:'doc',n:'Sáng hôm sau: cả đội đã về Sân chơi',bg:G,go:1,cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15,pose:'cam-do'}],['Ben',36,4,{w:15,pose:'cam-do'}],PL(52)],props:[['tui','do/tui-hat',22,9.5,6,{z:4,on:'na'}],['so','do/so-manh-moi',36,9.5,6,{z:4,on:'ben'}]],
+ {t:'doc',n:'Mấy hôm sau: cả đội đã về Sân chơi',bg:G,go:1,cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15,pose:'cam-do'}],['Ben',36,4,{w:15,pose:'cam-do'}],PL(52)],props:[['tui','do/tui-hat',22,9.5,6,{z:4,on:'na'}],['so','do/so-manh-moi',36,9.5,6,{z:4,on:'ben'}]],
   say:[['C','The team is back at the Playground, with a present from Fern Cove.','Cả đội đã về tới Sân chơi, mang theo một món quà từ Vịnh Dương Xỉ.'],['Na','The bag of seeds from Pip’s mum!','Túi hạt giống mẹ Pip tặng đây!']]},
  {t:'doc',n:'Na mở túi: hạt nhỏ, và một hạt thật to',bg:T,cast:[],props:[A('tui','tui-hat',12,5,{w:13,rot:-20}),...XS.map((x,i)=>A('h'+i,'hat-dau',x,5)),...XS.map((x,i)=>A('g'+i,'hat-dau',x,20)),A('hatto','hat-to',94,5,{w:8})],pre:[['sfx','pop']],
   say:[['C','Na opens the bag: little seeds roll out, and one very big seed!','Na mở túi: những hạt nhỏ lăn ra, và có một hạt thật to!'],['Ben','What will grow from them?','Chúng sẽ mọc thành cây gì nhỉ?']]},
@@ -13355,7 +13368,7 @@ U5.L[8]={key:'hoa-no',en:'The Flower Opens',vi:'Hoa nở',bg0:'goc-vuon',
  {t:'doc',n:'Mặt bông hoa đầy hạt mới',bg:T,cast:[PL(30,{w:10})],props:[A('hoa','huong-duong-hat',66,4,{w:27})],
   say:[['C','The sunflower’s face is full of new seeds: some to plant, and some for Polly.','Mặt bông hướng dương đầy hạt mới: một ít để gieo, một ít cho Polly.'],['P','Seeds! At last!','Hạt! Cuối cùng cũng có!']]},
  {t:'doc',n:'Gieo sáu chậu hướng dương con tặng mẹ Pip',bg:G,cast:[...KIDS],props:[pip(47,'pip-vui',{w:11}),...[57.5,65,72.5,80,87.5,95].map((x,i)=>A('c'+(i+1),'chau-hat',x,4,{w:6.6}))],
-  say:[['C','The team plants six seeds in six little pots: a present for Pip’s mum.','Cả đội gieo sáu hạt vào sáu cái chậu nhỏ: quà tặng mẹ Pip.'],['Lam','And now, a garden party!','Còn bây giờ, mở tiệc vườn thôi!']]},
+  say:[['C','The team plants six seeds in six little pots: a present for Pip’s mum.','Cả đội gieo sáu hạt vào sáu cái chậu nhỏ: quà tặng mẹ Pip.'],['Lam','And soon, a garden party!','Sắp tới mình mở tiệc vườn nhé!']]},
 ]}; })();
 
 /* MÀN 9 · Tiệc vườn (The Garden Party) — màn ôn theo dữ liệu của bé
@@ -13408,8 +13421,8 @@ U5.L[8]={key:'hoa-no',en:'The Flower Opens',vi:'Hoa nở',bg0:'goc-vuon',
  };
  const ORDER=['needs','missing','vocab','parts','nolight','stages','record','more','split','shapes'], group=c=>ORDER.find(g=>POOL[g].keys.some(k=>String(c).startsWith(k)));
  const HEAD=[
- {t:'doc',n:'Buổi chiều: tiệc vườn mừng bông hướng dương',bg:N,go:1,cast:[...KIDS,PL(50)],props:[pip(62,'pip-vui',{w:12}),HD(82)],
-  say:[['C','Afternoon in the garden: a party for the sunflower, before Pip goes home!','Buổi chiều ở khu vườn: mở tiệc mừng bông hướng dương, trước khi Pip về nhà!'],['Lam','Every game is a garden game.','Trò nào cũng là trò làm vườn.']]},
+ {t:'doc',n:'Mấy hôm sau: tiệc vườn mừng bông hướng dương',bg:N,go:1,cast:[...KIDS,PL(50)],props:[pip(62,'pip-vui',{w:12}),HD(82)],
+  say:[['C','A few days later: a party in the garden, before Pip goes home!','Mấy hôm sau: cả đội mở tiệc trong vườn, trước khi Pip về nhà!'],['Lam','Every game is a garden game.','Trò nào cũng là trò làm vườn.']]},
  {t:'lam',n:'Trạm 1 · tả tranh: nghe Na tả, rồi bé tự tả hai câu',bg:T,cast:[['Na',9,4,{w:14}]],props:[A('cay','tr-cay',32,3,{w:19}),A('hoa','tr-hoa',56,3,{w:19}),A('bn','tr-bu-nhin',80,3,{w:19})],
   do:[{k:'tap',ids:['na'],cmd:['First game: Na tells about a picture. Tap Na, then tap the picture she tells about!','Trò đầu tiên: Na tả một bức tranh. Con chạm vào Na, rồi chạm vào bức tranh mà Na tả nhé!']},
    {k:'pick',opts:['cay','hoa','bn'],who:'Na',sk:SK.ls7,lab:[['That picture shows the bean plant.','Bức đó vẽ cây đậu.'],['That picture shows the sunflower.','Bức đó vẽ bông hướng dương.'],['That picture shows the scarecrow.','Bức đó vẽ bạn bù nhìn.']],rounds:[

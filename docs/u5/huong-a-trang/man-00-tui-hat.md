@@ -2,11 +2,11 @@
 
 ⭐ từ của việc trồng cây: seed, soil, pot; "This is a ___." · 🟡 Mầm: bộ phận của cây: flower, leaf, stem, root
 🔁 đếm ra 10 (Unit 4) · con vật ăn gì (Unit 4: chim ăn hạt) · "What is this?" (Unit 3)
-Nối Unit 4: sáng hôm sau bữa tiệc ở Vịnh Dương Xỉ, cả đội đã về Sân chơi với túi hạt mẹ Pip tặng.
+Nối Unit 4: mấy hôm sau bữa tiệc ở Vịnh Dương Xỉ, cả đội đã về Sân chơi với túi hạt mẹ Pip tặng.
 
 Trang nhật ký cuối màn: “A page for the Plant Diary: the bag of seeds!” · *Một trang cho Nhật ký cây: túi hạt giống!*
 
-## Trang 1 · Đọc · Sáng hôm sau: cả đội đã về Sân chơi
+## Trang 1 · Đọc · Mấy hôm sau: cả đội đã về Sân chơi
 
 - **Chồi:** The team is back at the Playground, with a present from Fern Cove.  
   *Cả đội đã về tới Sân chơi, mang theo một món quà từ Vịnh Dương Xỉ.*

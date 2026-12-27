@@ -64,7 +64,7 @@ seen = collections.OrderedDict()
 def add(part, who, en, vi):
     en = en.strip(); vi = (vi or '').strip()
     if not en: return
-    w = who if who in ('Lam', 'Na', 'Ben', 'DiSau') else None; k = (w, en, vi)
+    w = who if who in ('Lam', 'Na', 'Ben', 'DiSau', 'Mum', 'Pip') else None; k = (w, en, vi)
     if k in seen:
         if seen[k]['part'] != part: seen[k]['part'] = 'u5-chung'
         return

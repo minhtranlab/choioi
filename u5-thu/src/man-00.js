@@ -1,7 +1,7 @@
 /* MÀN 0 · Túi hạt giống (The Seed Bag)
    ⭐ từ của việc trồng cây: seed, soil, pot; "This is a ___." · 🟡 Mầm: bộ phận của cây: flower, leaf, stem, root
    🔁 đếm ra 10 (Unit 4) · con vật ăn gì (Unit 4: chim ăn hạt) · "What is this?" (Unit 3)
-   Nối Unit 4: sáng hôm sau bữa tiệc ở Vịnh Dương Xỉ, cả đội đã về Sân chơi với túi hạt mẹ Pip tặng. */
+   Nối Unit 4: mấy hôm sau bữa tiệc ở Vịnh Dương Xỉ, cả đội đã về Sân chơi với túi hạt mẹ Pip tặng. */
 (()=>{ const {A,KIDS,PL,SK,sign}=U5.H, G='san-choi', T='san-choi-tron', XS=[30,40.4,50.8,61.2,71.6,82];
  const PLANT=(big)=>big?[['re','do/bp-re',50,1,30,{z:1}],['than','do/bp-than',50,26.5,4.6,{z:3,on:'re'}],['la','do/bp-la',62,42.5,16,{z:2,on:'than'}],['hoa','do/bp-hoa',50,64,18,{z:4,on:'than'}]]
    :[['re','do/bp-re',78,3,18,{z:1}],['than','do/bp-than',78,14.4,2.8,{z:2,on:'re'}],['la','do/bp-la',84,24,9.6,{z:3,on:'than'}],['hoa','do/bp-hoa',78,36,11,{z:4,on:'than'}]];
@@ -9,7 +9,7 @@ U5.L[0]={key:'tui-hat',en:'The Seed Bag',vi:'Túi hạt giống',bg0:'san-choi',
  clue:['do/nk-0','A page for the Plant Diary: the bag of seeds!','Một trang cho Nhật ký cây: túi hạt giống!'],
  bye:[['C','Next, we go to the flower market for pots and soil.','Tiếp theo, mình ra chợ hoa mua chậu và đất nhé.']],
  pages:[
- {t:'doc',n:'Sáng hôm sau: cả đội đã về Sân chơi',bg:G,go:1,cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15,pose:'cam-do'}],['Ben',36,4,{w:15,pose:'cam-do'}],PL(52)],props:[['tui','do/tui-hat',22,9.5,6,{z:4,on:'na'}],['so','do/so-manh-moi',36,9.5,6,{z:4,on:'ben'}]],
+ {t:'doc',n:'Mấy hôm sau: cả đội đã về Sân chơi',bg:G,go:1,cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15,pose:'cam-do'}],['Ben',36,4,{w:15,pose:'cam-do'}],PL(52)],props:[['tui','do/tui-hat',22,9.5,6,{z:4,on:'na'}],['so','do/so-manh-moi',36,9.5,6,{z:4,on:'ben'}]],
   say:[['C','The team is back at the Playground, with a present from Fern Cove.','Cả đội đã về tới Sân chơi, mang theo một món quà từ Vịnh Dương Xỉ.'],['Na','The bag of seeds from Pip’s mum!','Túi hạt giống mẹ Pip tặng đây!']]},
  {t:'doc',n:'Na mở túi: hạt nhỏ, và một hạt thật to',bg:T,cast:[],props:[A('tui','tui-hat',12,5,{w:13,rot:-20}),...XS.map((x,i)=>A('h'+i,'hat-dau',x,5)),...XS.map((x,i)=>A('g'+i,'hat-dau',x,20)),A('hatto','hat-to',94,5,{w:8})],pre:[['sfx','pop']],
   say:[['C','Na opens the bag: little seeds roll out, and one very big seed!','Na mở túi: những hạt nhỏ lăn ra, và có một hạt thật to!'],['Ben','What will grow from them?','Chúng sẽ mọc thành cây gì nhỉ?']]},

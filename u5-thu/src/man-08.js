@@ -56,5 +56,5 @@ U5.L[8]={key:'hoa-no',en:'The Flower Opens',vi:'Hoa nở',bg0:'goc-vuon',
  {t:'doc',n:'Mặt bông hoa đầy hạt mới',bg:T,cast:[PL(30,{w:10})],props:[A('hoa','huong-duong-hat',66,4,{w:27})],
   say:[['C','The sunflower’s face is full of new seeds: some to plant, and some for Polly.','Mặt bông hướng dương đầy hạt mới: một ít để gieo, một ít cho Polly.'],['P','Seeds! At last!','Hạt! Cuối cùng cũng có!']]},
  {t:'doc',n:'Gieo sáu chậu hướng dương con tặng mẹ Pip',bg:G,cast:[...KIDS],props:[pip(47,'pip-vui',{w:11}),...[57.5,65,72.5,80,87.5,95].map((x,i)=>A('c'+(i+1),'chau-hat',x,4,{w:6.6}))],
-  say:[['C','The team plants six seeds in six little pots: a present for Pip’s mum.','Cả đội gieo sáu hạt vào sáu cái chậu nhỏ: quà tặng mẹ Pip.'],['Lam','And now, a garden party!','Còn bây giờ, mở tiệc vườn thôi!']]},
+  say:[['C','The team plants six seeds in six little pots: a present for Pip’s mum.','Cả đội gieo sáu hạt vào sáu cái chậu nhỏ: quà tặng mẹ Pip.'],['Lam','And soon, a garden party!','Sắp tới mình mở tiệc vườn nhé!']]},
 ]}; })();
