@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Chồi Ơi · Chơi cùng con</title>
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">
+<style>
+  :root{--pl:#3A1B49;--sun:#FCB515;--sun2:#FFD21F;--paper:#FFF8E7;--pink:#E8607E;--teal:#2BB6A3;--muted:#6A5877}
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;color:var(--pl);font:700 17px/1.5 Nunito,"Avenir Next","Segoe UI",system-ui,sans-serif;
+    background:var(--sun) radial-gradient(circle at 12px 12px,#FFC94A 5px,transparent 5.5px) 0 0/36px 36px;min-height:100vh;
+    padding:max(18px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+  .in{max-width:1120px;margin:0 auto}
+  header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+  .logo{flex:none;width:64px;height:64px;border-radius:18px;border:4px solid var(--pl);box-shadow:4px 5px 0 var(--pl);background:#fff url(../icon.png) center/cover}
+  h1{margin:0;font-weight:900;font-size:clamp(26px,4.6vw,40px);line-height:1.1;background:var(--pink);color:#fff;border:4px solid var(--pl);border-radius:16px;padding:6px 16px;box-shadow:4px 5px 0 var(--pl);rotate:-1.5deg}
+  header p{margin:0;font-weight:800;font-size:clamp(15px,2vw,18px);flex:1 1 240px}
+  .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(236px,1fr))}
+  .card{position:relative;display:flex;flex-direction:column;background:var(--paper);border:4px solid var(--pl);border-radius:22px;box-shadow:5px 6px 0 var(--pl);overflow:hidden;color:inherit;text-decoration:none;min-height:100%}
+  a.card{cursor:pointer;transition:translate .12s,box-shadow .12s}
+  a.card:hover{translate:0 -3px;box-shadow:5px 9px 0 var(--pl)}
+  a.card:active{translate:3px 4px;box-shadow:2px 2px 0 var(--pl)}
+  a.card:focus-visible{outline:5px solid #fff;outline-offset:3px}
+  .pic{position:relative;aspect-ratio:200/118;overflow:hidden;border-bottom:4px solid var(--pl);background:#CFEFFB}
+  .pic img{position:absolute;display:block}
+  .pic .bg{left:0;bottom:0;width:100%;height:auto}
+  .no{position:absolute;left:10px;top:10px;z-index:2;background:var(--sun2);border:3px solid var(--pl);border-radius:99px;font-weight:900;font-size:15px;padding:1px 12px;box-shadow:2px 3px 0 var(--pl)}
+  .txt{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .txt h2{margin:0;font-weight:900;font-size:21px;line-height:1.2}
+  .txt p{margin:0;font-size:15.5px;line-height:1.45;font-weight:700;color:#4A2C5A}
+  .go{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:#fff;font-weight:900;font-size:17px;border:3px solid var(--pl);border-radius:14px;padding:7px 16px;min-height:46px;box-shadow:3px 4px 0 var(--pl)}
+  .go svg{width:18px;height:18px}
+  .card.soon{box-shadow:3px 4px 0 rgba(58,27,73,.45);border-color:rgba(58,27,73,.55)}
+  .card.soon .pic{border-bottom-color:rgba(58,27,73,.55)}
+  .card.soon .pic img,.card.soon .txt h2,.card.soon .txt p{opacity:.42;filter:saturate(.35)}
+  .card.soon .no{opacity:.6}
+  .tag{margin-top:auto;align-self:flex-start;background:#fff;border:3px dashed rgba(58,27,73,.6);border-radius:14px;padding:6px 14px;font-weight:900;font-size:15px;color:var(--muted)}
+  .note{margin:18px 0 0;background:#fff;border:3px solid var(--pl);border-radius:14px;padding:8px 14px;font-size:15px;font-weight:800;display:inline-block}
+  .help{margin-top:20px;background:var(--paper);border:4px solid var(--pl);border-radius:22px;box-shadow:5px 6px 0 var(--pl);padding:14px 18px 16px}
+  .help h2{margin:0 0 6px;font-size:20px;font-weight:900}
+  .help ol{margin:0;padding-left:22px;font-size:16px}
+  .help li{margin:3px 0}
+  .help li b{font-weight:900}
+  @media (max-width:560px){ .grid{grid-template-columns:1fr} .txt h2{font-size:20px} }
+  @media (prefers-reduced-motion:reduce){ a.card{transition:none} }
+</style>
+</head>
+<body>
+<div class="in">
+  <header>
+    <div class="logo" role="img" aria-label="Chồi Ơi"></div>
+    <h1>Chồi Ơi</h1>
+    <p>Lớp Chồi (4–5 tuổi): mỗi ngày một màn, ba mẹ ngồi chơi cùng con.</p>
+  </header>
+
+  <main class="grid" id="units">
+    <a class="card" href="../" data-unit="1">
+      <div class="pic"><span class="no">Unit 1</span>
+        <img class="bg" src="../art/trang-chao/nen.svg" alt="">
+        <img src="../art/trang-chao/ca-doi.svg" alt="" style="left:14%;bottom:2%;width:72%">
+      </div>
+      <div class="txt"><h2>Me and My Feelings</h2>
+        <p>Cả đội ghép tấm bản đồ kho báu của Chồi và tìm ra chiếc chìa khoá vàng. Trên đường đi, bé gọi tên từng cảm xúc.</p>
+        <span class="go">Vào chơi <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3 L15 10 L6 17Z" fill="#fff"/></svg></span></div>
+    </a>
+
+    <a class="card" href="../u2-thu/" data-unit="2">
+      <div class="pic" style="background:#FFB184"><span class="no">Unit 2</span>
+        <img class="bg" src="../art/u2/nen/dinh-doi-chieu.svg" alt="">
+        <img src="../art/u2/do/dau-chan-to.svg" alt="" style="left:16%;bottom:9%;width:12%">
+        <img src="../art/u2/do/dau-chan-to.svg" alt="" style="left:33%;bottom:17%;width:10%">
+        <img src="../art/u2/do/pip-chao.svg" alt="" style="left:55%;bottom:6%;width:34%">
+      </div>
+      <div class="txt"><h2>My Body and Five Senses</h2>
+        <p>Ở Sân chơi có dấu chân lạ. Cả đội lần theo lên Đồi Thông, dùng năm giác quan tìm manh mối và gặp khủng long con Pip.</p>
+        <span class="go">Vào chơi <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3 L15 10 L6 17Z" fill="#fff"/></svg></span></div>
+    </a>
+
+    <div class="card soon" aria-disabled="true">
+      <div class="pic"><span class="no">Unit 3</span>
+        <img class="bg" src="../art/u3/nen/sap-trai-cay.svg" alt="">
+        <img src="../art/u4/do/pip-o.svg" alt="" style="left:60%;bottom:4%;width:26%">
+      </div>
+      <div class="txt"><h2>Food and Drink</h2>
+        <p>Pip đói bụng. Cả đội đi chợ, nếm thử từng món và ghi thực đơn cho Pip.</p>
+        <span class="tag">Sắp ra</span></div>
+    </div>
+
+    <div class="card soon" aria-disabled="true">
+      <div class="pic"><span class="no">Unit 4</span>
+        <img class="bg" src="../art/u4/nen/vinh.svg" alt="">
+        <img src="../art/u4/do/me-pip-vui.svg" alt="" style="left:50%;bottom:5%;width:40%">
+        <img src="../art/u4/do/pip-vui.svg" alt="" style="left:26%;bottom:5%;width:20%">
+      </div>
+      <div class="txt"><h2>Animals and Where They Live</h2>
+        <p>Cả đội đi theo dòng nước, hỏi đường các con vật và đưa Pip về với mẹ ở Vịnh Dương Xỉ.</p>
+        <span class="tag">Sắp ra</span></div>
+    </div>
+
+    <div class="card soon" aria-disabled="true">
+      <div class="pic"><span class="no">Unit 5</span>
+        <img class="bg" src="../art/u5/nen/goc-vuon.svg" alt="">
+        <img src="../art/u5/do/chau-mam.svg" alt="" style="left:26%;bottom:6%;width:15%">
+        <img src="../art/u5/do/chau-cay.svg" alt="" style="left:44%;bottom:6%;width:15%">
+        <img src="../art/u5/do/huong-duong.svg" alt="" style="left:62%;bottom:6%;width:16%">
+      </div>
+      <div class="txt"><h2>Plants</h2>
+        <p>Mẹ Pip tặng một túi hạt. Cả đội gieo hạt, tưới nước và chờ xem hạt to bí ẩn mọc thành cây gì.</p>
+        <span class="tag">Sắp ra</span></div>
+    </div>
+
+    <div class="card soon" aria-disabled="true">
+      <div class="pic"><span class="no">Unit 6</span>
+        <img class="bg" src="../art/u6/nen/duong-bien.svg" alt="">
+        <img src="../art/u6/do/xe-buyt.svg" alt="" style="left:24%;bottom:5%;width:52%">
+      </div>
+      <div class="txt"><h2>Transport and Journeys</h2>
+        <p>Cả đội mang sáu chậu hướng dương đi xe buýt, tàu hoả và thuyền, cho kịp tới vịnh trước hoàng hôn.</p>
+        <span class="tag">Sắp ra</span></div>
+    </div>
+
+    <div class="card soon" aria-disabled="true">
+      <div class="pic"><span class="no">Unit 7</span>
+        <img class="bg" src="../art/u7/nen/san-khau.svg" alt="">
+        <img src="../art/u7/do/sach-mo.svg" alt="" style="left:30%;bottom:8%;width:40%">
+      </div>
+      <div class="txt"><h2>Review and Showcase</h2>
+        <p>Trên đường về, bé tự làm cuốn “My Book” rồi lật từng trang kể cho cả nhà nghe.</p>
+        <span class="tag">Sắp ra</span></div>
+    </div>
+  </main>
+
+  <p class="note">Bản thử: tiến độ mỗi unit lưu riêng trên máy.</p>
+
+  <section class="help" aria-label="Chỉ dẫn cho ba mẹ">
+    <h2>Ba mẹ chuẩn bị</h2>
+    <ol>
+      <li>Mở trang này trên <b>iPad</b> bằng Safari hoặc Chrome.</li>
+      <li><b>Xoay ngang</b> máy.</li>
+      <li><b>Bật tiếng</b>: gạt nút im lặng (nếu có) và tăng âm lượng.</li>
+      <li>Khi máy hỏi, bấm <b>Cho phép</b> dùng micro để bé nói theo các bạn.</li>
+    </ol>
+  </section>
+</div>
+<script>
+/* Unit 2 nhận tên bé và thứ tiếng đang dùng ở Unit 1 (cùng máy, cùng trang web), để bé không phải gõ lại. */
+(function(){ try{ var S=JSON.parse(localStorage.getItem('choi-oi.v2')||'null'); if(!S) return; var q=[];
+  if(S.lang==='vi'||S.lang==='en') q.push('lang='+S.lang); if(S.child&&S.child.name) q.push('ten='+encodeURIComponent(S.child.name));
+  var a=document.querySelector('a[data-unit="2"]'); if(a&&q.length) a.href='../u2-thu/?'+q.join('&') }catch(e){} })();
+</script>
+</body>
+</html>

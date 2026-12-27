@@ -1091,6 +1091,10 @@ html.tv .wrap-kid:not(.map) .ptip{display:none}
 .maptitle.t2{background:#9B6BD0}
 .mapnext{position:absolute;right:14px;bottom:14px;z-index:4;display:flex;align-items:center;gap:6px;border:4px solid var(--pl);border-radius:16px;background:#FFF4DC;box-shadow:3px 4px 0 var(--pl);padding:6px 12px 6px 8px;font:900 clamp(14px,1.8vw,19px) Nunito,sans-serif;color:var(--pl);cursor:pointer;animation:cbob 2.4s ease-in-out infinite}
 .mapnext svg{width:46px;height:auto}.mapnext.back{left:14px;right:auto;animation:none}
+/* Unit 2 (phiếu #27): the way in from the map of Unit 1: a button, and a signpost at the end of the trail */
+.mapnext.calm{animation:none}
+.u2sign{position:absolute;z-index:4;width:clamp(66px,9vw,92px);border:0;background:none;padding:0;cursor:pointer;line-height:0;-webkit-tap-highlight-color:transparent}
+.u2sign svg{width:100%;height:auto;display:block;overflow:visible}.u2sign:active{translate:0 2px}
 .node.locked.soon2 .ico{filter:none;opacity:.95}
 
 /* ---------- parent buttons on the home screen (hold 1 s) ---------- */
@@ -7440,15 +7444,21 @@ function drawMap(){
     setTimeout(()=>{ ch.classList.remove('nojump'); void ch.offsetWidth; ch.classList.add('hopping'); at(cur); SFX.pop(); setTimeout(()=>{ ch.classList.remove('hopping'); nd.classList.remove('opening'); SFX.chime() },950) },700) }
   else at(MAP_PAGE?0:cur);
   if(!Object.keys(done).length&&!MAP_PAGE){ const p=pts[cur]; pm.insertAdjacentHTML('beforeend',`<div class="maphand" style="left:${p.x}px;top:${p.y+R*.5}px">${ICON.hand}</div>`) }
-  // after Treasure Island: a button to the next map, and one back
-  if(done[LEVELS-1]||MAP_PAGE){ const nb=el(`<button class="mapnext stk${MAP_PAGE?' back':''}" aria-label="${MAP_PAGE?'Về bản đồ cũ':'Bản đồ mới'}">${MAPNEXT_ICON(!!MAP_PAGE)}<b>${MAP_PAGE?'Map 1':'New map'}</b></button>`); pm.append(nb);
-    // put it in a corner of the map where it covers no place, no label and no compass
-    { const pr=pm.getBoundingClientRect(), bw=nb.offsetWidth, bh=nb.offsetHeight, m=16;
-      const busy=[...pm.querySelectorAll('.node,.lbl,.mapchoi,.maptitle,.mcompass')].map(e=>e.getBoundingClientRect()).map(r=>({x:r.left-pr.left-6,y:r.top-pr.top-6,w:r.width+12,h:r.height+12}));
-      const cand=[[W-bw-m,H-bh-m],[m,H-bh-m],[W-bw-m,m],[m,m],[(W-bw)/2,H-bh-m],[(W-bw)/2,m],[m,(H-bh)/2],[W-bw-m,(H-bh)/2]];
-      const hit=([x,y])=>busy.reduce((t,r)=>t+Math.max(0,Math.min(x+bw,r.x+r.w)-Math.max(x,r.x))*Math.max(0,Math.min(y+bh,r.y+r.h)-Math.max(y,r.y)),0);
-      const best=cand.map(c=>[c,hit(c)]).sort((a,b)=>a[1]-b[1])[0][0]; nb.style.left=best[0]+'px'; nb.style.top=best[1]+'px'; nb.style.right='auto'; nb.style.bottom='auto' }
-    nb.onclick=()=>{ SFX.pop(); MAP_PAGE=MAP_PAGE?0:1; drawMap(); if(MAP_PAGE) say('A new map! New places are coming soon.','Một tấm bản đồ mới! Những nơi mới sắp mở rồi.',{gap:0,q:false}).catch(()=>{}) } }
+  // Unit 2 (phiếu #27, 27/12): always open. A signpost at the end of the trail and a button on the map both lead to u2-thu/ (the trial keeps its own
+  // progress; the child's name and the language go along). The old "New map" page (MAP_PAGE, "coming soon") is no longer reached.
+  if(!MAP_PAGE){ const goU2=()=>{ SFX.pop(); const nm=S.child&&S.child.name?'&ten='+encodeURIComponent(S.child.name):''; setTimeout(()=>{ location.href='u2-thu/?lang='+(isVi()?'vi':'en')+nm },160) };
+    const pr=pm.getBoundingClientRect(), m=16, busy=[...pm.querySelectorAll('.node,.lbl,.mapchoi,.maptitle,.mcompass')].map(e=>e.getBoundingClientRect()).map(r=>({x:r.left-pr.left-6,y:r.top-pr.top-6,w:r.width+12,h:r.height+12}));
+    const hitOf=(bw,bh)=>([x,y])=>busy.reduce((t,r)=>t+Math.max(0,Math.min(x+bw,r.x+r.w)-Math.max(x,r.x))*Math.max(0,Math.min(y+bh,r.y+r.h)-Math.max(y,r.y)),0);
+    const fit=(e,cand)=>{ const bw=e.offsetWidth, bh=e.offsetHeight, inside=cand.map(([x,y])=>[Math.max(m,Math.min(W-bw-m,x)),Math.max(m,Math.min(H-bh-m,y))]), hit=hitOf(bw,bh);
+      const best=inside.map(c=>[c,hit(c)]).sort((a,b)=>a[1]-b[1])[0][0]; e.style.left=best[0]+'px'; e.style.top=best[1]+'px'; e.style.right='auto'; e.style.bottom='auto'; busy.push({x:best[0]-6,y:best[1]-6,w:bw+12,h:bh+12}) };
+    // the signpost stands by the last place of the trail (the side that covers nothing)
+    const sp=el(`<button class="u2sign stk" id="unit2Sign" aria-label="Unit 2: The Footprint Trail"><svg viewBox="0 0 92 84" aria-hidden="true"><rect x="41" y="30" width="10" height="50" rx="3" fill="#B5733E" stroke="#3A1B49" stroke-width="3.5"/><path d="M6 8 H70 L88 25 L70 42 H6Z" fill="#FFD21F" stroke="#3A1B49" stroke-width="4" stroke-linejoin="round"/><text x="40" y="32" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="19" fill="#3A1B49">Unit 2</text><path d="M30 80 H62" stroke="#3A1B49" stroke-width="4" stroke-linecap="round"/></svg></button>`); pm.append(sp);
+    { const lp=pts[pts.length-1], sw=sp.offsetWidth, sh=sp.offsetHeight; fit(sp,[[lp.x+R*1.25,lp.y-sh*.5],[lp.x-R*1.25-sw,lp.y-sh*.5],[lp.x-sw/2,lp.y-R*1.3-sh],[lp.x-sw/2,lp.y+R*1.6],[lp.x+R*1.1,lp.y-R*1.2-sh],[lp.x-R*1.1-sw,lp.y-R*1.2-sh]]) }
+    sp.onclick=goU2;
+    // the button: in a corner of the map where it covers no place, no label and no compass (it bobs once Treasure Island is done)
+    const nb=el(`<button class="mapnext stk${done[LEVELS-1]?'':' calm'}" id="unit2Btn" aria-label="Unit 2: The Footprint Trail">${MAPNEXT_ICON(false)}<b>Unit 2</b></button>`); pm.append(nb);
+    { const bw=nb.offsetWidth, bh=nb.offsetHeight; fit(nb,[[W-bw-m,H-bh-m],[m,H-bh-m],[W-bw-m,m],[m,m],[(W-bw)/2,H-bh-m],[(W-bw)/2,m],[m,(H-bh)/2],[W-bw-m,(H-bh)/2]]) }
+    nb.onclick=goU2 }
   if(MAP_PAGE){ pm.querySelectorAll('.node').forEach(b=>b.onclick=()=>{ b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); SFX.soft(); say('Coming soon! Tap the back button to go to your first map.','Sắp mở rồi! Con chạm nút quay lại để về tấm bản đồ đầu tiên nhé.',{gap:0,q:false}).catch(()=>{}) }); return }
   pm.querySelectorAll('.node').forEach(b=>b.onclick=()=>{ const i=+b.dataset.i;
     if(b.classList.contains('locked')){ b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); SFX.soft(); const cb=pm.querySelector('.node.cur'); if(cb){ cb.classList.remove('nudge'); void cb.offsetWidth; cb.classList.add('nudge') } return }
