@@ -135,6 +135,56 @@
 },
 {
 "part": "u6-chung",
+"en": "Eleven.",
+"vi": "Mười một."
+},
+{
+"part": "u6-chung",
+"en": "Twelve.",
+"vi": "Mười hai."
+},
+{
+"part": "u6-chung",
+"en": "Thirteen.",
+"vi": "Mười ba."
+},
+{
+"part": "u6-chung",
+"en": "Fourteen.",
+"vi": "Mười bốn."
+},
+{
+"part": "u6-chung",
+"en": "Fifteen.",
+"vi": "Mười lăm."
+},
+{
+"part": "u6-chung",
+"en": "Sixteen.",
+"vi": "Mười sáu."
+},
+{
+"part": "u6-chung",
+"en": "Seventeen.",
+"vi": "Mười bảy."
+},
+{
+"part": "u6-chung",
+"en": "Eighteen.",
+"vi": "Mười tám."
+},
+{
+"part": "u6-chung",
+"en": "Nineteen.",
+"vi": "Mười chín."
+},
+{
+"part": "u6-chung",
+"en": "Twenty.",
+"vi": "Hai mươi."
+},
+{
+"part": "u6-chung",
 "en": "Sign the ticket: trace your name, from the green dot!",
 "vi": "Con ký tên lên tấm vé nhé: tô tên mình, bắt đầu từ chấm xanh!"
 },
@@ -490,6 +540,11 @@
 "who": "Na"
 },
 {
+"part": "u6-chung",
+"en": "You said it, just like Na!",
+"vi": "Con nói giống hệt Na!"
+},
+{
 "part": "u6-man0",
 "en": "Lam carries the tray of pots, and Ben has the map.",
 "vi": "Lam bê khay chậu cây, còn Ben cầm bản đồ."
@@ -618,6 +673,11 @@
 "en": "It goes on the road.",
 "vi": "Nó đi trên đường.",
 "who": "Lam"
+},
+{
+"part": "u6-chung",
+"en": "You said it, just like Lam!",
+"vi": "Con nói giống hệt Lam!"
 },
 {
 "part": "u6-man1",
@@ -1246,6 +1306,11 @@
 "en": "It goes on the track.",
 "vi": "Nó chạy trên đường ray.",
 "who": "Ben"
+},
+{
+"part": "u6-chung",
+"en": "You said it, just like Ben!",
+"vi": "Con nói giống hệt Ben!"
 },
 {
 "part": "u6-man3",
@@ -1958,6 +2023,16 @@
 "part": "u6-man5",
 "en": "Three and three: the two sides are equal!",
 "vi": "Ba và ba: hai bên bằng nhau rồi!"
+},
+{
+"part": "u6-man5",
+"en": "The left side has more. That is not fair! Move one to the right side.",
+"vi": "Bên trái có nhiều hơn. Chưa đều! Con chuyển một cái sang cho bên phải nhé."
+},
+{
+"part": "u6-man5",
+"en": "the right side has more. That is not fair! Move one to The left side.",
+"vi": "bên phải có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Bên trái nhé."
 },
 {
 "part": "u6-man5",
@@ -4074,6 +4149,16 @@
 "part": "u6-man10",
 "en": "Three and three: equal!",
 "vi": "Ba và ba: bằng nhau!"
+},
+{
+"part": "u6-man10",
+"en": "The first jar has more. That is not fair! Move one to the second jar.",
+"vi": "Lọ thứ nhất có nhiều hơn. Chưa đều! Con chuyển một cái sang cho lọ thứ hai nhé."
+},
+{
+"part": "u6-man10",
+"en": "the second jar has more. That is not fair! Move one to The first jar.",
+"vi": "lọ thứ hai có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Lọ thứ nhất nhé."
 },
 {
 "part": "u6-man10",
