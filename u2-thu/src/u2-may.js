@@ -375,10 +375,13 @@ async function u2page(L,i,old){ const P=u2resolve(L,i), sc=u2scene(P); RUN.u2.pg
   await u2turn(sc); return sc }
 /** the recorded voice of Unit 2 (voice/<lang>.json, groups u2-chung and u2-man<li>): the index first (the trial never asks for it
     otherwise), then the shared lines and the first file of the chapter; the rest of the chapter loads while the child plays */
-async function u2voice(li){ if(FAST||HASH==='time'||(inDev()&&DEV.mute)) return; try{ const set=vSet(isVi()?'vi':'en'); VOICE.active=set;
+async function u2voice(li){ if(FAST||HASH==='time'||(inDev()&&DEV.mute)) return;
+  // a slow network (measured on slow 4G: 7 s): after 0.7 s a small "loading" note shows on the empty page, so the screen is never blank without a word
+  let note=null; const tm=setTimeout(()=>{ const c=$('#card'); if(c&&!c.children.length){ note=el(`<div class="u2wait"><span><i></i><i></i><i></i></span><b>${isVi()?'Đang tải giọng nói…':'Loading the voice…'}</b></div>`); c.append(note) } },700);
+  try{ const set=vSet(isVi()?'vi':'en'); VOICE.active=set;
     await Promise.race([voiceInit(set),rawWait(6000)]); const P=(VOICE.idx[set]||{}).p; if(!P||!P['u2-man'+li]) return;
     const need=[...new Set([...(P['u2-chung']||[]),...P['u2-man'+li].slice(0,1)])], rest=[...P['u2-man'+li].slice(1),...(P['u2-man'+(li+1)]||[]).slice(0,1)];
-    await Promise.race([vFetchList(set,need),rawWait(8000)]); vFetchList(set,rest) }catch(e){} }
+    await Promise.race([vFetchList(set,need),rawWait(8000)]); vFetchList(set,rest) }catch(e){} finally{ clearTimeout(tm); if(note) note.remove() } }
 /** is the whole chapter recorded? (then it plays the recordings; else the device voice reads all of it: never a mix) */
 function u2allRecorded(L){ try{ const set=vSet(isVi()?'vi':'en'); if(!VOICE.idx[set]) return false; const lines=u2lines(L); return lines.length>0&&lines.every(l=>!!vEntry(set,u2clean(isVi()?l.vi:l.en),false,l.who&&l.who!=='C'&&l.who!=='P'?l.who:false)) }catch(e){ return false } }
 /** every line of a chapter: [{who,en,vi}] (also used to write voice/pending-unit2.json and the pages in docs/) */
