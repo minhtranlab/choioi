@@ -7,7 +7,7 @@ U7.L[1]=U7.withTram({key:'xe-tai',en:'All Aboard the Truck',vi:'Lên xe tải',b
  bye:[['C','Next: a boat on the river.','Tiếp theo: một chiếc thuyền trên sông.']],
  pages:[
  {t:'doc',n:'Xe tải chờ bên vịnh',bg:D,go:1,cast:[...KIDS],props:[pip(50,'pip'),XE],
-  say:[['C','The truck waits on the road by the bay.','Xe tải chờ trên con đường bên vịnh.'],['Lam','Time to say goodbye, Fern Bay!','Tới lúc tạm biệt Vịnh Dương Xỉ rồi!']]},
+  say:[['C','The truck waits on the road by the cove.','Xe tải chờ trên con đường bên vịnh.'],['Lam','Time to say goodbye, Fern Cove!','Tới lúc tạm biệt Vịnh Dương Xỉ rồi!']]},
  {t:'doc',n:'Pip cũng đi thành phố',bg:D,cast:[...KIDS],props:[pip(50,'pip-vui'),XE],pre:[['sfx','pip'],['cls','pip','u7hop',800]],
   say:[['C','Pip is coming to the city, too!','Pip cũng được đi thành phố!'],['Na','Look, Pip feels excited!','Nhìn kìa, Pip thấy hào hứng lắm!']]},
  {t:'lam',n:'Ôn: I feel ___ when ___ (chuyện gì, cảm xúc nào)',bg:T,cast:[['Ben',14,4,{w:15}],['Na',30,4,{w:15}]],props:[pip(54,'pip'),MUM],

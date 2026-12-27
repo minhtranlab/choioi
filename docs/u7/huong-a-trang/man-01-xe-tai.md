@@ -9,9 +9,9 @@ Trạm theo dữ liệu: khi không có dữ liệu, màn này lấy `cam-xuc`. 
 
 ## Trang 1 · Đọc · Xe tải chờ bên vịnh
 
-- **Chồi:** The truck waits on the road by the bay.  
+- **Chồi:** The truck waits on the road by the cove.  
   *Xe tải chờ trên con đường bên vịnh.*
-- **Lam:** Time to say goodbye, Fern Bay!  
+- **Lam:** Time to say goodbye, Fern Cove!  
   *Tới lúc tạm biệt Vịnh Dương Xỉ rồi!*
 - → **Bé lật trang.**
 

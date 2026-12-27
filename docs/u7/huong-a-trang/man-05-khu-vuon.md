@@ -18,8 +18,8 @@ Trạm theo dữ liệu: khi không có dữ liệu, màn này lấy `cay-can`. 
 
 ## Trang 2 · Đọc · Hạt của mẹ Pip đã nở hoa, một cây bị héo
 
-- **Chồi:** It grew from one of the big seeds from Pip’s mum.  
-  *Nó mọc lên từ một hạt to mà mẹ Pip tặng.*
+- **Chồi:** It grew from the big seed from Pip’s mum.  
+  *Nó mọc lên từ hạt to mà mẹ Pip tặng.*
 - **Na:** But one little plant hangs down: it is so dry.  
   *Nhưng có một cây con rũ xuống: nó khô quá.*
 - → **Bé lật trang.**

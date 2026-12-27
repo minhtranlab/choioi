@@ -1,15 +1,15 @@
-/* MÀN 0 · Vịnh Dương Xỉ, buổi sáng (Morning at Fern Bay)
+/* MÀN 0 · Vịnh Dương Xỉ, buổi sáng (Morning at Fern Cove)
    📖 ý tưởng làm "My Book" và làm bìa: tên bé, chữ đầu của tên, màu bìa, một hình dán
    🔁 cầm sách đúng: bìa trước, mở sách (PH.01) · đếm 6 trang, 7 lá thư (NUM.06) · xếp số 1–6 (NUM.12) · thiếu số nào (NUM.14) · tìm tên mình (PH.04) · tô chữ đầu của tên (WR.05) · mặt số 7 (NUM.07)
    Nối Unit 6 (Hướng A): sáng hôm sau Đêm Đom Đóm, Sổ Vé còn trang trắng, mẹ Pip bảo làm thành sách. */
 (()=>{ const {A,KIDS,PL,pip,SK,pgNum,swatch}=U7.H, V='vinh', T='vinh-phang', MUM=['me','do/me-pip-vui',85,4,28,{z:2}], PX=[12,27,42,57,72,87], MIX=[3,6,1,5,2,4];
  const PW=8.5, blank=PX.map((x,i)=>['p'+(i+1),pgNum(0),x,3,PW]), mixed=MIX.map((n,i)=>['p'+n,pgNum(n),PX[i],3,PW]), row=b=>[1,2,3,4,5,6].map(n=>['p'+n,pgNum(n),PX[n-1],b,PW]);
-U7.L[0]={key:'vinh-sang',en:'Morning at Fern Bay',vi:'Buổi sáng ở Vịnh Dương Xỉ',bg0:'vinh',
+U7.L[0]={key:'vinh-sang',en:'Morning at Fern Cove',vi:'Buổi sáng ở Vịnh Dương Xỉ',bg0:'vinh',
  clue:['sach:bia','The cover of My Book!','Bìa cuốn sách của con!'],
  bye:[['C','Next: all aboard the truck!','Tiếp theo: lên xe tải nào!']],
  pages:[
  {t:'doc',n:'Sáng hôm sau Đêm Đom Đóm',bg:V,go:1,cast:[...KIDS,PL(48)],props:[pip(62,'pip-vui'),MUM],
-  say:[['C','Good morning, Fern Bay!','Chào buổi sáng, Vịnh Dương Xỉ!'],['Lam','The Firefly Night was so much fun!','Đêm Đom Đóm vui quá là vui!']]},
+  say:[['C','Good morning, Fern Cove!','Chào buổi sáng, Vịnh Dương Xỉ!'],['Lam','The Firefly Night was so much fun!','Đêm Đom Đóm vui quá là vui!']]},
  {t:'doc',n:'Sổ Vé còn trang trắng',bg:V,cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',36,4,{w:15,pose:'cam-do'}],PL(48)],props:[['so','do/so-ve',36,14,6.5,{z:4,on:'ben'}],pip(62,'pip'),MUM],
   say:[['Ben','Look, the Ticket Book still has empty pages.','Nhìn này, Sổ Vé vẫn còn mấy trang trắng.'],['Mum','Then make a book about your year!','Vậy các con làm một cuốn sách về cả năm đi!']]},
  {t:'xem',n:'Tối nay diễn ở nhà hát',bg:V,cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',36,4,{w:15,pose:'cam-do'}],PL(48)],props:[['so','do/so-ve',36,14,6.5,{z:4,on:'ben'}],pip(62,'pip'),MUM],
@@ -35,7 +35,7 @@ U7.L[0]={key:'vinh-sang',en:'Morning at Fern Bay',vi:'Buổi sáng ở Vịnh D�
  {t:'lam',n:'Bìa: chọn màu và chọn một hình',bg:T,cast:[],props:[['bia','sach:bia',50,6,40]],
   do:[{k:'choose',key:'col',show:'bia',cards:[[swatch('#F2676B')],[swatch('#FFD21F')],[swatch('#58B592')],[swatch('#B58BE0')]],vals:['do','vang','xanh','tim'],cmd:['Which colour do you like? Choose one for your cover!','Con thích màu nào? Con chọn một màu cho bìa nhé!']},
    {k:'choose',key:'st',show:'bia',auto:1,cards:[['do/pip-vui'],['do/mat-troi'],['do/tim'],['do/buom']],vals:['do/pip-vui','do/mat-troi','do/tim','do/buom'],cmd:['Now choose a picture for it!','Giờ con chọn một hình cho bìa nhé!'],pr:['What a beautiful cover!','Bìa sách đẹp quá!']}]},
- {t:'lam',n:'Bìa: ký bằng chữ đầu của tên',bg:T,cast:[],props:[],do:{k:'sign',sks:[SK('E.WR.02'),SK('E.WR.07')],done:[['do',()=>{ u7B().cover.sign=1; save() }]]}},
+ {t:'lam',n:'Bìa: ký bằng cả tên',bg:T,cast:[],props:[],do:{k:'sign',sks:[SK('E.WR.02'),SK('E.WR.07')],done:[['do',()=>{ u7B().cover.sign=1; save() }]]}},
  {t:'xem',n:'Cảnh hài: Pip cũng "ký tên" bằng bàn chân',funny:1,bg:T,cast:[['Na',12,4,{w:15}],PL(26)],props:[['bun','do/vung-bun',50,3,26,{on:'*'}],['la','do/la-to',80,3,26,{on:'*'}],['dc','do/dau-chan-bun',80,7,9,{hide:1,on:'la',z:3}],pip(34,'pip')],
   anim:[['say','C','Pip wants to sign, too.','Pip cũng muốn ký tên.'],['mv','pip',50,5,500,{arc:8}],['par',[['sfx','splash'],['cls','pip','u7hop',500]]],['mv','pip',80,6,600,{arc:14}],['sfx','thump'],['mv','pip',64,4,500,{arc:10}],['show','dc'],
    ['say','P','Foot! Foot!','Chân! Chân!'],['par',[['face','na','excited'],['pose','na','vo-tay',900],['sfx','giggle']]],['say','Na','Pip signs with a muddy foot!','Pip ký tên bằng bàn chân lấm bùn kìa!']]},

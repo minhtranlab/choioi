@@ -27,7 +27,7 @@ Các file trong thư mục này do `tools/u7/xuat.py` viết ra từ chính dữ
 
 | Màn | Tên | Số trang (Đọc / Xem / Làm) | Học gì | File |
 |---|---|---|---|---|
-| 0 | Buổi sáng ở Vịnh Dương Xỉ · Morning at Fern Bay | 16 (5 / 3 / 8) | 📖 ý tưởng làm "My Book" và làm bìa: tên bé, chữ đầu của tên, màu bìa, một hình dán | [man-00-vinh-sang.md](man-00-vinh-sang.md) |
+| 0 | Buổi sáng ở Vịnh Dương Xỉ · Morning at Fern Cove | 16 (5 / 3 / 8) | 📖 ý tưởng làm "My Book" và làm bìa: tên bé, chữ đầu của tên, màu bìa, một hình dán | [man-00-vinh-sang.md](man-00-vinh-sang.md) |
 | 1 | Lên xe tải · All Aboard the Truck | 15 (5 / 2 / 8), trong đó 1 trạm theo dữ liệu | 📖 My Book trang 1: "I feel ___." · ⭐ thử thách (tuỳ chọn): thấy bạn buồn thì giúp (FEEL.06) | [man-01-xe-tai.md](man-01-xe-tai.md) |
 | 2 | Thuyền trên sông · A Boat on the River | 15 (5 / 2 / 8), trong đó 1 trạm theo dữ liệu | 📖 My Book trang 2: "I see with my eyes." · ⭐ thử thách (tuỳ chọn): ghép âm c-a-t = cat (PH.12) | [man-02-thuyen.md](man-02-thuyen.md) |
 | 3 | Bữa trưa ở nhà ga · Lunch at the Station | 15 (5 / 2 / 8), trong đó 1 trạm theo dữ liệu | 📖 My Book trang 3: "I like ___." · ⭐ thử thách (tuỳ chọn): món từ cây hay từ con vật (FOOD.06) · xếp hai nhóm, nhóm nào nhiều hơn (SORT.07) | [man-03-nha-ga.md](man-03-nha-ga.md) |

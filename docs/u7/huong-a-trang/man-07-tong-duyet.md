@@ -771,7 +771,7 @@ Kỹ năng: `L2.E.LS.08`, `L2.M.POS.02`, `L2.M.POS.05`
 - Nếu chọn sai · **Chồi:** Not yet! First the morning, next the afternoon, last the night.  
   *Chưa đúng! Trước tiên là buổi sáng, tiếp theo là buổi chiều, cuối cùng là buổi tối.*
 - → **Bé chạm theo thứ tự.**
-- **Chồi:** First, in the morning, we made the cover at the bay.  
+- **Chồi:** First, in the morning, we made the cover at the cove.  
   *Trước tiên, buổi sáng, mình làm bìa sách ở vịnh.*
 - → **Bé chạm theo thứ tự.**
 - **Chồi:** Next, in the afternoon, we rode the train.  

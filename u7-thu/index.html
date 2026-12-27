@@ -1091,6 +1091,10 @@ html.tv .wrap-kid:not(.map) .ptip{display:none}
 .maptitle.t2{background:#9B6BD0}
 .mapnext{position:absolute;right:14px;bottom:14px;z-index:4;display:flex;align-items:center;gap:6px;border:4px solid var(--pl);border-radius:16px;background:#FFF4DC;box-shadow:3px 4px 0 var(--pl);padding:6px 12px 6px 8px;font:900 clamp(14px,1.8vw,19px) Nunito,sans-serif;color:var(--pl);cursor:pointer;animation:cbob 2.4s ease-in-out infinite}
 .mapnext svg{width:46px;height:auto}.mapnext.back{left:14px;right:auto;animation:none}
+/* Unit 2 (phiếu #27): the way in from the map of Unit 1: a button, and a signpost at the end of the trail */
+.mapnext.calm{animation:none}
+.u2sign{position:absolute;z-index:4;width:clamp(66px,9vw,92px);border:0;background:none;padding:0;cursor:pointer;line-height:0;-webkit-tap-highlight-color:transparent}
+.u2sign svg{width:100%;height:auto;display:block;overflow:visible}.u2sign:active{translate:0 2px}
 .node.locked.soon2 .ico{filter:none;opacity:.95}
 
 /* ---------- parent buttons on the home screen (hold 1 s) ---------- */
@@ -3214,7 +3218,7 @@ function vWantPart(...names){ if(FAST||HASH==='time') return; try{ voiceWant(); 
 const VCACHE=new Map();
 const rawWait=ms=>new Promise(r=>setTimeout(r,ms));
 /** where a line is: a kid's line (Lam, Na, Ben) in the kid's own voice is keyed "@…" (then it plays as is); else Chồi's recording */
-const VOICE_WHO=['Lam','Na','Ben','Bac'];
+const VOICE_WHO=['Lam','Na','Ben','Bac','CoBa','DiSau','BacTu','CoNam','Me','Mum','Pip'];
 function vEntry(set,text,slow,kid){ const I=VOICE.idx[set]; if(!I) return null; const ks=[...vKeys(text,slow),...(slow?vKeys(text,false):[])];   // slow first, then the usual speed
   const find=pre=>{ for(const k of ks){ const e=I.c[vHash(pre+k)]; if(e) return e } return null };
   // 22/10: each friend has a voice of their own: '@Lam:…', '@Na:…', '@Ben:…', the crane driver '@Bac:…'; then the shared kids' voice '@…'; then Chồi's (raised a little)
@@ -7440,15 +7444,21 @@ function drawMap(){
     setTimeout(()=>{ ch.classList.remove('nojump'); void ch.offsetWidth; ch.classList.add('hopping'); at(cur); SFX.pop(); setTimeout(()=>{ ch.classList.remove('hopping'); nd.classList.remove('opening'); SFX.chime() },950) },700) }
   else at(MAP_PAGE?0:cur);
   if(!Object.keys(done).length&&!MAP_PAGE){ const p=pts[cur]; pm.insertAdjacentHTML('beforeend',`<div class="maphand" style="left:${p.x}px;top:${p.y+R*.5}px">${ICON.hand}</div>`) }
-  // after Treasure Island: a button to the next map, and one back
-  if(done[LEVELS-1]||MAP_PAGE){ const nb=el(`<button class="mapnext stk${MAP_PAGE?' back':''}" aria-label="${MAP_PAGE?'Về bản đồ cũ':'Bản đồ mới'}">${MAPNEXT_ICON(!!MAP_PAGE)}<b>${MAP_PAGE?'Map 1':'New map'}</b></button>`); pm.append(nb);
-    // put it in a corner of the map where it covers no place, no label and no compass
-    { const pr=pm.getBoundingClientRect(), bw=nb.offsetWidth, bh=nb.offsetHeight, m=16;
-      const busy=[...pm.querySelectorAll('.node,.lbl,.mapchoi,.maptitle,.mcompass')].map(e=>e.getBoundingClientRect()).map(r=>({x:r.left-pr.left-6,y:r.top-pr.top-6,w:r.width+12,h:r.height+12}));
-      const cand=[[W-bw-m,H-bh-m],[m,H-bh-m],[W-bw-m,m],[m,m],[(W-bw)/2,H-bh-m],[(W-bw)/2,m],[m,(H-bh)/2],[W-bw-m,(H-bh)/2]];
-      const hit=([x,y])=>busy.reduce((t,r)=>t+Math.max(0,Math.min(x+bw,r.x+r.w)-Math.max(x,r.x))*Math.max(0,Math.min(y+bh,r.y+r.h)-Math.max(y,r.y)),0);
-      const best=cand.map(c=>[c,hit(c)]).sort((a,b)=>a[1]-b[1])[0][0]; nb.style.left=best[0]+'px'; nb.style.top=best[1]+'px'; nb.style.right='auto'; nb.style.bottom='auto' }
-    nb.onclick=()=>{ SFX.pop(); MAP_PAGE=MAP_PAGE?0:1; drawMap(); if(MAP_PAGE) say('A new map! New places are coming soon.','Một tấm bản đồ mới! Những nơi mới sắp mở rồi.',{gap:0,q:false}).catch(()=>{}) } }
+  // Unit 2 (phiếu #27, 27/12): always open. A signpost at the end of the trail and a button on the map both lead to u2-thu/ (the trial keeps its own
+  // progress; the child's name and the language go along). The old "New map" page (MAP_PAGE, "coming soon") is no longer reached.
+  if(!MAP_PAGE){ const goU2=()=>{ SFX.pop(); const nm=S.child&&S.child.name?'&ten='+encodeURIComponent(S.child.name):''; setTimeout(()=>{ location.href='u2-thu/?lang='+(isVi()?'vi':'en')+nm },160) };
+    const pr=pm.getBoundingClientRect(), m=16, busy=[...pm.querySelectorAll('.node,.lbl,.mapchoi,.maptitle,.mcompass')].map(e=>e.getBoundingClientRect()).map(r=>({x:r.left-pr.left-6,y:r.top-pr.top-6,w:r.width+12,h:r.height+12}));
+    const hitOf=(bw,bh)=>([x,y])=>busy.reduce((t,r)=>t+Math.max(0,Math.min(x+bw,r.x+r.w)-Math.max(x,r.x))*Math.max(0,Math.min(y+bh,r.y+r.h)-Math.max(y,r.y)),0);
+    const fit=(e,cand)=>{ const bw=e.offsetWidth, bh=e.offsetHeight, inside=cand.map(([x,y])=>[Math.max(m,Math.min(W-bw-m,x)),Math.max(m,Math.min(H-bh-m,y))]), hit=hitOf(bw,bh);
+      const best=inside.map(c=>[c,hit(c)]).sort((a,b)=>a[1]-b[1])[0][0]; e.style.left=best[0]+'px'; e.style.top=best[1]+'px'; e.style.right='auto'; e.style.bottom='auto'; busy.push({x:best[0]-6,y:best[1]-6,w:bw+12,h:bh+12}) };
+    // the signpost stands by the last place of the trail (the side that covers nothing)
+    const sp=el(`<button class="u2sign stk" id="unit2Sign" aria-label="Unit 2: The Footprint Trail"><svg viewBox="0 0 92 84" aria-hidden="true"><rect x="41" y="30" width="10" height="50" rx="3" fill="#B5733E" stroke="#3A1B49" stroke-width="3.5"/><path d="M6 8 H70 L88 25 L70 42 H6Z" fill="#FFD21F" stroke="#3A1B49" stroke-width="4" stroke-linejoin="round"/><text x="40" y="32" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="19" fill="#3A1B49">Unit 2</text><path d="M30 80 H62" stroke="#3A1B49" stroke-width="4" stroke-linecap="round"/></svg></button>`); pm.append(sp);
+    { const lp=pts[pts.length-1], sw=sp.offsetWidth, sh=sp.offsetHeight; fit(sp,[[lp.x+R*1.25,lp.y-sh*.5],[lp.x-R*1.25-sw,lp.y-sh*.5],[lp.x-sw/2,lp.y-R*1.3-sh],[lp.x-sw/2,lp.y+R*1.6],[lp.x+R*1.1,lp.y-R*1.2-sh],[lp.x-R*1.1-sw,lp.y-R*1.2-sh]]) }
+    sp.onclick=goU2;
+    // the button: in a corner of the map where it covers no place, no label and no compass (it bobs once Treasure Island is done)
+    const nb=el(`<button class="mapnext stk${done[LEVELS-1]?'':' calm'}" id="unit2Btn" aria-label="Unit 2: The Footprint Trail">${MAPNEXT_ICON(false)}<b>Unit 2</b></button>`); pm.append(nb);
+    { const bw=nb.offsetWidth, bh=nb.offsetHeight; fit(nb,[[W-bw-m,H-bh-m],[m,H-bh-m],[W-bw-m,m],[m,m],[(W-bw)/2,H-bh-m],[(W-bw)/2,m],[m,(H-bh)/2],[W-bw-m,(H-bh)/2]]) }
+    nb.onclick=goU2 }
   if(MAP_PAGE){ pm.querySelectorAll('.node').forEach(b=>b.onclick=()=>{ b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); SFX.soft(); say('Coming soon! Tap the back button to go to your first map.','Sắp mở rồi! Con chạm nút quay lại để về tấm bản đồ đầu tiên nhé.',{gap:0,q:false}).catch(()=>{}) }); return }
   pm.querySelectorAll('.node').forEach(b=>b.onclick=()=>{ const i=+b.dataset.i;
     if(b.classList.contains('locked')){ b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); SFX.soft(); const cb=pm.querySelector('.node.cur'); if(cb){ cb.classList.remove('nudge'); void cb.offsetWidth; cb.classList.add('nudge') } return }
@@ -12376,7 +12386,7 @@ async function u7tapAll(els,onTap,{inOrder=false,kind='tap',think=false}={}){ co
 U7.lastW=-1e9; const u7burstW=()=>{ const now=performance.now(); if(now-U7.lastW<1500*Math.max(.05,SPEED)) return true; U7.lastW=now; return false };
 const u7lab=(m,id)=>m?(Array.isArray(m)?m:m[id]):null;
 /* lines the frame itself says (for voice/pending-unit7.json) */
-U7.SIGN_T=[['Trace the first letter of your name, from the green dot!','Con tô chữ đầu của tên mình nhé, bắt đầu từ chấm xanh!'],['Sign the friend card: trace your letter!','Con ký tên lên thẻ bạn thú nhé: tô chữ của con!'],['You wrote the first letter of your name!','Con viết được chữ đầu của tên mình rồi!']];
+U7.SIGN_T=[['Sign your book: trace your name, from the green dot!','Con ký tên lên cuốn sách nhé: tô tên mình, bắt đầu từ chấm xanh!'],['Sign your book: trace your name!','Con ký tên lên cuốn sách nhé: tô tên của con!'],['You wrote your name!','Con viết được tên mình rồi!']];
 U7.COMMON=[['C','Listen!','Con nghe nhé!'],['C','Try again!','Con thử lại nhé!'],['C','Turn the page!','Con lật trang nhé!'],['C','Tap the microphone, and say it!','Con chạm vào micro rồi nói nhé!'],['C','Let’s say it together!','Mình cùng nói nhé!'],['C','Listen! That’s you!','Nghe này, giọng của con đấy!'],
   ['C','This is your name! Tap your name.','Đây là tên của con! Con chạm vào tên mình nhé.'],['C','Now tap your name!','Giờ con chạm vào tên mình nhé!'],['C','That is a friend’s name.','Đó là tên của một bạn khác.'],['C','You found your name!','Con tìm ra tên mình rồi!'],['C','You looked again, and found your name!','Con nhìn lại và tìm ra tên mình rồi!'],
   ['P','Hello! Hello!','Xin chào! Xin chào!'],['Lam','Hi! I’m Lam!','Chào bạn! Mình là Lam!'],['Na','Hi! I’m Na!','Chào bạn! Mình là Na!'],['Ben','Hi! I’m Ben!','Chào bạn! Mình là Ben!'],['C','Keep your finger on it. Hold, hold, hold!','Con giữ ngón tay thật lâu nhé. Giữ, giữ, giữ!'],
@@ -12421,7 +12431,7 @@ const U7DO={
     const tags=plates.map((p,i)=>{ const t=el(`<div class="u7num" style="position:absolute;right:auto;top:auto;left:${u7pos(p).x}%;bottom:${u7pos(p).b+(D.numUp||24)}%;translate:-50% 0;min-width:9cqh;height:9cqh;font-size:6cqh">0</div>`); sc.box.append(t); return t });
     const count=i=>[...where.values()].filter(v=>v===i).length, upd=()=>tags.forEach((t,i)=>{ t.textContent=count(i) });
     const put=async(t,z)=>{ const i=plates.indexOf(z); if(i<0) return false; where.set(t,i); const k=count(i)-1, zp=u7pos(z), sp=D.spread||3.6; setOff(t,0,0); await u7mv(t,zp.x+((k%3)-1)*sp,zp.b+(D.lift||5)+Math.floor(k/3)*sp*.8,280,{arc:4}); SFX.pop(); upd();
-      if(where.size===items.length){ const a=count(0), b=count(1); if(a===b) g.done(); else { tries++; boing(); const more=a>b?0:1, N=D.names; say(`${N[more][0]} has more. That is not fair! Move one to ${N[1-more][0]}.`,`${N[more][1]} có nhiều hơn. Chưa đều! Con chuyển một cái sang cho ${N[1-more][1]} nhé.`,{gap:0,q:true,react:true}).catch(()=>{}) } } return true };
+      if(where.size===items.length){ const a=count(0), b=count(1); if(a===b) g.done(); else { tries++; boing(); const more=a>b?0:1, N=D.names; say(...u7shareLine(N,more),{gap:0,q:true,react:true}).catch(()=>{}) } } return true };
     holdPlace(sc.box,items,()=>plates,{put}); items.forEach(t=>{ t.dataset.live='1' });
     const hh=u7hint(()=>items.find(x=>!where.has(x)),{kind:'place',zones:()=>plates});
     if(AUTO) (async()=>{ const bad=u7wrongNow(); for(const [k,t] of items.entries()){ await u7wait(u7kidMs()); if(!RUN||RUN.aborted) return; t.click(); await u7wait(160); plates[bad&&k===items.length-1?(k+1)%2:k%2].click(); await u7wait(420*SPEED+120) }
@@ -12496,12 +12506,15 @@ const U7DO={
     els.forEach(e=>e.addEventListener('click',h));
     if(AUTO) (async()=>{ await u7wait(u7kidMs()); if(u7wrongNow()&&els.length>1){ els[els.length-1].click(); await u7wait(u7kidMs()+1700*SPEED) } for(let q=0;q<400&&k<els.length;q++){ if(!RUN||RUN.aborted) return; els[k].click(); await u7wait(u7kidMs()) } })();
     try{ await g.p }finally{ stop(); unpinHand(); els.forEach(e=>{ e.removeEventListener('click',h); delete e.dataset.live; if(!D.keepMark) e.classList.remove('counted') }) } if(wrong===0) u7rec(D.sk,D.c||'order',true); RUN.u7.first=wrong===0 },
-  /* sign: the first letter of the child's own name (WR.05, the same habit as Unit 3), on a card. Chồi never reads the name. {at, size} */
-  async sign(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), ch=u7initial(me), G=u7chu(ch)||u7chu('B'), n=u7S().signs||0, k=D.size||.56, [cx,cy]=D.at||[50,34], M=p=>[cx+(p[0]-50)*k/2,cy+(p[1]-58)*k/1.4];
-    const card=el(`<div class="u7signcard" style="left:${cx}%;top:${cy}%"><b><span>${esc(me.slice(0,1))}</span>${esc(me.slice(1))}</b></div>`); card.dataset.on='*'; sc.box.append(card);
+  /* sign: the child's whole name, letter by letter (WR.07: Unit 5 grew the signature from the first letter to the whole name, Unit 6 kept it whole; phiếu #27: Unit 7 too),
+     on a card. The first letter a capital, the others small, no marks (Ánh → Anh), at most 6 letters. Chồi never reads the name. {at, size} */
+  async sign(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), LT=u7nameLetters(me).slice(0,6), N=LT.length, n=u7S().signs||0;
+    const k=Math.min(D.size||.56,150/(62*N)), adv=62*k/2, [cx,cy]=D.at||[50,34], x0=cx-adv*(N-1)/2, cut=LT[N-1].i+1;
+    const card=el(`<div class="u7signcard" style="left:${cx}%;top:${cy}%;width:${Math.max(34,adv*N+14).toFixed(1)}%"><b><span>${esc(me.slice(0,cut))}</span>${esc(me.slice(cut))}</b></div>`); card.dataset.on='*'; sc.box.append(card);
     const ask=n===0?U7.SIGN[0]:U7.SIGN[1]; RUN.qfn=()=>say(ask[0],ask[1],{replay:true}); await say(ask[0],ask[1],{q:true});
-    for(const st of G){ chk(); await U7DO.trace(sc,{path:st.p.map(M),smooth:!!st.s,col:'#C2315A',keepLine:1}); await sleep(160) }
-    u7rec('L2.E.WR.05','sign',true); u7S().signs=n+1; save() ; await u7praise(U7.SIGN[2],true) },
+    for(const [j,L] of LT.entries()){ const G=u7chu(L.ch)||u7chu('B'), M=p=>[x0+adv*j+(p[0]-50)*k/2,cy+(p[1]-58)*k/1.4];
+      for(const st of G){ chk(); await U7DO.trace(sc,{path:st.p.map(M),smooth:!!st.s,col:'#C2315A',keepLine:1}); await sleep(160) } }
+    u7rec('L2.E.WR.07','name:all',true); u7S().signs=n+1; save() ; await u7praise(U7.SIGN[2],true) },
   /* name: find your own name in print (PH.04). Chồi never reads the name. {others:[names]} */
   async name(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), first=!u7S().names, pool=(D.others||['Lam','Polly','Ben','Na']).filter(n=>n.toLowerCase()!==me.toLowerCase()), names=first?[me]:shuffle([me,...shuffle(pool).slice(0,2)]);
     const row=el('<div class="u7row top"></div>'); const opts=names.map(n=>{ const b=el(`<button class="u7opt wide u7name">${esc(n)}</button>`); row.append(b); return b }); sc.pg.append(row);
@@ -12556,13 +12569,16 @@ async function u7voice(li){ if(FAST||HASH==='time'||(inDev()&&DEV.mute)) return;
 /** is the whole chapter recorded? (then it plays the recordings; else the device voice reads all of it: never a mix) */
 function u7allRecorded(L){ try{ const set=vSet(isVi()?'vi':'en'); if(!VOICE.idx[set]) return false; const lines=u7lines(L); return lines.length>0&&lines.every(l=>!!vEntry(set,u7clean(isVi()?l.vi:l.en),false,l.who&&l.who!=='C'&&l.who!=='P'?l.who:false)) }catch(e){ return false } }
 /** every line of a chapter: [{who,en,vi}] (also used to write voice/pending-unit7.json and the pages in docs/) */
+/* lines put together while playing (also listed by u7lines, for the recorded voice; voice/tools/cau_ghep.py looks for these two patterns) */
+const u7shareLine=(N,more)=>[`${N[more][0]} has more. That is not fair! Move one to ${N[1-more][0]}.`,`${N[more][1]} có nhiều hơn. Chưa đều! Con chuyển một cái sang cho ${N[1-more][1]} nhé.`];
+const u7likeLine=who=>[`You said it, just like ${who}!`,`Con nói giống hệt ${who}!`];   // the app says: `You said it, just like ${D.who}!`
 function u7lines(L){ if(L.build) L.build(L,true); const out=[], add=(who,en,vi)=>{ if(en) out.push({who:who||'C',en:u7clean(en),vi:u7clean(vi||'')}) }, ops=a=>{ for(const o of a||[]){ if(o[0]==='say') add(o[1],o[2],o[3]); if(o[0]==='par'||o[0]==='seq') ops(o[1]) } };
   const pair=(p,who)=>{ if(p) add(who,p[0],p[1]) };
   for(const P of L.pages){ (P.say||[]).forEach(l=>add(l[0],l[1],l[2])); ops(P.pre); ops(P.anim); ops(P.after);
     for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ pair(d.cmd); ops(d.pre); ops(Array.isArray(d.then)?d.then:null); ops(d.done); pair(d.pr); if(d.pr&&d.pr[0].startsWith('You ')) pair(again(d.pr)); (d.end||[]).forEach(l=>add(l[0],l[1],l[2])); pair(d.ask); pair(d.first); pair(d.second); pair(d.third); pair(d.few); pair(d.many);
       for(const R of d.rounds||[]){ pair(R.ask); pair(R.pr); if(R.pr&&R.pr[0].startsWith('You ')) pair(again(R.pr)); ops(R.pre); ops(R.then); (R.lab||[]).forEach(x=>pair(x)) }
       (d.lab||[]).forEach(x=>pair(x)); if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair(x));
-      Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.anim) ops(d.anim); if(U7X[d.k]&&U7X[d.k].lines) U7X[d.k].lines(d,add) }
+      Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.k==='share'&&d.names) for(const m of [0,1]){ const J=u7shareLine(d.names,m); add('C',J[0],J[1]) } if(d.k==='mic'&&d.who&&d.model){ const J=u7likeLine(d.who); add('C',J[0],J[1]) } if(d.anim) ops(d.anim); if(U7X[d.k]&&U7X[d.k].lines) U7X[d.k].lines(d,add) }
     if(P.opt){ pair(U7.STAR[0]); pair(U7.STAR[1]) } }
   if(L.clue) add('C',L.clue[1],L.clue[2]); const R=U7.RW&&U7.RW[U7.L.indexOf(L)]; if(R){ pair(R.cmd); pair(R.pr) } if(L.bye) L.bye.forEach(l=>add(l[0],l[1],l[2])); if(L.build) L.build(L);
   return out }
@@ -12728,6 +12744,33 @@ function u7chuSVG(ch){ const G=u7chu(ch); if(!G) return `<svg viewBox="0 0 60 60
 
 /* Unit 4: chữ s, a, t, p trên thẻ và biển của Unit 4 lấy đúng nét của Unit 3 (lưới 100 × 140 → khung 60 × 64 của U7.GLY) */
 ['s','a','t','p'].forEach(ch=>{ U7.GLY[ch]=U7CHU[ch].map(st=>st.p.map(q=>[+((q[0]-50)*.4+30).toFixed(1),+((q[1]-100)*.4+44).toFixed(1)])) });
+/* phiếu #27 (U7-2): the cover of My Book is signed with the whole name, as in Unit 5 and 6 (WR.07). The small letters b…z are the strokes of Unit 6 (u6-thu/src/chu.js), copied. */
+Object.assign(U7CHU,{
+ b:[{s:1,p:[[32,15],[32,60],[32,100],[32,64],[42,53],[56,51],[68,60],[71,76],[66,92],[54,100],[42,98],[32,88]]}],
+ c:[{s:1,p:[[68,61],[56,51],[42,52],[32,62],[29,76],[32,90],[42,99],[56,100],[68,91]]}],
+ d:[{s:1,p:[[69,61],[56,51],[40,52],[30,64],[29,83],[38,97],[52,100],[64,92],[69,78],[69,40],[69,15],[69,60],[69,100]]}],
+ e:[{s:1,p:[[31,76],[50,76],[69,74],[66,60],[54,51],[40,53],[31,64],[30,80],[36,94],[50,100],[64,96],[70,88]]}],
+ f:[{s:1,p:[[70,22],[62,15],[52,17],[47,28],[47,60],[47,100]]},{s:0,p:[[30,52],[66,52]]}],
+ g:[{s:1,p:[[69,61],[56,51],[40,52],[30,64],[29,83],[38,97],[52,100],[64,92],[69,78],[69,52],[69,100],[69,120],[62,133],[48,136],[36,130]]}],
+ h:[{s:1,p:[[32,15],[32,60],[32,100],[32,68],[42,55],[55,51],[66,58],[69,72],[69,100]]}],
+ i:[{s:0,p:[[50,52],[50,100]]},{s:0,p:[[50,31],[50,32]]}],
+ j:[{s:1,p:[[56,52],[56,100],[56,120],[50,132],[38,136],[28,130]]},{s:0,p:[[56,31],[56,32]]}],
+ k:[{s:0,p:[[32,15],[32,100]]},{s:0,p:[[66,52],[32,78],[68,100]]}],
+ l:[{s:0,p:[[50,15],[50,100]]}],
+ m:[{s:1,p:[[18,52],[18,100],[18,66],[26,55],[37,51],[47,58],[50,70],[50,100],[50,66],[58,55],[69,51],[79,58],[82,70],[82,100]]}],
+ n:[{s:1,p:[[32,52],[32,100],[32,68],[42,55],[55,51],[66,58],[69,72],[69,100]]}],
+ o:[{s:1,p:[[50,51],[37,55],[30,68],[30,84],[37,96],[50,100],[63,96],[70,84],[70,68],[63,55],[50,51]]}],
+ q:[{s:1,p:[[69,61],[56,51],[40,52],[30,64],[29,83],[38,97],[52,100],[64,92],[69,78],[69,52],[69,100],[69,136]]}],
+ r:[{s:1,p:[[34,52],[34,100],[34,70],[42,57],[54,51],[66,55]]}],
+ u:[{s:1,p:[[31,52],[31,80],[35,94],[47,100],[60,95],[69,82],[69,52],[69,80],[69,100]]}],
+ v:[{s:0,p:[[28,52],[50,100],[72,52]]}],
+ w:[{s:0,p:[[18,52],[34,100],[50,62],[66,100],[82,52]]}],
+ x:[{s:0,p:[[30,52],[70,100]]},{s:0,p:[[70,52],[30,100]]}],
+ y:[{s:0,p:[[30,52],[50,98]]},{s:0,p:[[70,52],[50,98],[38,128],[30,136]]}],
+ z:[{s:0,p:[[30,52],[70,52],[30,100],[70,100]]}],
+});
+/** the letters of a name that can be traced: the first one a capital, the others small; marks are taken off (Ánh → A, n, h), đ is traced as d. [{ch, i: its place in the name}] */
+function u7nameLetters(name){ const out=[], n=String(name||'').trim(); let i=0; for(const c of n){ const at=i; i+=c.length; let b=(c==='Đ'||c==='đ')?(out.length?'d':'Đ'):c.normalize('NFD').replace(/[\u0300-\u036f]/g,''); if(b!=='Đ'){ if(!/^[A-Za-z]$/.test(b)) continue; b=out.length?b.toLowerCase():b.toUpperCase() } out.push({ch:b,i:at}) } return out.length?out:[{ch:'B',i:0}] }
 
 /* =========================================================
    UNIT 7 · "My Book", bài thử thách (ngôi sao), ôn theo dữ liệu của bé        (phiếu #15, 24/12)
@@ -12753,11 +12796,11 @@ function u7stk(art,x,y,w){ const s=u7art(art); if(!s) return ''; const m=s.match
 const u7fit=(t,max,big)=>Math.min(big,max/Math.max(1,String(t).length)*1.75).toFixed(1);
 /** one page of the book as a picture, 120 × 90. n: 'bia' (cover) · 1…6 (a page for each unit) · 7 (the friends' page) · 'sao' (the challenge stars) · 'dong' (the closed book) */
 function u7bookArt(n){ const B=u7B(), PL='#3A1B49', F='font-family="Nunito,Arial Rounded MT Bold,Arial,sans-serif"', name=(S.child&&S.child.name||'').trim();
-  if(n==='bia'||n==='dong'){ const c=U7COL[B.cover.col]||'#5DB7E8', ini=B.cover.sign?u7initial(name):'';
+  if(n==='bia'||n==='dong'){ const c=U7COL[B.cover.col]||'#5DB7E8', signed=!!(B.cover.sign&&name);   // phiếu #27: the cover is signed with the whole name (before: the first letter in a circle)
     const body=`<rect x="1" y="1" width="118" height="88" rx="6" fill="${c}" stroke="${PL}" stroke-width="1.8"/><rect x="1" y="1" width="13" height="88" rx="5" fill="#fff" opacity=".35"/><path d="M14 2 V88" stroke="${PL}" stroke-width="1.2" stroke-dasharray="3 3" opacity=".5"/>
       <rect x="24" y="9" width="86" height="24" rx="6" fill="#fff" stroke="${PL}" stroke-width="1.4"/><text x="67" y="26" text-anchor="middle" ${F} font-weight="900" font-size="15" fill="${PL}">My Book</text>
-      ${B.cover.st?u7stk(B.cover.st,48,57,34):''}${ini?`<circle cx="92" cy="56" r="15" fill="#fff" stroke="${PL}" stroke-width="1.4"/><text x="92" y="63.5" text-anchor="middle" ${F} font-weight="900" font-size="21" fill="#C2315A">${esc(ini)}</text>`:''}
-      ${name?`<text x="67" y="84" text-anchor="middle" ${F} font-weight="900" font-size="${u7fit(name,80,9)}" fill="${PL}">${esc(name)}</text>`:''}`;
+      ${B.cover.st?u7stk(B.cover.st,48,57,34):''}${signed?`<rect x="70" y="44" width="44" height="24" rx="7" fill="#fff" stroke="${PL}" stroke-width="1.4"/><text x="92" y="${(56+ +u7fit(name,40,14)*.36).toFixed(1)}" text-anchor="middle" ${F} font-weight="900" font-size="${u7fit(name,40,14)}" fill="#C2315A">${esc(name)}</text>`:''}
+      ${name&&!signed?`<text x="67" y="84" text-anchor="middle" ${F} font-weight="900" font-size="${u7fit(name,80,9)}" fill="${PL}">${esc(name)}</text>`:''}`;
     return n==='bia'?`<svg viewBox="0 0 120 90">${body}</svg>`:`<svg viewBox="0 0 126 98"><path d="M8 96 H124 V10 H118 V90 H8Z" fill="#fff" stroke="${PL}" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 92 H120 M12 94.5 H122" stroke="#C9BBD2" stroke-width=".8"/>${body}</svg>` }
   if(n==='sao'){ const ks=Object.keys(B.badge||{}), P=[[20,34],[40,34],[60,34],[80,34],[100,34],[20,62],[40,62],[60,62],[80,62],[100,62]];
     return `<svg viewBox="0 0 120 90"><rect x="1" y="1" width="118" height="88" rx="5" fill="#FFF8E6" stroke="${PL}" stroke-width="1.6"/><text x="60" y="16" text-anchor="middle" ${F} font-weight="900" font-size="9" fill="${PL}">★ ${ks.length} / 10</text>${P.map((p,i)=>`<path transform="translate(${p[0]} ${p[1]}) scale(.9)" d="M0 -10 L3 -3.4 L10 -3 L4.6 1.6 L6.4 8.6 L0 4.8 L-6.4 8.6 L-4.6 1.6 L-10 -3 L-3 -3.4Z" fill="${i<ks.length?'#FFD21F':'#fff'}" stroke="${PL}" stroke-width="1.4" stroke-linejoin="round" ${i<ks.length?'':'stroke-dasharray="2 2" opacity=".55"'}/>`).join('')}</svg>` }
@@ -13050,18 +13093,18 @@ U7.H=(()=>{ const W={cho:13,meo:10,chim:8,ca:9,bo:18,heo:12,ngua:19,'vit-me':10,
    {ok:3,c:'ltr12:o',pre:[['cls','cam','u7hop',600]],ask:['And which letter does orange start with?','Còn “orange” bắt đầu bằng chữ nào?'],pr:['You labelled the orange: o!','Con ghi chữ cho quả cam rồi: chữ “o”!'],then:[['tag',null,84,30,'o',99999,'o']]}]}}));
 })();
 
-/* MÀN 0 · Vịnh Dương Xỉ, buổi sáng (Morning at Fern Bay)
+/* MÀN 0 · Vịnh Dương Xỉ, buổi sáng (Morning at Fern Cove)
    📖 ý tưởng làm "My Book" và làm bìa: tên bé, chữ đầu của tên, màu bìa, một hình dán
    🔁 cầm sách đúng: bìa trước, mở sách (PH.01) · đếm 6 trang, 7 lá thư (NUM.06) · xếp số 1–6 (NUM.12) · thiếu số nào (NUM.14) · tìm tên mình (PH.04) · tô chữ đầu của tên (WR.05) · mặt số 7 (NUM.07)
    Nối Unit 6 (Hướng A): sáng hôm sau Đêm Đom Đóm, Sổ Vé còn trang trắng, mẹ Pip bảo làm thành sách. */
 (()=>{ const {A,KIDS,PL,pip,SK,pgNum,swatch}=U7.H, V='vinh', T='vinh-phang', MUM=['me','do/me-pip-vui',85,4,28,{z:2}], PX=[12,27,42,57,72,87], MIX=[3,6,1,5,2,4];
  const PW=8.5, blank=PX.map((x,i)=>['p'+(i+1),pgNum(0),x,3,PW]), mixed=MIX.map((n,i)=>['p'+n,pgNum(n),PX[i],3,PW]), row=b=>[1,2,3,4,5,6].map(n=>['p'+n,pgNum(n),PX[n-1],b,PW]);
-U7.L[0]={key:'vinh-sang',en:'Morning at Fern Bay',vi:'Buổi sáng ở Vịnh Dương Xỉ',bg0:'vinh',
+U7.L[0]={key:'vinh-sang',en:'Morning at Fern Cove',vi:'Buổi sáng ở Vịnh Dương Xỉ',bg0:'vinh',
  clue:['sach:bia','The cover of My Book!','Bìa cuốn sách của con!'],
  bye:[['C','Next: all aboard the truck!','Tiếp theo: lên xe tải nào!']],
  pages:[
  {t:'doc',n:'Sáng hôm sau Đêm Đom Đóm',bg:V,go:1,cast:[...KIDS,PL(48)],props:[pip(62,'pip-vui'),MUM],
-  say:[['C','Good morning, Fern Bay!','Chào buổi sáng, Vịnh Dương Xỉ!'],['Lam','The Firefly Night was so much fun!','Đêm Đom Đóm vui quá là vui!']]},
+  say:[['C','Good morning, Fern Cove!','Chào buổi sáng, Vịnh Dương Xỉ!'],['Lam','The Firefly Night was so much fun!','Đêm Đom Đóm vui quá là vui!']]},
  {t:'doc',n:'Sổ Vé còn trang trắng',bg:V,cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',36,4,{w:15,pose:'cam-do'}],PL(48)],props:[['so','do/so-ve',36,14,6.5,{z:4,on:'ben'}],pip(62,'pip'),MUM],
   say:[['Ben','Look, the Ticket Book still has empty pages.','Nhìn này, Sổ Vé vẫn còn mấy trang trắng.'],['Mum','Then make a book about your year!','Vậy các con làm một cuốn sách về cả năm đi!']]},
  {t:'xem',n:'Tối nay diễn ở nhà hát',bg:V,cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',36,4,{w:15,pose:'cam-do'}],PL(48)],props:[['so','do/so-ve',36,14,6.5,{z:4,on:'ben'}],pip(62,'pip'),MUM],
@@ -13087,7 +13130,7 @@ U7.L[0]={key:'vinh-sang',en:'Morning at Fern Bay',vi:'Buổi sáng ở Vịnh D�
  {t:'lam',n:'Bìa: chọn màu và chọn một hình',bg:T,cast:[],props:[['bia','sach:bia',50,6,40]],
   do:[{k:'choose',key:'col',show:'bia',cards:[[swatch('#F2676B')],[swatch('#FFD21F')],[swatch('#58B592')],[swatch('#B58BE0')]],vals:['do','vang','xanh','tim'],cmd:['Which colour do you like? Choose one for your cover!','Con thích màu nào? Con chọn một màu cho bìa nhé!']},
    {k:'choose',key:'st',show:'bia',auto:1,cards:[['do/pip-vui'],['do/mat-troi'],['do/tim'],['do/buom']],vals:['do/pip-vui','do/mat-troi','do/tim','do/buom'],cmd:['Now choose a picture for it!','Giờ con chọn một hình cho bìa nhé!'],pr:['What a beautiful cover!','Bìa sách đẹp quá!']}]},
- {t:'lam',n:'Bìa: ký bằng chữ đầu của tên',bg:T,cast:[],props:[],do:{k:'sign',sks:[SK('E.WR.02'),SK('E.WR.07')],done:[['do',()=>{ u7B().cover.sign=1; save() }]]}},
+ {t:'lam',n:'Bìa: ký bằng cả tên',bg:T,cast:[],props:[],do:{k:'sign',sks:[SK('E.WR.02'),SK('E.WR.07')],done:[['do',()=>{ u7B().cover.sign=1; save() }]]}},
  {t:'xem',n:'Cảnh hài: Pip cũng "ký tên" bằng bàn chân',funny:1,bg:T,cast:[['Na',12,4,{w:15}],PL(26)],props:[['bun','do/vung-bun',50,3,26,{on:'*'}],['la','do/la-to',80,3,26,{on:'*'}],['dc','do/dau-chan-bun',80,7,9,{hide:1,on:'la',z:3}],pip(34,'pip')],
   anim:[['say','C','Pip wants to sign, too.','Pip cũng muốn ký tên.'],['mv','pip',50,5,500,{arc:8}],['par',[['sfx','splash'],['cls','pip','u7hop',500]]],['mv','pip',80,6,600,{arc:14}],['sfx','thump'],['mv','pip',64,4,500,{arc:10}],['show','dc'],
    ['say','P','Foot! Foot!','Chân! Chân!'],['par',[['face','na','excited'],['pose','na','vo-tay',900],['sfx','giggle']]],['say','Na','Pip signs with a muddy foot!','Pip ký tên bằng bàn chân lấm bùn kìa!']]},
@@ -13109,7 +13152,7 @@ U7.L[1]=U7.withTram({key:'xe-tai',en:'All Aboard the Truck',vi:'Lên xe tải',b
  bye:[['C','Next: a boat on the river.','Tiếp theo: một chiếc thuyền trên sông.']],
  pages:[
  {t:'doc',n:'Xe tải chờ bên vịnh',bg:D,go:1,cast:[...KIDS],props:[pip(50,'pip'),XE],
-  say:[['C','The truck waits on the road by the bay.','Xe tải chờ trên con đường bên vịnh.'],['Lam','Time to say goodbye, Fern Bay!','Tới lúc tạm biệt Vịnh Dương Xỉ rồi!']]},
+  say:[['C','The truck waits on the road by the cove.','Xe tải chờ trên con đường bên vịnh.'],['Lam','Time to say goodbye, Fern Cove!','Tới lúc tạm biệt Vịnh Dương Xỉ rồi!']]},
  {t:'doc',n:'Pip cũng đi thành phố',bg:D,cast:[...KIDS],props:[pip(50,'pip-vui'),XE],pre:[['sfx','pip'],['cls','pip','u7hop',800]],
   say:[['C','Pip is coming to the city, too!','Pip cũng được đi thành phố!'],['Na','Look, Pip feels excited!','Nhìn kìa, Pip thấy hào hứng lắm!']]},
  {t:'lam',n:'Ôn: I feel ___ when ___ (chuyện gì, cảm xúc nào)',bg:T,cast:[['Ben',14,4,{w:15}],['Na',30,4,{w:15}]],props:[pip(54,'pip'),MUM],
@@ -13293,7 +13336,7 @@ U7.L[5]=U7.withTram({key:'khu-vuon',en:'The Garden at the Playground',vi:'Khu v�
  {t:'doc',n:'Về tới sân chơi',bg:S0,go:1,cast:TEAM,props:POTS,
   say:[['C','The train stops in the city, near the playground.','Tàu dừng trong thành phố, gần sân chơi.'],['Lam','Our garden: the big sunflower is taller than me!','Khu vườn của tụi mình: bông hướng dương to còn cao hơn cả mình!']]},
  {t:'doc',n:'Hạt của mẹ Pip đã nở hoa, một cây bị héo',bg:S0,cast:TEAM,props:POTS,
-  say:[['C','It grew from one of the big seeds from Pip’s mum.','Nó mọc lên từ một hạt to mà mẹ Pip tặng.'],['Na','But one little plant hangs down: it is so dry.','Nhưng có một cây con rũ xuống: nó khô quá.']]},
+  say:[['C','It grew from the big seed from Pip’s mum.','Nó mọc lên từ hạt to mà mẹ Pip tặng.'],['Na','But one little plant hangs down: it is so dry.','Nhưng có một cây con rũ xuống: nó khô quá.']]},
  {t:'lam',n:'Ôn: hoa, lá, thân, rễ',bg:'vuon-cat',de:'bốn phần của một cái cây',cast:[],props:[['re','do/bp-re',50,19.4,17,{on:'*'}],['than','do/bp-than',50,34,3.6,{on:'*',z:3}],['cuong','<svg viewBox="0 0 40 6"><path d="M2 3 H38" stroke="#3FA35B" stroke-width="3.4" stroke-linecap="round"/></svg>',53.5,45.4,4,{on:'*'}],['la','do/bp-la',61.6,43,15,{on:'*'}],   /* the leaf sits clear of the stem's touch area (small iPad); a little stalk joins them */
   ['hoa','do/bp-hoa',50,61,14,{on:'*',z:3}]],
   do:{k:'pick',opts:['hoa','la','than','re'],sk:SK('W.PLANT.01'),lab:[['That is the flower.','Đó là bông hoa.'],['That is a leaf.','Đó là chiếc lá.'],['That is the stem.','Đó là thân cây.'],['That is the root.','Đó là rễ cây.']],rounds:[
@@ -13400,7 +13443,7 @@ U7.L[7]=U7.withTram({key:'tong-duyet',en:'Getting Ready at the Theatre',vi:'Tổ
   say:[['C','Now the team practises the story of the day.','Giờ cả đội tập kể lại chuyện của ngày hôm nay.'],['Lam','What came first?','Chuyện gì xảy ra trước tiên nhỉ?']]},
  {t:'lam',n:'Ôn: kể lại một ngày theo tranh (sáng, chiều, tối)',bg:T,cast:[],props:[['chieu','do/the-chieu',20,6,22],['toi','do/the-toi',50,6,22],['sang','do/the-sang',80,6,22]],
   do:{k:'order',ids:['sang','chieu','toi'],sk:SK('E.LS.08'),sks:[SK('M.POS.02'),SK('M.POS.05')],c:'retell:day',cmd:['Tell the story of today. Tap first the morning, next the afternoon, last the night!','Con kể lại chuyện hôm nay nhé. Chạm trước tiên là buổi sáng, tiếp theo là buổi chiều, cuối cùng là buổi tối!'],bad:['Not yet! First the morning, next the afternoon, last the night.','Chưa đúng! Trước tiên là buổi sáng, tiếp theo là buổi chiều, cuối cùng là buổi tối.'],
-   each:{sang:['First, in the morning, we made the cover at the bay.','Trước tiên, buổi sáng, mình làm bìa sách ở vịnh.'],chieu:['Next, in the afternoon, we rode the train.','Tiếp theo, buổi chiều, mình đi tàu hoả.'],toi:['Last, at night, we are at the theatre.','Cuối cùng, buổi tối, mình ở nhà hát.']},
+   each:{sang:['First, in the morning, we made the cover at the cove.','Trước tiên, buổi sáng, mình làm bìa sách ở vịnh.'],chieu:['Next, in the afternoon, we rode the train.','Tiếp theo, buổi chiều, mình đi tàu hoả.'],toi:['Last, at night, we are at the theatre.','Cuối cùng, buổi tối, mình ở nhà hát.']},
    then:{sang:[['cls','sang','u7hop',500]],chieu:[['cls','chieu','u7hop',500]],toi:[['cls','toi','u7hop',500]]},pr:['Morning, afternoon, night: you told the whole day!','Sáng, chiều, tối: con kể được cả một ngày rồi!']}},
  {tram:{top:1,skip:1,bg:T}},
  {t:'lam',n:'Ôn: tả cuốn sách bằng hai câu',bg:T,cast:[['Na',12,4,{w:15}]],props:[['bia','sach:dong',40,6,26]],

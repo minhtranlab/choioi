@@ -249,7 +249,7 @@ async function u7tapAll(els,onTap,{inOrder=false,kind='tap',think=false}={}){ co
 U7.lastW=-1e9; const u7burstW=()=>{ const now=performance.now(); if(now-U7.lastW<1500*Math.max(.05,SPEED)) return true; U7.lastW=now; return false };
 const u7lab=(m,id)=>m?(Array.isArray(m)?m:m[id]):null;
 /* lines the frame itself says (for voice/pending-unit7.json) */
-U7.SIGN_T=[['Trace the first letter of your name, from the green dot!','Con tô chữ đầu của tên mình nhé, bắt đầu từ chấm xanh!'],['Sign the friend card: trace your letter!','Con ký tên lên thẻ bạn thú nhé: tô chữ của con!'],['You wrote the first letter of your name!','Con viết được chữ đầu của tên mình rồi!']];
+U7.SIGN_T=[['Sign your book: trace your name, from the green dot!','Con ký tên lên cuốn sách nhé: tô tên mình, bắt đầu từ chấm xanh!'],['Sign your book: trace your name!','Con ký tên lên cuốn sách nhé: tô tên của con!'],['You wrote your name!','Con viết được tên mình rồi!']];
 U7.COMMON=[['C','Listen!','Con nghe nhé!'],['C','Try again!','Con thử lại nhé!'],['C','Turn the page!','Con lật trang nhé!'],['C','Tap the microphone, and say it!','Con chạm vào micro rồi nói nhé!'],['C','Let’s say it together!','Mình cùng nói nhé!'],['C','Listen! That’s you!','Nghe này, giọng của con đấy!'],
   ['C','This is your name! Tap your name.','Đây là tên của con! Con chạm vào tên mình nhé.'],['C','Now tap your name!','Giờ con chạm vào tên mình nhé!'],['C','That is a friend’s name.','Đó là tên của một bạn khác.'],['C','You found your name!','Con tìm ra tên mình rồi!'],['C','You looked again, and found your name!','Con nhìn lại và tìm ra tên mình rồi!'],
   ['P','Hello! Hello!','Xin chào! Xin chào!'],['Lam','Hi! I’m Lam!','Chào bạn! Mình là Lam!'],['Na','Hi! I’m Na!','Chào bạn! Mình là Na!'],['Ben','Hi! I’m Ben!','Chào bạn! Mình là Ben!'],['C','Keep your finger on it. Hold, hold, hold!','Con giữ ngón tay thật lâu nhé. Giữ, giữ, giữ!'],
@@ -294,7 +294,7 @@ const U7DO={
     const tags=plates.map((p,i)=>{ const t=el(`<div class="u7num" style="position:absolute;right:auto;top:auto;left:${u7pos(p).x}%;bottom:${u7pos(p).b+(D.numUp||24)}%;translate:-50% 0;min-width:9cqh;height:9cqh;font-size:6cqh">0</div>`); sc.box.append(t); return t });
     const count=i=>[...where.values()].filter(v=>v===i).length, upd=()=>tags.forEach((t,i)=>{ t.textContent=count(i) });
     const put=async(t,z)=>{ const i=plates.indexOf(z); if(i<0) return false; where.set(t,i); const k=count(i)-1, zp=u7pos(z), sp=D.spread||3.6; setOff(t,0,0); await u7mv(t,zp.x+((k%3)-1)*sp,zp.b+(D.lift||5)+Math.floor(k/3)*sp*.8,280,{arc:4}); SFX.pop(); upd();
-      if(where.size===items.length){ const a=count(0), b=count(1); if(a===b) g.done(); else { tries++; boing(); const more=a>b?0:1, N=D.names; say(`${N[more][0]} has more. That is not fair! Move one to ${N[1-more][0]}.`,`${N[more][1]} có nhiều hơn. Chưa đều! Con chuyển một cái sang cho ${N[1-more][1]} nhé.`,{gap:0,q:true,react:true}).catch(()=>{}) } } return true };
+      if(where.size===items.length){ const a=count(0), b=count(1); if(a===b) g.done(); else { tries++; boing(); const more=a>b?0:1, N=D.names; say(...u7shareLine(N,more),{gap:0,q:true,react:true}).catch(()=>{}) } } return true };
     holdPlace(sc.box,items,()=>plates,{put}); items.forEach(t=>{ t.dataset.live='1' });
     const hh=u7hint(()=>items.find(x=>!where.has(x)),{kind:'place',zones:()=>plates});
     if(AUTO) (async()=>{ const bad=u7wrongNow(); for(const [k,t] of items.entries()){ await u7wait(u7kidMs()); if(!RUN||RUN.aborted) return; t.click(); await u7wait(160); plates[bad&&k===items.length-1?(k+1)%2:k%2].click(); await u7wait(420*SPEED+120) }
@@ -369,12 +369,15 @@ const U7DO={
     els.forEach(e=>e.addEventListener('click',h));
     if(AUTO) (async()=>{ await u7wait(u7kidMs()); if(u7wrongNow()&&els.length>1){ els[els.length-1].click(); await u7wait(u7kidMs()+1700*SPEED) } for(let q=0;q<400&&k<els.length;q++){ if(!RUN||RUN.aborted) return; els[k].click(); await u7wait(u7kidMs()) } })();
     try{ await g.p }finally{ stop(); unpinHand(); els.forEach(e=>{ e.removeEventListener('click',h); delete e.dataset.live; if(!D.keepMark) e.classList.remove('counted') }) } if(wrong===0) u7rec(D.sk,D.c||'order',true); RUN.u7.first=wrong===0 },
-  /* sign: the first letter of the child's own name (WR.05, the same habit as Unit 3), on a card. Chồi never reads the name. {at, size} */
-  async sign(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), ch=u7initial(me), G=u7chu(ch)||u7chu('B'), n=u7S().signs||0, k=D.size||.56, [cx,cy]=D.at||[50,34], M=p=>[cx+(p[0]-50)*k/2,cy+(p[1]-58)*k/1.4];
-    const card=el(`<div class="u7signcard" style="left:${cx}%;top:${cy}%"><b><span>${esc(me.slice(0,1))}</span>${esc(me.slice(1))}</b></div>`); card.dataset.on='*'; sc.box.append(card);
+  /* sign: the child's whole name, letter by letter (WR.07: Unit 5 grew the signature from the first letter to the whole name, Unit 6 kept it whole; phiếu #27: Unit 7 too),
+     on a card. The first letter a capital, the others small, no marks (Ánh → Anh), at most 6 letters. Chồi never reads the name. {at, size} */
+  async sign(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), LT=u7nameLetters(me).slice(0,6), N=LT.length, n=u7S().signs||0;
+    const k=Math.min(D.size||.56,150/(62*N)), adv=62*k/2, [cx,cy]=D.at||[50,34], x0=cx-adv*(N-1)/2, cut=LT[N-1].i+1;
+    const card=el(`<div class="u7signcard" style="left:${cx}%;top:${cy}%;width:${Math.max(34,adv*N+14).toFixed(1)}%"><b><span>${esc(me.slice(0,cut))}</span>${esc(me.slice(cut))}</b></div>`); card.dataset.on='*'; sc.box.append(card);
     const ask=n===0?U7.SIGN[0]:U7.SIGN[1]; RUN.qfn=()=>say(ask[0],ask[1],{replay:true}); await say(ask[0],ask[1],{q:true});
-    for(const st of G){ chk(); await U7DO.trace(sc,{path:st.p.map(M),smooth:!!st.s,col:'#C2315A',keepLine:1}); await sleep(160) }
-    u7rec('L2.E.WR.05','sign',true); u7S().signs=n+1; save() ; await u7praise(U7.SIGN[2],true) },
+    for(const [j,L] of LT.entries()){ const G=u7chu(L.ch)||u7chu('B'), M=p=>[x0+adv*j+(p[0]-50)*k/2,cy+(p[1]-58)*k/1.4];
+      for(const st of G){ chk(); await U7DO.trace(sc,{path:st.p.map(M),smooth:!!st.s,col:'#C2315A',keepLine:1}); await sleep(160) } }
+    u7rec('L2.E.WR.07','name:all',true); u7S().signs=n+1; save() ; await u7praise(U7.SIGN[2],true) },
   /* name: find your own name in print (PH.04). Chồi never reads the name. {others:[names]} */
   async name(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), first=!u7S().names, pool=(D.others||['Lam','Polly','Ben','Na']).filter(n=>n.toLowerCase()!==me.toLowerCase()), names=first?[me]:shuffle([me,...shuffle(pool).slice(0,2)]);
     const row=el('<div class="u7row top"></div>'); const opts=names.map(n=>{ const b=el(`<button class="u7opt wide u7name">${esc(n)}</button>`); row.append(b); return b }); sc.pg.append(row);
@@ -429,13 +432,16 @@ async function u7voice(li){ if(FAST||HASH==='time'||(inDev()&&DEV.mute)) return;
 /** is the whole chapter recorded? (then it plays the recordings; else the device voice reads all of it: never a mix) */
 function u7allRecorded(L){ try{ const set=vSet(isVi()?'vi':'en'); if(!VOICE.idx[set]) return false; const lines=u7lines(L); return lines.length>0&&lines.every(l=>!!vEntry(set,u7clean(isVi()?l.vi:l.en),false,l.who&&l.who!=='C'&&l.who!=='P'?l.who:false)) }catch(e){ return false } }
 /** every line of a chapter: [{who,en,vi}] (also used to write voice/pending-unit7.json and the pages in docs/) */
+/* lines put together while playing (also listed by u7lines, for the recorded voice; voice/tools/cau_ghep.py looks for these two patterns) */
+const u7shareLine=(N,more)=>[`${N[more][0]} has more. That is not fair! Move one to ${N[1-more][0]}.`,`${N[more][1]} có nhiều hơn. Chưa đều! Con chuyển một cái sang cho ${N[1-more][1]} nhé.`];
+const u7likeLine=who=>[`You said it, just like ${who}!`,`Con nói giống hệt ${who}!`];   // the app says: `You said it, just like ${D.who}!`
 function u7lines(L){ if(L.build) L.build(L,true); const out=[], add=(who,en,vi)=>{ if(en) out.push({who:who||'C',en:u7clean(en),vi:u7clean(vi||'')}) }, ops=a=>{ for(const o of a||[]){ if(o[0]==='say') add(o[1],o[2],o[3]); if(o[0]==='par'||o[0]==='seq') ops(o[1]) } };
   const pair=(p,who)=>{ if(p) add(who,p[0],p[1]) };
   for(const P of L.pages){ (P.say||[]).forEach(l=>add(l[0],l[1],l[2])); ops(P.pre); ops(P.anim); ops(P.after);
     for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ pair(d.cmd); ops(d.pre); ops(Array.isArray(d.then)?d.then:null); ops(d.done); pair(d.pr); if(d.pr&&d.pr[0].startsWith('You ')) pair(again(d.pr)); (d.end||[]).forEach(l=>add(l[0],l[1],l[2])); pair(d.ask); pair(d.first); pair(d.second); pair(d.third); pair(d.few); pair(d.many);
       for(const R of d.rounds||[]){ pair(R.ask); pair(R.pr); if(R.pr&&R.pr[0].startsWith('You ')) pair(again(R.pr)); ops(R.pre); ops(R.then); (R.lab||[]).forEach(x=>pair(x)) }
       (d.lab||[]).forEach(x=>pair(x)); if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair(x));
-      Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.anim) ops(d.anim); if(U7X[d.k]&&U7X[d.k].lines) U7X[d.k].lines(d,add) }
+      Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.k==='share'&&d.names) for(const m of [0,1]){ const J=u7shareLine(d.names,m); add('C',J[0],J[1]) } if(d.k==='mic'&&d.who&&d.model){ const J=u7likeLine(d.who); add('C',J[0],J[1]) } if(d.anim) ops(d.anim); if(U7X[d.k]&&U7X[d.k].lines) U7X[d.k].lines(d,add) }
     if(P.opt){ pair(U7.STAR[0]); pair(U7.STAR[1]) } }
   if(L.clue) add('C',L.clue[1],L.clue[2]); const R=U7.RW&&U7.RW[U7.L.indexOf(L)]; if(R){ pair(R.cmd); pair(R.pr) } if(L.bye) L.bye.forEach(l=>add(l[0],l[1],l[2])); if(L.build) L.build(L);
   return out }

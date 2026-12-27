@@ -135,18 +135,18 @@
 },
 {
 "part": "u7-chung",
-"en": "Trace the first letter of your name, from the green dot!",
-"vi": "Con tô chữ đầu của tên mình nhé, bắt đầu từ chấm xanh!"
+"en": "Sign your book: trace your name, from the green dot!",
+"vi": "Con ký tên lên cuốn sách nhé: tô tên mình, bắt đầu từ chấm xanh!"
 },
 {
 "part": "u7-chung",
-"en": "Sign the friend card: trace your letter!",
-"vi": "Con ký tên lên thẻ bạn thú nhé: tô chữ của con!"
+"en": "Sign your book: trace your name!",
+"vi": "Con ký tên lên cuốn sách nhé: tô tên của con!"
 },
 {
 "part": "u7-chung",
-"en": "You wrote the first letter of your name!",
-"vi": "Con viết được chữ đầu của tên mình rồi!"
+"en": "You wrote your name!",
+"vi": "Con viết được tên mình rồi!"
 },
 {
 "part": "u7-chung",
@@ -245,7 +245,7 @@
 },
 {
 "part": "u7-man0",
-"en": "Good morning, Fern Bay!",
+"en": "Good morning, Fern Cove!",
 "vi": "Chào buổi sáng, Vịnh Dương Xỉ!"
 },
 {
@@ -264,7 +264,7 @@
 "part": "u7-man0",
 "en": "Then make a book about your year!",
 "vi": "Vậy các con làm một cuốn sách về cả năm đi!",
-"nguoiNoi": "mẹ Pip"
+"who": "Mum"
 },
 {
 "part": "u7-man0",
@@ -513,12 +513,12 @@
 },
 {
 "part": "u7-man1",
-"en": "The truck waits on the road by the bay.",
+"en": "The truck waits on the road by the cove.",
 "vi": "Xe tải chờ trên con đường bên vịnh."
 },
 {
 "part": "u7-man1",
-"en": "Time to say goodbye, Fern Bay!",
+"en": "Time to say goodbye, Fern Cove!",
 "vi": "Tới lúc tạm biệt Vịnh Dương Xỉ rồi!",
 "who": "Lam"
 },
@@ -1013,9 +1013,14 @@
 },
 {
 "part": "u7-man1",
+"en": "You said it, just like Lam!",
+"vi": "Con nói giống hệt Lam!"
+},
+{
+"part": "u7-man1",
 "en": "See you tonight, at the show!",
 "vi": "Hẹn tối nay gặp ở buổi diễn nhé!",
-"nguoiNoi": "mẹ Pip"
+"who": "Mum"
 },
 {
 "part": "u7-man1",
@@ -1694,6 +1699,11 @@
 "en": "Can I have eight bananas, please?",
 "vi": "Cho con xin tám quả chuối ạ?",
 "who": "Na"
+},
+{
+"part": "u7-chung",
+"en": "You said it, just like Na!",
+"vi": "Con nói giống hệt Na!"
 },
 {
 "part": "u7-man3",
@@ -2691,8 +2701,8 @@
 },
 {
 "part": "u7-man5",
-"en": "It grew from one of the big seeds from Pip’s mum.",
-"vi": "Nó mọc lên từ một hạt to mà mẹ Pip tặng."
+"en": "It grew from the big seed from Pip’s mum.",
+"vi": "Nó mọc lên từ hạt to mà mẹ Pip tặng."
 },
 {
 "part": "u7-man5",
@@ -3662,6 +3672,11 @@
 "who": "Ben"
 },
 {
+"part": "u7-chung",
+"en": "You said it, just like Ben!",
+"vi": "Con nói giống hệt Ben!"
+},
+{
 "part": "u7-man6",
 "en": "The bus stops in front of the theatre.",
 "vi": "Xe buýt dừng trước nhà hát."
@@ -3818,7 +3833,7 @@
 },
 {
 "part": "u7-man7",
-"en": "First, in the morning, we made the cover at the bay.",
+"en": "First, in the morning, we made the cover at the cove.",
 "vi": "Trước tiên, buổi sáng, mình làm bìa sách ở vịnh."
 },
 {
@@ -4061,7 +4076,7 @@
 "part": "u7-man8",
 "en": "What a wonderful book!",
 "vi": "Cuốn sách tuyệt quá!",
-"nguoiNoi": "mẹ Pip"
+"who": "Mum"
 },
 {
 "part": "u7-man8",
@@ -4089,7 +4104,7 @@
 "part": "u7-man8",
 "en": "Friends!",
 "vi": "Bạn bè!",
-"nguoiNoi": "Pip (tiếng đầu tiên Pip nói được)"
+"who": "Pip"
 },
 {
 "part": "u7-man8",
@@ -4168,7 +4183,7 @@
 "part": "u7-man8",
 "en": "You all grew so much this year, just like the little seeds.",
 "vi": "Năm nay các con lớn nhanh quá, y như những hạt giống nhỏ.",
-"nguoiNoi": "mẹ Pip"
+"who": "Mum"
 },
 {
 "part": "u7-man8",

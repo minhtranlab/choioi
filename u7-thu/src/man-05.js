@@ -11,7 +11,7 @@ U7.L[5]=U7.withTram({key:'khu-vuon',en:'The Garden at the Playground',vi:'Khu v�
  {t:'doc',n:'Về tới sân chơi',bg:S0,go:1,cast:TEAM,props:POTS,
   say:[['C','The train stops in the city, near the playground.','Tàu dừng trong thành phố, gần sân chơi.'],['Lam','Our garden: the big sunflower is taller than me!','Khu vườn của tụi mình: bông hướng dương to còn cao hơn cả mình!']]},
  {t:'doc',n:'Hạt của mẹ Pip đã nở hoa, một cây bị héo',bg:S0,cast:TEAM,props:POTS,
-  say:[['C','It grew from one of the big seeds from Pip’s mum.','Nó mọc lên từ một hạt to mà mẹ Pip tặng.'],['Na','But one little plant hangs down: it is so dry.','Nhưng có một cây con rũ xuống: nó khô quá.']]},
+  say:[['C','It grew from the big seed from Pip’s mum.','Nó mọc lên từ hạt to mà mẹ Pip tặng.'],['Na','But one little plant hangs down: it is so dry.','Nhưng có một cây con rũ xuống: nó khô quá.']]},
  {t:'lam',n:'Ôn: hoa, lá, thân, rễ',bg:'vuon-cat',de:'bốn phần của một cái cây',cast:[],props:[['re','do/bp-re',50,19.4,17,{on:'*'}],['than','do/bp-than',50,34,3.6,{on:'*',z:3}],['cuong','<svg viewBox="0 0 40 6"><path d="M2 3 H38" stroke="#3FA35B" stroke-width="3.4" stroke-linecap="round"/></svg>',53.5,45.4,4,{on:'*'}],['la','do/bp-la',61.6,43,15,{on:'*'}],   /* the leaf sits clear of the stem's touch area (small iPad); a little stalk joins them */
   ['hoa','do/bp-hoa',50,61,14,{on:'*',z:3}]],
   do:{k:'pick',opts:['hoa','la','than','re'],sk:SK('W.PLANT.01'),lab:[['That is the flower.','Đó là bông hoa.'],['That is a leaf.','Đó là chiếc lá.'],['That is the stem.','Đó là thân cây.'],['That is the root.','Đó là rễ cây.']],rounds:[

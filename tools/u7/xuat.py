@@ -72,14 +72,13 @@ seen = collections.OrderedDict()
 def add(part, who, en, vi):
     en = en.strip(); vi = (vi or '').strip()
     if not en: return
-    w = who if who in ('Lam', 'Na', 'Ben', 'Bac') else None; k = (w, en, vi)
+    w = who if who in ('Lam', 'Na', 'Ben', 'Bac', 'Mum', 'Pip') else None; k = (w, en, vi)   # phiếu #27: mẹ Pip, Pip ghi ở who như Unit 3–5 (trước đây ở nguoiNoi)
     if k in seen:
         if seen[k]['part'] != part: seen[k]['part'] = 'u7-chung'
         return
     o = {'part': part, 'en': en, 'vi': vi}
     if w: o['who'] = w
     if who == 'P': o['polly'] = True
-    if who in ('Mum', 'Pip'): o['nguoiNoi'] = {'Mum': 'mẹ Pip', 'Pip': 'Pip (tiếng đầu tiên Pip nói được)'}[who]
     if re.fullmatch(r'[a-z]… [a-z]… [a-z]\.', en): o['ghiChu'] = 'ghép âm: đọc từng ÂM rời (ví dụ /k/ /æ/ /t/), không đọc tên chữ'
     eng = re.findall(r'“([^”]+)”', vi)
     if eng: o['tiengAnhTrongCauViet'] = eng

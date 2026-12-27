@@ -1,4 +1,4 @@
-# Màn 0 · Buổi sáng ở Vịnh Dương Xỉ (Morning at Fern Bay)
+# Màn 0 · Buổi sáng ở Vịnh Dương Xỉ (Morning at Fern Cove)
 
 📖 ý tưởng làm "My Book" và làm bìa: tên bé, chữ đầu của tên, màu bìa, một hình dán
 🔁 cầm sách đúng: bìa trước, mở sách (PH.01) · đếm 6 trang, 7 lá thư (NUM.06) · xếp số 1–6 (NUM.12) · thiếu số nào (NUM.14) · tìm tên mình (PH.04) · tô chữ đầu của tên (WR.05) · mặt số 7 (NUM.07)
@@ -8,7 +8,7 @@ Thẻ cuối màn (trang sách vào sách): “The cover of My Book!” · *Bìa
 
 ## Trang 1 · Đọc · Sáng hôm sau Đêm Đom Đóm
 
-- **Chồi:** Good morning, Fern Bay!  
+- **Chồi:** Good morning, Fern Cove!  
   *Chào buổi sáng, Vịnh Dương Xỉ!*
 - **Lam:** The Firefly Night was so much fun!  
   *Đêm Đom Đóm vui quá là vui!*
@@ -130,14 +130,14 @@ Kỹ năng: `L2.E.PH.04`
   *Bìa sách đẹp quá!*
 - → **Bé lật trang.**
 
-## Trang 12 · Làm · Bìa: ký bằng chữ đầu của tên
+## Trang 12 · Làm · Bìa: ký bằng cả tên
 Kỹ năng: `L2.E.WR.05`, `L2.E.WR.02`, `L2.E.WR.07`
 
 - **Chồi:** Sign your book: trace your letter!  
   *Con ký tên lên cuốn sách nhé: tô chữ của con!*
 - → **Bé tô chữ đầu của tên mình.**
-- Khen · **Chồi:** You wrote the first letter of your name!  
-  *Con viết được chữ đầu của tên mình rồi!*
+- Khen · **Chồi:** You wrote your name!  
+  *Con viết được tên mình rồi!*
 - → **Bé lật trang.**
 
 ## Trang 13 · Xem · Cảnh hài: Pip cũng "ký tên" bằng bàn chân · cảnh hài
