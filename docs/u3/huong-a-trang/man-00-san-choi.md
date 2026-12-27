@@ -30,8 +30,8 @@ Kỹ năng: `L2.W.FEEL.01`
 
 - **Na:** I have a basket of fruit for you, Pip!  
   *Mình có một giỏ trái cây cho Pip đây!*
-- **Chồi:** Pip has never seen fruit before.  
-  *Pip chưa nhìn thấy trái cây bao giờ.*
+- **Chồi:** Pip loves fruit, but Pip does not know the names.  
+  *Pip thích trái cây lắm, nhưng Pip chưa biết tên các loại quả.*
 - → **Bé lật trang.**
 
 ## Trang 4 · Đọc · Mới: Ben hỏi giùm Pip "What is this?"
@@ -109,21 +109,21 @@ Kỹ năng: `L2.E.LS.05`
 - → **Bé nói vào micro.**
 - Khen · **Chồi:** Listen! That’s you!  
   *Nghe này, giọng của con đấy!*
-- **Na:** It is a mango!  
-  *Đó là quả xoài, “mango”!*
+- **Na:** It is a pear!  
+  *Đó là quả lê: “pear”!*
 - → **Bé lật trang.**
 
-## Trang 9 · Xem · Pip liếm quả xoài
+## Trang 9 · Xem · Pip liếm quả lê
 
-- **Chồi:** Pip licks the mango. Mmm!  
-  *Pip liếm quả xoài. Ưm, ngon quá!*
+- **Chồi:** Pip licks the pear. Mmm!  
+  *Pip liếm quả lê. Ưm, ngon quá!*
 - → **Bé lật trang.**
 
 ## Trang 10 · Làm · Ôn: Pip nếm bằng gì (lưỡi)
 Kỹ năng: `L2.W.BODY.03`
 
-- **Chồi:** Pip tastes the mango. What does Pip taste with?  
-  *Pip nếm quả xoài. Pip nếm bằng gì nhỉ?*
+- **Chồi:** Pip tastes the pear. What does Pip taste with?  
+  *Pip nếm quả lê. Pip nếm bằng gì nhỉ?*
 - Nếu chọn sai · **Chồi:** That is an ear.  
   *Đó là cái tai.*
 - Nếu chọn sai · **Chồi:** That is a nose.  

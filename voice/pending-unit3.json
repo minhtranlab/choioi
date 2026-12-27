@@ -191,8 +191,8 @@
 },
 {
 "part": "u3-man0",
-"en": "Pip has never seen fruit before.",
-"vi": "Pip chưa nhìn thấy trái cây bao giờ."
+"en": "Pip loves fruit, but Pip does not know the names.",
+"vi": "Pip thích trái cây lắm, nhưng Pip chưa biết tên các loại quả."
 },
 {
 "part": "u3-man0",
@@ -319,17 +319,22 @@
 },
 {
 "part": "u3-man0",
-"en": "It is a mango!",
-"vi": "Đó là quả xoài, “mango”!",
+"en": "It is a pear!",
+"vi": "Đó là quả lê: “pear”!",
 "who": "Na",
 "tiengAnhTrongCauViet": [
-"mango"
+"pear"
 ]
 },
 {
+"part": "u3-chung",
+"en": "You said it, just like Ben!",
+"vi": "Con nói giống hệt Ben!"
+},
+{
 "part": "u3-man0",
-"en": "Pip licks the mango. Mmm!",
-"vi": "Pip liếm quả xoài. Ưm, ngon quá!"
+"en": "Pip licks the pear. Mmm!",
+"vi": "Pip liếm quả lê. Ưm, ngon quá!"
 },
 {
 "part": "u3-man0",
@@ -343,8 +348,8 @@
 },
 {
 "part": "u3-man0",
-"en": "Pip tastes the mango. What does Pip taste with?",
-"vi": "Pip nếm quả xoài. Pip nếm bằng gì nhỉ?"
+"en": "Pip tastes the pear. What does Pip taste with?",
+"vi": "Pip nếm quả lê. Pip nếm bằng gì nhỉ?"
 },
 {
 "part": "u3-chung",
@@ -571,6 +576,11 @@
 "tiengAnhTrongCauViet": [
 "dragon fruit"
 ]
+},
+{
+"part": "u3-chung",
+"en": "You said it, just like Na!",
+"vi": "Con nói giống hệt Na!"
 },
 {
 "part": "u3-man1",
@@ -976,6 +986,11 @@
 "en": "They are all green.",
 "vi": "Tất cả đều màu xanh lá.",
 "who": "Lam"
+},
+{
+"part": "u3-chung",
+"en": "You said it, just like Lam!",
+"vi": "Con nói giống hệt Lam!"
 },
 {
 "part": "u3-man2",
@@ -1781,6 +1796,16 @@
 "part": "u3-man4",
 "en": "You looked again, and shared them fairly: three for Lam, and three for Na!",
 "vi": "Con nhìn lại và chia đều rồi: Lam ba ổ, Na ba ổ!"
+},
+{
+"part": "u3-man4",
+"en": "Lam has more. That is not fair! Move one to Na.",
+"vi": "Lam có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Na nhé."
+},
+{
+"part": "u3-man4",
+"en": "Na has more. That is not fair! Move one to Lam.",
+"vi": "Na có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Lam nhé."
 },
 {
 "part": "u3-man4",

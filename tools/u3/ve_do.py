@@ -11,6 +11,8 @@ def leaf(x, y, r=0, s=1, c='#3FA35B'): return f'<path transform="translate({x} {
 # ------------------------------------------------------------------ trái cây (fruit)
 APPLE = f'<path d="M22 14 C12 6 2 13 3 26 C4 38 12 45 18 43.6 C20 43 21 42.4 22 42.4 C23 42.4 24 43 26 43.6 C32 45 40 38 41 26 C42 13 32 6 22 14Z" fill="#E8404A" {S(2.2)}/><path d="M9 20 Q10 14 15 13" stroke="#FF9AA0" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M22 15 Q21.6 8 25.6 4" fill="none" stroke="#7A4A2A" stroke-width="2.6" stroke-linecap="round"/>' + leaf(25, 8.6, -14)
 do('tao', 44, 46, APPLE)
+# phiếu #27 (U3-1): the fruit Pip does not know in chapter 0 is a pear (Unit 2 has no pear; the mango and the strawberry were in Unit 2, the dragon fruit comes in chapter 1)
+do('le', 40, 50, f'<path d="M20 9 C13 9 12 17 12.6 22 C13 27 6 30 6 38 C6 45 12 48 20 48 C28 48 34 45 34 38 C34 30 27 27 27.4 22 C28 17 27 9 20 9Z" fill="#C9DD5A" {S(2.4)}/><path d="M20 10 Q20 5 24 3" fill="none" stroke="#8A5A2B" stroke-width="2.6" stroke-linecap="round"/><path d="M24 5 Q31 2 33 8 Q27 10 24 5Z" fill="#58B592" {S(1.8)}/><path d="M12 36 Q12 31 15.6 28" fill="none" stroke="#EEF5A8" stroke-width="2.6" stroke-linecap="round"/><circle cx="24" cy="38" r="1" fill="#9DB23C"/><circle cx="20" cy="42" r="1" fill="#9DB23C"/><circle cx="27" cy="33" r="1" fill="#9DB23C"/>')
 do('tao-xanh', 44, 46, APPLE.replace('#E8404A', '#9FD356').replace('#FF9AA0', '#D9F2A8'))
 def banana(c='#FFD93B', c2='#F2B705'):
     return (f'<path d="M6.4 8.6 Q8.6 3.4 13 6.6 Q22 27 47 19.4 Q52.4 18.6 52.6 22.6 Q33 39 12 24 Q4.6 17 6.4 8.6Z" fill="{c}" {S(2.2)}/>'

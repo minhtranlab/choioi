@@ -31,6 +31,8 @@ s = s[:m.start()] + "\n/* u3-thu: khởi động nằm ở phần Unit 3 bên d�
 sub("if(!FAST&&HASH!=='dev'&&HASH!=='time') setTimeout(voiceWant,200);", "/* u3-thu: giọng máy; gói giọng Unit 1 không tải trước */")
 # a quick tap on a thing to press and hold while the app plays by itself: there is no helping hand then (only met in the tests)
 sub('stopH.wrong();', 'stopH.wrong&&stopH.wrong();')
+# phiếu #27: the grown-ups, Pip's mum and Pip have voices of their own (keys "@CoBa:" + the line …, recorded by phiếu #16)
+sub("const VOICE_WHO=['Lam','Na','Ben','Bac'];", "const VOICE_WHO=['Lam','Na','Ben','Bac','CoBa','DiSau','BacTu','CoNam','Me','Mum','Pip'];")
 art = {}
 def load(p, base):
     k = os.path.relpath(p, base)[:-4].replace(os.sep, '/')
