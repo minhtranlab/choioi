@@ -15211,6 +15211,48 @@
 "who": "chồi",
 "g": "u2-man0"
 },
+"17ta7fs": {
+"k": "Cái đầu: “head”. Con chạm vào đầu của Lam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"pryccl": {
+"k": "Cánh tay: “arm”. Con chạm vào cánh tay của Lam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"1mez92k": {
+"k": "Cái chân: “leg”. Con chạm vào chân của Lam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"1kq6np5": {
+"k": "Đây là vai của Lam: “shoulder”. Con chạm vào vai của Lam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"o7ew5e": {
+"k": "Đây là đầu gối của Lam: “knee”. Con chạm vào đầu gối của Lam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"1ebgtb9": {
+"k": "Ngón chân của Lam ở trong giày: “toes”. Con chạm vào ngón chân của Lam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
 "1dbc5j1": {
 "k": "Dấu chân đi xuống một con suối.",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -15543,6 +15585,62 @@
 "1mx1lm2": {
 "k": "Ộp ộp! Bài nhạc vui quá!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man1",
+"who": "chồi",
+"g": "u2-man1"
+},
+"1al66wp": {
+"k": "Con chạm từng viên và đếm được sáu viên đá: “six”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man1",
+"who": "chồi",
+"g": "u2-man1"
+},
+"lzc21p": {
+"k": "Con nhìn lại và chạm từng viên và đếm được sáu viên đá: “six”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man1",
+"who": "chồi",
+"g": "u2-man1"
+},
+"15srxh7": {
+"k": "Sáu viên đá, thêm một viên nữa: “one more”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man1",
+"who": "chồi",
+"g": "u2-man1"
+},
+"1yv0m8h": {
+"k": "Con đếm được bảy viên đá: “seven”! Sáu thêm một là bảy.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man1",
+"who": "chồi",
+"g": "u2-man1"
+},
+"1d1hh0l": {
+"k": "Con nhìn lại và đếm được bảy viên đá: “seven”! Sáu thêm một là bảy.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man1",
+"who": "chồi",
+"g": "u2-man1"
+},
+"xjxgdm": {
+"k": "Cái ao tròn: “circle”. Con vẽ một vòng tròn quanh ao nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man1",
+"who": "chồi",
+"g": "u2-man1"
+},
+"1rrmif5": {
+"k": "Con suối uốn qua uốn lại: “curvy”. Con vẽ một đường cong nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man1",
+"who": "chồi",
+"g": "u2-man1"
+},
+"11m1b8o": {
+"k": "Lối mòn lên đồi, rẽ trái, rẽ phải: “zigzag”. Con vẽ một đường zigzag nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
 "part": "u2-man1",
 "who": "chồi",
 "g": "u2-man1"
@@ -16054,6 +16152,48 @@
 "h2q8kb": {
 "k": "Ú oà! Con tìm ra hết các bạn rồi!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man2",
+"who": "chồi",
+"g": "u2-man2"
+},
+"2kfpnw": {
+"k": "Hòn đá chúi xuống, nó nặng: “heavy”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man2",
+"who": "chồi",
+"g": "u2-man2"
+},
+"adg849": {
+"k": "Chiếc lá vẫn ở trên cao, nó nhẹ: “light”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man2",
+"who": "chồi",
+"g": "u2-man2"
+},
+"mzkv4f": {
+"k": "Cái ổ nóng quá: “hot”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man2",
+"who": "chồi",
+"g": "u2-man2"
+},
+"16a6sb7": {
+"k": "Brr, nước lạnh quá: “cold”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man2",
+"who": "chồi",
+"g": "u2-man2"
+},
+"o5jwzq": {
+"k": "Con chạm từng hạt và đếm được tám hạt dẻ: “eight”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man2",
+"who": "chồi",
+"g": "u2-man2"
+},
+"q9bu9u": {
+"k": "Con nhìn lại và chạm từng hạt và đếm được tám hạt dẻ: “eight”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
 "part": "u2-man2",
 "who": "chồi",
 "g": "u2-man2"
@@ -16618,6 +16758,118 @@
 "who": "chồi",
 "g": "u2-man3"
 },
+"18wa27f": {
+"k": "Tấm ván có các cạnh: “sides”. Con chạm vào từng cạnh và đếm nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"1qs22pn": {
+"k": "Giờ con chạm vào từng góc, “corners”, và đếm nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"rs8ka4": {
+"k": "Lam sờ mọi thứ bằng bàn tay: “touch”. Con chạm vào bàn tay của Lam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"1nj3xab": {
+"k": "Sờ! Sờ!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"m6u5v0": {
+"k": "Da của bạn ấy biết nóng, lạnh, sần, trơn: “skin”. Con chạm vào da trên cánh tay của Lam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"xyq1r8": {
+"k": "Con tìm ra bàn tay và làn da của Lam rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"uwitz4": {
+"k": "Con nhìn lại và tìm ra bàn tay và làn da của Lam rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"1vzbdlv": {
+"k": "Da! Da!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"v16or0": {
+"k": "Nó sần, ram ráp: “rough”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"1kirkl3": {
+"k": "Nó trơn, “smooth”: một chiếc vảy bóng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"107r4gm": {
+"k": "Con tìm ra cái trơn: chiếc vảy bóng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"xtce6q": {
+"k": "Con nhìn lại và tìm ra cái trơn: chiếc vảy bóng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"1tjj1dg": {
+"k": "Chiếc vảy thì trơn.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"1rgq4f0": {
+"k": "Đồ sần để cạnh miếng gỗ cũ, đồ trơn để cạnh chiếc vảy bóng. Con đặt mỗi thứ vào đúng chỗ nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"1p28epp": {
+"k": "Ben vẽ chiếc vảy bóng vào Sổ Manh Mối.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"17zi2ou": {
+"k": "Manh mối số bốn: nó để lại một chiếc vảy bóng, trơn!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
 "1u13d03": {
 "k": "Một cây cầu dây, dài mà hẹp lắm!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -17059,6 +17311,48 @@
 "who": "chồi",
 "g": "u2-man4"
 },
+"rdrek1": {
+"k": "Con chạm từng tấm và đếm được chín tấm ván: “nine”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man4",
+"who": "chồi",
+"g": "u2-man4"
+},
+"1hg79od": {
+"k": "Con nhìn lại và chạm từng tấm và đếm được chín tấm ván: “nine”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man4",
+"who": "chồi",
+"g": "u2-man4"
+},
+"oht1ma": {
+"k": "Lam đi trước. Con đặt Na ở phía sau Lam: “behind”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man4",
+"who": "chồi",
+"g": "u2-man4"
+},
+"volak": {
+"k": "Polly dẫn đường. Con đặt Polly ở phía trước Lam: “in front”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man4",
+"who": "chồi",
+"g": "u2-man4"
+},
+"1jznirp": {
+"k": "Lam bám dây bằng các ngón tay: “fingers”. Con chạm vào ngón tay của Lam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man4",
+"who": "chồi",
+"g": "u2-man4"
+},
+"k3mrsg": {
+"k": "Cánh tay bạn ấy gập lại ở khuỷu tay: “elbow”. Con chạm vào khuỷu tay của Lam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man4",
+"who": "chồi",
+"g": "u2-man4"
+},
 "1tp4fpc": {
 "k": "Một bãi cỏ đầy nắng: tới giờ ăn trưa rồi!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -17395,6 +17689,41 @@
 "who": "chồi",
 "g": "u2-man5"
 },
+"187m62h": {
+"k": "Con chạm từng quả và đếm được mười quả dâu: “ten”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man5",
+"who": "chồi",
+"g": "u2-man5"
+},
+"1xkg5ul": {
+"k": "Con nhìn lại và chạm từng quả và đếm được mười quả dâu: “ten”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man5",
+"who": "chồi",
+"g": "u2-man5"
+},
+"yhtttm": {
+"k": "Con chia đều rồi, “fair”: Lam năm quả, Na năm quả!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man5",
+"who": "chồi",
+"g": "u2-man5"
+},
+"aiazti": {
+"k": "Con nhìn lại và chia đều rồi, “fair”: Lam năm quả, Na năm quả!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man5",
+"who": "chồi",
+"g": "u2-man5"
+},
+"f02y3n": {
+"k": "Lam nếm quả dâu bằng lưỡi: “tongue”. Con chạm vào lưỡi của Lam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man5",
+"who": "chồi",
+"g": "u2-man5"
+},
 "88vpve": {
 "k": "Một ngọn đồi đầy hoa!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -17708,6 +18037,20 @@
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
 "part": "u2-man6",
 "who": "chồi",
+"g": "u2-man6"
+},
+"g5dny3": {
+"k": "Na ngửi hoa hồng bằng mũi: “nose”. Con chạm vào mũi của Na nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"nu1sc": {
+"k": "@Na:Đây là mũi của mình.",
+"s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
+"part": "u2-man6",
+"who": "Na",
 "g": "u2-man6"
 },
 "9j4ojt": {
@@ -18158,6 +18501,27 @@
 "who": "chồi",
 "g": "u2-man7"
 },
+"kstsnn": {
+"k": "Ben nghe tiếng thác bằng tai: “ears”. Con chạm vào tai của Ben nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1r8pk2k": {
+"k": "Thác nước kêu to lắm: “loud”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"14tf0df": {
+"k": "Tí tách, chiếc lá kêu khẽ thôi: “quiet”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
 "hfjxc9": {
 "k": "Chòi ngắm, ngay trên đầu bậc thang!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -18585,6 +18949,27 @@
 "who": "chồi",
 "g": "u2-man8"
 },
+"dzb1in": {
+"k": "Na nhìn ra xa bằng mắt: “eyes”. Con chạm vào mắt của Na nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"1r30dhi": {
+"k": "Có cái gì màu cam ở bên cạnh cái cây: “next to”. Con chạm vào bên cạnh cái cây nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"1ieqhjf": {
+"k": "Giờ nó ở giữa hai tảng đá: “between”. Con chạm vào giữa hai tảng đá nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
 "ozreoq": {
 "k": "Cái cây to trên đỉnh đồi.",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -18987,6 +19372,48 @@
 "1rr1ofb": {
 "k": "Ú oà! Con tìm ra Pip và các bạn rồi!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man9",
+"who": "chồi",
+"g": "u2-man9"
+},
+"8y7kvj": {
+"k": "Con tìm ra cái mũi, “nose”: Pip ngửi bằng mũi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man9",
+"who": "chồi",
+"g": "u2-man9"
+},
+"15qceqr": {
+"k": "Con nhìn lại và tìm ra cái mũi, “nose”: Pip ngửi bằng mũi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man9",
+"who": "chồi",
+"g": "u2-man9"
+},
+"zhlycy": {
+"k": "Con tìm ra cái tai, “ears”: Pip nghe bằng tai!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man9",
+"who": "chồi",
+"g": "u2-man9"
+},
+"1bll5s6": {
+"k": "Con nhìn lại và tìm ra cái tai, “ears”: Pip nghe bằng tai!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man9",
+"who": "chồi",
+"g": "u2-man9"
+},
+"o4cdfg": {
+"k": "Con tìm ra con mắt, “eyes”: Pip nhìn bằng mắt!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man9",
+"who": "chồi",
+"g": "u2-man9"
+},
+"8xbhfc": {
+"k": "Con nhìn lại và tìm ra con mắt, “eyes”: Pip nhìn bằng mắt!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
 "part": "u2-man9",
 "who": "chồi",
 "g": "u2-man9"

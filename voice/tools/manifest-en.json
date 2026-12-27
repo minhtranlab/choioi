@@ -16254,6 +16254,97 @@
 "who": "chồi",
 "g": "u2-man3"
 },
+"8oy34": {
+"k": "Lam touches things with his hands. Tap Lam’s hand!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"ib6xjz": {
+"k": "Touch! Touch!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"vvg0ek": {
+"k": "His skin feels hot and cold, rough and smooth. Tap the skin on Lam’s arm!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"wx7az4": {
+"k": "You found Lam’s hand, and his skin!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"gpy17b": {
+"k": "You looked again, and found Lam’s hand, and his skin!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"fzyu6v": {
+"k": "Skin! Skin!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"yjepsi": {
+"k": "It feels smooth: a shiny scale!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"1u6lukc": {
+"k": "You found the smooth one: the shiny scale!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"a5delt": {
+"k": "You looked again, and found the smooth one: the shiny scale!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"l7vrrj": {
+"k": "The scale feels smooth.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"1ttdikq": {
+"k": "Rough things go with the old wood, smooth things with the shiny scale. Put each thing in its place!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"121ylcz": {
+"k": "Ben draws the shiny scale in the Clue Book.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"1rcf773": {
+"k": "Clue four: it left a smooth, shiny scale!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
 "1d0o8w8": {
 "k": "A rope bridge, long and very thin!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
@@ -17358,6 +17449,13 @@
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
 "part": "u2-man6",
 "who": "chồi",
+"g": "u2-man6"
+},
+"1wjhuc1": {
+"k": "@Na:This is my nose.",
+"s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
+"part": "u2-man6",
+"who": "Na",
 "g": "u2-man6"
 },
 "1jonxs1": {
