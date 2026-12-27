@@ -1,8 +1,8 @@
 # Màn 3 · Cổng gỗ cũ (The Old Gate)
 
-⭐ cạnh và góc (cạnh dài, cạnh ngắn) · ➕ sần/trơn · 🔁 nặng/nhẹ · nóng/lạnh · các hình · "I feel ___"
+⭐ cạnh và góc (cạnh dài, cạnh ngắn) · ➕ sờ bằng tay, bằng da (touch, skin) · sần/trơn · 🔁 nặng/nhẹ · nóng/lạnh · các hình · "I feel ___"
 
-Thẻ manh mối cuối màn: “Clue four: it came out of a smooth egg!” · *Manh mối số bốn: nó nở ra từ một quả trứng trơn!*
+Thẻ manh mối cuối màn: “Clue four: it left a smooth, shiny scale!” · *Manh mối số bốn: nó để lại một chiếc vảy bóng, trơn!*
 
 ## Trang 1 · Đọc · Cổng gỗ cũ, một tấm ván gãy
 
@@ -62,12 +62,12 @@ Kỹ năng: `L2.M.SHAPE.01`
 Kỹ năng: `L2.M.SHAPE.03`
 
 - **Chồi:** A board has sides. Tap each side, and count!  
-  *Tấm ván có các cạnh. Con chạm vào từng cạnh và đếm nhé!*
+  *Tấm ván có các cạnh: “sides”. Con chạm vào từng cạnh và đếm nhé!*
 - → **Bé chạm và đếm.**
 - **Chồi:** Four sides: two long sides, and two short sides.  
   *Bốn cạnh: hai cạnh dài và hai cạnh ngắn.*
 - **Chồi:** Now tap each corner, and count!  
-  *Giờ con chạm vào từng góc và đếm nhé!*
+  *Giờ con chạm vào từng góc, “corners”, và đếm nhé!*
 - → **Bé chạm và đếm.**
 - **Chồi:** Four corners!  
   *Bốn góc!*
@@ -150,44 +150,60 @@ Kỹ năng: `L2.M.SORT.04`
   *Nhìn kìa: dưới đất có gì lấp lánh.*
 - → **Bé lật trang.**
 
-## Trang 9 · Làm · Mới phụ: sần và trơn
+## Trang 9 · Làm · Mới: sờ bằng tay (touch, skin)
+
+- **Chồi:** Lam touches things with his hands. Tap Lam’s hand!  
+  *Lam sờ mọi thứ bằng bàn tay: “touch”. Con chạm vào bàn tay của Lam nhé!*
+- → **Bé chạm.**
+- **Polly:** Touch! Touch!  
+  *Sờ! Sờ!*
+- **Chồi:** His skin feels hot and cold, rough and smooth. Tap the skin on Lam’s arm!  
+  *Da của bạn ấy biết nóng, lạnh, sần, trơn: “skin”. Con chạm vào da trên cánh tay của Lam nhé!*
+- → **Bé chạm.**
+- **Polly:** Skin! Skin!  
+  *Da! Da!*
+- Khen · **Chồi:** You found Lam’s hand, and his skin!  
+  *Con tìm ra bàn tay và làn da của Lam rồi!*
+- → **Bé lật trang.**
+
+## Trang 10 · Làm · Mới phụ: sần và trơn
 Kỹ năng: `L2.W.BODY.05`
 
 - **Chồi:** Touch the old wood. Press and hold!  
   *Con sờ thử miếng gỗ cũ. Con nhấn giữ nhé!*
 - → **Bé nhấn giữ.**
 - **Chồi:** It feels rough and scratchy!  
-  *Nó sần, ram ráp!*
+  *Nó sần, ram ráp: “rough”!*
 - **Chồi:** Now press and hold the shiny thing!  
   *Giờ con nhấn giữ cái thứ lấp lánh nhé!*
 - → **Bé nhấn giữ.**
-- **Chồi:** It feels smooth: an eggshell!  
-  *Nó trơn: một mảnh vỏ trứng!*
+- **Chồi:** It feels smooth: a shiny scale!  
+  *Nó trơn, “smooth”: một chiếc vảy bóng!*
 - **Chồi:** Tap the smooth one!  
   *Con chạm vào cái trơn nhé!*
 - Nếu chọn sai · **Chồi:** The old wood feels rough.  
   *Miếng gỗ cũ thì sần.*
-- Nếu chọn sai · **Chồi:** The eggshell feels smooth.  
-  *Vỏ trứng thì trơn.*
+- Nếu chọn sai · **Chồi:** The scale feels smooth.  
+  *Chiếc vảy thì trơn.*
 - → **Bé chọn.**
-- Khen · **Chồi:** You found the smooth one: the eggshell!  
-  *Con tìm ra cái trơn: vỏ trứng!*
+- Khen · **Chồi:** You found the smooth one: the shiny scale!  
+  *Con tìm ra cái trơn: chiếc vảy bóng!*
 - **Chồi:** Now tap the rough one!  
   *Giờ con chạm vào cái sần nhé!*
 - Nếu chọn sai · **Chồi:** The old wood feels rough.  
   *Miếng gỗ cũ thì sần.*
-- Nếu chọn sai · **Chồi:** The eggshell feels smooth.  
-  *Vỏ trứng thì trơn.*
+- Nếu chọn sai · **Chồi:** The scale feels smooth.  
+  *Chiếc vảy thì trơn.*
 - → **Bé chọn.**
 - Khen · **Chồi:** You found the rough one: the old wood!  
   *Con tìm ra cái sần: miếng gỗ cũ!*
 - → **Bé lật trang.**
 
-## Trang 10 · Làm · Luyện: xếp đồ sần, đồ trơn
+## Trang 11 · Làm · Luyện: xếp đồ sần, đồ trơn
 Kỹ năng: `L2.W.BODY.05`
 
-- **Chồi:** Rough things go with the old wood, smooth things with the eggshell. Put each thing in its place!  
-  *Đồ sần để cạnh miếng gỗ cũ, đồ trơn để cạnh vỏ trứng. Con đặt mỗi thứ vào đúng chỗ nhé!*
+- **Chồi:** Rough things go with the old wood, smooth things with the shiny scale. Put each thing in its place!  
+  *Đồ sần để cạnh miếng gỗ cũ, đồ trơn để cạnh chiếc vảy bóng. Con đặt mỗi thứ vào đúng chỗ nhé!*
 - Nếu chọn sai · **Chồi:** The pine cone feels rough.  
   *Quả thông thì sần.*
 - Nếu chọn sai · **Chồi:** The pebble feels smooth.  
@@ -201,7 +217,7 @@ Kỹ năng: `L2.W.BODY.05`
   *Con xếp đồ sần với nhau, đồ trơn với nhau rồi!*
 - → **Bé lật trang.**
 
-## Trang 11 · Làm · Ôn: nóng và lạnh
+## Trang 12 · Làm · Ôn: nóng và lạnh
 Kỹ năng: `L2.W.BODY.05`
 
 - **Chồi:** The bolt sat in the sun, the stone in the shade. Tap the hot one!  
@@ -224,7 +240,7 @@ Kỹ năng: `L2.W.BODY.05`
   *Con tìm ra cái lạnh: viên đá trong bóng râm!*
 - → **Bé lật trang.**
 
-## Trang 12 · Làm · Ôn: nói "I feel excited!"
+## Trang 13 · Làm · Ôn: nói "I feel excited!"
 Kỹ năng: `L2.E.LS.03`
 
 - **Lam:** I feel excited!  
@@ -236,10 +252,10 @@ Kỹ năng: `L2.E.LS.03`
   *Nghe này, giọng của con đấy!*
 - → **Bé lật trang.**
 
-## Trang 13 · Làm · Manh mối 4 vào sổ, bé tìm tên mình
+## Trang 14 · Làm · Manh mối 4 vào sổ, bé tìm tên mình
 
-- **Chồi:** Ben draws the eggshell in the Clue Book.  
-  *Ben vẽ mảnh vỏ trứng vào Sổ Manh Mối.*
+- **Chồi:** Ben draws the shiny scale in the Clue Book.  
+  *Ben vẽ chiếc vảy bóng vào Sổ Manh Mối.*
 - **Chồi:** Now tap your name!  
   *Giờ con chạm vào tên mình nhé!*
 - → **Bé chọn tên.**
@@ -247,7 +263,7 @@ Kỹ năng: `L2.E.LS.03`
   *Con tìm ra tên mình rồi!*
 - → **Bé lật trang.**
 
-## Trang 14 · Xem · Cảnh hài: cái cổng chở Ben · cảnh hài
+## Trang 15 · Xem · Cảnh hài: cái cổng chở Ben · cảnh hài
 
 - **Ben:** Oh! Where did everybody go?  
   *Ơ! Mọi người đi đâu hết rồi?*
@@ -255,7 +271,7 @@ Kỹ năng: `L2.E.LS.03`
   *Uyyy! Uyyy!*
 - → **Bé lật trang.**
 
-## Trang 15 · Đọc · Qua cổng, lên đồi
+## Trang 16 · Đọc · Qua cổng, lên đồi
 
 - **Chồi:** Through the gate, and up the hill!  
   *Qua cổng rồi, lên đồi thôi!*
@@ -265,8 +281,8 @@ Kỹ năng: `L2.E.LS.03`
 
 ## Thẻ manh mối
 
-- **Chồi:** Clue four: it came out of a smooth egg!  
-  *Manh mối số bốn: nó nở ra từ một quả trứng trơn!*
+- **Chồi:** Clue four: it left a smooth, shiny scale!  
+  *Manh mối số bốn: nó để lại một chiếc vảy bóng, trơn!*
 - → **Bé lật trang.**
 
 ## Trò thưởng: Đàn ván dài ngắn (chơi tự do, không có đúng sai)

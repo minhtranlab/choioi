@@ -33,7 +33,7 @@ Thẻ manh mối cuối màn: “Clue one: a footprint with three big toes!” �
 Kỹ năng: `L2.W.BODY.01`
 
 - **Chồi:** Where is Lam’s head? Tap it!  
-  *Đầu của Lam đâu? Con chạm vào nhé!*
+  *Cái đầu: “head”. Con chạm vào đầu của Lam nhé!*
 - Nếu chọn sai · **Chồi:** That is his head.  
   *Đó là cái đầu.*
 - Nếu chọn sai · **Chồi:** That is his arm.  
@@ -44,7 +44,7 @@ Kỹ năng: `L2.W.BODY.01`
 - Khen · **Chồi:** You found Lam’s head!  
   *Con tìm ra đầu của Lam rồi!*
 - **Chồi:** Now tap Lam’s arm!  
-  *Giờ con chạm vào cánh tay của Lam nhé!*
+  *Cánh tay: “arm”. Con chạm vào cánh tay của Lam nhé!*
 - Nếu chọn sai · **Chồi:** That is his head.  
   *Đó là cái đầu.*
 - Nếu chọn sai · **Chồi:** That is his arm.  
@@ -55,7 +55,7 @@ Kỹ năng: `L2.W.BODY.01`
 - Khen · **Chồi:** You found Lam’s arm!  
   *Con tìm ra cánh tay của Lam rồi!*
 - **Chồi:** And tap Lam’s leg!  
-  *Còn chân của Lam? Con chạm vào nhé!*
+  *Cái chân: “leg”. Con chạm vào chân của Lam nhé!*
 - Nếu chọn sai · **Chồi:** That is his head.  
   *Đó là cái đầu.*
 - Nếu chọn sai · **Chồi:** That is his arm.  
@@ -70,17 +70,17 @@ Kỹ năng: `L2.W.BODY.01`
 ## Trang 5 · Làm · Mới: shoulder, knee, toe
 
 - **Chồi:** This is Lam’s shoulder. Tap Lam’s shoulder!  
-  *Đây là vai của Lam. Con chạm vào vai của Lam nhé!*
+  *Đây là vai của Lam: “shoulder”. Con chạm vào vai của Lam nhé!*
 - → **Bé chạm.**
 - **Polly:** Shoulder! Shoulder!  
   *Vai! Vai!*
 - **Chồi:** This is Lam’s knee. Tap Lam’s knee!  
-  *Đây là đầu gối của Lam. Con chạm vào đầu gối của Lam nhé!*
+  *Đây là đầu gối của Lam: “knee”. Con chạm vào đầu gối của Lam nhé!*
 - → **Bé chạm.**
 - **Polly:** Knee! Knee!  
   *Đầu gối! Đầu gối!*
 - **Chồi:** Lam’s toes are in his shoe. Tap Lam’s toes!  
-  *Ngón chân của Lam ở trong giày. Con chạm vào ngón chân của Lam nhé!*
+  *Ngón chân của Lam ở trong giày: “toes”. Con chạm vào ngón chân của Lam nhé!*
 - → **Bé chạm.**
 - **Polly:** Toe! Toe!  
   *Ngón chân! Ngón chân!*

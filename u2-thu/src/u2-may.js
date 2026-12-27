@@ -32,8 +32,9 @@ const U2V={C:{p:1.1,r:.86},Lam:{p:1.42,r:.98},Na:{p:1.72,r:.98},Ben:{p:1.26,r:.9
 const U2WHO={C:'Chồi',P:'Polly',Bac:'Bác'};
 const u2sylEn=w=>{ w=w.toLowerCase().replace(/[^a-z]/g,''); if(!w) return 0; const m=w.replace(/e$/,'').match(/[aeiouy]+/g); return Math.max(1,m?m.length:1) };
 const u2syl=(w,lang)=>lang==='vi'?(/[\p{L}\d]/u.test(w)?1:0):u2sylEn(w);
-/** a Vietnamese line may hold English words in “…”: those are read by the English voice */
-function u2segs(text,lang){ if(lang!=='vi') return [{lang:'en',t:text}]; const out=[]; String(text).split(/(“[^”]+”)/).forEach(s=>{ if(!s) return; if(s[0]==='“') out.push({lang:'en',t:s.slice(1,-1)}); else if(/[\p{L}\d]/u.test(s)) out.push({lang:'vi',t:s.trim()}); else if(out.length) out[out.length-1].tail=s.trim() }); return out.length?out:[{lang:'vi',t:text}] }
+const U2VIMARK=/[àáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđ]/i;
+/** a Vietnamese line may hold English words in “…”: those are read by the English voice (a word with Vietnamese marks, “ộp”, stays Vietnamese) */
+function u2segs(text,lang){ if(lang!=='vi') return [{lang:'en',t:text}]; const out=[]; String(text).split(/(“[^”]+”)/).forEach(s=>{ if(!s) return; if(s[0]==='“'&&!U2VIMARK.test(s)) out.push({lang:'en',t:s.slice(1,-1)}); else if(s[0]==='“'){ const L=out[out.length-1]; if(L&&L.lang==='vi'&&!L.tail) L.t+=' '+s.slice(1,-1); else out.push({lang:'vi',t:s.slice(1,-1)}) } else if(/[\p{L}\d]/u.test(s)) out.push({lang:'vi',t:s.trim()}); else if(out.length) out[out.length-1].tail=s.trim() }); return out.length?out:[{lang:'vi',t:text}] }
 const u2estMs=(t,lang,rate)=>Math.round((t.split(/\s+/).reduce((a,w)=>a+u2syl(w,lang),0)*(lang==='vi'?265:300)+((t.match(/[,.!?;:…]/g)||[]).length)*190+120)/rate);
 function u2caption(text,sub,who,lang){ const c=$('#caption'); const segs=u2segs(u2clean(text),lang), spans=[]; if(!c) return {segs,spans};
   // the words, with the new words of the chapter (*word*) marked
@@ -210,17 +211,18 @@ async function u2pick(sc,opts,ok,ask,{lab=null,sk=null,c='',pr=null,again=null,r
   const OK=oks&&oks.length?oks:[ok]; ok=OK[0];
   opts.forEach((o,i)=>{ delete o.dataset.ok; o.classList.remove('hint','nope','right'); if(OK.includes(i)) o.dataset.ok='1' });
   let wrong=0, phase='ask', gen=0; const asking=()=>{ const my=++gen; phase='ask'; return say(ask[0],ask[1],{q:true}).then(()=>{ if(my===gen) phase='wait' }) };
-  RUN.qfn=()=>say(ask[0],ask[1],{replay:true}); let tapP=u2tapOnce(opts), askP=asking().catch(e=>{ if(e===ABORT) throw e });
+  RUN.qfn=()=>say(ask[0],ask[1],{replay:true}); const stamp=q=>q.then(i=>({i,t:performance.now()})); let fbEnd=-1e9, lastW=-1e9;   /* when each tap came: a tap made while Chồi was answering, or within 1.5 s of the last counted wrong one, is not a new wrong answer */
+  let tapP=stamp(u2tapOnce(opts)), askP=asking().catch(e=>{ if(e===ABORT) throw e });
   let over=false; const auto=async()=>{ if(!AUTO) return; try{ await askP }catch(e){} for(let k=0;k<60&&!over;k++){ await u2wait(u2kidMs()); if(!RUN||RUN.aborted||over) return; if(k<2&&u2wrongNow()){ const w=opts.findIndex((o,i)=>!OK.includes(i)); if(w>=0){ opts[w].click(); await u2wait(u2kidMs()*2+400*SPEED); continue } } opts[ok].click(); await u2wait(600*SPEED+60) } }; auto();
-  for(;;){ const i=await tapP; unpinHand();
+  for(;;){ const {i,t}=await tapP; unpinHand();
     if(OK.includes(i)){ over=true; const early=phase==='ask'; if(early) u2stop(); SFX.chime(); burst(center(opts[i])); opts[i].classList.add('right'); sc.box.classList.remove('u2guide'); if(wrong===0) u2rec(sk,c,true); try{ await askP }catch(e){ if(e===ABORT) throw e } if(pr) await u2praise(pr,wrong===0); return wrong===0 }
-    opts[i].classList.remove('nope'); void opts[i].offsetWidth; opts[i].classList.add('nope'); tapP=u2tapOnce(opts);
-    if(phase==='ask'){ u2stop(); try{ await askP }catch(e){ if(e===ABORT) throw e } tone(520,.12,'triangle',.08,0,700); await say('Listen!','Con nghe nhé!',{gap:120}); askP=asking().catch(e=>{ if(e===ABORT) throw e }); continue }
+    opts[i].classList.remove('nope'); void opts[i].offsetWidth; opts[i].classList.add('nope'); tapP=stamp(u2tapOnce(opts)); if(t<fbEnd||t-lastW<1500*Math.max(.05,SPEED)) continue; lastW=t;
+    if(phase==='ask'){ u2stop(); try{ await askP }catch(e){ if(e===ABORT) throw e } tone(520,.12,'triangle',.08,0,700); await say('Listen!','Con nghe nhé!',{gap:120}); fbEnd=performance.now(); askP=asking().catch(e=>{ if(e===ABORT) throw e }); continue }
     if(phase==='fb') continue;   // a tap while Chồi is answering the last one: not counted
     boing(); wrong++; if(wrong===1) u2rec(sk,c,false); phase='fb';
     const L=lab&&lab[i]; if(L) await say(L[0],L[1],{gap:200}); if(again) await again();
     if(wrong===1){ if(retry) await say(retry[0],retry[1],{gap:150}) } else { opts[ok].classList.add('hint'); await pinHand(opts[ok]) }
-    phase='wait' } }
+    fbEnd=performance.now(); phase='wait' } }
 /** tap every one of these (any order, or in order). onTap(el, n) may be async; it is awaited before the last one ends the task */
 async function u2tapAll(els,onTap,{inOrder=false,kind='tap',think=false}={}){ const g=gate(); let n=0, busy=Promise.resolve(); const left=()=>els.filter(e=>!e.dataset.used);
   els.forEach(e=>{ e.dataset.live='1'; e.dataset.ok='1' }); RUN.gate=true;
@@ -231,6 +233,7 @@ async function u2tapAll(els,onTap,{inOrder=false,kind='tap',think=false}={}){ co
   if(AUTO) (async()=>{ for(;;){ await u2wait(u2kidMs()); const t=left()[0]; if(!t||!RUN||RUN.aborted) return; t.click() } })();
   try{ await g.p }finally{ stop(); els.forEach(e=>{ e.removeEventListener('click',h); delete e.dataset.live }) } }
 const u2lab=(m,id)=>m?(Array.isArray(m)?m:m[id]):null;
+U2.lastW=-1e9; const u2burstW=()=>{ const now=performance.now(); if(now-U2.lastW<1500*Math.max(.05,SPEED)) return true; U2.lastW=now; return false };   // wrong moves less than 1.5 s apart count once (drag, seq)
 /* lines the frame itself says (for voice/pending-unit2.json) */
 U2.COMMON=[['C','Listen!','Con nghe nhé!'],['C','Try again!','Con thử lại nhé!'],['C','Turn the page!','Con lật trang nhé!'],['C','Tap the microphone, and say it!','Con chạm vào micro rồi nói nhé!'],['C','Let’s say it together!','Mình cùng nói nhé!'],['C','Listen! That’s you!','Nghe này, giọng của con đấy!'],
   ['C','This is your name! Tap your name.','Đây là tên của con! Con chạm vào tên mình nhé.'],['C','Now tap your name!','Giờ con chạm vào tên mình nhé!'],['C','That is a friend’s name.','Đó là tên của một bạn khác.'],['C','You found your name!','Con tìm ra tên mình rồi!'],['C','You looked again, and found your name!','Con nhìn lại và tìm ra tên mình rồi!'],
@@ -238,6 +241,9 @@ U2.COMMON=[['C','Listen!','Con nghe nhé!'],['C','Try again!','Con thử lại n
   ...[1,2,3,4,5,6,7,8,9,10].map(n=>['C',cap(W[n])+'.',cap(VI_N[n])+'.'])];
 
 U2.NAMEASK=['Now tap your name!','Giờ con chạm vào tên mình nhé!'];
+/* lines put together while playing (also listed by u2lines, for the recorded voice) */
+const u2shareLine=(N,more)=>[`${N[more][0]} has more. That is not fair! Move one to ${N[1-more][0]}.`,`${N[more][1]} có nhiều hơn. Chưa đều! Con chuyển một cái sang cho ${N[1-more][1]} nhé.`];
+const u2likeLine=who=>[`You said it, just like ${who}!`,`Con nói giống hệt ${who}!`];
 /* ---------------- the tasks of a Làm page ---------------- */
 const U2DO={
   /* tap one thing (or each of a few): {ids, each:{id:[en,vi]}, then:{id:[ops]}} */
@@ -249,7 +255,7 @@ const U2DO={
     u2rec(D.sk,D.c||('count:'+els.length),true); await sleep(250) },
   /* pick: one right answer. {opts:[ids] | cards:[[art,label]…], ok, ask, lab, rounds:[{ok,ask,lab,pr,then}]} */
   async pick(sc,D){ let opts; if(D.cards){ const row=el(`<div class="u2row ${D.rowAt||''}"></div>`); opts=D.cards.map(([art,lb],i)=>{ const b=el(`<button class="u2opt ${D.optCls||''}" data-id="k${i}">${u2art(art)}</button>`); row.append(b); sc.ids['k'+i]=b; return b }); sc.pg.append(row) } else opts=D.opts.map(i=>sc.ids[i]);
-    const rounds=D.rounds||[D];
+    const rounds=D.rounds||[{...D,pre:null}];   // a single question: its 'pre' was already played by the page (phiếu #27, as Unit 3 and 4)
     opts.forEach(o=>{ delete o.dataset.used; o.classList.remove('counted','used','zoomme') }); if(D.ring) opts.forEach(o=>{ if(!/^zm/.test(o.dataset.id||'')) o.classList.add('ring') });
     for(const R of rounds){ if(R.pre) await u2anim(sc,R.pre);
       const ok=typeof R.ok==='number'?R.ok:(D.opts||[]).indexOf(R.ok); const first=await u2pick(sc,opts,ok,R.ask,{lab:R.lab||D.lab,sk:R.sk||D.sk,c:R.c||D.c,pr:R.pr,again:R.replay&&R.pre?()=>u2anim(sc,R.pre):null,oks:R.oks?R.oks.map(x=>(D.opts||[]).indexOf(x)):null});
@@ -258,7 +264,7 @@ const U2DO={
   /* drag: each thing to its place. {items:[[id,zoneId]…], bad:[en,vi] | {id:[en,vi]}, snapTo:{zoneId:[x,b]}} */
   async drag(sc,D){ const items=D.items.map(([i])=>sc.ids[i]), want=t=>sc.ids[D.items.find(([i])=>i===t.dataset.id)[1]], zones=[...new Set(D.items.map(([,z])=>z).concat(D.zones||[]))].map(z=>sc.ids[z]);
     let wrong=0, left=items.length; const g=gate(), cnt={};
-    const put=async(t,z)=>{ if(z!==want(t)){ wrong++; if(wrong===1) u2rec(D.sk,D.c,false); if(wrong>=2) want(t).classList.add('hint'); t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); boing(); const L=u2lab(D.bad,t.dataset.id); if(L) say(L[0],L[1],{gap:0,q:false,react:true}).catch(()=>{}); return false }
+    const put=async(t,z)=>{ if(z!==want(t)){ if(u2burstW()){ t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); return false } wrong++; if(wrong===1) u2rec(D.sk,D.c,false); if(wrong>=2) want(t).classList.add('hint'); t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); boing(); const L=u2lab(D.bad,t.dataset.id); if(L) say(L[0],L[1],{gap:0,q:false,react:true}).catch(()=>{}); return false }
       t.dataset.used='1'; sc.box.classList.remove('u2guide'); z.classList.remove('hint'); const zi=z.dataset.id, k=cnt[zi]=(cnt[zi]||0)+1, sp=D.spread==null?4:D.spread, zp=u2pos(z), zw=parseFloat(z.style.width)||10, tw=parseFloat(t.style.width)||6;
       const at=D.at&&D.at[t.dataset.id]; setOff(t,0,0); await u2mv(t,at?at[0]:zp.x+(D.stack?0:((k-1)%3-1)*sp),at?at[1]:zp.b+(D.lift==null?zw*.18:D.lift)+(D.stack?(k-1)*D.stack:Math.floor((k-1)/3)*sp*.9),320,{arc:4}); t.style.zIndex=3; SFX.pop(); if(D.onPut&&D.onPut[t.dataset.id]) await u2anim(sc,D.onPut[t.dataset.id]); left--; if(!left) g.done(); return true };
     holdPlace(sc.box,items,()=>zones,{put,want}); items.forEach(t=>{ t.dataset.live='1' });
@@ -272,7 +278,7 @@ const U2DO={
     const tags=plates.map((p,i)=>{ const t=el(`<div class="u2num" style="position:absolute;right:auto;top:auto;left:${u2pos(p).x}%;bottom:${u2pos(p).b+(D.numUp||24)}%;translate:-50% 0;min-width:9cqh;height:9cqh;font-size:6cqh">0</div>`); sc.box.append(t); return t });
     const count=i=>[...where.values()].filter(v=>v===i).length, upd=()=>tags.forEach((t,i)=>{ t.textContent=count(i) });
     const put=async(t,z)=>{ const i=plates.indexOf(z); if(i<0) return false; where.set(t,i); const k=count(i)-1, zp=u2pos(z), sp=D.spread||3.6; setOff(t,0,0); await u2mv(t,zp.x+((k%3)-1)*sp,zp.b+(D.lift||5)+Math.floor(k/3)*sp*.8,280,{arc:4}); SFX.pop(); upd();
-      if(where.size===items.length){ const a=count(0), b=count(1); if(a===b) g.done(); else { tries++; boing(); const more=a>b?0:1, N=D.names; say(`${N[more][0]} has more. That is not fair! Move one to ${N[1-more][0]}.`,`${N[more][1]} có nhiều hơn. Chưa đều! Con chuyển một cái sang cho ${N[1-more][1]} nhé.`,{gap:0,q:true,react:true}).catch(()=>{}) } } return true };
+      if(where.size===items.length){ const a=count(0), b=count(1); if(a===b) g.done(); else { tries++; boing(); const more=a>b?0:1, N=D.names; say(...u2shareLine(N,more),{gap:0,q:true,react:true}).catch(()=>{}) } } return true };
     holdPlace(sc.box,items,()=>plates,{put}); items.forEach(t=>{ t.dataset.live='1' });
     const hh=u2hint(()=>items.find(x=>!where.has(x)),{kind:'place',zones:()=>plates});
     if(AUTO) (async()=>{ const bad=u2wrongNow(); for(const [k,t] of items.entries()){ await u2wait(u2kidMs()); if(!RUN||RUN.aborted) return; t.click(); await u2wait(160); plates[bad&&k===items.length-1?(k+1)%2:k%2].click(); await u2wait(420*SPEED+120) }
@@ -312,7 +318,7 @@ const U2DO={
     const r=T.r||null, heard=T.heard||null;
     if(!(r&&r.voiced)){ await say('Let’s say it together!','Mình cùng nói nhé!',{gap:150}); lightUp(); await say(D.model[0],D.model[1],{q:false,who:D.who||'C'}) }
     else { const matched=heardMatch(heard,D.kws||[]), id='u2s'+Date.now(); S.speaks.push({s:D.sk||'L2.E.LS.03',d:today(),lang:S.lang,text:spoken,voiced:true,heard:heard?heard[0]:null,matched:matched?true:(heard?false:null),clip:id}); save(); putClip(id,r.blob);
-      SFX.chime(); await say(matched&&D.who?`You said it, just like ${D.who}!`:'Listen! That’s you!',matched&&D.who?`Con nói giống hệt ${D.who}!`:'Nghe này, giọng của con đấy!',{gap:150}); try{ Music.level(.15) }catch(e){} await playBlob(r.blob); try{ Music.level(1) }catch(e){} }
+      SFX.chime(); { const J=matched&&D.who?u2likeLine(D.who):['Listen! That’s you!','Nghe này, giọng của con đấy!']; await say(J[0],J[1],{gap:150}) } try{ Music.level(.15) }catch(e){} await playBlob(r.blob); try{ Music.level(1) }catch(e){} }
     mic.remove(); words.remove() },
   /* body: something the child does away from the screen (clap, jump, touch your toes): no tap; the app waits a few seconds. {ms, anim} */
   async body(sc,D){ const ms=D.ms||4500, w=el(`<div class="u2body"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#fff" stroke="#3A1B49" stroke-width="3"/><circle class="pr" cx="24" cy="24" r="21"/><circle cx="24" cy="15" r="5" fill="#3A1B49"/><path d="M24 20 V32 M14 24 L24 22 L34 24 M24 32 L18 40 M24 32 L30 40" fill="none" stroke="#3A1B49" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`); sc.box.append(w);
@@ -321,7 +327,7 @@ const U2DO={
   async seq(sc,D){ const els=D.steps.map(i=>sc.ids[i]), all=(D.all||D.steps).map(i=>sc.ids[i]); let wrong=0, k=0; const g=gate(); all.forEach(e=>{ e.dataset.live='1' }); els.forEach(e=>e.dataset.ok='1'); RUN.gate=true;
     const hh=u2hint(()=>null,{think:true,area:()=>all});
     const h=async e=>{ const t=e.currentTarget; e.stopPropagation(); if(t===els[k]){ t.classList.add('right'); SFX.ding(); burst(center(t),{n:6}); k++; if(D.thenStep&&D.thenStep[k-1]) await u2anim(sc,D.thenStep[k-1]); if(k>=els.length) g.done(); return }
-      t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); if(SAYN) return; boing(); wrong++; if(wrong===1) u2rec(D.sk,D.c||'twostep',false); const F=k===0?D.first:D.second; if(F) say(F[0],F[1],{gap:0,q:true,react:true}).catch(()=>{}); if(wrong>=2){ els[k].classList.add('hint'); pinHand(els[k]) } };
+      t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); if(SAYN) return; if(u2burstW()) return; boing(); wrong++; if(wrong===1) u2rec(D.sk,D.c||'twostep',false); const F=k===0?D.first:D.second; if(F) say(F[0],F[1],{gap:0,q:true,react:true}).catch(()=>{}); if(wrong>=2){ els[k].classList.add('hint'); pinHand(els[k]) } };
     all.forEach(e=>e.addEventListener('click',h));
     if(AUTO) (async()=>{ await u2wait(u2kidMs()); if(u2wrongNow()&&els[1]){ els[1].click(); await u2wait(u2kidMs()+1800*SPEED) } for(const t of els){ if(!RUN||RUN.aborted) return; t.click(); await u2wait(u2kidMs()) } })();
     try{ await g.p }finally{ hh(); unpinHand(); all.forEach(e=>{ e.removeEventListener('click',h); delete e.dataset.live }) } if(wrong===0) u2rec(D.sk,D.c||'twostep',true); RUN.u2.first=wrong===0 },
@@ -367,6 +373,12 @@ async function u2page(L,i,old){ const P=u2resolve(L,i), sc=u2scene(P); RUN.u2.pg
     if(P.after) await u2anim(sc,P.after);
   }finally{ if(un) un() }
   await u2turn(sc); return sc }
+/** the recorded voice of Unit 2 (voice/<lang>.json, groups u2-chung and u2-man<li>): the index first (the trial never asks for it
+    otherwise), then the shared lines and the first file of the chapter; the rest of the chapter loads while the child plays */
+async function u2voice(li){ if(FAST||HASH==='time'||(inDev()&&DEV.mute)) return; try{ const set=vSet(isVi()?'vi':'en'); VOICE.active=set;
+    await Promise.race([voiceInit(set),rawWait(6000)]); const P=(VOICE.idx[set]||{}).p; if(!P||!P['u2-man'+li]) return;
+    const need=[...new Set([...(P['u2-chung']||[]),...P['u2-man'+li].slice(0,1)])], rest=[...P['u2-man'+li].slice(1),...(P['u2-man'+(li+1)]||[]).slice(0,1)];
+    await Promise.race([vFetchList(set,need),rawWait(8000)]); vFetchList(set,rest) }catch(e){} }
 /** is the whole chapter recorded? (then it plays the recordings; else the device voice reads all of it: never a mix) */
 function u2allRecorded(L){ try{ const set=vSet(isVi()?'vi':'en'); if(!VOICE.idx[set]) return false; const lines=u2lines(L); return lines.length>0&&lines.every(l=>!!vEntry(set,u2clean(isVi()?l.vi:l.en),false,l.who&&l.who!=='C'&&l.who!=='P'?l.who:false)) }catch(e){ return false } }
 /** every line of a chapter: [{who,en,vi}] (also used to write voice/pending-unit2.json and the pages in docs/) */
@@ -376,7 +388,9 @@ function u2lines(L){ if(L.build) L.build(L,true); const out=[], add=(who,en,vi)=
     for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ pair(d.cmd); ops(d.pre); ops(Array.isArray(d.then)?d.then:null); ops(d.done); pair(d.pr); if(d.pr&&d.pr[0].startsWith('You ')) pair(again(d.pr)); (d.end||[]).forEach(l=>add(l[0],l[1],l[2])); pair(d.ask); pair(d.first); pair(d.second);
       for(const R of d.rounds||[]){ pair(R.ask); pair(R.pr); if(R.pr&&R.pr[0].startsWith('You ')) pair(again(R.pr)); ops(R.pre); ops(R.then); (R.lab||[]).forEach(x=>pair(x)) }
       (d.lab||[]).forEach(x=>pair(x)); if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair(x));
-      Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.anim) ops(d.anim) } }
+      Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.anim) ops(d.anim);
+      if(d.k==='share'&&d.names) for(const m of [0,1]){ const [A,B]=u2shareLine(d.names,m); add('C',A,B) }
+      if(d.k==='mic'&&d.who){ const [A,B]=u2likeLine(d.who); add('C',A,B) } } }
   if(L.clue) add('C',L.clue[1],L.clue[2]); const R=U2.RW&&U2.RW[U2.L.indexOf(L)]; if(R){ pair(R.cmd); pair(R.pr) } if(L.bye) L.bye.forEach(l=>add(l[0],l[1],l[2])); if(L.build) L.build(L);
   return out }
 /** the lines of a chapter in the order they are said, with every thing the child does in between: [{t,n,ev:[{k:'say',role,who,en,vi}|{k:'act',what}]}]
@@ -406,6 +420,7 @@ async function u2level(li,from=0,to=null,list=null){ const L=U2.L[li]; ac(); try
   try{ if(TALL.matches) onTurn() }catch(e){}
   try{ const s=window.speechSynthesis; if(s&&!AUTO){ const u=new SpeechSynthesisUtterance(' '); u.volume=0; s.speak(u) } }catch(e){}   // Safari: the first words must come from a touch
   if(L.build) L.build(L);   // the review chapter chooses its stations from what this child needs
+  await u2voice(li); if(RUN.aborted) return;   // phiếu #8: the recorded voice, when the whole chapter has it
   RUN.u2.rec=u2allRecorded(L); u2log({ev:'level',li,rec:RUN.u2.rec,lang:S.lang,name:S.child&&S.child.name});
   let ended=false, sc=null;
   try{ $('#card').innerHTML=''; const last=to==null||to==='end'?L.pages.length-1:Math.min(to,L.pages.length-1);
@@ -472,13 +487,13 @@ function u2whoSVG(n){ const s=u2art('do/pip-ghep'); return s.replace(/data-k="(\
 
 /* ---------------- home: the Clue Book and the chapters ---------------- */
 function u2home(){ document.body.classList.remove('dimbg','tcpage'); document.body.classList.add('u2'); const st=u2S(), n=U2.L.length, doneN=Object.keys(st.done).length, next=Math.min(n-1,[...Array(n).keys()].find(i=>!st.done[i])??n-1), open=U2.q.get('khoa')!=='1';
-  root.className='kid'; const name=S.child&&S.child.name||'';
-  root.innerHTML=SCENE+`<div class="u2home"><div class="u2top"><div class="u2title">${isVi()?'Dấu chân trên đồi':'The Footprint Trail'}</div><span class="u2badge">Unit 2 · bản thử</span><div class="u2sp"></div>
-    <button class="u2btn ${isVi()?'':'on'}" id="u2en">English</button><button class="u2btn ${isVi()?'on':''}" id="u2vi">Tiếng Việt</button><a class="u2btn" href="duyet.html">Trang duyệt</a></div>
+  root.className='kid'; const name=S.child&&S.child.name||'', DUYET=U2.q.get('duyet')==='1';   // ?duyet=1: the reviewer's tools (the review page, start from a page)
+  root.innerHTML=SCENE+`<div class="u2home"><div class="u2top"><div class="u2title">${isVi()?'Dấu chân trên đồi':'The Footprint Trail'}</div><span class="u2badge">Unit 2</span><div class="u2sp"></div>
+    <button class="u2btn ${isVi()?'':'on'}" id="u2en">English</button><button class="u2btn ${isVi()?'on':''}" id="u2vi">Tiếng Việt</button><a class="u2btn" href="../hoc/" aria-label="Về trang các Unit">← Các Unit</a>${DUYET?'<a class="u2btn" href="duyet.html">Trang duyệt</a>':''}</div>
    <div class="u2book"><div class="u2left"><h3>${isVi()?'Ai đã để lại dấu chân?':'Who made the footprints?'}</h3><div class="u2who2">${u2whoSVG(Math.min(10,Math.max(...Object.keys(st.done).map(Number).map(x=>x+1),0)))}</div>
      <div class="u2clues">${U2.L.slice(0,10).map((L,i)=>`<div class="u2clue ${st.done[i]?'got':''}">${st.done[i]&&L.clue?u2art(L.clue[0]):''}</div>`).join('')}</div></div>
    <div class="u2right">${U2.L.map((L,i)=>`<button class="u2ch ${!open&&i>next?'lock':''} ${i===next?'next':''}" data-i="${i}" aria-label="${esc(L.en)}"><b class="n">${i}</b>${st.done[i]?'<b class="ok"></b>':''}<span class="pic">${u2art('nen/'+L.bg0).replace(/^<svg/,'<svg preserveAspectRatio="xMidYMid slice"')}</span><span class="lb">${esc(isVi()?L.vi:L.en)}</span></button>`).join('')}</div></div>
-   <div class="u2foot"><span>Bản thử để duyệt:</span><label>Tên bé <input id="u2name" value="${esc(name)}" maxlength="12"></label><label>Mở từ trang <select id="u2from"><option value="0">1</option></select></label><span id="u2note">Chạm một màn để chơi. Mọi màn đều mở.</span></div></div><div id="fx"></div>`;
+   <div class="u2foot"><label>Tên bé <input id="u2name" value="${esc(name)}" maxlength="12"></label><label${DUYET?'':' hidden'}>Mở từ trang <select id="u2from"><option value="0">1</option></select></label><span id="u2note">Chạm một màn để chơi. Mọi màn đều mở.</span></div></div><div id="fx"></div>`;
   const sel=$('#u2from'); sel.innerHTML=[...Array(20).keys()].map(i=>`<option value="${i}">${i+1}</option>`).join('');
   $('#u2en').onclick=()=>{ S.lang='en'; save(); u2home() }; $('#u2vi').onclick=()=>{ S.lang='vi'; save(); u2home() };
   $('#u2name').onchange=e=>{ const v=e.target.value.trim(); if(v){ S.child={...(S.child||{}),name:v}; save() } };

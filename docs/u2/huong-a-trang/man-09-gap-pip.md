@@ -96,7 +96,7 @@ Kỹ năng: `L2.W.BODY.04`
   *Đó là cái tai.*
 - → **Bé chọn.**
 - Khen · **Chồi:** You found the nose: Pip smells with its nose!  
-  *Con tìm ra cái mũi: Pip ngửi bằng mũi!*
+  *Con tìm ra cái mũi, “nose”: Pip ngửi bằng mũi!*
 - **Chồi:** Polly sings a song. What does Pip hear with?  
   *Polly hát một bài. Pip nghe bằng gì nhỉ?*
 - Nếu chọn sai · **Chồi:** That is an eye.  
@@ -107,7 +107,7 @@ Kỹ năng: `L2.W.BODY.04`
   *Đó là cái tai.*
 - → **Bé chọn.**
 - Khen · **Chồi:** You found the ear: Pip hears with its ears!  
-  *Con tìm ra cái tai: Pip nghe bằng tai!*
+  *Con tìm ra cái tai, “ears”: Pip nghe bằng tai!*
 - **Chồi:** Pip looks at Na. What does Pip see with?  
   *Pip nhìn Na. Pip nhìn bằng gì nhỉ?*
 - Nếu chọn sai · **Chồi:** That is an eye.  
@@ -118,7 +118,7 @@ Kỹ năng: `L2.W.BODY.04`
   *Đó là cái tai.*
 - → **Bé chọn.**
 - Khen · **Chồi:** You found the eye: Pip sees with its eyes!  
-  *Con tìm ra con mắt: Pip nhìn bằng mắt!*
+  *Con tìm ra con mắt, “eyes”: Pip nhìn bằng mắt!*
 - → **Bé lật trang.**
 
 ## Trang 8 · Làm · Khoe: nếm bằng gì, sờ bằng gì?

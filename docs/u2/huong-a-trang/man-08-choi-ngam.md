@@ -15,7 +15,7 @@ Thẻ manh mối cuối màn: “Clue nine: two big eyes, and it is very shy!”
 ## Trang 2 · Làm · Mới: nhìn bằng mắt (eyes)
 
 - **Chồi:** Na looks far away with her eyes. Tap Na’s eyes!  
-  *Na nhìn ra xa bằng mắt. Con chạm vào mắt của Na nhé!*
+  *Na nhìn ra xa bằng mắt: “eyes”. Con chạm vào mắt của Na nhé!*
 - → **Bé chạm.**
 - **Polly:** Eyes! Eyes!  
   *Mắt! Mắt!*
@@ -47,12 +47,12 @@ Kỹ năng: `L2.W.BODY.03`
 Kỹ năng: `L2.M.POS.03`
 
 - **Chồi:** Something orange is next to the tree. Tap next to the tree!  
-  *Có cái gì màu cam ở bên cạnh cái cây. Con chạm vào bên cạnh cái cây nhé!*
+  *Có cái gì màu cam ở bên cạnh cái cây: “next to”. Con chạm vào bên cạnh cái cây nhé!*
 - → **Bé chạm.**
 - **Polly:** Next to! Next to!  
   *Bên cạnh! Bên cạnh!*
 - **Chồi:** Now it is between the two rocks. Tap between the rocks!  
-  *Giờ nó ở giữa hai tảng đá. Con chạm vào giữa hai tảng đá nhé!*
+  *Giờ nó ở giữa hai tảng đá: “between”. Con chạm vào giữa hai tảng đá nhé!*
 - → **Bé chạm.**
 - **Polly:** Between! Between!  
   *Ở giữa! Ở giữa!*

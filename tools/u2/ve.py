@@ -72,15 +72,16 @@ def _plate(x, y, s=1, r=0):   # a soft round back plate
     return f'<path transform="translate({x} {y}) rotate({r}) scale({s})" d="M-5 2 Q-5 -8 1 -10 Q7 -7 6 2Z" fill="{PT}" {S(1.9)}/><path transform="translate({x} {y}) rotate({r}) scale({s})" d="M-1.6 -1 Q-1.6 -5 .6 -6.4" stroke="{PT2}" stroke-width="1.4" fill="none" stroke-linecap="round"/>'
 def _hand(x, y, c):           # three little fingers
     return ''.join(f'<circle cx="{x+dx}" cy="{y+dy}" r="2" fill="{c}" stroke="{PL}" stroke-width="1.2"/>' for dx, dy in [(-2.9, .2), (0, 1.5), (2.9, .2)])
-def pip_parts(eyes='open', mouth='smile', arms='down', shell=True, blush=True):
+def pip_parts(eyes='open', mouth='smile', arms='down', shell=True, blush=True, split=False):   # split: the back plates as a part of their own (the mystery picture)
     """Pip, bản vẽ lại 24/12: đầu to, mắt to có ánh sáng, má hồng, bụng kem có vân, gai lưng tròn, đuôi mập cong lên, ba ngón ở mỗi bàn chân và bàn tay."""
     P = {}
-    P['tail'] = f'<path d="M44 70 Q26 80 13 66 Q8 59 4.6 64 Q3 88 27 99 Q37 103 47 101Z" fill="{PB}" {S(2.2)}/><path d="M9 70 Q13 86 28 94" stroke="{PB2}" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>' + _plate(24, 73, .82, -38) + _plate(13.5, 64.5, .62, -62)
+    P['tail'] = f'<path d="M44 70 Q26 80 13 66 Q8 59 4.6 64 Q3 88 27 99 Q37 103 47 101Z" fill="{PB}" {S(2.2)}/><path d="M9 70 Q13 86 28 94" stroke="{PB2}" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>' + ('' if split else _plate(24, 73, .82, -38) + _plate(13.5, 64.5, .62, -62))
+    P['plates'] = _plate(24, 73, .82, -38) + _plate(13.5, 64.5, .62, -62) + _plate(36.5, 66, 1, -24)
     P['legs'] = limb('M49 95 V106', 12.5, PB2) + limb('M68 95 V106', 12.5, PB)
     P['feet'] = ''.join(f'<path d="M{x} 114 Q{x-2} 103.6 {x+11} 103.6 Q{x+24.5} 103.6 {x+22.5} 114Z" fill="{c}" {S(2.2)}/>' + ''.join(f'<ellipse cx="{x+12.6+i*4.3}" cy="{112.2-(1-abs(i-1))*.7:.1f}" rx="2.3" ry="1.9" fill="#fff" stroke="{PL}" stroke-width="1"/>' for i in range(3)) for x, c in [(37.5, PB2), (56.5, PB)])
     P['body'] = (f'<path d="M36 81 Q34 58 56 57 Q79 57 81 82 Q82 104 59 105 Q37 105 36 81Z" fill="{PB}" {S(2.2)}/>'
                  f'<path d="M52 75 Q66 68 75 81 Q78 98 63 101 Q50 100 49.6 87 Q49.6 80 52 75Z" fill="{PBL}"/><path d="M55 83 q8.5 -3.4 16 0 M54.6 90.5 q9 -3.4 17 0" stroke="#F2CFA0" stroke-width="1.7" fill="none" stroke-linecap="round"/>'
-                 + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{PT2}"/>' for x, y, r in [(43, 70, 2.5), (40.6, 80, 1.9), (44.6, 90, 2.2)]) + _plate(36.5, 66, 1, -24))
+                 + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{PT2}"/>' for x, y, r in [(43, 70, 2.5), (40.6, 80, 1.9), (44.6, 90, 2.2)]) + ('' if split else _plate(36.5, 66, 1, -24)))
     up = limb('M45 70 Q35 61 34.6 51', 6.2, PB2) + ''.join(f'<circle cx="{34.6+dx}" cy="{48.6+dy}" r="2" fill="{PB2}" stroke="{PL}" stroke-width="1.2"/>' for dx, dy in [(-2.9, 1), (0, -.6), (2.9, 1)])
     if arms == 'up': P['arms'] = limb('M73 75 Q84 76 90.6 71', 6.2, PB) + ''.join(f'<circle cx="{92.6+dx}" cy="{69.6+dy}" r="2" fill="{PB}" stroke="{PL}" stroke-width="1.2"/>' for dx, dy in [(-1, -2.6), (1.5, -.4), (.4, 2.4)]) + up
     elif arms == 'wave': P['arms'] = limb('M73 74 Q82 78 84.4 86', 6.2, PB) + _hand(84.6, 88, PB) + up
@@ -111,9 +112,12 @@ do('pip-ngu', 120, 118, pip(eyes='closed') + f'<text x="100" y="24" font-family=
 # only the top of the head and the eyes, peeping over something
 put('do/pip-nup', '44 8 60 40', ''.join(pip_parts()[k] for k in ['head', 'eyes', 'shell']))
 # the mystery picture: each part belongs to one clue (data-k = the chapter that finds it); parts not found yet are shown as a dark shape
-_P = pip_parts(mouth='open', arms='wave')
-KMAP = {'feet': 0, 'legs': 1, 'body': 2, 'shell': 3, 'arms': 4, 'mouth': 5, 'nose': 6, 'tail': 7, 'head': 8, 'eyes': 8}
-do('pip-ghep', 120, 118, ''.join(f'<g data-k="{KMAP[k]}">{_P[k]}</g>' for k in ORDER) + f'<g data-k="9"><path d="M104 20 c-4 -6 -12 -1 -8 5 l8 8 l8 -8 c4 -6 -4 -11 -8 -5z" fill="#E8484F" {S(1.8)}/></g>')
+# phiếu #27: clue four is a smooth, shiny scale (not an eggshell), so chapter 3 finds the back plates; the bit of shell on the head comes with the head
+_P = pip_parts(mouth='open', arms='wave', split=True)
+KMAP = {'feet': 0, 'legs': 1, 'body': 2, 'plates': 3, 'arms': 4, 'mouth': 5, 'nose': 6, 'tail': 7, 'head': 8, 'eyes': 8, 'shell': 8}
+do('pip-ghep', 120, 118, ''.join(f'<g data-k="{KMAP[k]}">{_P[k]}</g>' for k in ['tail', 'legs', 'feet', 'body', 'plates', 'arms', 'head', 'nose', 'mouth', 'eyes', 'shell']) + f'<g data-k="9"><path d="M104 20 c-4 -6 -12 -1 -8 5 l8 8 l8 -8 c4 -6 -4 -11 -8 -5z" fill="#E8484F" {S(1.8)}/></g>')
+# the thing found by the old gate (phiếu #27, quyết định 1): a smooth, shiny scale, one of Pip's back plates
+do('vay-bong', 60, 52, f'<path d="M8 45 Q5 13 32 4 Q57 15 52 45 Q30 52 8 45Z" fill="{PT}" {S(2.4)}/><path d="M17 37 Q16 21 30 13" stroke="{PT2}" stroke-width="4.2" fill="none" stroke-linecap="round"/><path d="M40 19 l1.7 4.3 l4.3 1.7 l-4.3 1.7 l-1.7 4.3 l-1.7 -4.3 l-4.3 -1.7 l4.3 -1.7z" fill="#fff"/><circle cx="30" cy="38" r="1.6" fill="#fff" opacity=".8"/>')
 do('vo-trung', 60, 44, f'<path d="M6 40 Q4 8 30 6 Q56 8 54 40 L46 32 L40 40 L33 31 L26 40 L19 32 L12 40Z" fill="#FFF6E0" {S(2.2)}/>' + ''.join(f'<circle cx="{x}" cy="{y}" r="2.6" fill="{PT}"/>' for x, y in [(20, 18), (34, 14), (44, 22), (28, 26)]) + '<path d="M14 14 q6 -6 14 -6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/>')
 
 # ================================================================== things shared by many chapters

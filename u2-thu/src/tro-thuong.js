@@ -23,9 +23,9 @@ U2.RW={
     cmd:['Play time! Tap the crystals, and light up the cave!','Giờ chơi rồi! Con chạm vào pha lê cho hang sáng lên nhé!'],pr:['The cave is full of light!','Cả hang sáng rực rồi!']},
  8:{k:'pop',n:'Chim bay qua chòi ngắm',bg:'choi-ngam',art:['do/chim'],w:10,dir:'across',b0:54,b1:82,ms:7000,goal:8,sfx:'tweet',
     cmd:['Play time! Tap the birds!','Giờ chơi rồi! Con chạm vào những chú chim nhé!'],pr:['Tweet, tweet! You found eight birds.','Chíp, chíp! Con tìm được tám chú chim.']},
- 9:{k:'peek',n:'Ú oà với Pip',bg:'dinh-doi-chieu',props:[['a1','do/chim',22,36,8,{hide:1,z:1}],['a2','do/pip-nup',50,35,12,{hide:1,z:1}],['a3','do/ech',78,36,8,{hide:1,z:1}],...[22,50,78].map((x,i)=>['d'+(i+1),'do/da-to',x,30,17,{z:3}])],
-    hides:[['d1','a1','tweet',11.4],['d2','a2','pip',12],['d3','a3','ribbit',11.4]],
+ 9:{k:'peek',n:'Ú oà với Pip',bg:'dinh-doi-chieu',props:[['a1','do/chim',22,36,8,{hide:1,z:1}],['a2','do/pip-nup',50,35,7,{hide:1,z:1}],['a3','do/ech',78,36,8,{hide:1,z:1}],...[22,50,78].map((x,i)=>['d'+(i+1),'do/da-to',x,30,17,{z:3}])],
+    hides:[['d1','a1','tweet',11.4],['d2','a2','pip',10],['d3','a3','ribbit',11.4]],
     cmd:['Pip is hiding. Tap the rocks!','Pip đang trốn. Con chạm vào các tảng đá nhé!'],pr:['Peekaboo! You found Pip and friends!','Ú oà! Con tìm ra Pip và các bạn rồi!']},
- 10:{k:'fire',n:'Bắn pháo hoa',bg:'san-choi-toi-tron',cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',92,4,{w:15,dir:'trai'}],['Polly',46,4,{w:8}]],props:[['pip','do/pip-tiec',70,4,20,{z:3}]],goal:8,
+ 10:{k:'fire',n:'Bắn pháo hoa',bg:'san-choi-toi-tron',cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',92,4,{w:15,dir:'trai'}],['Polly',46,4,{w:8}]],props:[['pip','do/pip-tiec',70,4,9,{z:3}]],goal:8,
     cmd:['Play time! Tap the sky, and make fireworks!','Giờ chơi rồi! Con chạm lên trời để bắn pháo hoa nhé!'],pr:['Boom! What a party for Pip!','Bùm! Đêm hội của Pip vui quá!']},
 }; })();

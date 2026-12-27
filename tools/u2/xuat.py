@@ -60,6 +60,7 @@ idx += ['', f"Màn 0–9 cộng lại: {sum(tot.values())} trang ({tot['doc']} �
 open(os.path.join(out, 'README.md'), 'w', encoding='utf-8').write('\n'.join(idx) + '\n')
 # ---- the lines for the recorded voice: same shape as voice/pending-unit1.json
 seen = collections.OrderedDict()
+VIMARK = re.compile('[àáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđ]', re.I)
 def add(part, who, en, vi):
     en = en.strip(); vi = (vi or '').strip()
     if not en: return
@@ -70,7 +71,7 @@ def add(part, who, en, vi):
     o = {'part': part, 'en': en, 'vi': vi}
     if w: o['who'] = w
     if who == 'P': o['polly'] = True
-    eng = re.findall(r'“([^”]+)”', vi)
+    eng = [w for w in re.findall(r'“([^”]+)”', vi) if not VIMARK.search(w)]   # “ộp”: a word with Vietnamese marks is Vietnamese, not an English word
     if eng: o['tiengAnhTrongCauViet'] = eng
     seen[k] = o
 for l in D['common']: add('u2-chung', l[0], l[1], l[2])

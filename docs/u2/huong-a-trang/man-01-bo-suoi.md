@@ -52,7 +52,7 @@ Kỹ năng: `L2.M.NUM.06`
   *Có mấy viên đá? Con chạm vào từng viên và đếm nhé!*
 - → **Bé chạm và đếm.**
 - Khen · **Chồi:** You touched each one, and counted six stones!  
-  *Con chạm từng viên và đếm được sáu viên đá!*
+  *Con chạm từng viên và đếm được sáu viên đá: “six”!*
 - → **Bé lật trang.**
 
 ## Trang 5 · Làm · Mầm: thêm một, rồi đếm 7
@@ -62,12 +62,12 @@ Kỹ năng: `L2.M.ADD.01`, `L2.M.NUM.06`
   *Ơ, còn hở một chỗ! Con đặt thêm một viên đá vào chỗ hở nhé.*
 - → **Bé kéo thả.**
 - **Chồi:** Six stones, and one more.  
-  *Sáu viên đá, thêm một viên nữa.*
+  *Sáu viên đá, thêm một viên nữa: “one more”.*
 - **Chồi:** Now count the stones again!  
   *Giờ con đếm lại số đá nhé!*
 - → **Bé chạm và đếm.**
 - Khen · **Chồi:** You counted seven stones! Six and one more is seven.  
-  *Con đếm được bảy viên đá! Sáu thêm một là bảy.*
+  *Con đếm được bảy viên đá: “seven”! Sáu thêm một là bảy.*
 - → **Bé lật trang.**
 
 ## Trang 6 · Xem · Cả đội nhảy qua suối
@@ -144,13 +144,13 @@ Kỹ năng: `L2.M.NUM.05`
 Kỹ năng: `L2.E.WR.03`
 
 - **Chồi:** Here is the round pond. Draw a circle round it!  
-  *Đây là cái ao tròn. Con vẽ một vòng tròn quanh ao nhé!*
+  *Cái ao tròn: “circle”. Con vẽ một vòng tròn quanh ao nhé!*
 - → **Bé di ngón tay.**
 - **Chồi:** The stream bends this way and that way. Draw a curvy line!  
-  *Con suối uốn qua uốn lại. Con vẽ một đường cong nhé!*
+  *Con suối uốn qua uốn lại: “curvy”. Con vẽ một đường cong nhé!*
 - → **Bé di ngón tay.**
 - **Chồi:** The path goes up the hill: zig, zag. Draw a zigzag!  
-  *Lối mòn lên đồi: rẽ trái, rẽ phải. Con vẽ một đường zigzag nhé!*
+  *Lối mòn lên đồi, rẽ trái, rẽ phải: “zigzag”. Con vẽ một đường zigzag nhé!*
 - → **Bé di ngón tay.**
 - Khen · **Chồi:** You drew a circle, a curvy line and a zigzag!  
   *Con vẽ được vòng tròn, đường cong và đường zigzag rồi!*

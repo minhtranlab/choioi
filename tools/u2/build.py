@@ -16,7 +16,7 @@ sub('<link rel="manifest" href="manifest.json">', '<meta name="robots" content="
 sub('href="icon.png"', 'href="../icon.png"', 2)
 sub('`voice/${', '`../voice/${', 3)
 sub('`music/', '`../music/', 2)
-sub('<title>', '<title>[U2 thử] ')
+sub('<title>', '<title>Unit 2 · ')
 # its own storage (the same site as Unit 1: the trial must never touch a child's Unit 1 progress), and no sync to the Google Sheet
 sub("const KEY='choi-oi.v2';", "const KEY='choi-oi.u2thu';")
 sub("'choi-oi.dev'", "'choi-oi.u2thu.dev'", 2)
@@ -47,5 +47,5 @@ add = f"\n<!-- ===== UNIT 2 · bản thử (tools/u2/build.py dựng; sửa ở 
 i = s.rindex('</body>')
 s = s[:i] + add + s[i:]
 out = os.path.join(ROOT, 'u2-thu', 'index.html')
-open(out, 'w', encoding='utf-8').write(s)
+open(out + '.moi', 'w', encoding='utf-8').write(s); os.replace(out + '.moi', out)   # written whole, then put in place at once (a test may be reading the page)
 print(f'u2-thu/index.html: {len(s)/1e6:.2f} MB, {len(art)} hình, {len(js)-2} file màn')

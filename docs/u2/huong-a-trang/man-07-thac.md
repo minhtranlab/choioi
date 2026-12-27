@@ -15,7 +15,7 @@ Thẻ manh mối cuối màn: “Clue eight: it says “pip”, and it has a tai
 ## Trang 2 · Làm · Mới: nghe bằng tai (ears)
 
 - **Chồi:** Ben hears the waterfall with his ears. Tap Ben’s ear!  
-  *Ben nghe tiếng thác bằng tai. Con chạm vào tai của Ben nhé!*
+  *Ben nghe tiếng thác bằng tai: “ears”. Con chạm vào tai của Ben nhé!*
 - → **Bé chạm.**
 - **Polly:** Ears! Ears!  
   *Tai! Tai!*
@@ -39,14 +39,14 @@ Kỹ năng: `L2.W.BODY.05`
   *Con nghe tiếng thác nhé. Con chạm vào thác nào!*
 - → **Bé chạm.**
 - **Chồi:** The waterfall is loud!  
-  *Thác nước kêu to lắm!*
+  *Thác nước kêu to lắm: “loud”!*
 - **Polly:** Loud! Loud!  
   *To! To!*
 - **Chồi:** Now tap the little leaf!  
   *Giờ con chạm vào chiếc lá nhỏ nhé!*
 - → **Bé chạm.**
 - **Chồi:** Drip, drip: the leaf is quiet.  
-  *Tí tách: chiếc lá kêu khẽ thôi.*
+  *Tí tách, chiếc lá kêu khẽ thôi: “quiet”.*
 - **Polly:** Quiet! Quiet!  
   *Khẽ! Khẽ!*
 - **Chồi:** Tap the quiet one!  

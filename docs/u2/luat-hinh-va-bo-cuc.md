@@ -35,6 +35,15 @@ Những chỗ hình được phép chạm nhau, và phải khai báo trong file 
 - Thứ này nằm trên, nằm trong, đậu trên, được cầm bởi thứ kia: ghi `on:'id của thứ kia'` (dâu trên thảm, sổ trên tay Ben, Polly trên nóc cổng). `on:'nen'` là tì lên một thứ thuộc nền (hàng rào, cọc cầu, mặt nước).
 - Trang mà hình đè nhau chính là bài học (phía trước, phía sau) hoặc là trò đùa của cảnh hài: ghi `de:'lý do'` ở trang đó.
 
+## 2b. Pip cao tới vai Lam (Brain chốt 26/12, áp dụng 27/12)
+
+- Pip là khủng long con: đứng cạnh các bạn thì đỉnh đầu Pip (cả mảnh vỏ trứng trên đầu) chỉ tới vai, tới cằm của Lam. Tính ra bề rộng: **Pip rộng bằng 0,6 lần bề rộng của bạn đứng cạnh** (các bạn rộng 15% thì Pip rộng 9%; bạn 20% thì Pip 12%; bạn 30% thì Pip 18%).
+- Cảnh cận có cả Pip và một bạn (Pip ngửi, nghe, nhìn bằng gì; Na vuốt lưng Pip): phóng to cả hai cùng tỉ lệ đó (Na 30%, Pip 18%), không phóng riêng Pip.
+- Cảnh cận chỉ có Pip (đuôi dài, tay ngắn) thì Pip to bao nhiêu cũng được. Trang trạm ôn không có bạn nào: Pip 10%, gần bằng Polly (8%).
+- Phần của Pip ló ra sau cây, sau đá (đầu, lưng, đuôi) thu nhỏ theo cùng tỉ lệ: đầu ló ra rộng 5,5%, lưng 7%, đuôi 6% ở cảnh cỡ thường. Hai trang nhìn gần qua ống nhòm ở Màn 8 (tảng đá rộng 30%) giữ cỡ cũ.
+- Đồ Pip ăn (xoài, dâu) ở trang Pip đứng cạnh thì nhỏ theo Pip; ở trang bé phải chạm vào quả thì quả vẫn to (cảnh cận, không có Pip đứng cạnh).
+- Unit 3–7 chưa áp luật này (hàm `PIP` của Unit 3 đang để Pip rộng 19% cạnh các bạn 14%): việc còn lại của phiếu #27.
+
 ## 3. Bé chạm vào đâu thì chính chỗ đó sáng lên
 
 - Cạnh và đỉnh của một hình là những hình riêng đặt đúng lên mép tấm ván. Bé chạm cạnh nào thì cạnh đó sáng vàng; chạm đỉnh nào thì đỉnh đó hiện chấm vàng. Không dùng ô vuông để đánh dấu chỗ chạm.

@@ -166,7 +166,10 @@
 {
 "part": "u2-man0",
 "en": "Where is Lam’s head? Tap it!",
-"vi": "Đầu của Lam đâu? Con chạm vào nhé!"
+"vi": "Cái đầu: “head”. Con chạm vào đầu của Lam nhé!",
+"tiengAnhTrongCauViet": [
+"head"
+]
 },
 {
 "part": "u2-man0",
@@ -181,7 +184,10 @@
 {
 "part": "u2-man0",
 "en": "Now tap Lam’s arm!",
-"vi": "Giờ con chạm vào cánh tay của Lam nhé!"
+"vi": "Cánh tay: “arm”. Con chạm vào cánh tay của Lam nhé!",
+"tiengAnhTrongCauViet": [
+"arm"
+]
 },
 {
 "part": "u2-man0",
@@ -196,7 +202,10 @@
 {
 "part": "u2-man0",
 "en": "And tap Lam’s leg!",
-"vi": "Còn chân của Lam? Con chạm vào nhé!"
+"vi": "Cái chân: “leg”. Con chạm vào chân của Lam nhé!",
+"tiengAnhTrongCauViet": [
+"leg"
+]
 },
 {
 "part": "u2-man0",
@@ -226,7 +235,10 @@
 {
 "part": "u2-man0",
 "en": "This is Lam’s shoulder. Tap Lam’s shoulder!",
-"vi": "Đây là vai của Lam. Con chạm vào vai của Lam nhé!"
+"vi": "Đây là vai của Lam: “shoulder”. Con chạm vào vai của Lam nhé!",
+"tiengAnhTrongCauViet": [
+"shoulder"
+]
 },
 {
 "part": "u2-man0",
@@ -237,7 +249,10 @@
 {
 "part": "u2-man0",
 "en": "This is Lam’s knee. Tap Lam’s knee!",
-"vi": "Đây là đầu gối của Lam. Con chạm vào đầu gối của Lam nhé!"
+"vi": "Đây là đầu gối của Lam: “knee”. Con chạm vào đầu gối của Lam nhé!",
+"tiengAnhTrongCauViet": [
+"knee"
+]
 },
 {
 "part": "u2-man0",
@@ -248,7 +263,10 @@
 {
 "part": "u2-man0",
 "en": "Lam’s toes are in his shoe. Tap Lam’s toes!",
-"vi": "Ngón chân của Lam ở trong giày. Con chạm vào ngón chân của Lam nhé!"
+"vi": "Ngón chân của Lam ở trong giày: “toes”. Con chạm vào ngón chân của Lam nhé!",
+"tiengAnhTrongCauViet": [
+"toes"
+]
 },
 {
 "part": "u2-man0",
@@ -518,12 +536,18 @@
 {
 "part": "u2-man1",
 "en": "You touched each one, and counted six stones!",
-"vi": "Con chạm từng viên và đếm được sáu viên đá!"
+"vi": "Con chạm từng viên và đếm được sáu viên đá: “six”!",
+"tiengAnhTrongCauViet": [
+"six"
+]
 },
 {
 "part": "u2-man1",
 "en": "You looked again, and touched each one, and counted six stones!",
-"vi": "Con nhìn lại và chạm từng viên và đếm được sáu viên đá!"
+"vi": "Con nhìn lại và chạm từng viên và đếm được sáu viên đá: “six”!",
+"tiengAnhTrongCauViet": [
+"six"
+]
 },
 {
 "part": "u2-man1",
@@ -533,7 +557,10 @@
 {
 "part": "u2-man1",
 "en": "Six stones, and one more.",
-"vi": "Sáu viên đá, thêm một viên nữa."
+"vi": "Sáu viên đá, thêm một viên nữa: “one more”.",
+"tiengAnhTrongCauViet": [
+"one more"
+]
 },
 {
 "part": "u2-man1",
@@ -543,12 +570,18 @@
 {
 "part": "u2-man1",
 "en": "You counted seven stones! Six and one more is seven.",
-"vi": "Con đếm được bảy viên đá! Sáu thêm một là bảy."
+"vi": "Con đếm được bảy viên đá: “seven”! Sáu thêm một là bảy.",
+"tiengAnhTrongCauViet": [
+"seven"
+]
 },
 {
 "part": "u2-man1",
 "en": "You looked again, and counted seven stones! Six and one more is seven.",
-"vi": "Con nhìn lại và đếm được bảy viên đá! Sáu thêm một là bảy."
+"vi": "Con nhìn lại và đếm được bảy viên đá: “seven”! Sáu thêm một là bảy.",
+"tiengAnhTrongCauViet": [
+"seven"
+]
 },
 {
 "part": "u2-man1",
@@ -655,17 +688,26 @@
 {
 "part": "u2-man1",
 "en": "Here is the round pond. Draw a circle round it!",
-"vi": "Đây là cái ao tròn. Con vẽ một vòng tròn quanh ao nhé!"
+"vi": "Cái ao tròn: “circle”. Con vẽ một vòng tròn quanh ao nhé!",
+"tiengAnhTrongCauViet": [
+"circle"
+]
 },
 {
 "part": "u2-man1",
 "en": "The stream bends this way and that way. Draw a curvy line!",
-"vi": "Con suối uốn qua uốn lại. Con vẽ một đường cong nhé!"
+"vi": "Con suối uốn qua uốn lại: “curvy”. Con vẽ một đường cong nhé!",
+"tiengAnhTrongCauViet": [
+"curvy"
+]
 },
 {
 "part": "u2-man1",
 "en": "The path goes up the hill: zig, zag. Draw a zigzag!",
-"vi": "Lối mòn lên đồi: rẽ trái, rẽ phải. Con vẽ một đường zigzag nhé!"
+"vi": "Lối mòn lên đồi, rẽ trái, rẽ phải: “zigzag”. Con vẽ một đường zigzag nhé!",
+"tiengAnhTrongCauViet": [
+"zigzag"
+]
 },
 {
 "part": "u2-man1",
@@ -686,10 +728,7 @@
 "part": "u2-man1",
 "en": "Who said ribbit?",
 "vi": "Ai vừa kêu “ộp” thế nhỉ?",
-"who": "Lam",
-"tiengAnhTrongCauViet": [
-"ộp"
-]
+"who": "Lam"
 },
 {
 "part": "u2-man1",
@@ -797,7 +836,10 @@
 {
 "part": "u2-man2",
 "en": "The rock goes down: it is heavy!",
-"vi": "Hòn đá chúi xuống: nó nặng!"
+"vi": "Hòn đá chúi xuống, nó nặng: “heavy”!",
+"tiengAnhTrongCauViet": [
+"heavy"
+]
 },
 {
 "part": "u2-man2",
@@ -813,7 +855,10 @@
 {
 "part": "u2-man2",
 "en": "The leaf stays up high: it is light!",
-"vi": "Chiếc lá vẫn ở trên cao: nó nhẹ!"
+"vi": "Chiếc lá vẫn ở trên cao, nó nhẹ: “light”!",
+"tiengAnhTrongCauViet": [
+"light"
+]
 },
 {
 "part": "u2-man2",
@@ -925,7 +970,10 @@
 {
 "part": "u2-man2",
 "en": "The bed feels hot!",
-"vi": "Cái ổ nóng quá!"
+"vi": "Cái ổ nóng quá: “hot”!",
+"tiengAnhTrongCauViet": [
+"hot"
+]
 },
 {
 "part": "u2-man2",
@@ -935,7 +983,10 @@
 {
 "part": "u2-man2",
 "en": "Brr, the water feels cold!",
-"vi": "Brr, nước lạnh quá!"
+"vi": "Brr, nước lạnh quá: “cold”!",
+"tiengAnhTrongCauViet": [
+"cold"
+]
 },
 {
 "part": "u2-man2",
@@ -990,12 +1041,18 @@
 {
 "part": "u2-man2",
 "en": "You touched each one, and counted eight nuts!",
-"vi": "Con chạm từng hạt và đếm được tám hạt dẻ!"
+"vi": "Con chạm từng hạt và đếm được tám hạt dẻ: “eight”!",
+"tiengAnhTrongCauViet": [
+"eight"
+]
 },
 {
 "part": "u2-man2",
 "en": "You looked again, and touched each one, and counted eight nuts!",
-"vi": "Con nhìn lại và chạm từng hạt và đếm được tám hạt dẻ!"
+"vi": "Con nhìn lại và chạm từng hạt và đếm được tám hạt dẻ: “eight”!",
+"tiengAnhTrongCauViet": [
+"eight"
+]
 },
 {
 "part": "u2-man2",
@@ -1184,7 +1241,10 @@
 {
 "part": "u2-man3",
 "en": "A board has sides. Tap each side, and count!",
-"vi": "Tấm ván có các cạnh. Con chạm vào từng cạnh và đếm nhé!"
+"vi": "Tấm ván có các cạnh: “sides”. Con chạm vào từng cạnh và đếm nhé!",
+"tiengAnhTrongCauViet": [
+"sides"
+]
 },
 {
 "part": "u2-man3",
@@ -1194,7 +1254,10 @@
 {
 "part": "u2-man3",
 "en": "Now tap each corner, and count!",
-"vi": "Giờ con chạm vào từng góc và đếm nhé!"
+"vi": "Giờ con chạm vào từng góc, “corners”, và đếm nhé!",
+"tiengAnhTrongCauViet": [
+"corners"
+]
 },
 {
 "part": "u2-man3",
@@ -1324,13 +1387,54 @@
 },
 {
 "part": "u2-man3",
+"en": "Lam touches things with his hands. Tap Lam’s hand!",
+"vi": "Lam sờ mọi thứ bằng bàn tay: “touch”. Con chạm vào bàn tay của Lam nhé!",
+"tiengAnhTrongCauViet": [
+"touch"
+]
+},
+{
+"part": "u2-man3",
+"en": "Touch! Touch!",
+"vi": "Sờ! Sờ!",
+"polly": true
+},
+{
+"part": "u2-man3",
+"en": "His skin feels hot and cold, rough and smooth. Tap the skin on Lam’s arm!",
+"vi": "Da của bạn ấy biết nóng, lạnh, sần, trơn: “skin”. Con chạm vào da trên cánh tay của Lam nhé!",
+"tiengAnhTrongCauViet": [
+"skin"
+]
+},
+{
+"part": "u2-man3",
+"en": "You found Lam’s hand, and his skin!",
+"vi": "Con tìm ra bàn tay và làn da của Lam rồi!"
+},
+{
+"part": "u2-man3",
+"en": "You looked again, and found Lam’s hand, and his skin!",
+"vi": "Con nhìn lại và tìm ra bàn tay và làn da của Lam rồi!"
+},
+{
+"part": "u2-man3",
+"en": "Skin! Skin!",
+"vi": "Da! Da!",
+"polly": true
+},
+{
+"part": "u2-man3",
 "en": "Touch the old wood. Press and hold!",
 "vi": "Con sờ thử miếng gỗ cũ. Con nhấn giữ nhé!"
 },
 {
 "part": "u2-man3",
 "en": "It feels rough and scratchy!",
-"vi": "Nó sần, ram ráp!"
+"vi": "Nó sần, ram ráp: “rough”!",
+"tiengAnhTrongCauViet": [
+"rough"
+]
 },
 {
 "part": "u2-man3",
@@ -1339,8 +1443,11 @@
 },
 {
 "part": "u2-man3",
-"en": "It feels smooth: an eggshell!",
-"vi": "Nó trơn: một mảnh vỏ trứng!"
+"en": "It feels smooth: a shiny scale!",
+"vi": "Nó trơn, “smooth”: một chiếc vảy bóng!",
+"tiengAnhTrongCauViet": [
+"smooth"
+]
 },
 {
 "part": "u2-man3",
@@ -1349,13 +1456,13 @@
 },
 {
 "part": "u2-man3",
-"en": "You found the smooth one: the eggshell!",
-"vi": "Con tìm ra cái trơn: vỏ trứng!"
+"en": "You found the smooth one: the shiny scale!",
+"vi": "Con tìm ra cái trơn: chiếc vảy bóng!"
 },
 {
 "part": "u2-man3",
-"en": "You looked again, and found the smooth one: the eggshell!",
-"vi": "Con nhìn lại và tìm ra cái trơn: vỏ trứng!"
+"en": "You looked again, and found the smooth one: the shiny scale!",
+"vi": "Con nhìn lại và tìm ra cái trơn: chiếc vảy bóng!"
 },
 {
 "part": "u2-man3",
@@ -1379,13 +1486,13 @@
 },
 {
 "part": "u2-man3",
-"en": "The eggshell feels smooth.",
-"vi": "Vỏ trứng thì trơn."
+"en": "The scale feels smooth.",
+"vi": "Chiếc vảy thì trơn."
 },
 {
 "part": "u2-man3",
-"en": "Rough things go with the old wood, smooth things with the eggshell. Put each thing in its place!",
-"vi": "Đồ sần để cạnh miếng gỗ cũ, đồ trơn để cạnh vỏ trứng. Con đặt mỗi thứ vào đúng chỗ nhé!"
+"en": "Rough things go with the old wood, smooth things with the shiny scale. Put each thing in its place!",
+"vi": "Đồ sần để cạnh miếng gỗ cũ, đồ trơn để cạnh chiếc vảy bóng. Con đặt mỗi thứ vào đúng chỗ nhé!"
 },
 {
 "part": "u2-man3",
@@ -1464,9 +1571,14 @@
 "who": "Lam"
 },
 {
+"part": "u2-chung",
+"en": "You said it, just like Lam!",
+"vi": "Con nói giống hệt Lam!"
+},
+{
 "part": "u2-man3",
-"en": "Ben draws the eggshell in the Clue Book.",
-"vi": "Ben vẽ mảnh vỏ trứng vào Sổ Manh Mối."
+"en": "Ben draws the shiny scale in the Clue Book.",
+"vi": "Ben vẽ chiếc vảy bóng vào Sổ Manh Mối."
 },
 {
 "part": "u2-man3",
@@ -1493,8 +1605,8 @@
 },
 {
 "part": "u2-man3",
-"en": "Clue four: it came out of a smooth egg!",
-"vi": "Manh mối số bốn: nó nở ra từ một quả trứng trơn!"
+"en": "Clue four: it left a smooth, shiny scale!",
+"vi": "Manh mối số bốn: nó để lại một chiếc vảy bóng, trơn!"
 },
 {
 "part": "u2-man3",
@@ -1555,12 +1667,18 @@
 {
 "part": "u2-man4",
 "en": "You touched each one, and counted nine planks!",
-"vi": "Con chạm từng tấm và đếm được chín tấm ván!"
+"vi": "Con chạm từng tấm và đếm được chín tấm ván: “nine”!",
+"tiengAnhTrongCauViet": [
+"nine"
+]
 },
 {
 "part": "u2-man4",
 "en": "You looked again, and touched each one, and counted nine planks!",
-"vi": "Con nhìn lại và chạm từng tấm và đếm được chín tấm ván!"
+"vi": "Con nhìn lại và chạm từng tấm và đếm được chín tấm ván: “nine”!",
+"tiengAnhTrongCauViet": [
+"nine"
+]
 },
 {
 "part": "u2-man4",
@@ -1575,7 +1693,10 @@
 {
 "part": "u2-man4",
 "en": "Lam walks first. Put Na behind Lam!",
-"vi": "Lam đi trước. Con đặt Na ở phía sau Lam nhé!"
+"vi": "Lam đi trước. Con đặt Na ở phía sau Lam: “behind”!",
+"tiengAnhTrongCauViet": [
+"behind"
+]
 },
 {
 "part": "u2-man4",
@@ -1591,7 +1712,10 @@
 {
 "part": "u2-man4",
 "en": "Polly shows the way. Put Polly in front of Lam!",
-"vi": "Polly dẫn đường. Con đặt Polly ở phía trước Lam nhé!"
+"vi": "Polly dẫn đường. Con đặt Polly ở phía trước Lam: “in front”!",
+"tiengAnhTrongCauViet": [
+"in front"
+]
 },
 {
 "part": "u2-man4",
@@ -1647,7 +1771,10 @@
 {
 "part": "u2-man4",
 "en": "Lam holds the rope with his fingers. Tap Lam’s fingers!",
-"vi": "Lam bám dây bằng các ngón tay. Con chạm vào ngón tay của Lam nhé!"
+"vi": "Lam bám dây bằng các ngón tay: “fingers”. Con chạm vào ngón tay của Lam nhé!",
+"tiengAnhTrongCauViet": [
+"fingers"
+]
 },
 {
 "part": "u2-man4",
@@ -1658,7 +1785,10 @@
 {
 "part": "u2-man4",
 "en": "His arm bends at the elbow. Tap Lam’s elbow!",
-"vi": "Cánh tay bạn ấy gập lại ở khuỷu tay. Con chạm vào khuỷu tay của Lam nhé!"
+"vi": "Cánh tay bạn ấy gập lại ở khuỷu tay: “elbow”. Con chạm vào khuỷu tay của Lam nhé!",
+"tiengAnhTrongCauViet": [
+"elbow"
+]
 },
 {
 "part": "u2-man4",
@@ -1893,12 +2023,18 @@
 {
 "part": "u2-man5",
 "en": "You touched each one, and counted ten strawberries!",
-"vi": "Con chạm từng quả và đếm được mười quả dâu!"
+"vi": "Con chạm từng quả và đếm được mười quả dâu: “ten”!",
+"tiengAnhTrongCauViet": [
+"ten"
+]
 },
 {
 "part": "u2-man5",
 "en": "You looked again, and touched each one, and counted ten strawberries!",
-"vi": "Con nhìn lại và chạm từng quả và đếm được mười quả dâu!"
+"vi": "Con nhìn lại và chạm từng quả và đếm được mười quả dâu: “ten”!",
+"tiengAnhTrongCauViet": [
+"ten"
+]
 },
 {
 "part": "u2-man5",
@@ -1918,12 +2054,28 @@
 {
 "part": "u2-man5",
 "en": "You shared them fairly: five for Lam, and five for Na!",
-"vi": "Con chia đều rồi: Lam năm quả, Na năm quả!"
+"vi": "Con chia đều rồi, “fair”: Lam năm quả, Na năm quả!",
+"tiengAnhTrongCauViet": [
+"fair"
+]
 },
 {
 "part": "u2-man5",
 "en": "You looked again, and shared them fairly: five for Lam, and five for Na!",
-"vi": "Con nhìn lại và chia đều rồi: Lam năm quả, Na năm quả!"
+"vi": "Con nhìn lại và chia đều rồi, “fair”: Lam năm quả, Na năm quả!",
+"tiengAnhTrongCauViet": [
+"fair"
+]
+},
+{
+"part": "u2-man5",
+"en": "Lam has more. That is not fair! Move one to Na.",
+"vi": "Lam có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Na nhé."
+},
+{
+"part": "u2-man5",
+"en": "Na has more. That is not fair! Move one to Lam.",
+"vi": "Na có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Lam nhé."
 },
 {
 "part": "u2-man5",
@@ -1933,7 +2085,10 @@
 {
 "part": "u2-man5",
 "en": "Lam tastes a strawberry with his tongue. Tap Lam’s tongue!",
-"vi": "Lam nếm quả dâu bằng lưỡi. Con chạm vào lưỡi của Lam nhé!"
+"vi": "Lam nếm quả dâu bằng lưỡi: “tongue”. Con chạm vào lưỡi của Lam nhé!",
+"tiengAnhTrongCauViet": [
+"tongue"
+]
 },
 {
 "part": "u2-man5",
@@ -2145,7 +2300,10 @@
 {
 "part": "u2-man6",
 "en": "Na smells the rose with her nose. Tap Na’s nose!",
-"vi": "Na ngửi hoa hồng bằng mũi. Con chạm vào mũi của Na nhé!"
+"vi": "Na ngửi hoa hồng bằng mũi: “nose”. Con chạm vào mũi của Na nhé!",
+"tiengAnhTrongCauViet": [
+"nose"
+]
 },
 {
 "part": "u2-man6",
@@ -2170,8 +2328,14 @@
 },
 {
 "part": "u2-man6",
-"en": "You found your own nose!",
-"vi": "Con tìm ra mũi của chính mình rồi!"
+"en": "This is my nose.",
+"vi": "Đây là mũi của mình.",
+"who": "Na"
+},
+{
+"part": "u2-chung",
+"en": "You said it, just like Na!",
+"vi": "Con nói giống hệt Na!"
 },
 {
 "part": "u2-man6",
@@ -2288,6 +2452,16 @@
 "part": "u2-man6",
 "en": "You looked again, and shared them fairly: three for Na, and three for Ben!",
 "vi": "Con nhìn lại và chia đều rồi: Na ba bông, Ben ba bông!"
+},
+{
+"part": "u2-man6",
+"en": "Na has more. That is not fair! Move one to Ben.",
+"vi": "Na có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Ben nhé."
+},
+{
+"part": "u2-man6",
+"en": "Ben has more. That is not fair! Move one to Na.",
+"vi": "Ben có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Na nhé."
 },
 {
 "part": "u2-man6",
@@ -2427,7 +2601,10 @@
 {
 "part": "u2-man7",
 "en": "Ben hears the waterfall with his ears. Tap Ben’s ear!",
-"vi": "Ben nghe tiếng thác bằng tai. Con chạm vào tai của Ben nhé!"
+"vi": "Ben nghe tiếng thác bằng tai: “ears”. Con chạm vào tai của Ben nhé!",
+"tiengAnhTrongCauViet": [
+"ears"
+]
 },
 {
 "part": "u2-man7",
@@ -2463,7 +2640,10 @@
 {
 "part": "u2-man7",
 "en": "The waterfall is loud!",
-"vi": "Thác nước kêu to lắm!"
+"vi": "Thác nước kêu to lắm: “loud”!",
+"tiengAnhTrongCauViet": [
+"loud"
+]
 },
 {
 "part": "u2-man7",
@@ -2479,7 +2659,10 @@
 {
 "part": "u2-man7",
 "en": "Drip, drip: the leaf is quiet.",
-"vi": "Tí tách: chiếc lá kêu khẽ thôi."
+"vi": "Tí tách, chiếc lá kêu khẽ thôi: “quiet”.",
+"tiengAnhTrongCauViet": [
+"quiet"
+]
 },
 {
 "part": "u2-man7",
@@ -2841,7 +3024,10 @@
 {
 "part": "u2-man8",
 "en": "Na looks far away with her eyes. Tap Na’s eyes!",
-"vi": "Na nhìn ra xa bằng mắt. Con chạm vào mắt của Na nhé!"
+"vi": "Na nhìn ra xa bằng mắt: “eyes”. Con chạm vào mắt của Na nhé!",
+"tiengAnhTrongCauViet": [
+"eyes"
+]
 },
 {
 "part": "u2-man8",
@@ -2879,7 +3065,10 @@
 {
 "part": "u2-man8",
 "en": "Something orange is next to the tree. Tap next to the tree!",
-"vi": "Có cái gì màu cam ở bên cạnh cái cây. Con chạm vào bên cạnh cái cây nhé!"
+"vi": "Có cái gì màu cam ở bên cạnh cái cây: “next to”. Con chạm vào bên cạnh cái cây nhé!",
+"tiengAnhTrongCauViet": [
+"next to"
+]
 },
 {
 "part": "u2-man8",
@@ -2890,7 +3079,10 @@
 {
 "part": "u2-man8",
 "en": "Now it is between the two rocks. Tap between the rocks!",
-"vi": "Giờ nó ở giữa hai tảng đá. Con chạm vào giữa hai tảng đá nhé!"
+"vi": "Giờ nó ở giữa hai tảng đá: “between”. Con chạm vào giữa hai tảng đá nhé!",
+"tiengAnhTrongCauViet": [
+"between"
+]
 },
 {
 "part": "u2-man8",
@@ -3308,12 +3500,18 @@
 {
 "part": "u2-man9",
 "en": "You found the nose: Pip smells with its nose!",
-"vi": "Con tìm ra cái mũi: Pip ngửi bằng mũi!"
+"vi": "Con tìm ra cái mũi, “nose”: Pip ngửi bằng mũi!",
+"tiengAnhTrongCauViet": [
+"nose"
+]
 },
 {
 "part": "u2-man9",
 "en": "You looked again, and found the nose: Pip smells with its nose!",
-"vi": "Con nhìn lại và tìm ra cái mũi: Pip ngửi bằng mũi!"
+"vi": "Con nhìn lại và tìm ra cái mũi, “nose”: Pip ngửi bằng mũi!",
+"tiengAnhTrongCauViet": [
+"nose"
+]
 },
 {
 "part": "u2-man9",
@@ -3323,12 +3521,18 @@
 {
 "part": "u2-man9",
 "en": "You found the ear: Pip hears with its ears!",
-"vi": "Con tìm ra cái tai: Pip nghe bằng tai!"
+"vi": "Con tìm ra cái tai, “ears”: Pip nghe bằng tai!",
+"tiengAnhTrongCauViet": [
+"ears"
+]
 },
 {
 "part": "u2-man9",
 "en": "You looked again, and found the ear: Pip hears with its ears!",
-"vi": "Con nhìn lại và tìm ra cái tai: Pip nghe bằng tai!"
+"vi": "Con nhìn lại và tìm ra cái tai, “ears”: Pip nghe bằng tai!",
+"tiengAnhTrongCauViet": [
+"ears"
+]
 },
 {
 "part": "u2-man9",
@@ -3338,12 +3542,18 @@
 {
 "part": "u2-man9",
 "en": "You found the eye: Pip sees with its eyes!",
-"vi": "Con tìm ra con mắt: Pip nhìn bằng mắt!"
+"vi": "Con tìm ra con mắt, “eyes”: Pip nhìn bằng mắt!",
+"tiengAnhTrongCauViet": [
+"eyes"
+]
 },
 {
 "part": "u2-man9",
 "en": "You looked again, and found the eye: Pip sees with its eyes!",
-"vi": "Con nhìn lại và tìm ra con mắt: Pip nhìn bằng mắt!"
+"vi": "Con nhìn lại và tìm ra con mắt, “eyes”: Pip nhìn bằng mắt!",
+"tiengAnhTrongCauViet": [
+"eyes"
+]
 },
 {
 "part": "u2-man9",
@@ -3672,6 +3882,16 @@
 "part": "u2-man10",
 "en": "You looked again, and shared them fairly: four for Pip, and four for Polly!",
 "vi": "Con nhìn lại và chia đều rồi: Pip bốn cái, Polly bốn cái!"
+},
+{
+"part": "u2-man10",
+"en": "Pip has more. That is not fair! Move one to Polly.",
+"vi": "Pip có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Polly nhé."
+},
+{
+"part": "u2-man10",
+"en": "Polly has more. That is not fair! Move one to Pip.",
+"vi": "Polly có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Pip nhé."
 },
 {
 "part": "u2-man10",

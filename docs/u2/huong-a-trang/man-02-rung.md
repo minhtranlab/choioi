@@ -52,14 +52,14 @@ Kỹ năng: `L2.M.SORT.04`
   *Tấm ván này là cái bập bênh. Con chạm vào hòn đá nhé!*
 - → **Bé chạm.**
 - **Chồi:** The rock goes down: it is heavy!  
-  *Hòn đá chúi xuống: nó nặng!*
+  *Hòn đá chúi xuống, nó nặng: “heavy”!*
 - **Polly:** Heavy! Heavy!  
   *Nặng! Nặng!*
 - **Chồi:** Now tap the leaf!  
   *Giờ con chạm vào chiếc lá nhé!*
 - → **Bé chạm.**
 - **Chồi:** The leaf stays up high: it is light!  
-  *Chiếc lá vẫn ở trên cao: nó nhẹ!*
+  *Chiếc lá vẫn ở trên cao, nó nhẹ: “light”!*
 - **Polly:** Light! Light!  
   *Nhẹ! Nhẹ!*
 - **Chồi:** Tap the heavy one!  
@@ -126,12 +126,12 @@ Kỹ năng: `L2.W.BODY.05`
   *Con sờ thử cái ổ lá. Con nhấn giữ nhé!*
 - → **Bé nhấn giữ.**
 - **Chồi:** The bed feels hot!  
-  *Cái ổ nóng quá!*
+  *Cái ổ nóng quá: “hot”!*
 - **Chồi:** Now press and hold the water bottle!  
   *Giờ con nhấn giữ bình nước suối nhé!*
 - → **Bé nhấn giữ.**
 - **Chồi:** Brr, the water feels cold!  
-  *Brr, nước lạnh quá!*
+  *Brr, nước lạnh quá: “cold”!*
 - **Chồi:** Tap the cold one!  
   *Con chạm vào cái lạnh nhé!*
 - Nếu chọn sai · **Chồi:** The bed feels hot.  
@@ -154,14 +154,14 @@ Kỹ năng: `L2.W.BODY.05`
   *Ổ còn nóng: vừa có ai nằm ở đây!*
 - → **Bé lật trang.**
 
-## Trang 9 · Làm · Ôn: đếm 8 hạt dẻ rải rác
+## Trang 9 · Làm · Bước tiếp: đếm 8 hạt dẻ rải rác
 Kỹ năng: `L2.M.NUM.06`
 
 - **Chồi:** Nuts all around the bed! Tap each nut, and count.  
   *Hạt dẻ rơi quanh cái ổ! Con chạm vào từng hạt và đếm nhé.*
 - → **Bé chạm và đếm.**
 - Khen · **Chồi:** You touched each one, and counted eight nuts!  
-  *Con chạm từng hạt và đếm được tám hạt dẻ!*
+  *Con chạm từng hạt và đếm được tám hạt dẻ: “eight”!*
 - → **Bé lật trang.**
 
 ## Trang 10 · Đọc · Bụi cây sột soạt

@@ -12,14 +12,14 @@ Thẻ manh mối cuối màn: “Clue six: it loves fruit!” · *Manh mối s�
   *Mình có dâu cho cả đội đây.*
 - → **Bé lật trang.**
 
-## Trang 2 · Làm · Ôn: đếm 10 quả dâu
+## Trang 2 · Làm · Bước tiếp: đếm 10 quả dâu
 Kỹ năng: `L2.M.NUM.06`
 
 - **Chồi:** How many strawberries? Tap each one, and count!  
   *Có mấy quả dâu? Con chạm vào từng quả và đếm nhé!*
 - → **Bé chạm và đếm.**
 - Khen · **Chồi:** You touched each one, and counted ten strawberries!  
-  *Con chạm từng quả và đếm được mười quả dâu!*
+  *Con chạm từng quả và đếm được mười quả dâu: “ten”!*
 - → **Bé lật trang.**
 
 ## Trang 3 · Đọc · Mười quả dâu, chia cho hai bạn
@@ -37,7 +37,7 @@ Kỹ năng: `L2.M.GRP.01`
   *Một quả cho Lam, một quả cho Na. Con đặt dâu vào hai cái đĩa nhé!*
 - → **Bé chia.**
 - Khen · **Chồi:** You shared them fairly: five for Lam, and five for Na!  
-  *Con chia đều rồi: Lam năm quả, Na năm quả!*
+  *Con chia đều rồi, “fair”: Lam năm quả, Na năm quả!*
 - → **Bé lật trang.**
 
 ## Trang 5 · Xem · Ăn thôi
@@ -49,7 +49,7 @@ Kỹ năng: `L2.M.GRP.01`
 ## Trang 6 · Làm · Mới: nếm bằng lưỡi (tongue)
 
 - **Chồi:** Lam tastes a strawberry with his tongue. Tap Lam’s tongue!  
-  *Lam nếm quả dâu bằng lưỡi. Con chạm vào lưỡi của Lam nhé!*
+  *Lam nếm quả dâu bằng lưỡi: “tongue”. Con chạm vào lưỡi của Lam nhé!*
 - → **Bé chạm.**
 - **Polly:** Tongue! Tongue!  
   *Lưỡi! Lưỡi!*

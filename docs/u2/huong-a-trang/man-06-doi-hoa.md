@@ -15,7 +15,7 @@ Thẻ manh mối cuối màn: “Clue seven: it has a little round nose!” · *
 ## Trang 2 · Làm · Mới: ngửi bằng mũi (nose)
 
 - **Chồi:** Na smells the rose with her nose. Tap Na’s nose!  
-  *Na ngửi hoa hồng bằng mũi. Con chạm vào mũi của Na nhé!*
+  *Na ngửi hoa hồng bằng mũi: “nose”. Con chạm vào mũi của Na nhé!*
 - → **Bé chạm.**
 - **Polly:** Nose! Nose!  
   *Mũi! Mũi!*
@@ -23,13 +23,19 @@ Thẻ manh mối cuối màn: “Clue seven: it has a little round nose!” · *
   *Con tìm ra mũi của Na rồi!*
 - → **Bé lật trang.**
 
-## Trang 3 · Làm · Đến lượt bé: sờ mũi, hít một hơi
+## Trang 3 · Làm · Đến lượt bé: sờ mũi, hít một hơi, nói “This is my nose.”
+Kỹ năng: `L2.W.BODY.01`
 
 - **Chồi:** Now you! Touch your nose, and sniff!  
   *Đến con! Con sờ mũi mình rồi hít một hơi nhé!*
 - → **Bé làm ngoài màn hình.**
-- **Chồi:** You found your own nose!  
-  *Con tìm ra mũi của chính mình rồi!*
+- **Na:** This is my nose.  
+  *Đây là mũi của mình.*
+- **Chồi:** Tap the microphone, and say it!  
+  *Con chạm vào micro rồi nói nhé!*
+- → **Bé nói vào micro.**
+- Khen · **Chồi:** Listen! That’s you!  
+  *Nghe này, giọng của con đấy!*
 - → **Bé lật trang.**
 
 ## Trang 4 · Đọc · Hoa hồng rụng trên lối đi

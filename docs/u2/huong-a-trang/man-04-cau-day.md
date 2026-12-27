@@ -26,14 +26,14 @@ Kỹ năng: `L2.M.SHAPE.03`
   *Con tìm ra miếng có bốn góc rồi!*
 - → **Bé lật trang.**
 
-## Trang 3 · Làm · Ôn: đếm 9 tấm ván (nhìn gần cây cầu)
+## Trang 3 · Làm · Bước tiếp: đếm 9 tấm ván (nhìn gần cây cầu)
 Kỹ năng: `L2.M.NUM.06`
 
 - **Chồi:** Is every plank there now? Tap each plank, and count!  
   *Giờ đủ ván chưa nhỉ? Con chạm vào từng tấm ván và đếm nhé!*
 - → **Bé chạm và đếm.**
 - Khen · **Chồi:** You touched each one, and counted nine planks!  
-  *Con chạm từng tấm và đếm được chín tấm ván!*
+  *Con chạm từng tấm và đếm được chín tấm ván: “nine”!*
 - → **Bé lật trang.**
 
 ## Trang 4 · Đọc · Polly làm mẫu: phía trước, phía sau
@@ -48,14 +48,14 @@ Kỹ năng: `L2.M.NUM.06`
 Kỹ năng: `L2.M.POS.03`
 
 - **Chồi:** Lam walks first. Put Na behind Lam!  
-  *Lam đi trước. Con đặt Na ở phía sau Lam nhé!*
+  *Lam đi trước. Con đặt Na ở phía sau Lam: “behind”!*
 - Nếu chọn sai · **Chồi:** That is in front of Lam. Behind is at his back.  
   *Đó là phía trước Lam. Phía sau là sau lưng bạn ấy.*
 - → **Bé kéo thả.**
 - **Polly:** Behind! Behind!  
   *Phía sau! Phía sau!*
 - **Chồi:** Polly shows the way. Put Polly in front of Lam!  
-  *Polly dẫn đường. Con đặt Polly ở phía trước Lam nhé!*
+  *Polly dẫn đường. Con đặt Polly ở phía trước Lam: “in front”!*
 - Nếu chọn sai · **Chồi:** That is behind Lam. In front is where he looks.  
   *Đó là phía sau Lam. Phía trước là chỗ bạn ấy đang nhìn.*
 - → **Bé kéo thả.**
@@ -85,12 +85,12 @@ Kỹ năng: `L2.M.POS.03`
 Kỹ năng: `L2.W.BODY.02`
 
 - **Chồi:** Lam holds the rope with his fingers. Tap Lam’s fingers!  
-  *Lam bám dây bằng các ngón tay. Con chạm vào ngón tay của Lam nhé!*
+  *Lam bám dây bằng các ngón tay: “fingers”. Con chạm vào ngón tay của Lam nhé!*
 - → **Bé chạm.**
 - **Polly:** Fingers! Fingers!  
   *Ngón tay! Ngón tay!*
 - **Chồi:** His arm bends at the elbow. Tap Lam’s elbow!  
-  *Cánh tay bạn ấy gập lại ở khuỷu tay. Con chạm vào khuỷu tay của Lam nhé!*
+  *Cánh tay bạn ấy gập lại ở khuỷu tay: “elbow”. Con chạm vào khuỷu tay của Lam nhé!*
 - → **Bé chạm.**
 - **Polly:** Elbow! Elbow!  
   *Khuỷu tay! Khuỷu tay!*

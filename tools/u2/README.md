@@ -13,6 +13,7 @@ Bản thử Unit 2 dùng lại engine Unit 1: `build.py` chép `index.html` ở 
 | `python3 tools/test/u2_giong_may.py` | Mọi câu hiện ra đều được gọi đọc (giọng máy), tiếng Anh và tiếng Việt. |
 | `python3 tools/test/u2_be_cham.py` | Bé chạm liên tục: không câu nào của Chồi bị cắt. |
 | `python3 tools/test/u2_vung_cham.py` | Vùng chạm ≥ 64×64 trên iPad (WebKit), không bị đè. |
+| `python3 tools/test/u2_cham_don_dap.py` | Chạm sai dồn dập: các cú sai cách nhau dưới 1,5 giây chỉ tính một lần sai, Chồi chỉ trả lời một câu. |
 | `python3 tools/u2/video/quay_a.py` | Quay Video A (bản thử chạy thật, có tiếng). Trang được quay: `video/chon_trang.json`. |
 | `python3 tools/u2/video/ve_phac.py && python3 tools/u2/video/phim_bc.py` | Vẽ hình phác và quay Video B, C (hai hướng so sánh). |
 
@@ -62,4 +63,14 @@ Từ mới của màn viết giữa hai dấu sao (`*heavy*`). Trong câu tiến
 
 ## Khi có giọng thật
 
-`xuat.py` đã ghi mọi câu vào `voice/pending-unit2.json` theo đúng dạng của `pending-unit1.json` (phần `u2-chung`, `u2-man0` … `u2-man10`; câu của Lam, Na, Ben có `who`). `voice/tools/tao_giong.py lines` đọc cả hai file. Khi mọi câu của một màn đã có trong gói giọng, màn đó tự chuyển sang phát giọng ghi âm (cùng cách tìm câu như Unit 1), không phải sửa gì trong `u2-may.js`. Việc còn lại lúc đó: cho `pack` biết các phần `u2-man*` để xếp nhóm file.
+`xuat.py` ghi mọi câu vào `voice/pending-unit2.json` theo đúng dạng của `pending-unit1.json` (phần `u2-chung`, `u2-man0` … `u2-man10`; câu của Lam, Na, Ben có `who`), kể cả câu app ghép lúc chạy (trò chia đều "Lam has more…", câu khen ở trang micro "You said it, just like Na!"). `voice/tools/tao_giong.py lines` đọc file này.
+
+Từ phiếu #27 (27/12), app tự tải giọng: đầu mỗi màn `u2voice(li)` trong `u2-may.js` tải chỉ mục `voice/<lang>.json`, nhóm `u2-chung` và file đầu của `u2-man<li>`, phần còn lại tải ngầm. Một màn chỉ phát giọng ghi âm khi **mọi** câu của màn có bản ghi (`u2allRecorded`); thiếu một câu là cả màn về giọng máy. Vì vậy mỗi lần sửa lời phải chạy lại cả chuỗi:
+
+```bash
+python3 tools/u2/build.py && python3 tools/u2/xuat.py
+python3 voice/tools/tao_giong.py lines && python3 voice/tools/tao_giong.py make --unit 2 && python3 voice/tools/tao_giong.py pack --unit 2
+python3 tools/test/u2_giong_that.py --may-that --lang en && python3 tools/test/u2_giong_that.py --may-that --lang vi   # 0 câu im, 0 câu về giọng máy
+```
+
+Trong câu tiếng Việt, tiếng trong ngoặc kép cong có dấu tiếng Việt (`“ộp”`) là tiếng Việt: app và `xuat.py` không coi là từ tiếng Anh.
