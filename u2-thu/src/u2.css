@@ -157,3 +157,7 @@ body.u2 .caption .u2who{display:inline-block;font:900 .62em Nunito,sans-serif;fo
 .u2wait i:nth-child(2){animation-delay:.15s}.u2wait i:nth-child(3){animation-delay:.3s}
 @keyframes u2wait{0%,60%,100%{translate:0 0}30%{translate:0 -10px}}
 @media (prefers-reduced-motion:reduce){.u2wait i{animation:none}}
+/* phiếu #27: no name yet (a parent came straight to Unit 2): the name field asks for it */
+.u2foot input.need{border-color:#E8484F;background:#FFF3A8;width:120px;animation:u2need 1.4s ease-in-out infinite}
+@keyframes u2need{0%,100%{box-shadow:0 0 0 0 rgba(232,72,79,.0)}50%{box-shadow:0 0 0 6px rgba(232,72,79,.35)}}
+@media (prefers-reduced-motion:reduce){.u2foot input.need{animation:none;box-shadow:0 0 0 4px rgba(232,72,79,.35)}}

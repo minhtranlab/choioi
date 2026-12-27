@@ -98,3 +98,18 @@ Ba bộ trên chạy engine Unit 1 qua chế độ dev. Bản thử Unit 2 có k
 | `u2_giong_that.py` (phiếu #8) | Giọng ghi âm thật của Unit 2: mỗi màn như máy mới, bé tên Na, bắt từng câu có thật sự phát bằng bản ghi không; báo câu im và câu về giọng máy. Mặc định bộ kiểm gọi `voiceWant()` hộ app (bản thử 24/12 không tự tải chỉ mục giọng), để kiểm được gói giọng. **`--may-that`: không gọi hộ, đúng như trên máy phụ huynh**; phải qua được phép kiểm này thì mới nói Unit 2 đã chạy giọng thật. `--net 2500`: mạng chậm. | `python3 tools/test/u2_giong_that.py --lang vi` · `… --may-that` |
 
 Máy tự chơi (kể cả cố ý chọn sai) và luật 2 câu: `tools/u2/tu_choi.py`, `tools/u2/kiem_cau.py` (xem `tools/u2/README.md`).
+
+## Ba công cụ thêm ở phiếu #27 (27/12)
+
+Dùng cho bản thử Unit 2–7 (`uN-thu/`), chạy được trên bản trong repo hoặc trên trang thật.
+
+```bash
+python3 tools/test/kiem_rec.py 3                                              # Unit 3: màn nào tự vào chế độ giọng ghi âm (không ai nạp chỉ mục hộ app), câu nào thiếu bản ghi
+python3 tools/test/kiem_rec.py 2 --url https://minhtranlab.github.io/choioi   # như trên, trên trang thật
+python3 tools/test/do_gio.py 2 --k 5                                          # ước thời gian từng màn ở nhịp #time (chạy nhanh gấp k lần rồi nhân lại; chạy lúc máy rảnh)
+python3 tools/test/tai_4g.py https://minhtranlab.github.io/choioi 2 0         # tải lần đầu và thời gian mở trên 4G chậm (1,6 Mbit/s)
+```
+
+- `kiem_rec.py` chỉ mở màn và đọc dòng nhật ký `level` của app; nó không chơi hết màn. Muốn biết từng câu có phát tiếng không thì chạy `uN_giong_that.py --may-that`.
+- `tools/uN/tu_choi.py` nay nhận `--url <trang>` và `--ipad` (user agent iPad, màn 2x) để chơi trên trang thật.
+- `u2_cham_don_dap.py`: luật chạm sai dồn dập cho Unit 2 (như các bản của Unit 3–7).
