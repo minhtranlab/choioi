@@ -64,21 +64,25 @@ Kỹ năng: `L2.M.POS.03`
   *Con đặt Polly ở bên cạnh Ben rồi!*
 - → **Bé lật trang.**
 
-## Trang 5 · Làm · Trạm 3 · âm đầu (bắt đầu giống “Pip”)
+## Trang 5 · Làm · Trạm 3 · âm đầu (bắt đầu giống “Pip”; nghe từng thẻ, đặt lên đĩa)
 Kỹ năng: `L2.E.PH.06`
 
-- **Chồi:** Game three! Which one starts like Pip: pan, or sock?  
-  *Trò thứ ba! Từ nào bắt đầu giống “Pip”: “pan” hay “sock”?*
+- **Chồi:** Tap the cards, and listen. Put the one that starts like Pip on the plate!  
+  *Con chạm vào các thẻ để nghe. Con bỏ lên đĩa thẻ nào bắt đầu giống “Pip” nhé!*
 - Nếu chọn sai · **Chồi:** Pip, sock: they do not start the same.  
   *“Pip”, “sock”: hai từ này bắt đầu khác nhau.*
-- → **Bé chọn.**
+- Nếu chọn sai · **Chồi:** Pip, hat: they do not start the same.  
+  *“Pip”, “hat”: hai từ này bắt đầu khác nhau.*
+- → **Bé nghe rồi kéo thẻ vào hộp.**
 - Khen · **Chồi:** Pip, pan: they start the same!  
   *“Pip”, “pan”: hai từ bắt đầu giống nhau!*
-- **Chồi:** Which one starts like pan? Hat, or pig?  
-  *Từ nào bắt đầu giống “pan”? “Hat” hay “pig”?*
+- **Chồi:** Listen again. Put the one that starts like pan on the plate!  
+  *Con nghe lại nhé. Con bỏ lên đĩa thẻ nào bắt đầu giống “pan”!*
 - Nếu chọn sai · **Chồi:** Pan, hat: they do not start the same.  
   *“Pan”, “hat”: hai từ này bắt đầu khác nhau.*
-- → **Bé chọn.**
+- Nếu chọn sai · **Chồi:** Pan, leaf: they do not start the same.  
+  *“Pan”, “leaf”: hai từ này bắt đầu khác nhau.*
+- → **Bé nghe rồi kéo thẻ vào hộp.**
 - Khen · **Chồi:** Pan, pig: they start the same!  
   *“Pan”, “pig”: hai từ bắt đầu giống nhau!*
 - → **Bé lật trang.**
@@ -101,42 +105,20 @@ Kỹ năng: `L2.M.GRP.01`
   *Nhảy! Nhảy!*
 - → **Bé lật trang.**
 
-## Trang 8 · Làm · Trạm theo dữ liệu: giác quan
+## Trang 8 · Làm · Trạm theo dữ liệu: giác quan (đặt mỗi thứ vào bộ phận Pip dùng)
 Kỹ năng: `L2.W.BODY.04`
 
-- **Chồi:** Boom, boom, the drum! What do we hear with?  
-  *Tùng, tùng, tiếng trống! Mình nghe bằng gì nhỉ?*
-- Nếu chọn sai · **Chồi:** That is an ear.  
-  *Đó là cái tai.*
-- Nếu chọn sai · **Chồi:** That is a nose.  
-  *Đó là cái mũi.*
-- Nếu chọn sai · **Chồi:** That is a tongue.  
-  *Đó là cái lưỡi.*
-- → **Bé chọn.**
-- Khen · **Chồi:** You found the ear: we hear with our ears!  
-  *Con tìm ra cái tai: mình nghe bằng tai!*
-- **Chồi:** Mmm, the cake smells good! What do we smell with?  
-  *Ưm, bánh thơm quá! Mình ngửi bằng gì nhỉ?*
-- Nếu chọn sai · **Chồi:** That is an ear.  
-  *Đó là cái tai.*
-- Nếu chọn sai · **Chồi:** That is a nose.  
-  *Đó là cái mũi.*
-- Nếu chọn sai · **Chồi:** That is a tongue.  
-  *Đó là cái lưỡi.*
-- → **Bé chọn.**
-- Khen · **Chồi:** You found the nose: we smell with our nose!  
-  *Con tìm ra cái mũi: mình ngửi bằng mũi!*
-- **Chồi:** Pip eats the cake. What does Pip taste with?  
-  *Pip ăn bánh. Pip nếm bằng gì nhỉ?*
-- Nếu chọn sai · **Chồi:** That is an ear.  
-  *Đó là cái tai.*
-- Nếu chọn sai · **Chồi:** That is a nose.  
-  *Đó là cái mũi.*
-- Nếu chọn sai · **Chồi:** That is a tongue.  
-  *Đó là cái lưỡi.*
-- → **Bé chọn.**
-- Khen · **Chồi:** You found the tongue: Pip tastes with its tongue!  
-  *Con tìm ra cái lưỡi: Pip nếm bằng lưỡi!*
+- **Chồi:** Pip hears the drum, smells the rose, and tastes the cake. Put each one on the part Pip uses!  
+  *Pip nghe tiếng trống, ngửi hoa hồng, nếm bánh. Con đặt mỗi thứ vào bộ phận Pip dùng nhé!*
+- Nếu chọn sai · **Chồi:** We hear a drum with our ears.  
+  *Mình nghe tiếng trống bằng tai.*
+- Nếu chọn sai · **Chồi:** We smell a rose with our nose.  
+  *Mình ngửi hoa hồng bằng mũi.*
+- Nếu chọn sai · **Chồi:** We taste a cake with our tongue.  
+  *Mình nếm bánh bằng lưỡi.*
+- → **Bé kéo thả.**
+- Khen · **Chồi:** You matched them: ears, nose and tongue!  
+  *Con ghép đúng rồi: tai, mũi và lưỡi!*
 - → **Bé lật trang.**
 
 ## Trang 9 · Làm · Trạm theo dữ liệu: đếm 9 đèn lồng
@@ -355,18 +337,22 @@ Kỹ năng: `L2.W.BODY.05`
 ## Trang 18 · Làm · Trạm theo dữ liệu: vần với “nose”
 Kỹ năng: `L2.E.PH.05`
 
-- **Chồi:** Which one sounds like nose? Hat, or rose?  
-  *Từ nào nghe giống “nose”? “Hat” hay “rose”?*
+- **Chồi:** Tap the cards, and listen. Put the one that sounds like nose in the basket!  
+  *Con chạm vào các thẻ để nghe. Con bỏ vào giỏ thẻ nào nghe giống “nose” nhé!*
 - Nếu chọn sai · **Chồi:** Nose, hat: they do not sound the same.  
   *“Nose”, “hat”: hai từ này nghe không giống nhau.*
-- → **Bé chọn.**
+- Nếu chọn sai · **Chồi:** Nose, bird: they do not sound the same.  
+  *“Nose”, “bird”: hai từ này nghe không giống nhau.*
+- → **Bé nghe rồi kéo thẻ vào hộp.**
 - Khen · **Chồi:** Nose, rose: you found the rhyme!  
   *“Nose”, “rose”: con tìm ra vần rồi!*
-- **Chồi:** Which one sounds like rose? Toes, or leaf?  
-  *Từ nào nghe giống “rose”? “Toes” hay “leaf”?*
+- **Chồi:** Listen again. Put the one that sounds like rose in the basket!  
+  *Con nghe lại nhé. Con bỏ vào giỏ thẻ nào nghe giống “rose”!*
 - Nếu chọn sai · **Chồi:** Rose, leaf: they do not sound the same.  
   *“Rose”, “leaf”: hai từ này nghe không giống nhau.*
-- → **Bé chọn.**
+- Nếu chọn sai · **Chồi:** Rose, sun: they do not sound the same.  
+  *“Rose”, “sun”: hai từ này nghe không giống nhau.*
+- → **Bé nghe rồi kéo thẻ vào hộp.**
 - Khen · **Chồi:** Rose, toes: you found the rhyme!  
   *“Rose”, “toes”: con tìm ra vần rồi!*
 - → **Bé lật trang.**
@@ -396,8 +382,8 @@ Kỹ năng: `L2.E.LS.03`
 
 - **Chồi:** Ben puts a photo of Pip in the Clue Book.  
   *Ben dán ảnh của Pip vào Sổ Manh Mối.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
+- **Chồi:** Tap the lantern with your name!  
+  *Con chạm vào chiếc đèn lồng có tên con nhé!*
 - → **Bé chọn tên.**
 - Khen · **Chồi:** You found your name!  
   *Con tìm ra tên mình rồi!*
@@ -423,13 +409,13 @@ Kỹ năng: `L2.E.LS.03`
   *Tấm thẻ cuối cùng: ảnh chụp cùng Pip!*
 - → **Bé lật trang.**
 
-## Trò thưởng: Bắn pháo hoa (chơi tự do, không có đúng sai)
+## Trò thưởng: Gõ trống đúng nhịp (chơi tự do, không có đúng sai)
 
-- **Chồi:** Play time! Tap the sky, and make fireworks!  
-  *Giờ chơi rồi! Con chạm lên trời để bắn pháo hoa nhé!*
+- **Chồi:** Play time! Tap the drum when the ring touches it!  
+  *Giờ chơi rồi! Con gõ trống khi vòng tròn chạm vào trống nhé!*
 - → **Bé chơi trò thưởng.**
-- Khen · **Chồi:** Boom! What a party for Pip!  
-  *Bùm! Đêm hội của Pip vui quá!*
+- Khen · **Chồi:** Boom! You kept the beat for Pip’s party!  
+  *Bùm! Con gõ đúng nhịp cho đêm hội của Pip!*
 - **Chồi:** See you tomorrow, Pip!  
   *Hẹn gặp lại ngày mai nhé, Pip!*
 - → **Bé lật trang.**

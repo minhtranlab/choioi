@@ -12739,6 +12739,30 @@
 },
 {
 "lang": "en",
+"key": "Now you! Touch your shoulders!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "en",
+"key": "Touch your knees!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "en",
+"key": "Touch your toes!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "en",
+"key": "Now sing, and move with the music!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "en",
 "key": "The footprints go down to a stream.",
 "who": "chồi",
 "part": "u2-man1"
@@ -15721,6 +15745,30 @@
 },
 {
 "lang": "en",
+"key": "Look at the birds in the tree. Tap each bird, and count!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "en",
+"key": "How many birds? Tap the number!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "en",
+"key": "Now tap each rock, and count!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "en",
+"key": "How many rocks? Tap the number!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "en",
 "key": "The big tree, at the top of the hill.",
 "who": "chồi",
 "part": "u2-man9"
@@ -17450,6 +17498,30 @@
 {
 "lang": "en",
 "key": "You said it, just like Ben!",
+"who": "chồi",
+"part": "u3-man0"
+},
+{
+"lang": "en",
+"key": "Pip loves fruit, but Pip does not know the names.",
+"who": "chồi",
+"part": "u3-man0"
+},
+{
+"lang": "en",
+"key": "@Na:It is a pear!",
+"who": "Na",
+"part": "u3-man0"
+},
+{
+"lang": "en",
+"key": "Pip licks the pear. Mmm!",
+"who": "chồi",
+"part": "u3-man0"
+},
+{
+"lang": "en",
+"key": "Pip tastes the pear. What does Pip taste with?",
 "who": "chồi",
 "part": "u3-man0"
 },
@@ -22405,6 +22477,18 @@
 },
 {
 "lang": "en",
+"key": "Pip draws in the sand: a big one, and big, big water.",
+"who": "chồi",
+"part": "u4-man0"
+},
+{
+"lang": "en",
+"key": "@Na:It is Pip’s mum: the cake is for mum!",
+"who": "Na",
+"part": "u4-man0"
+},
+{
+"lang": "en",
 "key": "The water runs down the hill, to a farm.",
 "who": "chồi",
 "part": "u4-man1"
@@ -25473,6 +25557,12 @@
 "lang": "en",
 "key": "The blue one has more. That is not fair! Move one to The pink one.",
 "who": "chồi",
+"part": "u4-man9"
+},
+{
+"lang": "en",
+"key": "@Mum:Pip, my little Pip!",
+"who": "Mum",
 "part": "u4-man9"
 },
 {
@@ -29251,6 +29341,12 @@
 },
 {
 "lang": "en",
+"key": "@Lam:And soon, a garden party!",
+"who": "Lam",
+"part": "u5-man8"
+},
+{
+"lang": "en",
 "key": "Afternoon in the garden: a party for the sunflower, before Pip goes home!",
 "who": "chồi",
 "part": "u5-man9"
@@ -29744,6 +29840,12 @@
 {
 "lang": "en",
 "key": "See you on the way to Fern Cove!",
+"who": "chồi",
+"part": "u5-man9"
+},
+{
+"lang": "en",
+"key": "A few days later: a party in the garden, before Pip goes home!",
 "who": "chồi",
 "part": "u5-man9"
 },
@@ -34897,6 +34999,18 @@
 },
 {
 "lang": "en",
+"key": "Sign your book: trace your name, from the green dot!",
+"who": "chồi",
+"part": "u7-chung"
+},
+{
+"lang": "en",
+"key": "Sign your book: trace your name!",
+"who": "chồi",
+"part": "u7-chung"
+},
+{
+"lang": "en",
 "key": "Good morning, Fern Bay!",
 "who": "chồi",
 "part": "u7-man0"
@@ -35181,6 +35295,12 @@
 "lang": "en",
 "key": "Then make a book about your year!",
 "who": "Mum",
+"part": "u7-man0"
+},
+{
+"lang": "en",
+"key": "Good morning, Fern Cove!",
+"who": "chồi",
 "part": "u7-man0"
 },
 {
@@ -35487,6 +35607,18 @@
 "lang": "en",
 "key": "See you tonight, at the show!",
 "who": "Mum",
+"part": "u7-man1"
+},
+{
+"lang": "en",
+"key": "The truck waits on the road by the cove.",
+"who": "chồi",
+"part": "u7-man1"
+},
+{
+"lang": "en",
+"key": "@Lam:Time to say goodbye, Fern Cove!",
+"who": "Lam",
 "part": "u7-man1"
 },
 {
@@ -36775,6 +36907,12 @@
 },
 {
 "lang": "en",
+"key": "It grew from the big seed from Pip’s mum.",
+"who": "chồi",
+"part": "u7-man5"
+},
+{
+"lang": "en",
 "key": "At the bus stop, cars, bikes and motorbikes go by.",
 "who": "chồi",
 "part": "u7-man6"
@@ -37400,6 +37538,12 @@
 {
 "lang": "en",
 "key": "Next: the big show!",
+"who": "chồi",
+"part": "u7-man7"
+},
+{
+"lang": "en",
+"key": "First, in the morning, we made the cover at the cove.",
 "who": "chồi",
 "part": "u7-man7"
 },
@@ -51097,6 +51241,30 @@
 },
 {
 "lang": "vi",
+"key": "Đến con! Con chạm vào vai của mình nhé!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "vi",
+"key": "Con chạm vào đầu gối nhé!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "vi",
+"key": "Con chạm vào ngón chân nhé!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "vi",
+"key": "Giờ con hát và làm theo nhạc nhé!",
+"who": "chồi",
+"part": "u2-man0"
+},
+{
+"lang": "vi",
 "key": "Dấu chân đi xuống một con suối.",
 "who": "chồi",
 "part": "u2-man1"
@@ -54283,6 +54451,30 @@
 },
 {
 "lang": "vi",
+"key": "Con nhìn mấy chú chim trên cây. Con chạm vào từng chú và đếm nhé!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
+"key": "Có mấy chú chim? Con chạm vào con số nhé!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
+"key": "Giờ con chạm vào từng tảng đá và đếm nhé!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
+"key": "Có mấy tảng đá? Con chạm vào con số nhé!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
 "key": "Cái cây to trên đỉnh đồi.",
 "who": "chồi",
 "part": "u2-man9"
@@ -56078,6 +56270,30 @@
 {
 "lang": "vi",
 "key": "Con nói giống hệt Ben!",
+"who": "chồi",
+"part": "u3-man0"
+},
+{
+"lang": "vi",
+"key": "Pip thích trái cây lắm, nhưng Pip chưa biết tên các loại quả.",
+"who": "chồi",
+"part": "u3-man0"
+},
+{
+"lang": "vi",
+"key": "@Na:Đó là quả lê: “pear”!",
+"who": "Na",
+"part": "u3-man0"
+},
+{
+"lang": "vi",
+"key": "Pip liếm quả lê. Ưm, ngon quá!",
+"who": "chồi",
+"part": "u3-man0"
+},
+{
+"lang": "vi",
+"key": "Pip nếm quả lê. Pip nếm bằng gì nhỉ?",
 "who": "chồi",
 "part": "u3-man0"
 },
@@ -61087,6 +61303,18 @@
 },
 {
 "lang": "vi",
+"key": "Pip vẽ lên cát: một con thật to, và nước thật là to.",
+"who": "chồi",
+"part": "u4-man0"
+},
+{
+"lang": "vi",
+"key": "@Na:Đó là mẹ của Pip: miếng bánh là để dành cho mẹ!",
+"who": "Na",
+"part": "u4-man0"
+},
+{
+"lang": "vi",
 "key": "Dòng nước chảy xuống chân đồi, tới một nông trại.",
 "who": "chồi",
 "part": "u4-man1"
@@ -64167,6 +64395,12 @@
 "lang": "vi",
 "key": "Em chấm xanh có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Em chấm hồng nhé.",
 "who": "chồi",
+"part": "u4-man9"
+},
+{
+"lang": "vi",
+"key": "@Mum:Pip, Pip bé bỏng của mẹ!",
+"who": "Mum",
 "part": "u4-man9"
 },
 {
@@ -67963,6 +68197,12 @@
 },
 {
 "lang": "vi",
+"key": "@Lam:Sắp tới mình mở tiệc vườn nhé!",
+"who": "Lam",
+"part": "u5-man8"
+},
+{
+"lang": "vi",
 "key": "Buổi chiều ở khu vườn: mở tiệc mừng bông hướng dương, trước khi Pip về nhà!",
 "who": "chồi",
 "part": "u5-man9"
@@ -68468,6 +68708,12 @@
 {
 "lang": "vi",
 "key": "Hẹn gặp con trên đường tới Vịnh Dương Xỉ nhé!",
+"who": "chồi",
+"part": "u5-man9"
+},
+{
+"lang": "vi",
+"key": "Mấy hôm sau: cả đội mở tiệc trong vườn, trước khi Pip về nhà!",
 "who": "chồi",
 "part": "u5-man9"
 },
@@ -73663,6 +73909,18 @@
 },
 {
 "lang": "vi",
+"key": "Con ký tên lên cuốn sách nhé: tô tên mình, bắt đầu từ chấm xanh!",
+"who": "chồi",
+"part": "u7-chung"
+},
+{
+"lang": "vi",
+"key": "Con ký tên lên cuốn sách nhé: tô tên của con!",
+"who": "chồi",
+"part": "u7-chung"
+},
+{
+"lang": "vi",
 "key": "Chào buổi sáng, Vịnh Dương Xỉ!",
 "who": "chồi",
 "part": "u7-man0"
@@ -75661,6 +75919,12 @@
 },
 {
 "lang": "vi",
+"key": "Nó mọc lên từ hạt to mà mẹ Pip tặng.",
+"who": "chồi",
+"part": "u7-man5"
+},
+{
+"lang": "vi",
 "key": "Ở trạm xe buýt, ô tô, xe đạp và xe máy chạy qua.",
 "who": "chồi",
 "part": "u7-man6"
@@ -76915,170 +77179,1034 @@
 },
 {
 "lang": "en",
-"key": "Pip loves fruit, but Pip does not know the names.",
+"key": "Tap the balloon with your name!",
 "who": "chồi",
-"part": "u3-man0"
+"part": "u2-chung"
 },
 {
 "lang": "vi",
-"key": "Pip thích trái cây lắm, nhưng Pip chưa biết tên các loại quả.",
+"key": "Con chạm vào quả bóng bay có tên con nhé!",
 "who": "chồi",
-"part": "u3-man0"
+"part": "u2-chung"
 },
 {
 "lang": "en",
-"key": "@Na:It is a pear!",
-"who": "Na",
-"part": "u3-man0"
+"key": "Tap the letter box with your name!",
+"who": "chồi",
+"part": "u2-chung"
 },
 {
 "lang": "vi",
-"key": "@Na:Đó là quả lê: “pear”!",
-"who": "Na",
-"part": "u3-man0"
+"key": "Con chạm vào hộp thư có tên con nhé!",
+"who": "chồi",
+"part": "u2-chung"
 },
 {
 "lang": "en",
-"key": "Pip licks the pear. Mmm!",
+"key": "Tap the train car with your name!",
 "who": "chồi",
-"part": "u3-man0"
+"part": "u2-chung"
 },
 {
 "lang": "vi",
-"key": "Pip liếm quả lê. Ưm, ngon quá!",
+"key": "Con chạm vào toa tàu có tên con nhé!",
 "who": "chồi",
-"part": "u3-man0"
+"part": "u2-chung"
 },
 {
 "lang": "en",
-"key": "Pip tastes the pear. What does Pip taste with?",
+"key": "Tap the flag with your name!",
 "who": "chồi",
-"part": "u3-man0"
+"part": "u2-chung"
 },
 {
 "lang": "vi",
-"key": "Pip nếm quả lê. Pip nếm bằng gì nhỉ?",
+"key": "Con chạm vào lá cờ có tên con nhé!",
 "who": "chồi",
-"part": "u3-man0"
+"part": "u2-chung"
 },
 {
 "lang": "en",
-"key": "Pip draws in the sand: a big one, and big, big water.",
+"key": "Tap the present with your name!",
 "who": "chồi",
-"part": "u4-man0"
+"part": "u2-chung"
 },
 {
 "lang": "vi",
-"key": "Pip vẽ lên cát: một con thật to, và nước thật là to.",
+"key": "Con chạm vào hộp quà có tên con nhé!",
 "who": "chồi",
-"part": "u4-man0"
+"part": "u2-chung"
 },
 {
 "lang": "en",
-"key": "@Na:It is Pip’s mum: the cake is for mum!",
-"who": "Na",
-"part": "u4-man0"
+"key": "Tap the lantern with your name!",
+"who": "chồi",
+"part": "u2-chung"
 },
 {
 "lang": "vi",
-"key": "@Na:Đó là mẹ của Pip: miếng bánh là để dành cho mẹ!",
-"who": "Na",
-"part": "u4-man0"
+"key": "Con chạm vào chiếc đèn lồng có tên con nhé!",
+"who": "chồi",
+"part": "u2-chung"
 },
 {
 "lang": "en",
-"key": "@Mum:Pip, my little Pip!",
-"who": "Mum",
-"part": "u4-man9"
+"key": "Play time! Follow the footprints to the gate!",
+"who": "chồi",
+"part": "u2-man0"
 },
 {
 "lang": "vi",
-"key": "@Mum:Pip, Pip bé bỏng của mẹ!",
-"who": "Mum",
-"part": "u4-man9"
+"key": "Giờ chơi rồi! Con đi theo dấu chân tới cái cổng nhé!",
+"who": "chồi",
+"part": "u2-man0"
 },
 {
 "lang": "en",
-"key": "@Lam:And soon, a garden party!",
-"who": "Lam",
-"part": "u5-man8"
+"key": "You followed ten footprints, all the way to the gate!",
+"who": "chồi",
+"part": "u2-man0"
 },
 {
 "lang": "vi",
-"key": "@Lam:Sắp tới mình mở tiệc vườn nhé!",
-"who": "Lam",
-"part": "u5-man8"
+"key": "Con đi theo mười dấu chân, tới tận cái cổng!",
+"who": "chồi",
+"part": "u2-man0"
 },
 {
 "lang": "en",
-"key": "A few days later: a party in the garden, before Pip goes home!",
+"key": "Play time! Tap the stones, one, two, three, and help the frog across!",
 "who": "chồi",
-"part": "u5-man9"
+"part": "u2-man1"
 },
 {
 "lang": "vi",
-"key": "Mấy hôm sau: cả đội mở tiệc trong vườn, trước khi Pip về nhà!",
+"key": "Giờ chơi rồi! Con chạm vào đá theo số một, hai, ba, giúp chú ếch qua suối nhé!",
 "who": "chồi",
-"part": "u5-man9"
+"part": "u2-man1"
 },
 {
 "lang": "en",
-"key": "Sign your book: trace your name, from the green dot!",
+"key": "Seven hops! The frog is across the stream.",
 "who": "chồi",
-"part": "u7-chung"
+"part": "u2-man1"
 },
 {
 "lang": "vi",
-"key": "Con ký tên lên cuốn sách nhé: tô tên mình, bắt đầu từ chấm xanh!",
+"key": "Bảy bước nhảy! Chú ếch qua suối rồi.",
 "who": "chồi",
-"part": "u7-chung"
+"part": "u2-man1"
 },
 {
 "lang": "en",
-"key": "Sign your book: trace your name!",
+"key": "Play time! Watch who hides, then find them!",
 "who": "chồi",
-"part": "u7-chung"
+"part": "u2-man2"
 },
 {
 "lang": "vi",
-"key": "Con ký tên lên cuốn sách nhé: tô tên của con!",
+"key": "Giờ chơi rồi! Con xem ai trốn ở đâu, rồi tìm bạn ấy nhé!",
 "who": "chồi",
-"part": "u7-chung"
+"part": "u2-man2"
 },
 {
 "lang": "en",
-"key": "Good morning, Fern Cove!",
+"key": "You remembered every hiding place!",
 "who": "chồi",
-"part": "u7-man0"
-},
-{
-"lang": "en",
-"key": "The truck waits on the road by the cove.",
-"who": "chồi",
-"part": "u7-man1"
-},
-{
-"lang": "en",
-"key": "@Lam:Time to say goodbye, Fern Cove!",
-"who": "Lam",
-"part": "u7-man1"
-},
-{
-"lang": "en",
-"key": "It grew from the big seed from Pip’s mum.",
-"who": "chồi",
-"part": "u7-man5"
+"part": "u2-man2"
 },
 {
 "lang": "vi",
-"key": "Nó mọc lên từ hạt to mà mẹ Pip tặng.",
+"key": "Con nhớ hết các chỗ trốn rồi!",
 "who": "chồi",
-"part": "u7-man5"
+"part": "u2-man2"
 },
 {
 "lang": "en",
-"key": "First, in the morning, we made the cover at the cove.",
+"key": "Play time! Mend the fence: put each board in a gap that fits!",
 "who": "chồi",
-"part": "u7-man7"
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Giờ chơi rồi! Con vá hàng rào nhé: đặt mỗi tấm ván vào chỗ hở vừa với nó!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "Five boards, and the fence is mended!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "vi",
+"key": "Năm tấm ván, hàng rào lành rồi!",
+"who": "chồi",
+"part": "u2-man3"
+},
+{
+"lang": "en",
+"key": "Play time! Tap the gaps, so the ducklings can cross!",
+"who": "chồi",
+"part": "u2-man4"
+},
+{
+"lang": "vi",
+"key": "Giờ chơi rồi! Con chạm vào chỗ hở để vá cầu cho vịt con qua nhé!",
+"who": "chồi",
+"part": "u2-man4"
+},
+{
+"lang": "en",
+"key": "Six ducklings are across the bridge!",
+"who": "chồi",
+"part": "u2-man4"
+},
+{
+"lang": "vi",
+"key": "Sáu chú vịt con qua cầu rồi!",
+"who": "chồi",
+"part": "u2-man4"
+},
+{
+"lang": "en",
+"key": "Play time! Move the basket, and catch the fruit!",
+"who": "chồi",
+"part": "u2-man5"
+},
+{
+"lang": "vi",
+"key": "Giờ chơi rồi! Con đưa cái giỏ đi hứng trái cây nhé!",
+"who": "chồi",
+"part": "u2-man5"
+},
+{
+"lang": "en",
+"key": "You caught eight! A basket full of fruit.",
+"who": "chồi",
+"part": "u2-man5"
+},
+{
+"lang": "vi",
+"key": "Con hứng được tám quả! Đầy một giỏ trái cây.",
+"who": "chồi",
+"part": "u2-man5"
+},
+{
+"lang": "en",
+"key": "Tap the cards, and listen. Put the one that sounds like nose in the basket!",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "vi",
+"key": "Con chạm vào các thẻ để nghe. Con bỏ vào giỏ thẻ nào nghe giống “nose” nhé!",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "en",
+"key": "d",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "vi",
+"key": "o",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "en",
+"key": "Rose.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "vi",
+"key": "“Rose”.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "en",
+"key": "Hat.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "vi",
+"key": "“Hat”.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "en",
+"key": "Fish.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "vi",
+"key": "“Fish”.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "en",
+"key": "Nose, fish: they do not sound the same.",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "“Nose”, “fish”: hai từ này nghe không giống nhau.",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "en",
+"key": "Listen again. Put the one that sounds like nose in the basket!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "Con nghe lại nhé. Con bỏ vào giỏ thẻ nào nghe giống “nose”!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "en",
+"key": "Leaf.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "vi",
+"key": "“Leaf”.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "en",
+"key": "Bell.",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "“Bell”.",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "en",
+"key": "Nose, bell: they do not sound the same.",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "“Nose”, “bell”: hai từ này nghe không giống nhau.",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "en",
+"key": "Toes.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "vi",
+"key": "“Toes”.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "en",
+"key": "We smell the rose, taste the strawberry, and hear the bird. Put each one on the part we use!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "Mình ngửi hoa hồng, nếm quả dâu, nghe chim hót. Con đặt mỗi thứ vào bộ phận mình dùng nhé!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "en",
+"key": "You matched them: nose, tongue and ears!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "Con ghép đúng rồi: mũi, lưỡi và tai!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "en",
+"key": "You looked again, and matched them: nose, tongue and ears!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và ghép đúng rồi: mũi, lưỡi và tai!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "en",
+"key": "We smell a rose with our nose.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "vi",
+"key": "Mình ngửi hoa hồng bằng mũi.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "en",
+"key": "We taste a strawberry with our tongue.",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "Mình nếm quả dâu bằng lưỡi.",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "en",
+"key": "We hear a bird with our ears.",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "Mình nghe chim hót bằng tai.",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "en",
+"key": "Play time! Press and hold each bud, and water it!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "Giờ chơi rồi! Con nhấn giữ vào từng nụ hoa để tưới nước nhé!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "en",
+"key": "Six flowers are open, and the butterflies came!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "vi",
+"key": "Sáu bông hoa nở rồi, bướm bay tới kìa!",
+"who": "chồi",
+"part": "u2-man6"
+},
+{
+"lang": "en",
+"key": "Tap the cards, and listen. Put the one who makes this sound in the bag!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Con chạm vào các thẻ để nghe. Con bỏ vào túi bạn nào kêu như thế này nhé!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "And who makes this sound? Put it in the bag!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Còn tiếng này của ai? Con bỏ vào túi nhé!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Tap the cards, and listen. Put the one that starts like sun in the bag!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Con chạm vào các thẻ để nghe. Con bỏ vào túi thẻ nào bắt đầu giống “sun” nhé!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Sock.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "vi",
+"key": "“Sock”.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "en",
+"key": "Bird.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "vi",
+"key": "“Bird”.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "en",
+"key": "Sun, bird: they do not start the same.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "“Sun”, “bird”: hai từ này bắt đầu khác nhau.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Listen again. Put the one that starts like hat in the bag!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Con nghe lại nhé. Con bỏ vào túi thẻ nào bắt đầu giống “hat”!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Hand.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "“Hand”.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Hat, sock: they do not start the same.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "“Hat”, “sock”: hai từ này bắt đầu khác nhau.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Tap the cards, and listen. Put the one that sounds like toes in the bag!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Con chạm vào các thẻ để nghe. Con bỏ vào túi thẻ nào nghe giống “toes” nhé!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Ear.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "“Ear”.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Nose.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "“Nose”.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Toes, fish: they do not sound the same.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "“Toes”, “fish”: hai từ này nghe không giống nhau.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Na did not know that sound. Tap the friend who looks surprised!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Na không biết đó là tiếng gì. Con chạm vào bạn đang ngạc nhiên nhé!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "You found the surprised friend: Na!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Con tìm ra bạn đang ngạc nhiên: Na!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "You looked again, and found the surprised friend: Na!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và tìm ra bạn đang ngạc nhiên: Na!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Lam wants to find out who it is. Tap the friend who looks excited!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Lam muốn biết đó là ai. Con chạm vào bạn đang háo hức nhé!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "You found the excited friend: Lam!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Con tìm ra bạn đang háo hức: Lam!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "You looked again, and found the excited friend: Lam!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và tìm ra bạn đang háo hức: Lam!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Na looks surprised.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Na đang ngạc nhiên.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Lam looks excited.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Lam đang háo hức.",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Play time! Watch the crystals light up, then tap them the same way!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Giờ chơi rồi! Con xem pha lê sáng lên, rồi chạm lại đúng như thế nhé!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "You played the crystal song back, four times!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "vi",
+"key": "Con chơi lại đúng bài nhạc pha lê, bốn lần liền!",
+"who": "chồi",
+"part": "u2-man7"
+},
+{
+"lang": "en",
+"key": "Tap the cards, and listen. Put the one that starts like bell in the bucket!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
+"key": "Con chạm vào các thẻ để nghe. Con bỏ vào xô thẻ nào bắt đầu giống “bell” nhé!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "en",
+"key": "Sun.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "vi",
+"key": "“Sun”.",
+"who": "chồi",
+"part": "u2-chung"
+},
+{
+"lang": "en",
+"key": "Bell, hat: they do not start the same.",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
+"key": "“Bell”, “hat”: hai từ này bắt đầu khác nhau.",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "en",
+"key": "Listen again. Put the one that starts like sun in the bucket!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
+"key": "Con nghe lại nhé. Con bỏ vào xô thẻ nào bắt đầu giống “sun”!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "en",
+"key": "Frog.",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
+"key": "“Frog”.",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "en",
+"key": "Sun, frog: they do not start the same.",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
+"key": "“Sun”, “frog”: hai từ này bắt đầu khác nhau.",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "en",
+"key": "Play time! Move the spyglass, and find five friends!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
+"key": "Giờ chơi rồi! Con rê ống nhòm đi tìm năm người bạn nhé!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "en",
+"key": "Your eyes found all five friends!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "vi",
+"key": "Mắt con tìm ra đủ năm người bạn rồi!",
+"who": "chồi",
+"part": "u2-man8"
+},
+{
+"lang": "en",
+"key": "Pip loves orange things. Tap the orange ones!",
+"who": "chồi",
+"part": "u2-man9"
+},
+{
+"lang": "vi",
+"key": "Pip thích đồ màu cam. Con chạm vào những thứ màu cam nhé!",
+"who": "chồi",
+"part": "u2-man9"
+},
+{
+"lang": "en",
+"key": "Six orange treats for Pip. They are all orange!",
+"who": "chồi",
+"part": "u2-man9"
+},
+{
+"lang": "vi",
+"key": "Sáu món màu cam cho Pip. Tất cả đều màu cam!",
+"who": "chồi",
+"part": "u2-man9"
+},
+{
+"lang": "en",
+"key": "Tap the cards, and listen. Put the one that starts like Pip on the plate!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "Con chạm vào các thẻ để nghe. Con bỏ lên đĩa thẻ nào bắt đầu giống “Pip” nhé!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "Pan.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "“Pan”.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "Pip, hat: they do not start the same.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "“Pip”, “hat”: hai từ này bắt đầu khác nhau.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "Listen again. Put the one that starts like pan on the plate!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "Con nghe lại nhé. Con bỏ lên đĩa thẻ nào bắt đầu giống “pan”!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "Pig.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "“Pig”.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "Pan, leaf: they do not start the same.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "“Pan”, “leaf”: hai từ này bắt đầu khác nhau.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "Pip hears the drum, smells the rose, and tastes the cake. Put each one on the part Pip uses!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "Pip nghe tiếng trống, ngửi hoa hồng, nếm bánh. Con đặt mỗi thứ vào bộ phận Pip dùng nhé!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "You matched them: ears, nose and tongue!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "Con ghép đúng rồi: tai, mũi và lưỡi!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "You looked again, and matched them: ears, nose and tongue!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "Con nhìn lại và ghép đúng rồi: tai, mũi và lưỡi!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "We hear a drum with our ears.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "Mình nghe tiếng trống bằng tai.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "We taste a cake with our tongue.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "Mình nếm bánh bằng lưỡi.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "Nose, bird: they do not sound the same.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "“Nose”, “bird”: hai từ này nghe không giống nhau.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "Listen again. Put the one that sounds like rose in the basket!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "Con nghe lại nhé. Con bỏ vào giỏ thẻ nào nghe giống “rose”!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "Rose, sun: they do not sound the same.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "“Rose”, “sun”: hai từ này nghe không giống nhau.",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "Play time! Tap the drum when the ring touches it!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "Giờ chơi rồi! Con gõ trống khi vòng tròn chạm vào trống nhé!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "en",
+"key": "Boom! You kept the beat for Pip’s party!",
+"who": "chồi",
+"part": "u2-man10"
+},
+{
+"lang": "vi",
+"key": "Bùm! Con gõ đúng nhịp cho đêm hội của Pip!",
+"who": "chồi",
+"part": "u2-man10"
 }
 ]

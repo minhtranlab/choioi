@@ -204,8 +204,8 @@ Kỹ năng: `L2.M.SORT.03`
 
 - **Chồi:** Ben draws a big heart in the Clue Book.  
   *Ben vẽ một trái tim to vào Sổ Manh Mối.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
+- **Chồi:** Tap the present with your name!  
+  *Con chạm vào hộp quà có tên con nhé!*
 - → **Bé chọn tên.**
 - Khen · **Chồi:** You found your name!  
   *Con tìm ra tên mình rồi!*
@@ -233,13 +233,13 @@ Kỹ năng: `L2.M.SORT.03`
   *Manh mối số mười: Pip là bạn mới của tụi mình!*
 - → **Bé lật trang.**
 
-## Trò thưởng: Ú oà với Pip (chơi tự do, không có đúng sai)
+## Trò thưởng: Món màu cam cho Pip (chơi tự do, không có đúng sai)
 
-- **Chồi:** Pip is hiding. Tap the rocks!  
-  *Pip đang trốn. Con chạm vào các tảng đá nhé!*
+- **Chồi:** Pip loves orange things. Tap the orange ones!  
+  *Pip thích đồ màu cam. Con chạm vào những thứ màu cam nhé!*
 - → **Bé chơi trò thưởng.**
-- Khen · **Chồi:** Peekaboo! You found Pip and friends!  
-  *Ú oà! Con tìm ra Pip và các bạn rồi!*
+- Khen · **Chồi:** Six orange treats for Pip. They are all orange!  
+  *Sáu món màu cam cho Pip. Tất cả đều màu cam!*
 - **Polly:** Party! Party!  
   *Mở hội! Mở hội!*
 - → **Bé lật trang.**

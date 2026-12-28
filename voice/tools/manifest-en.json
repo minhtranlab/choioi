@@ -14462,6 +14462,125 @@
 "who": "chồi",
 "g": "u2-chung"
 },
+"o0q5pf": {
+"k": "Tap the balloon with your name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"jkhw53": {
+"k": "Tap the letter box with your name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"1tx670w": {
+"k": "Tap the train car with your name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"5zzv68": {
+"k": "Tap the flag with your name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"1l5cwcv": {
+"k": "Tap the present with your name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"nc8lq8": {
+"k": "Tap the lantern with your name!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"1jdsj3c": {
+"k": "Tap the cards, and listen. Put the one that sounds like nose in the basket!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"1qfxp4j": {
+"k": "d",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"s8n6hk": {
+"k": "Rose.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"13ocgx0": {
+"k": "Hat.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"96maf": {
+"k": "Fish.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"s492rl": {
+"k": "Leaf.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"1iit4a": {
+"k": "Toes.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"1pysuf9": {
+"k": "We smell a rose with our nose.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"16i2wg1": {
+"k": "Sock.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"glichg": {
+"k": "Bird.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"ticfel": {
+"k": "Sun.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
 "wgqxb0": {
 "k": "Here is the playground gate.",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
@@ -14861,6 +14980,48 @@
 "who": "chồi",
 "g": "u2-man0"
 },
+"9w7b5p": {
+"k": "Now you! Touch your shoulders!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"1d2ejwa": {
+"k": "Touch your knees!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"yi8bzr": {
+"k": "Touch your toes!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"3fmyzf": {
+"k": "Now sing, and move with the music!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"vj2wtf": {
+"k": "Play time! Follow the footprints to the gate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"14u8k1w": {
+"k": "You followed ten footprints, all the way to the gate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
 "bjv49i": {
 "k": "The footprints go down to a stream.",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
@@ -15192,6 +15353,20 @@
 },
 "7ut01n": {
 "k": "Ribbit! What a happy song!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man1",
+"who": "chồi",
+"g": "u2-man1"
+},
+"16air00": {
+"k": "Play time! Tap the stones, one, two, three, and help the frog across!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man1",
+"who": "chồi",
+"g": "u2-man1"
+},
+"1umvre0": {
+"k": "Seven hops! The frog is across the stream.",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
 "part": "u2-man1",
 "who": "chồi",
@@ -15696,6 +15871,20 @@
 },
 "tmvn65": {
 "k": "Peekaboo! You found everyone!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man2",
+"who": "chồi",
+"g": "u2-man2"
+},
+"l7ujbc": {
+"k": "Play time! Watch who hides, then find them!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man2",
+"who": "chồi",
+"g": "u2-man2"
+},
+"5o5t72": {
+"k": "You remembered every hiding place!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
 "part": "u2-man2",
 "who": "chồi",
@@ -16345,6 +16534,20 @@
 "who": "chồi",
 "g": "u2-man3"
 },
+"14ylwnp": {
+"k": "Play time! Mend the fence: put each board in a gap that fits!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"16zt5s3": {
+"k": "Five boards, and the fence is mended!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
 "1d0o8w8": {
 "k": "A rope bridge, long and very thin!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
@@ -16786,6 +16989,20 @@
 "who": "chồi",
 "g": "u2-man4"
 },
+"vtsr6m": {
+"k": "Play time! Tap the gaps, so the ducklings can cross!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man4",
+"who": "chồi",
+"g": "u2-man4"
+},
+"id59cf": {
+"k": "Six ducklings are across the bridge!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man4",
+"who": "chồi",
+"g": "u2-man4"
+},
 "1yto9h2": {
 "k": "A sunny meadow: time for a picnic!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
@@ -17136,6 +17353,20 @@
 "who": "chồi",
 "g": "u2-man5"
 },
+"kfvpj5": {
+"k": "Play time! Move the basket, and catch the fruit!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man5",
+"who": "chồi",
+"g": "u2-man5"
+},
+"1as7s8l": {
+"k": "You caught eight! A basket full of fruit.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man5",
+"who": "chồi",
+"g": "u2-man5"
+},
 "1i23mlc": {
 "k": "A hill full of flowers!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
@@ -17456,6 +17687,83 @@
 "s": "kokoro_kid|af_sky|1.0|gap0.6|v3|formant1.15|pitch1.55|gap0.4",
 "part": "u2-man6",
 "who": "Na",
+"g": "u2-man6"
+},
+"1r7x6dc": {
+"k": "Nose, fish: they do not sound the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"1n0u0c8": {
+"k": "Listen again. Put the one that sounds like nose in the basket!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"1fyparm": {
+"k": "Bell.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"llz92t": {
+"k": "Nose, bell: they do not sound the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"19rtgul": {
+"k": "We smell the rose, taste the strawberry, and hear the bird. Put each one on the part we use!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"1lnqn52": {
+"k": "You matched them: nose, tongue and ears!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"1lzvkhv": {
+"k": "You looked again, and matched them: nose, tongue and ears!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"ql980a": {
+"k": "We taste a strawberry with our tongue.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"qgsn2": {
+"k": "We hear a bird with our ears.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"189wyp6": {
+"k": "Play time! Press and hold each bud, and water it!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"1xo6drp": {
+"k": "Six flowers are open, and the butterflies came!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
 "g": "u2-man6"
 },
 "1jonxs1": {
@@ -17913,6 +18221,153 @@
 "who": "chồi",
 "g": "u2-man7"
 },
+"18gdjqx": {
+"k": "Tap the cards, and listen. Put the one who makes this sound in the bag!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"2p6vy4": {
+"k": "And who makes this sound? Put it in the bag!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"sm5zs0": {
+"k": "Tap the cards, and listen. Put the one that starts like sun in the bag!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"169v2ux": {
+"k": "Sun, bird: they do not start the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"sof4c3": {
+"k": "Listen again. Put the one that starts like hat in the bag!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1rhpn3e": {
+"k": "Hand.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"mp7oot": {
+"k": "Hat, sock: they do not start the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"9ohvpk": {
+"k": "Tap the cards, and listen. Put the one that sounds like toes in the bag!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1i5wgjr": {
+"k": "Ear.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"4xqdxo": {
+"k": "Nose.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1bn2jue": {
+"k": "Toes, fish: they do not sound the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"ljwnn9": {
+"k": "Na did not know that sound. Tap the friend who looks surprised!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"zr3ubg": {
+"k": "You found the surprised friend: Na!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"qsomgb": {
+"k": "You looked again, and found the surprised friend: Na!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1jxcpl6": {
+"k": "Lam wants to find out who it is. Tap the friend who looks excited!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"op7l2w": {
+"k": "You found the excited friend: Lam!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"7dalz9": {
+"k": "You looked again, and found the excited friend: Lam!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1qoadld": {
+"k": "Na looks surprised.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"8yi1dr": {
+"k": "Lam looks excited.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"22lxn6": {
+"k": "Play time! Watch the crystals light up, then tap them the same way!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1mzor27": {
+"k": "You played the crystal song back, four times!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
 "7vd25c": {
 "k": "The lookout, at the top of the steps!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
@@ -18340,6 +18795,83 @@
 "who": "chồi",
 "g": "u2-man8"
 },
+"1bnx1ky": {
+"k": "Look at the birds in the tree. Tap each bird, and count!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"sduepz": {
+"k": "How many birds? Tap the number!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"1i4w86d": {
+"k": "Now tap each rock, and count!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"t39zmx": {
+"k": "How many rocks? Tap the number!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"9uwjgl": {
+"k": "Tap the cards, and listen. Put the one that starts like bell in the bucket!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"lfhow0": {
+"k": "Bell, hat: they do not start the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"1cbonr6": {
+"k": "Listen again. Put the one that starts like sun in the bucket!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"77on0r": {
+"k": "Frog.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"bo0yb6": {
+"k": "Sun, frog: they do not start the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"1v4diaz": {
+"k": "Play time! Move the spyglass, and find five friends!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"1rjwmfj": {
+"k": "Your eyes found all five friends!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
 "haa99o": {
 "k": "The big tree, at the top of the hill.",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
@@ -18741,6 +19273,20 @@
 },
 "bcakf3": {
 "k": "Peekaboo! You found Pip and friends!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man9",
+"who": "chồi",
+"g": "u2-man9"
+},
+"102ge4i": {
+"k": "Pip loves orange things. Tap the orange ones!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man9",
+"who": "chồi",
+"g": "u2-man9"
+},
+"wriov6": {
+"k": "Six orange treats for Pip. They are all orange!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
 "part": "u2-man9",
 "who": "chồi",
@@ -19434,6 +19980,118 @@
 },
 "1atlpsc": {
 "k": "Polly has more. That is not fair! Move one to Pip.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"abxtxn": {
+"k": "Tap the cards, and listen. Put the one that starts like Pip on the plate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"135xuyu": {
+"k": "Pan.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"14zoadi": {
+"k": "Pip, hat: they do not start the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"1tkef3t": {
+"k": "Listen again. Put the one that starts like pan on the plate!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"ba13mb": {
+"k": "Pig.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"6bz3hf": {
+"k": "Pan, leaf: they do not start the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"zvglub": {
+"k": "Pip hears the drum, smells the rose, and tastes the cake. Put each one on the part Pip uses!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"a4agko": {
+"k": "You matched them: ears, nose and tongue!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"j4yyz9": {
+"k": "You looked again, and matched them: ears, nose and tongue!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"1ij5fir": {
+"k": "We hear a drum with our ears.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"15q8cex": {
+"k": "We taste a cake with our tongue.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"4lyh8j": {
+"k": "Nose, bird: they do not sound the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"q2wxlo": {
+"k": "Listen again. Put the one that sounds like rose in the basket!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"qk8ovo": {
+"k": "Rose, sun: they do not sound the same.",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"1qc66gb": {
+"k": "Play time! Tap the drum when the ring touches it!",
+"s": "kokoro|af_heart|0.7|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"kdbolc": {
+"k": "Boom! You kept the beat for Pip’s party!",
 "s": "kokoro|af_heart|0.7|gap0.6|v3",
 "part": "u2-man10",
 "who": "chồi",

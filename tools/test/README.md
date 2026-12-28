@@ -113,3 +113,13 @@ python3 tools/test/tai_4g.py https://minhtranlab.github.io/choioi 2 0         # 
 - `kiem_rec.py` chỉ mở màn và đọc dòng nhật ký `level` của app; nó không chơi hết màn. Muốn biết từng câu có phát tiếng không thì chạy `uN_giong_that.py --may-that`.
 - `tools/uN/tu_choi.py` nay nhận `--url <trang>` và `--ipad` (user agent iPad, màn 2x) để chơi trên trang thật.
 - `u2_cham_don_dap.py`: luật chạm sai dồn dập cho Unit 2 (như các bản của Unit 3–7).
+
+## Trò thả khối của Unit 1: `tha_khoi.py` (28/12, phiếu #28)
+
+Luật: khối chỉ cần **một phần** chạm đích (ô đánh dấu, hoặc khối trên cùng) là đậu, lệch trái hay phải đều được; khối **không bao giờ rơi xuyên** qua khối khác.
+
+```bash
+python3 tools/test/tha_khoi.py            # Chromium, bốn kịch bản thả lệch (~1 phút);  --browser webkit · --anh THƯ_MỤC
+```
+
+Mở trò bằng chế độ dev, chờ khối lệch đúng một khoảng rồi bấm thả, đo hình chữ nhật của từng khối khi nó dừng. Thoát mã 1 khi có khối chạm đích mà bị tính trượt, khối không chạm mà vẫn đậu, hai khối đè lên nhau, hoặc khối không nằm sát trên khối dưới nó. Chạy khi sửa `craneStack` trong `index.html`.

@@ -134,6 +134,36 @@
 "vi": "Mười."
 },
 {
+"part": "u2-chung",
+"en": "Tap the balloon with your name!",
+"vi": "Con chạm vào quả bóng bay có tên con nhé!"
+},
+{
+"part": "u2-chung",
+"en": "Tap the letter box with your name!",
+"vi": "Con chạm vào hộp thư có tên con nhé!"
+},
+{
+"part": "u2-chung",
+"en": "Tap the train car with your name!",
+"vi": "Con chạm vào toa tàu có tên con nhé!"
+},
+{
+"part": "u2-chung",
+"en": "Tap the flag with your name!",
+"vi": "Con chạm vào lá cờ có tên con nhé!"
+},
+{
+"part": "u2-chung",
+"en": "Tap the present with your name!",
+"vi": "Con chạm vào hộp quà có tên con nhé!"
+},
+{
+"part": "u2-chung",
+"en": "Tap the lantern with your name!",
+"vi": "Con chạm vào chiếc đèn lồng có tên con nhé!"
+},
+{
 "part": "u2-man0",
 "en": "Here is the playground gate.",
 "vi": "Đây là cổng sân chơi."
@@ -286,8 +316,23 @@
 },
 {
 "part": "u2-man0",
-"en": "Now you! Touch your shoulders, your knees and your toes!",
-"vi": "Đến con! Con chạm vào vai, đầu gối và ngón chân của mình nhé!"
+"en": "Now you! Touch your shoulders!",
+"vi": "Đến con! Con chạm vào vai của mình nhé!"
+},
+{
+"part": "u2-man0",
+"en": "Touch your knees!",
+"vi": "Con chạm vào đầu gối nhé!"
+},
+{
+"part": "u2-man0",
+"en": "Touch your toes!",
+"vi": "Con chạm vào ngón chân nhé!"
+},
+{
+"part": "u2-man0",
+"en": "Now sing, and move with the music!",
+"vi": "Giờ con hát và làm theo nhạc nhé!"
 },
 {
 "part": "u2-man0",
@@ -468,13 +513,13 @@
 },
 {
 "part": "u2-man0",
-"en": "Play time! Pop the bubbles!",
-"vi": "Giờ chơi rồi! Con chạm vào bong bóng cho vỡ nhé!"
+"en": "Play time! Follow the footprints to the gate!",
+"vi": "Giờ chơi rồi! Con đi theo dấu chân tới cái cổng nhé!"
 },
 {
 "part": "u2-man0",
-"en": "Pop, pop, pop! You popped five bubbles!",
-"vi": "Bụp, bụp, bụp! Con làm vỡ năm cái bong bóng!"
+"en": "You followed ten footprints, all the way to the gate!",
+"vi": "Con đi theo mười dấu chân, tới tận cái cổng!"
 },
 {
 "part": "u2-man0",
@@ -748,13 +793,13 @@
 },
 {
 "part": "u2-man1",
-"en": "Play time! Tap the stones, and make music!",
-"vi": "Giờ chơi rồi! Con chạm vào đá để chơi nhạc nhé!"
+"en": "Play time! Tap the stones, one, two, three, and help the frog across!",
+"vi": "Giờ chơi rồi! Con chạm vào đá theo số một, hai, ba, giúp chú ếch qua suối nhé!"
 },
 {
 "part": "u2-man1",
-"en": "Ribbit! What a happy song!",
-"vi": "Ộp ộp! Bài nhạc vui quá!"
+"en": "Seven hops! The frog is across the stream.",
+"vi": "Bảy bước nhảy! Chú ếch qua suối rồi."
 },
 {
 "part": "u2-man1",
@@ -1075,7 +1120,7 @@
 "vi": "Na cảm thấy thế nào? Con chạm vào khuôn mặt nhé!"
 },
 {
-"part": "u2-chung",
+"part": "u2-man2",
 "en": "That face looks tired.",
 "vi": "Khuôn mặt đó đang mệt."
 },
@@ -1143,13 +1188,13 @@
 },
 {
 "part": "u2-man2",
-"en": "Who is hiding? Tap the bushes!",
-"vi": "Ai đang trốn thế? Con chạm vào các bụi cây nhé!"
+"en": "Play time! Watch who hides, then find them!",
+"vi": "Giờ chơi rồi! Con xem ai trốn ở đâu, rồi tìm bạn ấy nhé!"
 },
 {
 "part": "u2-man2",
-"en": "Peekaboo! You found everyone!",
-"vi": "Ú oà! Con tìm ra hết các bạn rồi!"
+"en": "You remembered every hiding place!",
+"vi": "Con nhớ hết các chỗ trốn rồi!"
 },
 {
 "part": "u2-man2",
@@ -1610,13 +1655,13 @@
 },
 {
 "part": "u2-man3",
-"en": "Play time! Tap the boards, and make music!",
-"vi": "Giờ chơi rồi! Con chạm vào các tấm ván để chơi nhạc nhé!"
+"en": "Play time! Mend the fence: put each board in a gap that fits!",
+"vi": "Giờ chơi rồi! Con vá hàng rào nhé: đặt mỗi tấm ván vào chỗ hở vừa với nó!"
 },
 {
 "part": "u2-man3",
-"en": "Long boards sing low, and short boards sing high!",
-"vi": "Ván dài kêu trầm, ván ngắn kêu cao!"
+"en": "Five boards, and the fence is mended!",
+"vi": "Năm tấm ván, hàng rào lành rồi!"
 },
 {
 "part": "u2-man3",
@@ -1991,13 +2036,13 @@
 },
 {
 "part": "u2-man4",
-"en": "Play time! Tap the planks, and help the duck across!",
-"vi": "Giờ chơi rồi! Con chạm vào ván cầu để giúp cô vịt qua cầu nhé!"
+"en": "Play time! Tap the gaps, so the ducklings can cross!",
+"vi": "Giờ chơi rồi! Con chạm vào chỗ hở để vá cầu cho vịt con qua nhé!"
 },
 {
 "part": "u2-man4",
-"en": "Quack, quack! The duck is across.",
-"vi": "Quạc, quạc! Cô vịt qua cầu rồi."
+"en": "Six ducklings are across the bridge!",
+"vi": "Sáu chú vịt con qua cầu rồi!"
 },
 {
 "part": "u2-man4",
@@ -2273,13 +2318,13 @@
 },
 {
 "part": "u2-man5",
-"en": "Play time! Catch the fruit!",
-"vi": "Giờ chơi rồi! Con bắt lấy trái cây nhé!"
+"en": "Play time! Move the basket, and catch the fruit!",
+"vi": "Giờ chơi rồi! Con đưa cái giỏ đi hứng trái cây nhé!"
 },
 {
 "part": "u2-man5",
-"en": "Yum! You caught eight!",
-"vi": "Ngon quá! Con bắt được tám quả!"
+"en": "You caught eight! A basket full of fruit.",
+"vi": "Con hứng được tám quả! Đầy một giỏ trái cây."
 },
 {
 "part": "u2-man5",
@@ -2392,13 +2437,32 @@
 ]
 },
 {
-"part": "u2-man6",
-"en": "Which one sounds like nose? Rose, or hat?",
-"vi": "Từ nào nghe giống “nose”? “Rose” hay “hat”?",
+"part": "u2-chung",
+"en": "Tap the cards, and listen. Put the one that sounds like nose in the basket!",
+"vi": "Con chạm vào các thẻ để nghe. Con bỏ vào giỏ thẻ nào nghe giống “nose” nhé!",
 "tiengAnhTrongCauViet": [
-"nose",
-"Rose",
-"hat"
+"nose"
+]
+},
+{
+"part": "u2-chung",
+"en": "d",
+"vi": "o"
+},
+{
+"part": "u2-chung",
+"en": "Rose.",
+"vi": "“Rose”.",
+"tiengAnhTrongCauViet": [
+"Rose"
+]
+},
+{
+"part": "u2-chung",
+"en": "Hat.",
+"vi": "“Hat”.",
+"tiengAnhTrongCauViet": [
+"Hat"
 ]
 },
 {
@@ -2408,6 +2472,23 @@
 "tiengAnhTrongCauViet": [
 "Nose",
 "hat"
+]
+},
+{
+"part": "u2-chung",
+"en": "Fish.",
+"vi": "“Fish”.",
+"tiengAnhTrongCauViet": [
+"Fish"
+]
+},
+{
+"part": "u2-man6",
+"en": "Nose, fish: they do not sound the same.",
+"vi": "“Nose”, “fish”: hai từ này nghe không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Nose",
+"fish"
 ]
 },
 {
@@ -2421,12 +2502,18 @@
 },
 {
 "part": "u2-man6",
-"en": "Which one sounds like nose? Leaf, or toes?",
-"vi": "Từ nào nghe giống “nose”? “Leaf” hay “toes”?",
+"en": "Listen again. Put the one that sounds like nose in the basket!",
+"vi": "Con nghe lại nhé. Con bỏ vào giỏ thẻ nào nghe giống “nose”!",
 "tiengAnhTrongCauViet": [
-"nose",
-"Leaf",
-"toes"
+"nose"
+]
+},
+{
+"part": "u2-chung",
+"en": "Leaf.",
+"vi": "“Leaf”.",
+"tiengAnhTrongCauViet": [
+"Leaf"
 ]
 },
 {
@@ -2436,6 +2523,31 @@
 "tiengAnhTrongCauViet": [
 "Nose",
 "leaf"
+]
+},
+{
+"part": "u2-man6",
+"en": "Bell.",
+"vi": "“Bell”.",
+"tiengAnhTrongCauViet": [
+"Bell"
+]
+},
+{
+"part": "u2-man6",
+"en": "Nose, bell: they do not sound the same.",
+"vi": "“Nose”, “bell”: hai từ này nghe không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Nose",
+"bell"
+]
+},
+{
+"part": "u2-chung",
+"en": "Toes.",
+"vi": "“Toes”.",
+"tiengAnhTrongCauViet": [
+"Toes"
 ]
 },
 {
@@ -2496,43 +2608,33 @@
 },
 {
 "part": "u2-man6",
-"en": "We smell the roses. What do we smell with?",
-"vi": "Mình ngửi hoa hồng. Mình ngửi bằng gì nhỉ?"
-},
-{
-"part": "u2-chung",
-"en": "You found the nose: we smell with our nose!",
-"vi": "Con tìm ra cái mũi: mình ngửi bằng mũi!"
-},
-{
-"part": "u2-chung",
-"en": "You looked again, and found the nose: we smell with our nose!",
-"vi": "Con nhìn lại và tìm ra cái mũi: mình ngửi bằng mũi!"
-},
-{
-"part": "u2-chung",
-"en": "That is a tongue.",
-"vi": "Đó là cái lưỡi."
+"en": "We smell the rose, taste the strawberry, and hear the bird. Put each one on the part we use!",
+"vi": "Mình ngửi hoa hồng, nếm quả dâu, nghe chim hót. Con đặt mỗi thứ vào bộ phận mình dùng nhé!"
 },
 {
 "part": "u2-man6",
-"en": "Ben eats a strawberry. What does he taste with?",
-"vi": "Ben ăn một quả dâu. Bạn ấy nếm bằng gì nhỉ?"
+"en": "You matched them: nose, tongue and ears!",
+"vi": "Con ghép đúng rồi: mũi, lưỡi và tai!"
 },
 {
 "part": "u2-man6",
-"en": "You found the tongue: we taste with our tongue!",
-"vi": "Con tìm ra cái lưỡi: mình nếm bằng lưỡi!"
-},
-{
-"part": "u2-man6",
-"en": "You looked again, and found the tongue: we taste with our tongue!",
-"vi": "Con nhìn lại và tìm ra cái lưỡi: mình nếm bằng lưỡi!"
+"en": "You looked again, and matched them: nose, tongue and ears!",
+"vi": "Con nhìn lại và ghép đúng rồi: mũi, lưỡi và tai!"
 },
 {
 "part": "u2-chung",
-"en": "That is a nose.",
-"vi": "Đó là cái mũi."
+"en": "We smell a rose with our nose.",
+"vi": "Mình ngửi hoa hồng bằng mũi."
+},
+{
+"part": "u2-man6",
+"en": "We taste a strawberry with our tongue.",
+"vi": "Mình nếm quả dâu bằng lưỡi."
+},
+{
+"part": "u2-man6",
+"en": "We hear a bird with our ears.",
+"vi": "Mình nghe chim hót bằng tai."
 },
 {
 "part": "u2-man6",
@@ -2574,13 +2676,13 @@
 },
 {
 "part": "u2-man6",
-"en": "Play time! Tap the butterflies!",
-"vi": "Giờ chơi rồi! Con chạm vào những chú bướm nhé!"
+"en": "Play time! Press and hold each bud, and water it!",
+"vi": "Giờ chơi rồi! Con nhấn giữ vào từng nụ hoa để tưới nước nhé!"
 },
 {
 "part": "u2-man6",
-"en": "So many butterflies! You touched eight.",
-"vi": "Nhiều bướm quá! Con chạm được tám chú."
+"en": "Six flowers are open, and the butterflies came!",
+"vi": "Sáu bông hoa nở rồi, bướm bay tới kìa!"
 },
 {
 "part": "u2-man6",
@@ -2712,11 +2814,6 @@
 },
 {
 "part": "u2-man7",
-"en": "Listen! Who makes this sound?",
-"vi": "Con nghe nhé! Ai kêu thế nhỉ?"
-},
-{
-"part": "u2-man7",
 "en": "You heard the duck!",
 "vi": "Con nghe ra tiếng cô vịt rồi!"
 },
@@ -2727,8 +2824,18 @@
 },
 {
 "part": "u2-man7",
-"en": "And who makes this sound?",
-"vi": "Còn tiếng này là của ai?"
+"en": "Tap the cards, and listen. Put the one who makes this sound in the bag!",
+"vi": "Con chạm vào các thẻ để nghe. Con bỏ vào túi bạn nào kêu như thế này nhé!"
+},
+{
+"part": "u2-man7",
+"en": "That is the frog.",
+"vi": "Đó là chú ếch."
+},
+{
+"part": "u2-man7",
+"en": "That is the bird.",
+"vi": "Đó là chú chim."
 },
 {
 "part": "u2-man7",
@@ -2742,8 +2849,13 @@
 },
 {
 "part": "u2-man7",
-"en": "This one is very quiet. Who is it?",
-"vi": "Tiếng này khẽ lắm. Ai đấy nhỉ?"
+"en": "And who makes this sound? Put it in the bag!",
+"vi": "Còn tiếng này của ai? Con bỏ vào túi nhé!"
+},
+{
+"part": "u2-man7",
+"en": "That is the duck.",
+"vi": "Đó là cô vịt."
 },
 {
 "part": "u2-man7",
@@ -2754,21 +2866,6 @@
 "part": "u2-man7",
 "en": "You looked again, and heard the little bird!",
 "vi": "Con nhìn lại và nghe ra tiếng chú chim nhỏ rồi!"
-},
-{
-"part": "u2-man7",
-"en": "That is the frog.",
-"vi": "Đó là chú ếch."
-},
-{
-"part": "u2-man7",
-"en": "That is the duck.",
-"vi": "Đó là cô vịt."
-},
-{
-"part": "u2-man7",
-"en": "That is the bird.",
-"vi": "Đó là chú chim."
 },
 {
 "part": "u2-man7",
@@ -2814,13 +2911,19 @@
 ]
 },
 {
-"part": "u2-chung",
-"en": "Which one starts like sun? Sock, or hat?",
-"vi": "Từ nào bắt đầu giống “sun”? “Sock” hay “hat”?",
+"part": "u2-man7",
+"en": "Tap the cards, and listen. Put the one that starts like sun in the bag!",
+"vi": "Con chạm vào các thẻ để nghe. Con bỏ vào túi thẻ nào bắt đầu giống “sun” nhé!",
 "tiengAnhTrongCauViet": [
-"sun",
-"Sock",
-"hat"
+"sun"
+]
+},
+{
+"part": "u2-chung",
+"en": "Sock.",
+"vi": "“Sock”.",
+"tiengAnhTrongCauViet": [
+"Sock"
 ]
 },
 {
@@ -2830,6 +2933,23 @@
 "tiengAnhTrongCauViet": [
 "Sun",
 "hat"
+]
+},
+{
+"part": "u2-chung",
+"en": "Bird.",
+"vi": "“Bird”.",
+"tiengAnhTrongCauViet": [
+"Bird"
+]
+},
+{
+"part": "u2-man7",
+"en": "Sun, bird: they do not start the same.",
+"vi": "“Sun”, “bird”: hai từ này bắt đầu khác nhau.",
+"tiengAnhTrongCauViet": [
+"Sun",
+"bird"
 ]
 },
 {
@@ -2843,12 +2963,10 @@
 },
 {
 "part": "u2-man7",
-"en": "Which one starts like hat? Leaf, or hand?",
-"vi": "Từ nào bắt đầu giống “hat”? “Leaf” hay “hand”?",
+"en": "Listen again. Put the one that starts like hat in the bag!",
+"vi": "Con nghe lại nhé. Con bỏ vào túi thẻ nào bắt đầu giống “hat”!",
 "tiengAnhTrongCauViet": [
-"hat",
-"Leaf",
-"hand"
+"hat"
 ]
 },
 {
@@ -2862,6 +2980,23 @@
 },
 {
 "part": "u2-man7",
+"en": "Hand.",
+"vi": "“Hand”.",
+"tiengAnhTrongCauViet": [
+"Hand"
+]
+},
+{
+"part": "u2-man7",
+"en": "Hat, sock: they do not start the same.",
+"vi": "“Hat”, “sock”: hai từ này bắt đầu khác nhau.",
+"tiengAnhTrongCauViet": [
+"Hat",
+"sock"
+]
+},
+{
+"part": "u2-man7",
 "en": "Toes, nose: you found the rhyme!",
 "vi": "“Toes”, “nose”: con tìm ra vần rồi!",
 "tiengAnhTrongCauViet": [
@@ -2871,12 +3006,18 @@
 },
 {
 "part": "u2-man7",
-"en": "Which one sounds like toes? Ear, or nose?",
-"vi": "Từ nào nghe giống “toes”? “Ear” hay “nose”?",
+"en": "Tap the cards, and listen. Put the one that sounds like toes in the bag!",
+"vi": "Con chạm vào các thẻ để nghe. Con bỏ vào túi thẻ nào nghe giống “toes” nhé!",
 "tiengAnhTrongCauViet": [
-"toes",
-"Ear",
-"nose"
+"toes"
+]
+},
+{
+"part": "u2-man7",
+"en": "Ear.",
+"vi": "“Ear”.",
+"tiengAnhTrongCauViet": [
+"Ear"
 ]
 },
 {
@@ -2890,8 +3031,40 @@
 },
 {
 "part": "u2-man7",
+"en": "Nose.",
+"vi": "“Nose”.",
+"tiengAnhTrongCauViet": [
+"Nose"
+]
+},
+{
+"part": "u2-man7",
+"en": "Toes, fish: they do not sound the same.",
+"vi": "“Toes”, “fish”: hai từ này nghe không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Toes",
+"fish"
+]
+},
+{
+"part": "u2-man7",
 "en": "Sniff, it smells like mango in here! What do we smell with?",
 "vi": "Hít, trong này có mùi xoài! Mình ngửi bằng gì nhỉ?"
+},
+{
+"part": "u2-man7",
+"en": "You found the nose: we smell with our nose!",
+"vi": "Con tìm ra cái mũi: mình ngửi bằng mũi!"
+},
+{
+"part": "u2-man7",
+"en": "You looked again, and found the nose: we smell with our nose!",
+"vi": "Con nhìn lại và tìm ra cái mũi: mình ngửi bằng mũi!"
+},
+{
+"part": "u2-chung",
+"en": "That is a tongue.",
+"vi": "Đó là cái lưỡi."
 },
 {
 "part": "u2-man7",
@@ -2899,14 +3072,19 @@
 "vi": "Tí tách! Mình nghe bằng gì nhỉ?"
 },
 {
-"part": "u2-chung",
+"part": "u2-man7",
 "en": "You found the ear: we hear with our ears!",
 "vi": "Con tìm ra cái tai: mình nghe bằng tai!"
 },
 {
-"part": "u2-chung",
+"part": "u2-man7",
 "en": "You looked again, and found the ear: we hear with our ears!",
 "vi": "Con nhìn lại và tìm ra cái tai: mình nghe bằng tai!"
+},
+{
+"part": "u2-chung",
+"en": "That is a nose.",
+"vi": "Đó là cái mũi."
 },
 {
 "part": "u2-man7",
@@ -2915,43 +3093,48 @@
 },
 {
 "part": "u2-man7",
-"en": "You found the surprised face: Na feels surprised!",
-"vi": "Con tìm ra mặt ngạc nhiên: Na đang ngạc nhiên!"
+"en": "Na did not know that sound. Tap the friend who looks surprised!",
+"vi": "Na không biết đó là tiếng gì. Con chạm vào bạn đang ngạc nhiên nhé!"
 },
 {
 "part": "u2-man7",
-"en": "You looked again, and found the surprised face: Na feels surprised!",
-"vi": "Con nhìn lại và tìm ra mặt ngạc nhiên: Na đang ngạc nhiên!"
+"en": "You found the surprised friend: Na!",
+"vi": "Con tìm ra bạn đang ngạc nhiên: Na!"
 },
 {
 "part": "u2-man7",
-"en": "Na did not know that sound. How does Na feel?",
-"vi": "Na không biết đó là tiếng gì. Na cảm thấy thế nào?"
+"en": "You looked again, and found the surprised friend: Na!",
+"vi": "Con nhìn lại và tìm ra bạn đang ngạc nhiên: Na!"
 },
 {
 "part": "u2-man7",
-"en": "You found the excited face: Lam feels excited!",
-"vi": "Con tìm ra mặt háo hức: Lam đang háo hức!"
+"en": "Lam wants to find out who it is. Tap the friend who looks excited!",
+"vi": "Lam muốn biết đó là ai. Con chạm vào bạn đang háo hức nhé!"
 },
 {
 "part": "u2-man7",
-"en": "You looked again, and found the excited face: Lam feels excited!",
-"vi": "Con nhìn lại và tìm ra mặt háo hức: Lam đang háo hức!"
+"en": "You found the excited friend: Lam!",
+"vi": "Con tìm ra bạn đang háo hức: Lam!"
 },
 {
 "part": "u2-man7",
-"en": "Lam wants to find out who it is. How does Lam feel?",
-"vi": "Lam muốn biết đó là ai. Lam cảm thấy thế nào?"
+"en": "You looked again, and found the excited friend: Lam!",
+"vi": "Con nhìn lại và tìm ra bạn đang háo hức: Lam!"
 },
 {
 "part": "u2-man7",
-"en": "That face looks sad.",
-"vi": "Khuôn mặt đó đang buồn."
+"en": "Na looks surprised.",
+"vi": "Na đang ngạc nhiên."
 },
 {
 "part": "u2-man7",
-"en": "That face looks scared.",
-"vi": "Khuôn mặt đó đang sợ."
+"en": "Lam looks excited.",
+"vi": "Lam đang háo hức."
+},
+{
+"part": "u2-man7",
+"en": "Ben looks happy.",
+"vi": "Ben đang vui."
 },
 {
 "part": "u2-man7",
@@ -2997,13 +3180,13 @@
 },
 {
 "part": "u2-man7",
-"en": "Play time! Tap the crystals, and light up the cave!",
-"vi": "Giờ chơi rồi! Con chạm vào pha lê cho hang sáng lên nhé!"
+"en": "Play time! Watch the crystals light up, then tap them the same way!",
+"vi": "Giờ chơi rồi! Con xem pha lê sáng lên, rồi chạm lại đúng như thế nhé!"
 },
 {
 "part": "u2-man7",
-"en": "The cave is full of light!",
-"vi": "Cả hang sáng rực rồi!"
+"en": "You played the crystal song back, four times!",
+"vi": "Con chơi lại đúng bài nhạc pha lê, bốn lần liền!"
 },
 {
 "part": "u2-man7",
@@ -3182,6 +3365,11 @@
 },
 {
 "part": "u2-man8",
+"en": "Look at the birds in the tree. Tap each bird, and count!",
+"vi": "Con nhìn mấy chú chim trên cây. Con chạm vào từng chú và đếm nhé!"
+},
+{
+"part": "u2-man8",
 "en": "You found the number four: four birds!",
 "vi": "Con tìm ra số bốn: bốn chú chim!"
 },
@@ -3192,8 +3380,8 @@
 },
 {
 "part": "u2-man8",
-"en": "Look at the birds in the tree. How many birds?",
-"vi": "Con nhìn mấy chú chim trên cây. Có mấy chú chim?"
+"en": "How many birds? Tap the number!",
+"vi": "Có mấy chú chim? Con chạm vào con số nhé!"
 },
 {
 "part": "u2-man8",
@@ -3207,6 +3395,11 @@
 },
 {
 "part": "u2-man8",
+"en": "Now tap each rock, and count!",
+"vi": "Giờ con chạm vào từng tảng đá và đếm nhé!"
+},
+{
+"part": "u2-man8",
 "en": "You found the number two: two rocks!",
 "vi": "Con tìm ra số hai: hai tảng đá!"
 },
@@ -3217,8 +3410,8 @@
 },
 {
 "part": "u2-man8",
-"en": "Now look at the rocks. How many rocks?",
-"vi": "Giờ con nhìn mấy tảng đá. Có mấy tảng đá?"
+"en": "How many rocks? Tap the number!",
+"vi": "Có mấy tảng đá? Con chạm vào con số nhé!"
 },
 {
 "part": "u2-man8",
@@ -3271,12 +3464,18 @@
 },
 {
 "part": "u2-man8",
-"en": "Which one starts like bell? Sun, or bird?",
-"vi": "Từ nào bắt đầu giống “bell”? “Sun” hay “bird”?",
+"en": "Tap the cards, and listen. Put the one that starts like bell in the bucket!",
+"vi": "Con chạm vào các thẻ để nghe. Con bỏ vào xô thẻ nào bắt đầu giống “bell” nhé!",
 "tiengAnhTrongCauViet": [
-"bell",
-"Sun",
-"bird"
+"bell"
+]
+},
+{
+"part": "u2-chung",
+"en": "Sun.",
+"vi": "“Sun”.",
+"tiengAnhTrongCauViet": [
+"Sun"
 ]
 },
 {
@@ -3286,6 +3485,40 @@
 "tiengAnhTrongCauViet": [
 "Bell",
 "sun"
+]
+},
+{
+"part": "u2-man8",
+"en": "Bell, hat: they do not start the same.",
+"vi": "“Bell”, “hat”: hai từ này bắt đầu khác nhau.",
+"tiengAnhTrongCauViet": [
+"Bell",
+"hat"
+]
+},
+{
+"part": "u2-man8",
+"en": "Listen again. Put the one that starts like sun in the bucket!",
+"vi": "Con nghe lại nhé. Con bỏ vào xô thẻ nào bắt đầu giống “sun”!",
+"tiengAnhTrongCauViet": [
+"sun"
+]
+},
+{
+"part": "u2-man8",
+"en": "Frog.",
+"vi": "“Frog”.",
+"tiengAnhTrongCauViet": [
+"Frog"
+]
+},
+{
+"part": "u2-man8",
+"en": "Sun, frog: they do not start the same.",
+"vi": "“Sun”, “frog”: hai từ này bắt đầu khác nhau.",
+"tiengAnhTrongCauViet": [
+"Sun",
+"frog"
 ]
 },
 {
@@ -3358,13 +3591,13 @@
 },
 {
 "part": "u2-man8",
-"en": "Play time! Tap the birds!",
-"vi": "Giờ chơi rồi! Con chạm vào những chú chim nhé!"
+"en": "Play time! Move the spyglass, and find five friends!",
+"vi": "Giờ chơi rồi! Con rê ống nhòm đi tìm năm người bạn nhé!"
 },
 {
 "part": "u2-man8",
-"en": "Tweet, tweet! You found eight birds.",
-"vi": "Chíp, chíp! Con tìm được tám chú chim."
+"en": "Your eyes found all five friends!",
+"vi": "Mắt con tìm ra đủ năm người bạn rồi!"
 },
 {
 "part": "u2-man8",
@@ -3566,12 +3799,12 @@
 "vi": "Pip ăn một quả dâu. Pip nếm bằng gì nhỉ?"
 },
 {
-"part": "u2-chung",
+"part": "u2-man9",
 "en": "You found the tongue: Pip tastes with its tongue!",
 "vi": "Con tìm ra cái lưỡi: Pip nếm bằng lưỡi!"
 },
 {
-"part": "u2-chung",
+"part": "u2-man9",
 "en": "You looked again, and found the tongue: Pip tastes with its tongue!",
 "vi": "Con nhìn lại và tìm ra cái lưỡi: Pip nếm bằng lưỡi!"
 },
@@ -3706,13 +3939,13 @@
 },
 {
 "part": "u2-man9",
-"en": "Pip is hiding. Tap the rocks!",
-"vi": "Pip đang trốn. Con chạm vào các tảng đá nhé!"
+"en": "Pip loves orange things. Tap the orange ones!",
+"vi": "Pip thích đồ màu cam. Con chạm vào những thứ màu cam nhé!"
 },
 {
 "part": "u2-man9",
-"en": "Peekaboo! You found Pip and friends!",
-"vi": "Ú oà! Con tìm ra Pip và các bạn rồi!"
+"en": "Six orange treats for Pip. They are all orange!",
+"vi": "Sáu món màu cam cho Pip. Tất cả đều màu cam!"
 },
 {
 "part": "u2-man9",
@@ -3823,12 +4056,18 @@
 },
 {
 "part": "u2-man10",
-"en": "Game three! Which one starts like Pip: pan, or sock?",
-"vi": "Trò thứ ba! Từ nào bắt đầu giống “Pip”: “pan” hay “sock”?",
+"en": "Tap the cards, and listen. Put the one that starts like Pip on the plate!",
+"vi": "Con chạm vào các thẻ để nghe. Con bỏ lên đĩa thẻ nào bắt đầu giống “Pip” nhé!",
 "tiengAnhTrongCauViet": [
-"Pip",
-"pan",
-"sock"
+"Pip"
+]
+},
+{
+"part": "u2-man10",
+"en": "Pan.",
+"vi": "“Pan”.",
+"tiengAnhTrongCauViet": [
+"Pan"
 ]
 },
 {
@@ -3842,6 +4081,15 @@
 },
 {
 "part": "u2-man10",
+"en": "Pip, hat: they do not start the same.",
+"vi": "“Pip”, “hat”: hai từ này bắt đầu khác nhau.",
+"tiengAnhTrongCauViet": [
+"Pip",
+"hat"
+]
+},
+{
+"part": "u2-man10",
 "en": "Pan, pig: they start the same!",
 "vi": "“Pan”, “pig”: hai từ bắt đầu giống nhau!",
 "tiengAnhTrongCauViet": [
@@ -3851,12 +4099,10 @@
 },
 {
 "part": "u2-man10",
-"en": "Which one starts like pan? Hat, or pig?",
-"vi": "Từ nào bắt đầu giống “pan”? “Hat” hay “pig”?",
+"en": "Listen again. Put the one that starts like pan on the plate!",
+"vi": "Con nghe lại nhé. Con bỏ lên đĩa thẻ nào bắt đầu giống “pan”!",
 "tiengAnhTrongCauViet": [
-"pan",
-"Hat",
-"pig"
+"pan"
 ]
 },
 {
@@ -3866,6 +4112,23 @@
 "tiengAnhTrongCauViet": [
 "Pan",
 "hat"
+]
+},
+{
+"part": "u2-man10",
+"en": "Pig.",
+"vi": "“Pig”.",
+"tiengAnhTrongCauViet": [
+"Pig"
+]
+},
+{
+"part": "u2-man10",
+"en": "Pan, leaf: they do not start the same.",
+"vi": "“Pan”, “leaf”: hai từ này bắt đầu khác nhau.",
+"tiengAnhTrongCauViet": [
+"Pan",
+"leaf"
 ]
 },
 {
@@ -3906,18 +4169,28 @@
 },
 {
 "part": "u2-man10",
-"en": "Boom, boom, the drum! What do we hear with?",
-"vi": "Tùng, tùng, tiếng trống! Mình nghe bằng gì nhỉ?"
+"en": "Pip hears the drum, smells the rose, and tastes the cake. Put each one on the part Pip uses!",
+"vi": "Pip nghe tiếng trống, ngửi hoa hồng, nếm bánh. Con đặt mỗi thứ vào bộ phận Pip dùng nhé!"
 },
 {
 "part": "u2-man10",
-"en": "Mmm, the cake smells good! What do we smell with?",
-"vi": "Ưm, bánh thơm quá! Mình ngửi bằng gì nhỉ?"
+"en": "You matched them: ears, nose and tongue!",
+"vi": "Con ghép đúng rồi: tai, mũi và lưỡi!"
 },
 {
 "part": "u2-man10",
-"en": "Pip eats the cake. What does Pip taste with?",
-"vi": "Pip ăn bánh. Pip nếm bằng gì nhỉ?"
+"en": "You looked again, and matched them: ears, nose and tongue!",
+"vi": "Con nhìn lại và ghép đúng rồi: tai, mũi và lưỡi!"
+},
+{
+"part": "u2-man10",
+"en": "We hear a drum with our ears.",
+"vi": "Mình nghe tiếng trống bằng tai."
+},
+{
+"part": "u2-man10",
+"en": "We taste a cake with our tongue.",
+"vi": "Mình nếm bánh bằng lưỡi."
 },
 {
 "part": "u2-man10",
@@ -4186,12 +4459,11 @@
 },
 {
 "part": "u2-man10",
-"en": "Which one sounds like nose? Hat, or rose?",
-"vi": "Từ nào nghe giống “nose”? “Hat” hay “rose”?",
+"en": "Nose, bird: they do not sound the same.",
+"vi": "“Nose”, “bird”: hai từ này nghe không giống nhau.",
 "tiengAnhTrongCauViet": [
-"nose",
-"Hat",
-"rose"
+"Nose",
+"bird"
 ]
 },
 {
@@ -4205,12 +4477,10 @@
 },
 {
 "part": "u2-man10",
-"en": "Which one sounds like rose? Toes, or leaf?",
-"vi": "Từ nào nghe giống “rose”? “Toes” hay “leaf”?",
+"en": "Listen again. Put the one that sounds like rose in the basket!",
+"vi": "Con nghe lại nhé. Con bỏ vào giỏ thẻ nào nghe giống “rose”!",
 "tiengAnhTrongCauViet": [
-"rose",
-"Toes",
-"leaf"
+"rose"
 ]
 },
 {
@@ -4220,6 +4490,15 @@
 "tiengAnhTrongCauViet": [
 "Rose",
 "leaf"
+]
+},
+{
+"part": "u2-man10",
+"en": "Rose, sun: they do not sound the same.",
+"vi": "“Rose”, “sun”: hai từ này nghe không giống nhau.",
+"tiengAnhTrongCauViet": [
+"Rose",
+"sun"
 ]
 },
 {
@@ -4266,13 +4545,13 @@
 },
 {
 "part": "u2-man10",
-"en": "Play time! Tap the sky, and make fireworks!",
-"vi": "Giờ chơi rồi! Con chạm lên trời để bắn pháo hoa nhé!"
+"en": "Play time! Tap the drum when the ring touches it!",
+"vi": "Giờ chơi rồi! Con gõ trống khi vòng tròn chạm vào trống nhé!"
 },
 {
 "part": "u2-man10",
-"en": "Boom! What a party for Pip!",
-"vi": "Bùm! Đêm hội của Pip vui quá!"
+"en": "Boom! You kept the beat for Pip’s party!",
+"vi": "Bùm! Con gõ đúng nhịp cho đêm hội của Pip!"
 },
 {
 "part": "u2-man10",

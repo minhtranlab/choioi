@@ -69,40 +69,34 @@ Kỹ năng: `L2.W.BODY.05`
   *Con tìm ra cái kêu to: thác nước!*
 - → **Bé lật trang.**
 
-## Trang 5 · Làm · Ôn: tiếng của ai? (phân biệt âm thanh)
+## Trang 5 · Làm · Ôn: tiếng của ai? (nghe từng thẻ, kéo vào túi)
 Kỹ năng: `L2.E.PH.02`
 
-- **Chồi:** Listen! Who makes this sound?  
-  *Con nghe nhé! Ai kêu thế nhỉ?*
+- **Chồi:** Tap the cards, and listen. Put the one who makes this sound in the bag!  
+  *Con chạm vào các thẻ để nghe. Con bỏ vào túi bạn nào kêu như thế này nhé!*
 - Nếu chọn sai · **Chồi:** That is the frog.  
   *Đó là chú ếch.*
-- Nếu chọn sai · **Chồi:** That is the duck.  
-  *Đó là cô vịt.*
 - Nếu chọn sai · **Chồi:** That is the bird.  
   *Đó là chú chim.*
-- → **Bé chọn.**
+- → **Bé nghe rồi kéo thẻ vào hộp.**
 - Khen · **Chồi:** You heard the duck!  
   *Con nghe ra tiếng cô vịt rồi!*
-- **Chồi:** And who makes this sound?  
-  *Còn tiếng này là của ai?*
-- Nếu chọn sai · **Chồi:** That is the frog.  
-  *Đó là chú ếch.*
+- **Chồi:** And who makes this sound? Put it in the bag!  
+  *Còn tiếng này của ai? Con bỏ vào túi nhé!*
 - Nếu chọn sai · **Chồi:** That is the duck.  
   *Đó là cô vịt.*
 - Nếu chọn sai · **Chồi:** That is the bird.  
   *Đó là chú chim.*
-- → **Bé chọn.**
+- → **Bé nghe rồi kéo thẻ vào hộp.**
 - Khen · **Chồi:** You heard the frog!  
   *Con nghe ra tiếng chú ếch rồi!*
-- **Chồi:** This one is very quiet. Who is it?  
-  *Tiếng này khẽ lắm. Ai đấy nhỉ?*
+- **Chồi:** And who makes this sound? Put it in the bag!  
+  *Còn tiếng này của ai? Con bỏ vào túi nhé!*
 - Nếu chọn sai · **Chồi:** That is the frog.  
   *Đó là chú ếch.*
 - Nếu chọn sai · **Chồi:** That is the duck.  
   *Đó là cô vịt.*
-- Nếu chọn sai · **Chồi:** That is the bird.  
-  *Đó là chú chim.*
-- → **Bé chọn.**
+- → **Bé nghe rồi kéo thẻ vào hộp.**
 - Khen · **Chồi:** You heard the little bird!  
   *Con nghe ra tiếng chú chim nhỏ rồi!*
 - → **Bé lật trang.**
@@ -127,33 +121,39 @@ Kỹ năng: `L2.E.PH.02`
   *“Sun” và “sock” bắt đầu giống nhau!*
 - → **Bé lật trang.**
 
-## Trang 8 · Làm · Mới phụ: âm đầu (bắt đầu giống “sun”)
+## Trang 8 · Làm · Mới phụ: âm đầu (bắt đầu giống “sun”; nghe từng thẻ, kéo vào túi)
 Kỹ năng: `L2.E.PH.06`
 
-- **Chồi:** Which one starts like sun? Sock, or hat?  
-  *Từ nào bắt đầu giống “sun”? “Sock” hay “hat”?*
+- **Chồi:** Tap the cards, and listen. Put the one that starts like sun in the bag!  
+  *Con chạm vào các thẻ để nghe. Con bỏ vào túi thẻ nào bắt đầu giống “sun” nhé!*
 - Nếu chọn sai · **Chồi:** Sun, hat: they do not start the same.  
   *“Sun”, “hat”: hai từ này bắt đầu khác nhau.*
-- → **Bé chọn.**
+- Nếu chọn sai · **Chồi:** Sun, bird: they do not start the same.  
+  *“Sun”, “bird”: hai từ này bắt đầu khác nhau.*
+- → **Bé nghe rồi kéo thẻ vào hộp.**
 - Khen · **Chồi:** Sun, sock: they start the same!  
   *“Sun”, “sock”: hai từ bắt đầu giống nhau!*
-- **Chồi:** Which one starts like hat? Leaf, or hand?  
-  *Từ nào bắt đầu giống “hat”? “Leaf” hay “hand”?*
+- **Chồi:** Listen again. Put the one that starts like hat in the bag!  
+  *Con nghe lại nhé. Con bỏ vào túi thẻ nào bắt đầu giống “hat”!*
 - Nếu chọn sai · **Chồi:** Hat, leaf: they do not start the same.  
   *“Hat”, “leaf”: hai từ này bắt đầu khác nhau.*
-- → **Bé chọn.**
+- Nếu chọn sai · **Chồi:** Hat, sock: they do not start the same.  
+  *“Hat”, “sock”: hai từ này bắt đầu khác nhau.*
+- → **Bé nghe rồi kéo thẻ vào hộp.**
 - Khen · **Chồi:** Hat, hand: they start the same!  
   *“Hat”, “hand”: hai từ bắt đầu giống nhau!*
 - → **Bé lật trang.**
 
-## Trang 9 · Làm · Ôn: vần với “toes”
+## Trang 9 · Làm · Ôn: vần với “toes” (nghe từng thẻ, kéo vào túi)
 Kỹ năng: `L2.E.PH.05`
 
-- **Chồi:** Which one sounds like toes? Ear, or nose?  
-  *Từ nào nghe giống “toes”? “Ear” hay “nose”?*
+- **Chồi:** Tap the cards, and listen. Put the one that sounds like toes in the bag!  
+  *Con chạm vào các thẻ để nghe. Con bỏ vào túi thẻ nào nghe giống “toes” nhé!*
 - Nếu chọn sai · **Chồi:** Toes, ear: they do not sound the same.  
   *“Toes”, “ear”: hai từ này nghe không giống nhau.*
-- → **Bé chọn.**
+- Nếu chọn sai · **Chồi:** Toes, fish: they do not sound the same.  
+  *“Toes”, “fish”: hai từ này nghe không giống nhau.*
+- → **Bé nghe rồi kéo thẻ vào hộp.**
 - Khen · **Chồi:** Toes, nose: you found the rhyme!  
   *“Toes”, “nose”: con tìm ra vần rồi!*
 - → **Bé lật trang.**
@@ -187,27 +187,31 @@ Kỹ năng: `L2.W.BODY.03`
   *Có tiếng vọng ra từ chỗ tối: pip, pip!*
 - → **Bé lật trang.**
 
-## Trang 12 · Làm · Ôn: Na ngạc nhiên, Lam háo hức
+## Trang 12 · Làm · Ôn: bạn nào ngạc nhiên, bạn nào háo hức (chạm vào bạn ấy)
 Kỹ năng: `L2.W.FEEL.02`
 
-- **Chồi:** Na did not know that sound. How does Na feel?  
-  *Na không biết đó là tiếng gì. Na cảm thấy thế nào?*
-- Nếu chọn sai · **Chồi:** That face looks happy.  
-  *Khuôn mặt đó đang vui.*
-- Nếu chọn sai · **Chồi:** That face looks tired.  
-  *Khuôn mặt đó đang mệt.*
+- **Chồi:** Na did not know that sound. Tap the friend who looks surprised!  
+  *Na không biết đó là tiếng gì. Con chạm vào bạn đang ngạc nhiên nhé!*
+- Nếu chọn sai · **Chồi:** Na looks surprised.  
+  *Na đang ngạc nhiên.*
+- Nếu chọn sai · **Chồi:** Lam looks excited.  
+  *Lam đang háo hức.*
+- Nếu chọn sai · **Chồi:** Ben looks happy.  
+  *Ben đang vui.*
 - → **Bé chọn.**
-- Khen · **Chồi:** You found the surprised face: Na feels surprised!  
-  *Con tìm ra mặt ngạc nhiên: Na đang ngạc nhiên!*
-- **Chồi:** Lam wants to find out who it is. How does Lam feel?  
-  *Lam muốn biết đó là ai. Lam cảm thấy thế nào?*
-- Nếu chọn sai · **Chồi:** That face looks sad.  
-  *Khuôn mặt đó đang buồn.*
-- Nếu chọn sai · **Chồi:** That face looks scared.  
-  *Khuôn mặt đó đang sợ.*
+- Khen · **Chồi:** You found the surprised friend: Na!  
+  *Con tìm ra bạn đang ngạc nhiên: Na!*
+- **Chồi:** Lam wants to find out who it is. Tap the friend who looks excited!  
+  *Lam muốn biết đó là ai. Con chạm vào bạn đang háo hức nhé!*
+- Nếu chọn sai · **Chồi:** Na looks surprised.  
+  *Na đang ngạc nhiên.*
+- Nếu chọn sai · **Chồi:** Lam looks excited.  
+  *Lam đang háo hức.*
+- Nếu chọn sai · **Chồi:** Ben looks happy.  
+  *Ben đang vui.*
 - → **Bé chọn.**
-- Khen · **Chồi:** You found the excited face: Lam feels excited!  
-  *Con tìm ra mặt háo hức: Lam đang háo hức!*
+- Khen · **Chồi:** You found the excited friend: Lam!  
+  *Con tìm ra bạn đang háo hức: Lam!*
 - → **Bé lật trang.**
 
 ## Trang 13 · Đọc · Vệt đuôi trên cát
@@ -222,8 +226,8 @@ Kỹ năng: `L2.W.FEEL.02`
 
 - **Chồi:** Ben draws the wavy line in the Clue Book.  
   *Ben vẽ đường lượn sóng vào Sổ Manh Mối.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
+- **Chồi:** Tap the flag with your name!  
+  *Con chạm vào lá cờ có tên con nhé!*
 - → **Bé chọn tên.**
 - Khen · **Chồi:** You found your name!  
   *Con tìm ra tên mình rồi!*
@@ -249,13 +253,13 @@ Kỹ năng: `L2.W.FEEL.02`
   *Manh mối số tám: nó kêu “pip” và nó có đuôi!*
 - → **Bé lật trang.**
 
-## Trò thưởng: Pha lê trong hang (chơi tự do, không có đúng sai)
+## Trò thưởng: Nhại theo pha lê (chơi tự do, không có đúng sai)
 
-- **Chồi:** Play time! Tap the crystals, and light up the cave!  
-  *Giờ chơi rồi! Con chạm vào pha lê cho hang sáng lên nhé!*
+- **Chồi:** Play time! Watch the crystals light up, then tap them the same way!  
+  *Giờ chơi rồi! Con xem pha lê sáng lên, rồi chạm lại đúng như thế nhé!*
 - → **Bé chơi trò thưởng.**
-- Khen · **Chồi:** The cave is full of light!  
-  *Cả hang sáng rực rồi!*
+- Khen · **Chồi:** You played the crystal song back, four times!  
+  *Con chơi lại đúng bài nhạc pha lê, bốn lần liền!*
 - **Chồi:** Up the steps, to the lookout!  
   *Leo bậc thang lên chòi ngắm nào!*
 - → **Bé lật trang.**

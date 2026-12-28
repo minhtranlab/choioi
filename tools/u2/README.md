@@ -28,7 +28,7 @@ Bản thử Unit 2 dùng lại engine Unit 1: `build.py` chép `index.html` ở 
 | `lang=en` / `lang=vi` | Tiếng. |
 | `ten=Na` | Tên bé. |
 | `moi=1` | Xoá tiến độ của bản thử trước khi chơi. |
-| `khoa=1` | Khoá các màn chưa tới lượt (mặc định bản thử mở hết). |
+| `duyet=1` | Mở hết các màn, hiện "Trang duyệt" và "Mở từ trang". Từ 28/12 các màn **mở theo thứ tự** (xong màn trước mới mở màn sau; màn đã chơi vẫn mở). `mo=1`: chỉ mở hết. |
 | `nhan=0` | Ẩn nhãn Đọc / Xem / Làm ở góc trang. |
 | `tram=all` | Màn 10: mở đủ 11 trạm ôn thay vì 2 trạm theo dữ liệu. |
 | `thuong=0` | Bỏ trò thưởng cuối màn. |
@@ -50,6 +50,14 @@ Mỗi trang là một đối tượng trong `pages` của file màn:
 
 Các việc của trang Làm (`k`): `tap` chạm · `count` chạm và đếm · `pick` chọn một đáp án (thẻ hoặc đồ vật trong tranh, có `rounds`) · `drag` kéo thả · `share` chia đều vào hai chỗ · `trace` di ngón tay theo nét · `hold` nhấn giữ · `mic` nói vào micro · `body` việc ngoài màn hình · `seq` lệnh hai bước · `name` tìm tên mình.
 
+Từ 28/12 (phiếu #28; luật: `docs/u2/luat-hinh-va-bo-cuc.md` mục 7, `docs/ca-nam/kho-cach-hoi.md`):
+
+- `nghe`: bài nghe chống bấm bừa (vần, âm đầu, tiếng của ai). `{k:'nghe',kind:'start'|'rhyme'|'sound',model:'do/mat-troi',box:'do/tui',cards:[3 hình],ok:0,ask:u2hearAsk('start','do/mat-troi','do/tui'),pr:[…]}`. Từ của mỗi thẻ: `U2.WORD` trong `u2-may.js`. `kind:'sound'`: thêm `snd:{hình:tên tiếng}`, `q:[lệnh phát tiếng cần tìm]`, `no:[câu khi chọn sai, theo thẻ]`.
+- `name` có `as`: `the` · `bong` · `thu` · `toa` · `co` · `qua` · `den` (thêm cách mới: `U2NAME`).
+- Vùng trên người bạn: `['zs','@lam',128,158,34,{two:1}]` (hai bên đều đúng), `{two:[x,y]}` (bên kia ở chỗ khác), `{ar:2.4}` (vùng bầu dục).
+- Lệnh trong `anim`: `['music','dance',{max:9.6}]`, `['musicend']`, `['musicstop']`; `['cls',id,'u2dance',ms]` (cũng có `u2stomp`, `u2shim`, `u2bend`, `u2bendh`); `['tag',id,x,b,chữ,ms,chữ Việt,'big']`.
+- Nhạc và tiếng con vật: `python3 tools/music/u2_nhac.py music`.
+
 Bố cục và hình (từ 24/12, luật đầy đủ: `docs/u2/luat-hinh-va-bo-cuc.md`):
 
 - `on:'id'` ở một bạn hay một đồ vật: thứ này nằm trên, nằm trong, đậu trên hoặc được cầm bởi thứ có id đó (`on:'nen'`: tì lên một thứ thuộc nền; `on:'*'`: thứ gì cũng được chạm vào nó, ví dụ tấm ván cầu). `chup.py` không báo các cặp đã khai báo.
@@ -57,7 +65,7 @@ Bố cục và hình (từ 24/12, luật đầy đủ: `docs/u2/luat-hinh-va-bo-
 - `guide:1` ở một trang: trang giới thiệu một kiểu đặt chỗ mới, ô nét đứt và vòng trắng hiện ra cho tới lượt làm đúng đầu tiên. Lệnh `['unguide']` tắt sớm hơn. Trang không có `guide` thì chỗ đặt, chỗ chạm không hiện gì.
 - Một lượt `pick` có nhiều đáp án đúng: `oks:['s1','s3']` thay cho `ok`.
 - Vùng `zm` (đặt trước các vùng khác trên cùng một bạn hay một đồ vật) hứng những cú chạm trượt: Chồi nói "Try again!".
-- Trò thưởng của từng màn: `u2-thu/src/tro-thuong.js` (bốn kiểu: `pop`, `music`, `peek`, `fire`).
+- Trò thưởng của từng màn: `u2-thu/src/tro-thuong.js`. Từ 28/12 mỗi màn một cách chơi (`trail`, `hop`, `memo`, `fit`, `cross`, `catch`, `grow`, `echo`, `spy`, `feed`, `beat`); bảng cả năm: `docs/ca-nam/tro-thuong.md`. Bốn kiểu cũ (`pop`, `music`, `peek`, `fire`) còn trong máy, không màn nào dùng.
 
 Từ mới của màn viết giữa hai dấu sao (`*heavy*`). Trong câu tiếng Việt, từ tiếng Anh viết trong ngoặc kép cong (`“nose”`) để giọng Anh đọc.
 

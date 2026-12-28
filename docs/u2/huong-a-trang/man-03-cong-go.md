@@ -256,8 +256,8 @@ Kỹ năng: `L2.E.LS.03`
 
 - **Chồi:** Ben draws the shiny scale in the Clue Book.  
   *Ben vẽ chiếc vảy bóng vào Sổ Manh Mối.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
+- **Chồi:** Tap the letter box with your name!  
+  *Con chạm vào hộp thư có tên con nhé!*
 - → **Bé chọn tên.**
 - Khen · **Chồi:** You found your name!  
   *Con tìm ra tên mình rồi!*
@@ -285,13 +285,13 @@ Kỹ năng: `L2.E.LS.03`
   *Manh mối số bốn: nó để lại một chiếc vảy bóng, trơn!*
 - → **Bé lật trang.**
 
-## Trò thưởng: Đàn ván dài ngắn (chơi tự do, không có đúng sai)
+## Trò thưởng: Vá hàng rào (chơi tự do, không có đúng sai)
 
-- **Chồi:** Play time! Tap the boards, and make music!  
-  *Giờ chơi rồi! Con chạm vào các tấm ván để chơi nhạc nhé!*
+- **Chồi:** Play time! Mend the fence: put each board in a gap that fits!  
+  *Giờ chơi rồi! Con vá hàng rào nhé: đặt mỗi tấm ván vào chỗ hở vừa với nó!*
 - → **Bé chơi trò thưởng.**
-- Khen · **Chồi:** Long boards sing low, and short boards sing high!  
-  *Ván dài kêu trầm, ván ngắn kêu cao!*
+- Khen · **Chồi:** Five boards, and the fence is mended!  
+  *Năm tấm ván, hàng rào lành rồi!*
 - **Chồi:** Up the hill, a rope bridge is waiting.  
   *Trên đồi có một cây cầu dây đang chờ.*
 - → **Bé lật trang.**

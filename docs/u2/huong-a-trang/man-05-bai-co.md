@@ -150,8 +150,8 @@ Kỹ năng: `L2.W.BODY.03`
 
 - **Chồi:** Ben draws the bitten mango in the Clue Book.  
   *Ben vẽ quả xoài bị cắn vào Sổ Manh Mối.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
+- **Chồi:** Tap the train car with your name!  
+  *Con chạm vào toa tàu có tên con nhé!*
 - → **Bé chọn tên.**
 - Khen · **Chồi:** You found your name!  
   *Con tìm ra tên mình rồi!*
@@ -179,13 +179,13 @@ Kỹ năng: `L2.W.BODY.03`
   *Manh mối số sáu: nó thích ăn quả!*
 - → **Bé lật trang.**
 
-## Trò thưởng: Bắt trái cây (chơi tự do, không có đúng sai)
+## Trò thưởng: Đưa giỏ hứng quả (chơi tự do, không có đúng sai)
 
-- **Chồi:** Play time! Catch the fruit!  
-  *Giờ chơi rồi! Con bắt lấy trái cây nhé!*
+- **Chồi:** Play time! Move the basket, and catch the fruit!  
+  *Giờ chơi rồi! Con đưa cái giỏ đi hứng trái cây nhé!*
 - → **Bé chơi trò thưởng.**
-- Khen · **Chồi:** Yum! You caught eight!  
-  *Ngon quá! Con bắt được tám quả!*
+- Khen · **Chồi:** You caught eight! A basket full of fruit.  
+  *Con hứng được tám quả! Đầy một giỏ trái cây.*
 - **Chồi:** Something smells sweet, up on the hill!  
   *Trên đồi có mùi gì thơm quá!*
 - → **Bé lật trang.**

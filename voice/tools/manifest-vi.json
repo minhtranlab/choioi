@@ -14798,6 +14798,125 @@
 "who": "chồi",
 "g": "u2-chung"
 },
+"130y3b2": {
+"k": "Con chạm vào quả bóng bay có tên con nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"1fjo3k8": {
+"k": "Con chạm vào hộp thư có tên con nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"nlms3e": {
+"k": "Con chạm vào toa tàu có tên con nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"v4uplk": {
+"k": "Con chạm vào lá cờ có tên con nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"sx4qaa": {
+"k": "Con chạm vào hộp quà có tên con nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"1t3zsum": {
+"k": "Con chạm vào chiếc đèn lồng có tên con nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"15ru5p0": {
+"k": "Con chạm vào các thẻ để nghe. Con bỏ vào giỏ thẻ nào nghe giống “nose” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"1sxu4da": {
+"k": "o",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"vypj1f": {
+"k": "“Rose”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"1nnewkv": {
+"k": "“Hat”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"a6xanq": {
+"k": "“Fish”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"gdsrzs": {
+"k": "“Leaf”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"6l4mxx": {
+"k": "“Toes”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"iorkc8": {
+"k": "Mình ngửi hoa hồng bằng mũi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"1hkaa1w": {
+"k": "“Sock”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"1t8bqir": {
+"k": "“Bird”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
+"1rlkt2s": {
+"k": "“Sun”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-chung",
+"who": "chồi",
+"g": "u2-chung"
+},
 "axlw7p": {
 "k": "Đây là cổng sân chơi.",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -15253,6 +15372,48 @@
 "who": "chồi",
 "g": "u2-man0"
 },
+"g4rpfx": {
+"k": "Đến con! Con chạm vào vai của mình nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"owhauh": {
+"k": "Con chạm vào đầu gối nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"hq6f82": {
+"k": "Con chạm vào ngón chân nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"uzkmdk": {
+"k": "Giờ con hát và làm theo nhạc nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"1z0d85b": {
+"k": "Giờ chơi rồi! Con đi theo dấu chân tới cái cổng nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
+"lxh289": {
+"k": "Con đi theo mười dấu chân, tới tận cái cổng!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man0",
+"who": "chồi",
+"g": "u2-man0"
+},
 "1dbc5j1": {
 "k": "Dấu chân đi xuống một con suối.",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -15641,6 +15802,20 @@
 "11m1b8o": {
 "k": "Lối mòn lên đồi, rẽ trái, rẽ phải: “zigzag”. Con vẽ một đường zigzag nhé!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man1",
+"who": "chồi",
+"g": "u2-man1"
+},
+"of4uqb": {
+"k": "Giờ chơi rồi! Con chạm vào đá theo số một, hai, ba, giúp chú ếch qua suối nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man1",
+"who": "chồi",
+"g": "u2-man1"
+},
+"por6s4": {
+"k": "Bảy bước nhảy! Chú ếch qua suối rồi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
 "part": "u2-man1",
 "who": "chồi",
 "g": "u2-man1"
@@ -16194,6 +16369,20 @@
 "q9bu9u": {
 "k": "Con nhìn lại và chạm từng hạt và đếm được tám hạt dẻ: “eight”!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man2",
+"who": "chồi",
+"g": "u2-man2"
+},
+"1rk8ljq": {
+"k": "Giờ chơi rồi! Con xem ai trốn ở đâu, rồi tìm bạn ấy nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man2",
+"who": "chồi",
+"g": "u2-man2"
+},
+"1420tqk": {
+"k": "Con nhớ hết các chỗ trốn rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
 "part": "u2-man2",
 "who": "chồi",
 "g": "u2-man2"
@@ -16870,6 +17059,20 @@
 "who": "chồi",
 "g": "u2-man3"
 },
+"9gerpo": {
+"k": "Giờ chơi rồi! Con vá hàng rào nhé: đặt mỗi tấm ván vào chỗ hở vừa với nó!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
+"y4rw01": {
+"k": "Năm tấm ván, hàng rào lành rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man3",
+"who": "chồi",
+"g": "u2-man3"
+},
 "1u13d03": {
 "k": "Một cây cầu dây, dài mà hẹp lắm!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -17353,6 +17556,20 @@
 "who": "chồi",
 "g": "u2-man4"
 },
+"swq5l7": {
+"k": "Giờ chơi rồi! Con chạm vào chỗ hở để vá cầu cho vịt con qua nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man4",
+"who": "chồi",
+"g": "u2-man4"
+},
+"1tzuo37": {
+"k": "Sáu chú vịt con qua cầu rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man4",
+"who": "chồi",
+"g": "u2-man4"
+},
 "1tp4fpc": {
 "k": "Một bãi cỏ đầy nắng: tới giờ ăn trưa rồi!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -17724,6 +17941,20 @@
 "who": "chồi",
 "g": "u2-man5"
 },
+"qp91im": {
+"k": "Giờ chơi rồi! Con đưa cái giỏ đi hứng trái cây nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man5",
+"who": "chồi",
+"g": "u2-man5"
+},
+"snc685": {
+"k": "Con hứng được tám quả! Đầy một giỏ trái cây.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man5",
+"who": "chồi",
+"g": "u2-man5"
+},
 "88vpve": {
 "k": "Một ngọn đồi đầy hoa!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -18051,6 +18282,83 @@
 "s": "vieneu_clone|kid-ref/vi-Na.wav|1|gap0.6|v3|gap0.4",
 "part": "u2-man6",
 "who": "Na",
+"g": "u2-man6"
+},
+"12j0cja": {
+"k": "“Nose”, “fish”: hai từ này nghe không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"hi7c9g": {
+"k": "Con nghe lại nhé. Con bỏ vào giỏ thẻ nào nghe giống “nose”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"8go069": {
+"k": "“Bell”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"puh4m5": {
+"k": "“Nose”, “bell”: hai từ này nghe không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"cmimld": {
+"k": "Mình ngửi hoa hồng, nếm quả dâu, nghe chim hót. Con đặt mỗi thứ vào bộ phận mình dùng nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"ej4p77": {
+"k": "Con ghép đúng rồi: mũi, lưỡi và tai!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"1fpb1l3": {
+"k": "Con nhìn lại và ghép đúng rồi: mũi, lưỡi và tai!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"v3gc04": {
+"k": "Mình nếm quả dâu bằng lưỡi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"567sta": {
+"k": "Mình nghe chim hót bằng tai.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"j7n6g6": {
+"k": "Giờ chơi rồi! Con nhấn giữ vào từng nụ hoa để tưới nước nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
+"g": "u2-man6"
+},
+"15dsemx": {
+"k": "Sáu bông hoa nở rồi, bướm bay tới kìa!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man6",
+"who": "chồi",
 "g": "u2-man6"
 },
 "9j4ojt": {
@@ -18522,6 +18830,153 @@
 "who": "chồi",
 "g": "u2-man7"
 },
+"1k9kew0": {
+"k": "Con chạm vào các thẻ để nghe. Con bỏ vào túi bạn nào kêu như thế này nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"j9wae5": {
+"k": "Còn tiếng này của ai? Con bỏ vào túi nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"gg354z": {
+"k": "Con chạm vào các thẻ để nghe. Con bỏ vào túi thẻ nào bắt đầu giống “sun” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1uh8grb": {
+"k": "“Sun”, “bird”: hai từ này bắt đầu khác nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1ui7rvs": {
+"k": "Con nghe lại nhé. Con bỏ vào túi thẻ nào bắt đầu giống “hat”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"2w6v61": {
+"k": "“Hand”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1av9027": {
+"k": "“Hat”, “sock”: hai từ này bắt đầu khác nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1sdbxm2": {
+"k": "Con chạm vào các thẻ để nghe. Con bỏ vào túi thẻ nào nghe giống “toes” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1pma4k6": {
+"k": "“Ear”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"12qimrz": {
+"k": "“Nose”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"4q9fik": {
+"k": "“Toes”, “fish”: hai từ này nghe không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1hkbh46": {
+"k": "Na không biết đó là tiếng gì. Con chạm vào bạn đang ngạc nhiên nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"e54db1": {
+"k": "Con tìm ra bạn đang ngạc nhiên: Na!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"xqaiz5": {
+"k": "Con nhìn lại và tìm ra bạn đang ngạc nhiên: Na!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"11znw0s": {
+"k": "Lam muốn biết đó là ai. Con chạm vào bạn đang háo hức nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1492hxq": {
+"k": "Con tìm ra bạn đang háo hức: Lam!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1avbdia": {
+"k": "Con nhìn lại và tìm ra bạn đang háo hức: Lam!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"18adcbl": {
+"k": "Na đang ngạc nhiên.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"5nzx6o": {
+"k": "Lam đang háo hức.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"1u4coka": {
+"k": "Giờ chơi rồi! Con xem pha lê sáng lên, rồi chạm lại đúng như thế nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
+"3xdce1": {
+"k": "Con chơi lại đúng bài nhạc pha lê, bốn lần liền!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man7",
+"who": "chồi",
+"g": "u2-man7"
+},
 "hfjxc9": {
 "k": "Chòi ngắm, ngay trên đầu bậc thang!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -18970,6 +19425,83 @@
 "who": "chồi",
 "g": "u2-man8"
 },
+"degi2k": {
+"k": "Con nhìn mấy chú chim trên cây. Con chạm vào từng chú và đếm nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"hlgaaz": {
+"k": "Có mấy chú chim? Con chạm vào con số nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"642te3": {
+"k": "Giờ con chạm vào từng tảng đá và đếm nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"sz42f3": {
+"k": "Có mấy tảng đá? Con chạm vào con số nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"41h6br": {
+"k": "Con chạm vào các thẻ để nghe. Con bỏ vào xô thẻ nào bắt đầu giống “bell” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"1n6apdu": {
+"k": "“Bell”, “hat”: hai từ này bắt đầu khác nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"1tx45js": {
+"k": "Con nghe lại nhé. Con bỏ vào xô thẻ nào bắt đầu giống “sun”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"1aitf0y": {
+"k": "“Frog”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"1ihe5l2": {
+"k": "“Sun”, “frog”: hai từ này bắt đầu khác nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"h4et2u": {
+"k": "Giờ chơi rồi! Con rê ống nhòm đi tìm năm người bạn nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
+"1jllnqs": {
+"k": "Mắt con tìm ra đủ năm người bạn rồi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man8",
+"who": "chồi",
+"g": "u2-man8"
+},
 "ozreoq": {
 "k": "Cái cây to trên đỉnh đồi.",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
@@ -19414,6 +19946,20 @@
 "8xbhfc": {
 "k": "Con nhìn lại và tìm ra con mắt, “eyes”: Pip nhìn bằng mắt!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man9",
+"who": "chồi",
+"g": "u2-man9"
+},
+"m5xmlf": {
+"k": "Pip thích đồ màu cam. Con chạm vào những thứ màu cam nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man9",
+"who": "chồi",
+"g": "u2-man9"
+},
+"hxt5ok": {
+"k": "Sáu món màu cam cho Pip. Tất cả đều màu cam!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
 "part": "u2-man9",
 "who": "chồi",
 "g": "u2-man9"
@@ -20127,6 +20673,118 @@
 },
 "1dztm1b": {
 "k": "Polly có nhiều hơn. Chưa đều! Con chuyển một cái sang cho Pip nhé.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"13r4lt": {
+"k": "Con chạm vào các thẻ để nghe. Con bỏ lên đĩa thẻ nào bắt đầu giống “Pip” nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"136zvsh": {
+"k": "“Pan”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"1lfx1ik": {
+"k": "“Pip”, “hat”: hai từ này bắt đầu khác nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"chjya3": {
+"k": "Con nghe lại nhé. Con bỏ lên đĩa thẻ nào bắt đầu giống “pan”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"1j9eacq": {
+"k": "“Pig”.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"g4lc75": {
+"k": "“Pan”, “leaf”: hai từ này bắt đầu khác nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"1tvvbez": {
+"k": "Pip nghe tiếng trống, ngửi hoa hồng, nếm bánh. Con đặt mỗi thứ vào bộ phận Pip dùng nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"3l810l": {
+"k": "Con ghép đúng rồi: tai, mũi và lưỡi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"kdlos9": {
+"k": "Con nhìn lại và ghép đúng rồi: tai, mũi và lưỡi!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"1jebx9l": {
+"k": "Mình nghe tiếng trống bằng tai.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"1c1m9ev": {
+"k": "Mình nếm bánh bằng lưỡi.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"f5laub": {
+"k": "“Nose”, “bird”: hai từ này nghe không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"1h21yfc": {
+"k": "Con nghe lại nhé. Con bỏ vào giỏ thẻ nào nghe giống “rose”!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"10z15zg": {
+"k": "“Rose”, “sun”: hai từ này nghe không giống nhau.",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3|en:af_heart",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"xgxngh": {
+"k": "Giờ chơi rồi! Con gõ trống khi vòng tròn chạm vào trống nhé!",
+"s": "vieneu|Đoan Trang|1|gap0.6|v3",
+"part": "u2-man10",
+"who": "chồi",
+"g": "u2-man10"
+},
+"xnvz1u": {
+"k": "Bùm! Con gõ đúng nhịp cho đêm hội của Pip!",
 "s": "vieneu|Đoan Trang|1|gap0.6|v3",
 "part": "u2-man10",
 "who": "chồi",

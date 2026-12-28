@@ -160,8 +160,8 @@ Kỹ năng: `L2.E.WR.03`
 
 - **Chồi:** Ben draws a wet footprint in the Clue Book.  
   *Ben vẽ dấu chân ướt vào Sổ Manh Mối.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
+- **Chồi:** Tap the balloon with your name!  
+  *Con chạm vào quả bóng bay có tên con nhé!*
 - → **Bé chọn tên.**
 - Khen · **Chồi:** You found your name!  
   *Con tìm ra tên mình rồi!*
@@ -187,13 +187,13 @@ Kỹ năng: `L2.E.WR.03`
   *Manh mối số hai: nó nhảy được qua suối!*
 - → **Bé lật trang.**
 
-## Trò thưởng: Đàn đá qua suối (chơi tự do, không có đúng sai)
+## Trò thưởng: Ếch nhảy đá theo số (chơi tự do, không có đúng sai)
 
-- **Chồi:** Play time! Tap the stones, and make music!  
-  *Giờ chơi rồi! Con chạm vào đá để chơi nhạc nhé!*
+- **Chồi:** Play time! Tap the stones, one, two, three, and help the frog across!  
+  *Giờ chơi rồi! Con chạm vào đá theo số một, hai, ba, giúp chú ếch qua suối nhé!*
 - → **Bé chơi trò thưởng.**
-- Khen · **Chồi:** Ribbit! What a happy song!  
-  *Ộp ộp! Bài nhạc vui quá!*
+- Khen · **Chồi:** Seven hops! The frog is across the stream.  
+  *Bảy bước nhảy! Chú ếch qua suối rồi.*
 - **Chồi:** Next, we look in the forest.  
   *Tiếp theo, mình vào rừng tìm nhé.*
 - → **Bé lật trang.**

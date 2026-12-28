@@ -67,21 +67,25 @@ Kỹ năng: `L2.M.ADD.01`, `L2.M.NUM.06`
   *Ba từ này có đuôi nghe giống nhau: chúng vần với nhau!*
 - → **Bé lật trang.**
 
-## Trang 7 · Làm · Mới phụ: tìm vần với “nose”
+## Trang 7 · Làm · Mới phụ: tìm vần với “nose” (nghe từng thẻ, kéo vào giỏ)
 Kỹ năng: `L2.E.PH.05`
 
-- **Chồi:** Which one sounds like nose? Rose, or hat?  
-  *Từ nào nghe giống “nose”? “Rose” hay “hat”?*
+- **Chồi:** Tap the cards, and listen. Put the one that sounds like nose in the basket!  
+  *Con chạm vào các thẻ để nghe. Con bỏ vào giỏ thẻ nào nghe giống “nose” nhé!*
 - Nếu chọn sai · **Chồi:** Nose, hat: they do not sound the same.  
   *“Nose”, “hat”: hai từ này nghe không giống nhau.*
-- → **Bé chọn.**
+- Nếu chọn sai · **Chồi:** Nose, fish: they do not sound the same.  
+  *“Nose”, “fish”: hai từ này nghe không giống nhau.*
+- → **Bé nghe rồi kéo thẻ vào hộp.**
 - Khen · **Chồi:** Nose, rose: you found the rhyme!  
   *“Nose”, “rose”: con tìm ra vần rồi!*
-- **Chồi:** Which one sounds like nose? Leaf, or toes?  
-  *Từ nào nghe giống “nose”? “Leaf” hay “toes”?*
+- **Chồi:** Listen again. Put the one that sounds like nose in the basket!  
+  *Con nghe lại nhé. Con bỏ vào giỏ thẻ nào nghe giống “nose”!*
 - Nếu chọn sai · **Chồi:** Nose, leaf: they do not sound the same.  
   *“Nose”, “leaf”: hai từ này nghe không giống nhau.*
-- → **Bé chọn.**
+- Nếu chọn sai · **Chồi:** Nose, bell: they do not sound the same.  
+  *“Nose”, “bell”: hai từ này nghe không giống nhau.*
+- → **Bé nghe rồi kéo thẻ vào hộp.**
 - Khen · **Chồi:** Nose, toes: you found the rhyme!  
   *“Nose”, “toes”: con tìm ra vần rồi!*
 - → **Bé lật trang.**
@@ -123,27 +127,20 @@ Kỹ năng: `L2.M.SORT.01`, `L2.M.SORT.03`
   *Nghe này, giọng của con đấy!*
 - → **Bé lật trang.**
 
-## Trang 10 · Làm · Ôn: ngửi bằng gì, nếm bằng gì
+## Trang 10 · Làm · Ôn: ngửi, nếm, nghe bằng gì (đặt mỗi thứ vào bộ phận mình dùng)
 Kỹ năng: `L2.W.BODY.03`
 
-- **Chồi:** We smell the roses. What do we smell with?  
-  *Mình ngửi hoa hồng. Mình ngửi bằng gì nhỉ?*
-- Nếu chọn sai · **Chồi:** That is a tongue.  
-  *Đó là cái lưỡi.*
-- Nếu chọn sai · **Chồi:** That is an ear.  
-  *Đó là cái tai.*
-- → **Bé chọn.**
-- Khen · **Chồi:** You found the nose: we smell with our nose!  
-  *Con tìm ra cái mũi: mình ngửi bằng mũi!*
-- **Chồi:** Ben eats a strawberry. What does he taste with?  
-  *Ben ăn một quả dâu. Bạn ấy nếm bằng gì nhỉ?*
-- Nếu chọn sai · **Chồi:** That is a nose.  
-  *Đó là cái mũi.*
-- Nếu chọn sai · **Chồi:** That is an ear.  
-  *Đó là cái tai.*
-- → **Bé chọn.**
-- Khen · **Chồi:** You found the tongue: we taste with our tongue!  
-  *Con tìm ra cái lưỡi: mình nếm bằng lưỡi!*
+- **Chồi:** We smell the rose, taste the strawberry, and hear the bird. Put each one on the part we use!  
+  *Mình ngửi hoa hồng, nếm quả dâu, nghe chim hót. Con đặt mỗi thứ vào bộ phận mình dùng nhé!*
+- Nếu chọn sai · **Chồi:** We smell a rose with our nose.  
+  *Mình ngửi hoa hồng bằng mũi.*
+- Nếu chọn sai · **Chồi:** We taste a strawberry with our tongue.  
+  *Mình nếm quả dâu bằng lưỡi.*
+- Nếu chọn sai · **Chồi:** We hear a bird with our ears.  
+  *Mình nghe chim hót bằng tai.*
+- → **Bé kéo thả.**
+- Khen · **Chồi:** You matched them: nose, tongue and ears!  
+  *Con ghép đúng rồi: mũi, lưỡi và tai!*
 - → **Bé lật trang.**
 
 ## Trang 11 · Đọc · Bông hồng có vết mũi
@@ -158,8 +155,8 @@ Kỹ năng: `L2.W.BODY.03`
 
 - **Chồi:** Ben draws the rose in the Clue Book.  
   *Ben vẽ bông hồng vào Sổ Manh Mối.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
+- **Chồi:** Tap the letter box with your name!  
+  *Con chạm vào hộp thư có tên con nhé!*
 - → **Bé chọn tên.**
 - Khen · **Chồi:** You found your name!  
   *Con tìm ra tên mình rồi!*
@@ -187,13 +184,13 @@ Kỹ năng: `L2.W.BODY.03`
   *Manh mối số bảy: nó có cái mũi tròn nhỏ xíu!*
 - → **Bé lật trang.**
 
-## Trò thưởng: Bướm trên đồi hoa (chơi tự do, không có đúng sai)
+## Trò thưởng: Tưới cho hoa nở (chơi tự do, không có đúng sai)
 
-- **Chồi:** Play time! Tap the butterflies!  
-  *Giờ chơi rồi! Con chạm vào những chú bướm nhé!*
+- **Chồi:** Play time! Press and hold each bud, and water it!  
+  *Giờ chơi rồi! Con nhấn giữ vào từng nụ hoa để tưới nước nhé!*
 - → **Bé chơi trò thưởng.**
-- Khen · **Chồi:** So many butterflies! You touched eight.  
-  *Nhiều bướm quá! Con chạm được tám chú.*
+- Khen · **Chồi:** Six flowers are open, and the butterflies came!  
+  *Sáu bông hoa nở rồi, bướm bay tới kìa!*
 - **Chồi:** Shh, what is that big sound?  
   *Suỵt, tiếng gì mà to thế nhỉ?*
 - → **Bé lật trang.**

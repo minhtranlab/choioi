@@ -206,8 +206,8 @@ Kỹ năng: `L2.M.POS.01`
 
 - **Chồi:** Ben draws the little handprint in the Clue Book.  
   *Ben vẽ dấu tay bé xíu vào Sổ Manh Mối.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
+- **Chồi:** Tap the balloon with your name!  
+  *Con chạm vào quả bóng bay có tên con nhé!*
 - → **Bé chọn tên.**
 - Khen · **Chồi:** You found your name!  
   *Con tìm ra tên mình rồi!*
@@ -233,13 +233,13 @@ Kỹ năng: `L2.M.POS.01`
   *Manh mối số năm: bàn tay nhỏ xíu, có ba ngón!*
 - → **Bé lật trang.**
 
-## Trò thưởng: Cô vịt qua cầu (chơi tự do, không có đúng sai)
+## Trò thưởng: Vá cầu cho vịt qua (chơi tự do, không có đúng sai)
 
-- **Chồi:** Play time! Tap the planks, and help the duck across!  
-  *Giờ chơi rồi! Con chạm vào ván cầu để giúp cô vịt qua cầu nhé!*
+- **Chồi:** Play time! Tap the gaps, so the ducklings can cross!  
+  *Giờ chơi rồi! Con chạm vào chỗ hở để vá cầu cho vịt con qua nhé!*
 - → **Bé chơi trò thưởng.**
-- Khen · **Chồi:** Quack, quack! The duck is across.  
-  *Quạc, quạc! Cô vịt qua cầu rồi.*
+- Khen · **Chồi:** Six ducklings are across the bridge!  
+  *Sáu chú vịt con qua cầu rồi!*
 - **Chồi:** Picnic time, in the meadow!  
   *Ra bãi cỏ ăn trưa thôi!*
 - → **Bé lật trang.**

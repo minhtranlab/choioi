@@ -107,11 +107,14 @@ Kỹ năng: `L2.M.POS.03`
   *Con tìm ra thứ ở phía trước tảng đá: chú chim!*
 - → **Bé lật trang.**
 
-## Trang 8 · Làm · Ôn: mặt số 1–5 (nhìn, đếm, chọn số)
-Kỹ năng: `L2.M.NUM.03`
+## Trang 8 · Làm · Ôn: mặt số 1–5 (chạm từng vật để đếm, rồi chọn số)
+Kỹ năng: `L2.M.NUM.02`, `L2.M.NUM.03`
 
-- **Chồi:** Look at the birds in the tree. How many birds?  
-  *Con nhìn mấy chú chim trên cây. Có mấy chú chim?*
+- **Chồi:** Look at the birds in the tree. Tap each bird, and count!  
+  *Con nhìn mấy chú chim trên cây. Con chạm vào từng chú và đếm nhé!*
+- → **Bé chạm và đếm.**
+- **Chồi:** How many birds? Tap the number!  
+  *Có mấy chú chim? Con chạm vào con số nhé!*
 - Nếu chọn sai · **Chồi:** That is the number three.  
   *Đó là số ba.*
 - Nếu chọn sai · **Chồi:** That is the number five.  
@@ -119,8 +122,11 @@ Kỹ năng: `L2.M.NUM.03`
 - → **Bé chọn.**
 - Khen · **Chồi:** You found the number four: four birds!  
   *Con tìm ra số bốn: bốn chú chim!*
-- **Chồi:** Now look at the rocks. How many rocks?  
-  *Giờ con nhìn mấy tảng đá. Có mấy tảng đá?*
+- **Chồi:** Now tap each rock, and count!  
+  *Giờ con chạm vào từng tảng đá và đếm nhé!*
+- → **Bé chạm và đếm.**
+- **Chồi:** How many rocks? Tap the number!  
+  *Có mấy tảng đá? Con chạm vào con số nhé!*
 - Nếu chọn sai · **Chồi:** That is the number one.  
   *Đó là số một.*
 - Nếu chọn sai · **Chồi:** That is the number three.  
@@ -153,21 +159,25 @@ Kỹ năng: `L2.W.BODY.05`
   *Con tìm ra cái kêu to: cái chuông!*
 - → **Bé lật trang.**
 
-## Trang 10 · Làm · Ôn: âm đầu (bắt đầu giống “bell”, “sun”)
+## Trang 10 · Làm · Ôn: âm đầu (bắt đầu giống “bell”, “sun”; nghe từng thẻ, kéo vào xô)
 Kỹ năng: `L2.E.PH.06`
 
-- **Chồi:** Which one starts like bell? Sun, or bird?  
-  *Từ nào bắt đầu giống “bell”? “Sun” hay “bird”?*
+- **Chồi:** Tap the cards, and listen. Put the one that starts like bell in the bucket!  
+  *Con chạm vào các thẻ để nghe. Con bỏ vào xô thẻ nào bắt đầu giống “bell” nhé!*
 - Nếu chọn sai · **Chồi:** Bell, sun: they do not start the same.  
   *“Bell”, “sun”: hai từ này bắt đầu khác nhau.*
-- → **Bé chọn.**
+- Nếu chọn sai · **Chồi:** Bell, hat: they do not start the same.  
+  *“Bell”, “hat”: hai từ này bắt đầu khác nhau.*
+- → **Bé nghe rồi kéo thẻ vào hộp.**
 - Khen · **Chồi:** Bell, bird: they start the same!  
   *“Bell”, “bird”: hai từ bắt đầu giống nhau!*
-- **Chồi:** Which one starts like sun? Sock, or hat?  
-  *Từ nào bắt đầu giống “sun”? “Sock” hay “hat”?*
+- **Chồi:** Listen again. Put the one that starts like sun in the bucket!  
+  *Con nghe lại nhé. Con bỏ vào xô thẻ nào bắt đầu giống “sun”!*
 - Nếu chọn sai · **Chồi:** Sun, hat: they do not start the same.  
   *“Sun”, “hat”: hai từ này bắt đầu khác nhau.*
-- → **Bé chọn.**
+- Nếu chọn sai · **Chồi:** Sun, frog: they do not start the same.  
+  *“Sun”, “frog”: hai từ này bắt đầu khác nhau.*
+- → **Bé nghe rồi kéo thẻ vào hộp.**
 - Khen · **Chồi:** Sun, sock: they start the same!  
   *“Sun”, “sock”: hai từ bắt đầu giống nhau!*
 - → **Bé lật trang.**
@@ -198,8 +208,8 @@ Kỹ năng: `L2.M.POS.02`
 
 - **Chồi:** Ben draws the two big eyes in the Clue Book.  
   *Ben vẽ hai con mắt to vào Sổ Manh Mối.*
-- **Chồi:** Now tap your name!  
-  *Giờ con chạm vào tên mình nhé!*
+- **Chồi:** Tap the train car with your name!  
+  *Con chạm vào toa tàu có tên con nhé!*
 - → **Bé chọn tên.**
 - Khen · **Chồi:** You found your name!  
   *Con tìm ra tên mình rồi!*
@@ -229,13 +239,13 @@ Kỹ năng: `L2.M.POS.02`
   *Manh mối số chín: hai con mắt to, và nó rất nhút nhát!*
 - → **Bé lật trang.**
 
-## Trò thưởng: Chim bay qua chòi ngắm (chơi tự do, không có đúng sai)
+## Trò thưởng: Rê ống nhòm đi tìm (chơi tự do, không có đúng sai)
 
-- **Chồi:** Play time! Tap the birds!  
-  *Giờ chơi rồi! Con chạm vào những chú chim nhé!*
+- **Chồi:** Play time! Move the spyglass, and find five friends!  
+  *Giờ chơi rồi! Con rê ống nhòm đi tìm năm người bạn nhé!*
 - → **Bé chơi trò thưởng.**
-- Khen · **Chồi:** Tweet, tweet! You found eight birds.  
-  *Chíp, chíp! Con tìm được tám chú chim.*
+- Khen · **Chồi:** Your eyes found all five friends!  
+  *Mắt con tìm ra đủ năm người bạn rồi!*
 - **Chồi:** To the big tree, on tiptoe!  
   *Nhón chân tới chỗ cái cây to nào!*
 - → **Bé lật trang.**

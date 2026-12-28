@@ -1,6 +1,16 @@
 /* MÀN 0 · Sân chơi (The Playground)
    ⭐ shoulder, knee, toe · 🟡 bộ phận chính (head, arm, leg) · 🔁 đếm đến 5 · vui/buồn/giận · kẻ đường thẳng */
 { const CS=['cs','do/cong-sau',93,35.7,13,{on:'nen'}], FP=[[34,5],[44.5,14],[55,5],[65.5,14],[76,5]];
+/* 28/12 (phiếu #28) · the song. The three friends are the same size and do it together; the music is our own recording of the old
+   tune (music/hskt-1.mp3 slow, hskt-2.mp3 quicker: 4 counting clicks, then 8 bars). Each word lights the part on all three friends. */
+const KS=['lam','na','ben'], ZS={h:[100,84,70],s:[100,158,104,{ar:2.6}],k:[100,216,62,{ar:1.6}],t:[100,246,78,{ar:2.2}]};
+const SONGZ=KS.flatMap(k=>Object.entries(ZS).map(([q,[x,y,w,o]])=>['z'+q+'_'+k,'@'+k,x,y,w,o||{}]));
+const SING=[['Lam',27,3,{w:22}],['Na',50,3,{w:22}],['Ben',73,3,{w:22}]];
+const hit=(q,en,vi,ms,bend)=>['par',[...KS.map(k=>['cls','z'+q+'_'+k,'show',ms]),['tag',null,50,68,en,ms,vi,'big'],...(bend?KS.map(k=>['cls',k,bend,ms]):[])]];
+/** one round of the song: B = ms of one beat. Head (and) shoulders, knees and toes · knees and toes · knees and toes · head (and) shoulders, knees and toes · and a jump */
+const ROUND=B=>{ const H=d=>hit('h','head','đầu',d), S=d=>hit('s','shoulders','vai',d), K=d=>hit('k','knees','đầu gối',d,'u2bend'), T=d=>hit('t','toes','ngón chân',d,'u2bend u2bend2'), w=n=>['wait',B*n], d=B*1.7;
+  return [['wait',B*4],H(d),w(2),S(d),w(2),K(d),w(2),T(d),w(2),K(d),w(2),T(d),w(2),K(d),w(2),T(d),w(2),H(d),w(2),S(d),w(2),K(d),w(2),T(d),w(2),
+   ['par',KS.map(k=>['pose',k,'nhay',B*3])],w(4),['par',[...KS.map(k=>['pose',k,'nhay',B*3]),['cls','polly','u2spin',900]]],w(3)] };
 U2.L[0]={key:'san-choi',en:'The Playground',vi:'Sân chơi',bg0:'san-choi',
  clue:['do/dau-chan','Clue one: a footprint with three big toes!','Manh mối số một: dấu chân có ba ngón to!'],
  bye:[['C','Let’s follow the footprints up Pine Hill!','Mình đi theo dấu chân lên Đồi Thông nào!']],
@@ -16,29 +26,28 @@ U2.L[0]={key:'san-choi',en:'The Playground',vi:'Sân chơi',bg0:'san-choi',
   cast:[['Lam',34,4,{w:15}],['Na',50,4,{w:15}],['Ben',66,4,{w:15}],['Polly',82,4,{w:8}]],props:[['loa','do/loa',16,5,9]],
   say:[['C','Every morning, the team warms up.','Sáng nào cả đội cũng khởi động.'],['C','Head, shoulders, knees and toes!','Đầu, vai, đầu gối và ngón chân!']]},
  {t:'xem',n:'Bài hát: Head, Shoulders, Knees and Toes',bg:'san-choi-tron',
-  cast:[['Lam',46,3,{w:34}],['Na',8,4,{w:14}],['Ben',92,4,{w:14,dir:'trai'}],['Polly',22,4,{w:8,dir:'phai'}]],
-  props:[['zh','@lam',100,84,70],['zs','@lam',100,158,60],['zk','@lam',100,217,44],['zt','@lam',100,245,44]],
-  anim:[['sfx','bell'],['par',[['say','C','Head, shoulders, knees and toes, knees and toes!','Đầu, vai, đầu gối, ngón chân, đầu gối, ngón chân!'],
-    ['seq',[['wait',250],['cls','zh','show',650],['tag',null,74,56,'head',650,'đầu'],['wait',700],['cls','zs','show',750],['tag',null,74,40,'shoulders',750,'vai'],['par',[['pose','na','vay-chao',700],['pose','ben','vay-chao',700]]],['wait',800],
-     ['cls','zk','show',650],['tag',null,74,16,'knees',650,'đầu gối'],['wait',700],['cls','zt','show',650],['tag',null,74,5,'toes',650,'ngón chân'],['par',[['pose','na','nhay',900],['pose','ben','nhay',900]]],['wait',750],
-     ['cls','zk','show',600],['wait',620],['cls','zt','show',600],['wait',600]]]]],['cls','polly','u2hop',900]]},
+  cast:[...SING,['Polly',91,4,{w:8,dir:'trai'}]],props:SONGZ,
+  anim:[['say','C','Head, shoulders, knees and toes, knees and toes!','Đầu, vai, đầu gối, ngón chân, đầu gối, ngón chân!'],['sfx','bell'],['music','hskt-1'],...ROUND(625),['musicend'],['cls','polly','u2hop',900]]},
  {t:'lam',n:'Mầm: đầu, tay, chân',
-  props:[['zm','@lam',100,140,190],['zh','@lam',100,84,64],['za','@lam',62,184,44],['zl','@lam',100,226,46]],
+  cast:[['Lam',46,3,{w:40}],['Polly',90,4,{w:8}]],
+  props:[['zm','@lam',100,140,190],['zh','@lam',100,84,64],['za','@lam',62,184,44,{two:1}],['zl','@lam',100,226,46]],
   do:{k:'pick',opts:['zh','za','zl','zm'],sk:'L2.W.BODY.01',lab:[['That is his head.','Đó là cái đầu.'],['That is his arm.','Đó là cánh tay.'],['That is his leg.','Đó là cái chân.'],null],rounds:[
    {ok:'zh',c:'head',ask:['Where is Lam’s head? Tap it!','Cái đầu: “head”. Con chạm vào đầu của Lam nhé!'],pr:['You found Lam’s head!','Con tìm ra đầu của Lam rồi!']},
    {ok:'za',c:'arm',ask:['Now tap Lam’s arm!','Cánh tay: “arm”. Con chạm vào cánh tay của Lam nhé!'],pr:['You found Lam’s arm!','Con tìm ra cánh tay của Lam rồi!']},
    {ok:'zl',c:'leg',ask:['And tap Lam’s leg!','Cái chân: “leg”. Con chạm vào chân của Lam nhé!'],pr:['You found Lam’s leg!','Con tìm ra chân của Lam rồi!']}]}},
  {t:'lam',n:'Mới: shoulder, knee, toe',
-  cast:[['Lam',46,3,{w:44}],['Polly',90,4,{w:8}]],props:[['zs','@lam',128,158,34],['zk','@lam',88,215,32],['zt','@lam',116,246,30]],
+  cast:[['Lam',46,3,{w:44}],['Polly',90,4,{w:8}]],props:[['zs','@lam',128,158,34,{two:1}],['zk','@lam',100,208,66,{ar:1.375}],['zt','@lam',100,248,74,{ar:2.6}]],
   do:[{k:'tap',ids:['zs'],pre:[['cls','zs','show'],['tag','t1',80,48,'shoulder',0,'vai']],cmd:['This is Lam’s *shoulder*. Tap Lam’s shoulder!','Đây là *vai* của Lam: “shoulder”. Con chạm vào vai của Lam nhé!'],then:{zs:[['uncls','zs','show'],['cls','zs','right'],['say','P','Shoulder! Shoulder!','Vai! Vai!']]}},
    {k:'tap',ids:['zk'],pre:[['untag','t1'],['cls','zk','show'],['tag','t2',14,22,'knee',0,'đầu gối']],cmd:['This is Lam’s *knee*. Tap Lam’s knee!','Đây là *đầu gối* của Lam: “knee”. Con chạm vào đầu gối của Lam nhé!'],then:{zk:[['uncls','zk','show'],['cls','zk','right'],['say','P','Knee! Knee!','Đầu gối! Đầu gối!']]}},
    {k:'tap',ids:['zt'],pre:[['untag','t2'],['cls','zt','show'],['tag','t3',14,5,'toe',0,'ngón chân']],cmd:['Lam’s *toes* are in his shoe. Tap Lam’s toes!','*Ngón chân* của Lam ở trong giày: “toes”. Con chạm vào ngón chân của Lam nhé!'],then:{zt:[['uncls','zt','show'],['cls','zt','right'],['say','P','Toe! Toe!','Ngón chân! Ngón chân!']]},
     pr:['You found Lam’s shoulder, knee and toes!','Con tìm ra vai, đầu gối và ngón chân của Lam rồi!']}]},
- {t:'lam',n:'Đến lượt bé làm động tác',bg:'san-choi',
-  cast:[['Lam',34,4,{w:15}],['Na',50,4,{w:15}],['Ben',66,4,{w:15}],['Polly',82,4,{w:8}]],props:[['loa','do/loa',16,5,9]],
-  do:{k:'body',ms:5200,cmd:['Now you! Touch your shoulders, your knees and your toes!','Đến con! Con chạm vào vai, đầu gối và ngón chân của mình nhé!'],
-   anim:[['tag',null,50,74,'shoulders',1500,'vai'],['par',[['pose','lam','vay-chao',1400],['pose','na','vay-chao',1400],['pose','ben','vay-chao',1400]]],['wait',1700],['tag',null,50,74,'knees',1500,'đầu gối'],['par',[['cls','lam','u2hop',900],['cls','na','u2hop',900],['cls','ben','u2hop',900]]],['wait',1700],['tag',null,50,74,'toes',1500,'ngón chân'],['par',[['pose','lam','nhay',1200],['pose','na','nhay',1200],['pose','ben','nhay',1200]]]],
-   end:[['C','You warmed up with the team!','Con khởi động cùng cả đội rồi!']]}},
+ {t:'lam',n:'Đến lượt bé làm động tác',bg:'san-choi-tron',
+  cast:[...SING,['Polly',91,4,{w:8,dir:'trai'}]],props:SONGZ,
+  do:[{k:'body',ms:4200,cmd:['Now you! Touch your shoulders!','Đến con! Con chạm vào vai của mình nhé!'],anim:[hit('s','shoulders','vai',3800)]},
+   {k:'body',ms:4200,cmd:['Touch your knees!','Con chạm vào đầu gối nhé!'],anim:[['par',[hit('k','knees','đầu gối',3800),...KS.map(k=>['cls',k,'u2bendh',3800])]]]},
+   {k:'body',ms:4200,cmd:['Touch your toes!','Con chạm vào ngón chân nhé!'],anim:[['par',[hit('t','toes','ngón chân',3800),...KS.map(k=>['cls',k,'u2bendh u2bend2',3800])]]]},
+   {k:'body',ms:19500,cmd:['Now sing, and move with the music!','Giờ con hát và làm theo nhạc nhé!'],anim:[['music','hskt-2'],...ROUND(500),['musicend']],
+    end:[['C','You warmed up with the team!','Con khởi động cùng cả đội rồi!']]}]},
  {t:'doc',n:'Cởi giày vào hố cát',bg:'ho-cat',
   cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',78,4,{w:15,dir:'trai',f:'surprised'}],['Polly',93,56.6,{w:8,on:'cs'}]],props:[CS,['xo','do/xo-xeng',62,5,9]],
   say:[['C','Shoes off, and into the sandpit!','Cởi giày rồi vào hố cát chơi nào!'],['C','Oh, what is this in the sand?','Ơ, trên cát có gì thế này?']]},
@@ -69,14 +78,14 @@ U2.L[0]={key:'san-choi',en:'The Playground',vi:'Sân chơi',bg0:'san-choi',
   do:{k:'trace',path:[[21,89],[82,89]],smooth:false,mover:'na',dy:0,sk:'L2.E.WR.02',cmd:['The footprints go to the little gate. Draw a line along the footprints!','Dấu chân đi tới cái cổng nhỏ. Con kẻ một đường theo dấu chân nhé!'],pr:['You drew a line straight across!','Con kẻ được đường thẳng ngang rồi!']}},
  {t:'lam',n:'Khoe: cao tới gối, cao tới vai',
   bg:'ho-cat-tron',cast:[['Lam',28,3,{w:44}]],
-  props:[['cs','do/cong-sau',76,3,42],['bun','do/vet-bun',60,13,8,{on:'cs'}],['la','do/la-roi',60,32,7,{rot:35,on:'cs'}],['zm','@lam',100,140,190],['zs','@lam',128,158,34],['zk','@lam',88,215,32],['zt','@lam',116,246,30]],
+  props:[['cs','do/cong-sau',76,3,42],['bun','do/vet-bun',60,13,8,{on:'cs'}],['la','do/la-roi',60,32,7,{rot:35,on:'cs'}],['zm','@lam',100,120,190],['zs','@lam',128,158,34,{two:1}],['zk','@lam',100,208,66,{ar:1.375}],['zt','@lam',100,248,74,{ar:2.6}]],
   do:{k:'pick',opts:['zs','zk','zt','zm'],sk:'L2.W.BODY.02',lab:[['That is his shoulder.','Đó là vai.'],['That is his knee.','Đó là đầu gối.'],['Those are his toes.','Đó là ngón chân.'],null],rounds:[
    {ok:'zk',c:'knee',ask:['Mud on the gate, as high as Lam’s knee. Tap Lam’s knee!','Bùn dính trên cổng, cao tới đầu gối của Lam. Con chạm vào đầu gối của Lam nhé!'],pr:['You found Lam’s knee!','Con tìm ra đầu gối của Lam rồi!']},
    {ok:'zs',c:'shoulder',ask:['A torn leaf, as high as Lam’s shoulder. Tap Lam’s shoulder!','Một chiếc lá rách, cao tới vai của Lam. Con chạm vào vai của Lam nhé!'],pr:['You found Lam’s shoulder! It is as tall as Lam.','Con tìm ra vai của Lam rồi! Nó cao bằng Lam đấy.']}]}},
  {t:'lam',n:'Manh mối 1 vào sổ, bé tìm tên mình',
   bg:'ho-cat',cast:[['Ben',30,4,{w:15,pose:'cam-do'}],['Na',48,4,{w:15}],['Lam',64,4,{w:15}],['Polly',93,56.6,{w:8,on:'cs'}]],props:[CS,['so','do/so-manh-moi',30,14,7.5,{z:4,on:'ben'}]],
   say:[['C','Ben draws the footprint in the Clue Book.','Ben vẽ dấu chân vào Sổ Manh Mối.']],
-  do:{k:'name'}},
+  do:{k:'name',as:'the'}},
  {t:'doc',n:'Dấu chân đi lên Đồi Thông',
   say:[['Lam','Who made the big footprints?','Ai đã để lại những dấu chân to nhỉ?'],['C','Let’s find out, explorers!','Mình cùng đi tìm nhé, các nhà thám hiểm!']]},
 ]}; }

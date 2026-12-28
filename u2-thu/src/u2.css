@@ -161,3 +161,56 @@ body.u2 .caption .u2who{display:inline-block;font:900 .62em Nunito,sans-serif;fo
 .u2foot input.need{border-color:#E8484F;background:#FFF3A8;width:120px;animation:u2need 1.4s ease-in-out infinite}
 @keyframes u2need{0%,100%{box-shadow:0 0 0 0 rgba(232,72,79,.0)}50%{box-shadow:0 0 0 6px rgba(232,72,79,.35)}}
 @media (prefers-reduced-motion:reduce){.u2foot input.need{animation:none;box-shadow:0 0 0 4px rgba(232,72,79,.35)}}
+
+/* ---- 28/12 (phiếu #28) ---- */
+.u2ch .lk{position:absolute;left:50%;top:44%;translate:-50% -50%;z-index:2;width:34%;max-width:54px;aspect-ratio:1;filter:drop-shadow(2px 3px 0 rgba(58,27,73,.35))}.u2ch .lk svg{width:100%;height:100%;display:block}
+.u2ch.lock{cursor:default}.u2ch.lock .n{background:#fff;opacity:.7}
+/* the friends dance, stomp, shake and bend (songs, the party) */
+@keyframes u2dance{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-7%) rotate(-6deg)}50%{transform:translateY(0) rotate(0)}75%{transform:translateY(-7%) rotate(6deg)}}
+.u2dance{animation:u2dance .968s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes u2stomp{0%,100%{transform:translateY(0)}30%{transform:translateY(-6%)}46%{transform:translateY(0) scaleY(.92)}62%{transform:translateY(0)}}
+.u2stomp{animation:u2stomp .484s linear infinite;transform-origin:50% 100%}
+@keyframes u2shim{0%,100%{transform:rotate(0)}25%{transform:rotate(-5deg) translateX(-2%)}75%{transform:rotate(5deg) translateX(2%)}}
+.u2shim{animation:u2shim .242s linear infinite;transform-origin:50% 62%}
+@keyframes u2bend{0%,100%{transform:scaleY(1)}35%,70%{transform:scaleY(var(--bend,.84))}}
+.u2bend{animation:u2bend var(--bt,.55s) ease-in-out;transform-origin:50% 100%}.u2bend2{--bend:.7}
+@keyframes u2bendh{0%,100%{transform:scaleY(1)}12%,88%{transform:scaleY(var(--bend,.84))}}
+.u2bendh{animation:u2bendh 3.6s ease-in-out;transform-origin:50% 100%}
+.u2tag.big{font-size:clamp(20px,8cqh,54px);padding:.1em .5em;z-index:8}
+@media (prefers-reduced-motion: reduce){ .u2dance{animation-duration:2.9s} .u2stomp,.u2shim{animation-duration:1.4s} }
+
+/* the names on things (balloons, letter boxes, a train, flags, presents, lanterns) */
+.u2opt.u2nmb{width:clamp(96px,19cqw,210px);height:auto;padding:0;background:none;border:0;box-shadow:none;border-radius:16px}.u2opt.u2nmb>svg{width:100%;height:auto;display:block;filter:drop-shadow(3px 4px 0 rgba(58,27,73,.35))}
+.u2row.u2nm-bong .u2nmb{animation:u2bob 2.6s ease-in-out infinite}.u2row.u2nm-bong .u2nmb:nth-child(2){animation-delay:-.9s}.u2row.u2nm-bong .u2nmb:nth-child(3){animation-delay:-1.7s}
+@keyframes u2bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5%)}}
+.u2row.u2nm-toa{gap:0}.u2row.u2nm-toa .u2nmb{width:clamp(110px,22cqw,240px)}
+.u2nm-won{animation:pop .5s}.u2row.u2nm-bong .u2nm-won{animation:u2up .7s ease-in forwards}@keyframes u2up{to{transform:translateY(-140%);opacity:0}}
+.u2row.u2nm-toa .u2nm-won{animation:hop .5s 2}
+@media (prefers-reduced-motion: reduce){ .u2row.u2nm-bong .u2nmb{animation:none} }
+/* the listening task: cards, and the box they go in */
+.u2hcard{background:#fff;border:4px solid var(--pl);border-radius:18px;box-shadow:4px 5px 0 var(--pl);padding:1.2cqh;aspect-ratio:1;z-index:5}.u2hcard>svg{width:100%;height:100%;display:block}
+.u2hcard.held{opacity:.35}.u2hcard.hint{box-shadow:0 0 0 4px #FFD21F,4px 5px 0 var(--pl)}
+.u2hear{z-index:3}.u2hear>svg{display:block;width:100%;height:auto}.u2hear .md{position:absolute;left:50%;top:-42%;translate:-50% 0;width:44%;aspect-ratio:1;background:#FFE066;border:4px solid var(--pl);border-radius:50%;padding:7%;box-shadow:3px 4px 0 var(--pl)}.u2hear .md>svg{width:100%;height:100%;display:block}.u2hear .md.snd{background:#fff}
+.u2box.zhold .u2hear{filter:drop-shadow(0 0 10px #fff)}
+/* the goal row of a game */
+.u2goal{position:absolute;left:50%;top:2.4%;translate:-50% 0;display:flex;gap:.7cqh;align-items:center;background:#fff;border:3px solid var(--pl);border-radius:99px;padding:.6cqh 1.6cqh;z-index:9;box-shadow:3px 4px 0 var(--pl);pointer-events:none}
+.u2goal i{width:2.7cqh;height:2.7cqh;border-radius:50%;border:2.5px solid var(--pl);background:#fff;flex:none}.u2goal i.on{background:#FFD21F}.u2goal b{font:900 4cqh/1 Nunito,sans-serif;color:var(--pl);margin-left:.8cqh;min-width:1.3em;text-align:center}
+.u2goal.beat{animation:pop .3s}
+/* ---- the reward games of 28/12 (tro-thuong.js) ---- */
+.u2step{opacity:.5;transition:opacity .2s}.u2step.zoomme{opacity:1}.u2step.done{opacity:1;filter:drop-shadow(0 0 6px #FFD21F) brightness(1.1)}
+.u2stone b{position:absolute;left:50%;top:44%;translate:-50% -50%;font:900 6cqh/1 Nunito,sans-serif;color:#fff;-webkit-text-stroke:.9cqh var(--pl);paint-order:stroke fill;pointer-events:none}
+.u2stone.lit2 b{color:#FFD21F}
+.u2want{position:absolute;left:50%;top:14%;translate:-50% 0;width:13cqh;aspect-ratio:1;background:#fff;border:4px solid var(--pl);border-radius:50%;box-shadow:3px 4px 0 var(--pl);z-index:8;padding:1.6cqh;animation:pop .4s}.u2want.hide{display:none}
+.u2want>svg{width:100%;height:100%;display:block}.u2want b{position:absolute;right:-18%;top:-14%;width:5.4cqh;height:5.4cqh;border-radius:50%;background:#FFD21F;border:3px solid var(--pl);font:900 3.8cqh/4.9cqh Nunito,sans-serif;color:var(--pl);text-align:center}
+.u2fence{position:absolute;left:0;right:0;height:32cqh;z-index:1;pointer-events:none}.u2fence>i{position:absolute;left:0;right:0;height:3cqh;background:#B07A45;border:3px solid var(--pl);border-radius:6px}.u2fence>i:nth-child(1){bottom:6cqh}.u2fence>i:nth-child(2){bottom:17cqh}
+.u2fence>b{position:absolute;bottom:0;width:6%;translate:-50% 0;background:#D9A566;border:3px solid var(--pl);border-radius:10px 10px 4px 4px;box-sizing:border-box}
+.u2plank{background:#F2C27D;border:3.5px solid var(--pl);border-radius:10px 10px 4px 4px;box-shadow:3px 4px 0 var(--pl);box-sizing:border-box;z-index:5}.u2plank.set{box-shadow:none;background:#E9B36B;z-index:2}
+.u2plank::after{content:'';position:absolute;left:28%;right:28%;top:12%;bottom:12%;border-left:2px solid rgba(58,27,73,.25);border-right:2px solid rgba(58,27,73,.25)}
+.u2zone.u2gapz{border-color:#fff;background:rgba(255,255,255,.28);border-radius:10px 10px 4px 4px;box-sizing:border-box;z-index:2}.u2zone.u2gapz.hide{display:none}
+.u2p.u2hole>svg{opacity:0}.u2p.u2hole{outline:3px dashed #fff;outline-offset:-3px;border-radius:8px;background:rgba(255,255,255,.3);animation:dzpulse 1.2s ease-in-out infinite}
+.u2bud>svg{display:block;width:100%;height:auto;transform-origin:50% 100%;transform:scale(calc(.4 + .6*var(--g,0)));filter:grayscale(calc(.9 - .9*var(--g,0))) brightness(calc(1.25 - .25*var(--g,0)))}
+.u2bud .can{position:absolute;left:50%;top:-6%;width:7%;height:26%;translate:-50% 0;border-radius:50%;background:#6EC1E4;opacity:0}.u2bud.wet .can{opacity:.9;animation:u2rain .32s linear infinite}
+@keyframes u2rain{0%{transform:translateY(-60%) scaleY(.6)}100%{transform:translateY(160%) scaleY(1)}}
+.u2bud.bloom>svg{animation:pop .5s}
+.u2spy{position:absolute;inset:0;z-index:5;pointer-events:none;background:radial-gradient(circle var(--r,17cqw) at var(--x,50%) var(--y,50%),rgba(20,12,40,0) 0 86%,rgba(255,255,255,.85) 88% 92%,rgba(20,12,40,.9) 94%)}
+.u2ring{position:absolute;left:50%;top:50%;width:100%;aspect-ratio:1;box-sizing:border-box;border:1cqh solid #FFD21F;border-radius:50%;translate:-50% -50%;scale:calc(2.5 - 1.5*var(--p,0));opacity:calc(.2 + .8*var(--p,0));pointer-events:none}

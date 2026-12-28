@@ -90,8 +90,17 @@ Kỹ năng: `L2.W.BODY.01`
 
 ## Trang 6 · Làm · Đến lượt bé làm động tác
 
-- **Chồi:** Now you! Touch your shoulders, your knees and your toes!  
-  *Đến con! Con chạm vào vai, đầu gối và ngón chân của mình nhé!*
+- **Chồi:** Now you! Touch your shoulders!  
+  *Đến con! Con chạm vào vai của mình nhé!*
+- → **Bé làm ngoài màn hình.**
+- **Chồi:** Touch your knees!  
+  *Con chạm vào đầu gối nhé!*
+- → **Bé làm ngoài màn hình.**
+- **Chồi:** Touch your toes!  
+  *Con chạm vào ngón chân nhé!*
+- → **Bé làm ngoài màn hình.**
+- **Chồi:** Now sing, and move with the music!  
+  *Giờ con hát và làm theo nhạc nhé!*
 - → **Bé làm ngoài màn hình.**
 - **Chồi:** You warmed up with the team!  
   *Con khởi động cùng cả đội rồi!*
@@ -222,13 +231,13 @@ Kỹ năng: `L2.W.BODY.02`
   *Manh mối số một: dấu chân có ba ngón to!*
 - → **Bé lật trang.**
 
-## Trò thưởng: Chọc bong bóng xà phòng (chơi tự do, không có đúng sai)
+## Trò thưởng: Đi theo dấu chân (chơi tự do, không có đúng sai)
 
-- **Chồi:** Play time! Pop the bubbles!  
-  *Giờ chơi rồi! Con chạm vào bong bóng cho vỡ nhé!*
+- **Chồi:** Play time! Follow the footprints to the gate!  
+  *Giờ chơi rồi! Con đi theo dấu chân tới cái cổng nhé!*
 - → **Bé chơi trò thưởng.**
-- Khen · **Chồi:** Pop, pop, pop! You popped five bubbles!  
-  *Bụp, bụp, bụp! Con làm vỡ năm cái bong bóng!*
+- Khen · **Chồi:** You followed ten footprints, all the way to the gate!  
+  *Con đi theo mười dấu chân, tới tận cái cổng!*
 - **Chồi:** Let’s follow the footprints up Pine Hill!  
   *Mình đi theo dấu chân lên Đồi Thông nào!*
 - → **Bé lật trang.**

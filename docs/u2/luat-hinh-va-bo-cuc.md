@@ -82,3 +82,21 @@ Minh nhắc: các lỗi kiểu này đã được góp ý ở Unit 1. Đây là 
 | Chỗ bé cần chạm thì chính đồ vật nổi lên; quầng vàng chỉ để "nhìn đây" và báo đúng (120, 121) | Mục 3 ở trên: cạnh, đỉnh sáng vàng khi bé chạm. |
 | Chỗ thả có viền trắng nét đứt (120) | Đổi theo góp ý 24/12: chỉ hiện ở lượt giới thiệu (mục 4 ở trên). |
 | Đồ để chạm rộng khoảng 12% khung, vùng chạm ít nhất 64×64 px, không lớp nào đè (110, 132) | Đo bằng `tools/test/u2_vung_cham.py`. |
+
+## 7. Luật thêm sau buổi Minh chơi Unit 2 với con (28/12/2026, phiếu #28; quyết định 10–19)
+
+Áp dụng cho Unit 2–7. Unit 2 đã làm; Unit 3–7 làm khi tới lượt (xem `docs/bao-cao/28_2026-12-29.md`).
+
+| Luật | Trong máy |
+|---|---|
+| **Bộ phận có hai bên thì bên nào cũng đúng** (tay, vai, gối, bàn tay, khuỷu tay, tai). Ngón chân trong giày: vùng chạm là cả hai bàn chân. | Vùng trên người bạn có `{two:1}` (đối xứng qua giữa người) hoặc `{two:[x,y]}` (tư thế lệch: tay đang vẫy, tay đang chỉ). Vùng thứ hai sáng, tắt, đúng, sai y như vùng thứ nhất. Hai đầu gối, hai bàn chân nằm sát nhau: một vùng bầu dục `{ar:…}` trùm cả hai. Hai vùng khác bộ phận trên cùng một cánh tay phải cách nhau ít nhất 64 px (đã lùi khuỷu tay lên, ngón tay xuống). |
+| **Nhấn giữ một bạn thì chạm vào đâu trên người bạn cũng được.** Lỗi cũ: bạn đang phóng to thu nhỏ, ngón tay ở gần đầu bị "rời" khỏi bạn mỗi lần bạn thu nhỏ, nên chỉ nhấn ở phía dưới mới ăn. | `hold`: bạn đứng yên ngay khi ngón tay chạm vào, ngón tay được giữ lại (`setPointerCapture`), trang không cuộn hay phóng to khi nhấn lâu. Unit 3–7 có cùng lỗi (cùng hàm `holdOn` của Unit 1): sửa y như vậy. |
+| **Trang hát, trang nhảy có nhạc và mọi người cử động.** Các bạn trên trang hát cùng một cỡ, cùng làm động tác. Câu mời bé làm theo nói từng việc một, mỗi việc có vài giây cho bé làm. | Lệnh `['music',file]`, `['musicend']`, `['musicstop']`; lớp `u2dance`, `u2stomp`, `u2shim`, `u2bend`, `u2bendh`. Nhạc trong `music/` (nguồn: `music/README.md`). Trang rời đi thì nhạc tắt. |
+| **Trang chủ và trò thưởng có nhạc nền nhẹ** như Unit 1. | `u2homeMusic()` (bật sau cú chạm đầu tiên, trình duyệt không cho bật sớm hơn); `u2reward` gọi `Music.start()`. |
+| **Tiếng con vật, tiếng xe phải khác hẳn nhau**: khác quãng cao, khác nhịp, khác màu tiếng. Không dùng hai tiếng "bíp bíp" đổi cao độ. | `music/sfx-*.mp3`, khai trong `U2SND`; tiếng tổng hợp cũ chỉ còn để dự phòng lúc file chưa tải. |
+| **Đếm rồi chọn số: chạm từng vật để đếm trước** (số hiện ở góc), rồi mới hiện thẻ số. Trang "nhìn nhanh" (1–3, không đếm) là ngoại lệ. | Hai việc liền nhau trong `do`: `count` rồi `pick`. |
+| **Bài nghe không bấm bừa được** (vần, âm đầu, tiếng của ai): chạm thẻ để nghe, kéo thẻ vào chỗ để trả lời, ít nhất ba thẻ, sai thì các thẻ đổi chỗ và câu hỏi đọc lại. Đúng sau từ hai lần sai là đoán (`g:1`), không tính là đã thuộc. Sau ba lần sai, thẻ đúng mới sáng lên. | Việc `nghe`. Câu hỏi sinh từ `u2hearAsk(kiểu, từ mẫu, chỗ bỏ)`; câu sai ghép từ hai từ (`u2hearNo`); từ của thẻ ở `U2.WORD`. |
+| **Cùng một kỹ năng không hỏi cùng một kiểu hai lần liền**; ôn thì một lần kiểu quen, một lần kiểu mới. | `docs/ca-nam/kho-cach-hoi.md`. Tìm tên: `name` có `as`. |
+| **Các màn mở theo thứ tự.** Màn đã chơi từ trước vẫn mở. | `u2home`: ổ khoá vàng trên màn chưa tới lượt; chạm vào thì bàn tay chỉ màn đang chờ. `?duyet=1` (hoặc `?mo=1`) mở hết. `?man=N` vẫn mở thẳng một màn (cho bộ kiểm). |
+| **Trò thưởng là trò thật, mỗi màn một cách chơi**, có hàng chấm mục tiêu, khó dần, kết thúc rõ. | `docs/ca-nam/tro-thuong.md`, `u2-thu/src/tro-thuong.js`, `u2goal`. |
+| **Đồ rơi, đồ xếp không xuyên qua nhau; chỉ cần một phần chạm đích là tính.** | Unit 1, trò thả khối: `craneStack` trong `index.html`; bộ kiểm `tools/test/tha_khoi.py`. Trò `fit`, `catch`, `drag` của Unit 2 dùng "thả gần là tự hút" (`holdPlace`) hoặc vùng hứng rộng. |
