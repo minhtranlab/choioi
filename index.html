@@ -7862,19 +7862,25 @@ async function craneStack({piece=0}={}){
     const shown=demo&&i===0;
     if(!shown) f.addEventListener('pointerdown',tap);
     if(shown){ const R=fr(); await Hand.moveTo({x:R.left+R.width*.5,y:R.top+R.height*.62},500) }
-    if(AUTO||shown) (async()=>{ for(let w=0;w<(shown?400:60)&&!dropping;w++){ await new Promise(r=>setTimeout(r,shown?30:60)); if(!shown&&window.__craneMiss>0&&w===4){ window.__craneMiss--; tap(); break }   // tests: a miss on purpose
+    if(AUTO||shown) (async()=>{ for(let w=0;w<(shown?400:60)&&!dropping;w++){ await new Promise(r=>setTimeout(r,shown?30:60)); if(!shown&&window.__craneMiss>0&&w===4&&stack.length){ window.__craneMiss--; const tp=stack[stack.length-1].x; x=tp+(tp>CX?-.34:.34); hook.style.left=(x*100)+'%'; tap(); break }   // tests: a miss on purpose (28/12: clear of the tower, now that a block that touches it lands)
       const top=stack.length?stack[stack.length-1].x:CX; if(Math.abs(x-top)<.03&&w>8){ tap(); if(shown) await Hand.tap() } } if(!dropping) tap() })();
     await g.p; stopS(); hook.style.rotate='0deg';
-    // it falls straight down: on the mark (the middle of the block over the mark, or over the top block), it lands; otherwise it misses
-    const top=stack.length?stack[stack.length-1]:{x:CX,w:pad.getBoundingClientRect().width/fr().width||.24}; const off=x-top.x; const ok=Math.abs(off)<top.w*.5;
-    const lx=x; if(ok) pad.classList.add('hit');
+    // it falls straight down. 28/12 (phiếu #28, Minh's child played it): a block that touches the mark (or the top block) with ANY part of it lands,
+    // a little to the left or to the right is fine; only a block that falls clear of it misses. (Before: the middle of the block had to be over
+    // the mark, so a block that plainly touched the tower was a miss, and it fell on down THROUGH the blocks under it.)
+    const top=stack.length?stack[stack.length-1]:{x:CX,w:pad.getBoundingClientRect().width/fr().width||.24}; const off=x-top.x; const ok=Math.abs(off)<(top.w+bw)/2*.97;
+    let lx=x; if(ok) pad.classList.add('hit');
     const R2=fr(), bb=b.getBoundingClientRect();
     const bh=bb.height, groundY=R2.height*.86, topY=groundY-stack.reduce((a,s)=>a+s.h,0);
     b.remove(); const fb=b; fb.style.left=(x*100)+'%'; fb.style.top=(bb.top-R2.top)+'px'; fb.classList.add('falling'); f.append(fb);
-    const endY=ok?topY-bh:groundY-bh;
-    await fb.animate([{top:(bb.top-R2.top)+'px',left:(x*100)+'%'},{top:endY+'px',left:(lx*100)+'%'}],{duration:Math.max(1,520*SPEED),easing:'cubic-bezier(.5,0,1,1)',fill:'forwards'}).finished.catch(()=>{});
-    fb.style.top=endY+'px'; fb.style.left=(lx*100)+'%';
-    if(ok){ stack.push({x:lx,w:bw,h:bh,e:fb}); tone(220,.12,'square',.07); fb.classList.add('land'); burst(center(fb),{n:6}); markTop() }   // 20/10: no counting here, the shapes are the point
+    // a block never falls through another one: a miss comes to rest on the highest block that is under it (a lower floor that sticks out), or on the ground
+    const restY=()=>{ let y=groundY, acc=0; for(const q of stack){ acc+=q.h; if(Math.abs(x-q.x)<(q.w+bw)/2*.97) y=Math.min(y,groundY-acc) } return y };
+    const endY=ok?topY-bh:restY()-bh;
+    await fb.animate([{top:(bb.top-R2.top)+'px',left:(x*100)+'%'},{top:endY+'px',left:(x*100)+'%'}],{duration:Math.max(1,520*SPEED),easing:'cubic-bezier(.5,0,1,1)',fill:'forwards'}).finished.catch(()=>{});
+    fb.style.top=endY+'px'; fb.style.left=(x*100)+'%';
+    if(ok){ const lim=top.w*.42;   // a block that hangs far over the edge settles a little way in, so the tower stands and the next block has a fair place to land
+      if(Math.abs(off)>lim){ lx=top.x+Math.sign(off)*lim; await fb.animate([{left:(x*100)+'%'},{left:(lx*100)+'%'}],{duration:Math.max(1,180*SPEED),easing:'ease-out',fill:'forwards'}).finished.catch(()=>{}); fb.style.left=(lx*100)+'%' }
+      stack.push({x:lx,w:bw,h:bh,e:fb}); tone(220,.12,'square',.07); fb.classList.add('land'); burst(center(fb),{n:6}); markTop() }   // 20/10: no counting here, the shapes are the point
     else { wrong++; boing(); const c0=center(fb); c0.y+=bh*.4; burst(c0,{n:7,kind:'dust'}); fb.classList.add('sink'); setTimeout(()=>fb.remove(),700*Math.max(.3,SPEED));
       if(!games) await say('Oops, it missed! Here’s another one.','Ối, trượt rồi! Thêm một khối nữa nhé.',{gap:0}); else await sleep(500); i-- }
     await sleep(350);
