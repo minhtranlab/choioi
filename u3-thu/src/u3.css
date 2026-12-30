@@ -182,3 +182,65 @@ body.u3 .caption .u3who{display:inline-block;font:900 .62em Nunito,sans-serif;fo
 .u3phan svg polyline{stroke:#fff}
 /* Unit 3: Polly dusted with flour (the comedy scene of Màn 8) */
 .u3trang{filter:grayscale(1) brightness(1.75) contrast(.9)}
+
+/* ===================== phiếu #29: chép từ Unit 2 (bài nghe, tìm tên nhiều kiểu, hàng chấm mục tiêu, ổ khoá) ===================== */
+.u3bob>svg{animation:cbob 1.8s ease-in-out infinite}.u3float>svg{animation:floatUp 2.8s ease-in-out infinite alternate}
+.u3foot input.need{border-color:#E8484F;background:#FFF3A8;width:120px;animation:u3need 1.4s ease-in-out infinite}
+@keyframes u3need{0%,100%{box-shadow:0 0 0 0 rgba(232,72,79,.0)}50%{box-shadow:0 0 0 6px rgba(232,72,79,.35)}}
+@media (prefers-reduced-motion:reduce){.u3foot input.need{animation:none;box-shadow:0 0 0 4px rgba(232,72,79,.35)}}
+.u3ch .lk{position:absolute;left:50%;top:44%;translate:-50% -50%;z-index:2;width:34%;max-width:54px;aspect-ratio:1;filter:drop-shadow(2px 3px 0 rgba(58,27,73,.35))}.u3ch .lk svg{width:100%;height:100%;display:block}
+.u3ch.lock{cursor:default}.u3ch.lock .n{background:#fff;opacity:.7}
+.u3tag.big{font-size:clamp(20px,8cqh,54px);padding:.1em .5em;z-index:8}
+.u3opt.u3nmb{width:clamp(96px,19cqw,210px);height:auto;padding:0;background:none;border:0;box-shadow:none;border-radius:16px}.u3opt.u3nmb>svg{width:100%;height:auto;display:block;filter:drop-shadow(3px 4px 0 rgba(58,27,73,.35))}
+.u3row.u3nm-bong .u3nmb{animation:u3bob 2.6s ease-in-out infinite}.u3row.u3nm-bong .u3nmb:nth-child(2){animation-delay:-.9s}.u3row.u3nm-bong .u3nmb:nth-child(3){animation-delay:-1.7s}
+@keyframes u3bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5%)}}
+.u3row.u3nm-toa{gap:0}.u3row.u3nm-toa .u3nmb{width:clamp(110px,22cqw,240px)}
+.u3nm-won{animation:pop .5s}.u3row.u3nm-bong .u3nm-won{animation:u3up .7s ease-in forwards}@keyframes u3up{to{transform:translateY(-140%);opacity:0}}
+.u3row.u3nm-toa .u3nm-won{animation:hop .5s 2}
+@media (prefers-reduced-motion: reduce){ .u3row.u3nm-bong .u3nmb{animation:none} }
+.u3hcard{background:#fff;border:4px solid var(--pl);border-radius:18px;box-shadow:4px 5px 0 var(--pl);padding:1.2cqh;aspect-ratio:1;z-index:5}.u3hcard>svg{width:100%;height:100%;display:block}
+.u3hcard.held{opacity:.35}.u3hcard.hint{box-shadow:0 0 0 4px #FFD21F,4px 5px 0 var(--pl)}
+.u3hear{z-index:3}.u3hear>svg{display:block;width:100%;height:auto}.u3hear .md{position:absolute;left:50%;top:-42%;translate:-50% 0;width:44%;aspect-ratio:1;background:#FFE066;border:4px solid var(--pl);border-radius:50%;padding:7%;box-shadow:3px 4px 0 var(--pl)}.u3hear .md>svg{width:100%;height:100%;display:block}.u3hear .md.snd{background:#fff}
+.u3box.zhold .u3hear{filter:drop-shadow(0 0 10px #fff)}
+.u3goal{position:absolute;left:50%;top:2.4%;translate:-50% 0;display:flex;gap:.7cqh;align-items:center;background:#fff;border:3px solid var(--pl);border-radius:99px;padding:.6cqh 1.6cqh;z-index:9;box-shadow:3px 4px 0 var(--pl);pointer-events:none}
+.u3goal i{width:2.7cqh;height:2.7cqh;border-radius:50%;border:2.5px solid var(--pl);background:#fff;flex:none}.u3goal i.on{background:#FFD21F}.u3goal b{font:900 4cqh/1 Nunito,sans-serif;color:var(--pl);margin-left:.8cqh;min-width:1.3em;text-align:center}
+.u3goal.beat{animation:pop .3s}
+/* ===================== phiếu #29: đồ chơi chính (u3-do-choi.js) ===================== */
+.u3bit{position:absolute;translate:-50% 50%;border-radius:50%;z-index:9;pointer-events:none;border:1px solid rgba(58,27,73,.35)}
+.u3p.sel>svg{filter:drop-shadow(0 0 0 #FFD21F) drop-shadow(2px 0 0 #FFD21F) drop-shadow(-2px 0 0 #FFD21F) drop-shadow(0 2px 0 #FFD21F) drop-shadow(0 -2px 0 #FFD21F)}
+.u3sand{transform-origin:50% 100%}
+.u3lever{transition:translate .18s}.u3lever .knob{transition:transform .18s}.u3lever.down .knob{transform:translateY(17px)}.u3lever[data-live] .knob{animation:u3knob 1.6s ease-in-out infinite}
+@keyframes u3knob{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+.u3roll>svg{animation:u3spin .5s linear}
+.u3shk{animation:u3shk .22s ease-in-out}@keyframes u3shk{0%,100%{translate:-50% 0}30%{translate:calc(-50% - 1.2cqw) 1cqh}70%{translate:calc(-50% + 1.2cqw) 1cqh}}
+.u3press{scale:.93}.u3snap{animation:u3snap .45s}@keyframes u3snap{0%{rotate:0deg}20%{rotate:-9deg;scale:1.08}40%{rotate:8deg}60%{rotate:-5deg}100%{rotate:0deg}}
+.u3squash{animation:u3squash .5s;transform-origin:50% 100%}@keyframes u3squash{0%,100%{scale:1 1}40%{scale:1.18 .62}70%{scale:.96 1.06}}
+.u3squirt{animation:u3squirt .45s;transform-origin:50% 100%}@keyframes u3squirt{0%,100%{scale:1 1}35%{scale:.8 1.1}60%{scale:1.1 .9}}
+.u3flat{opacity:.45;scale:1.05 .8}
+.u3cup{z-index:3}
+.u3table{pointer-events:auto}.u3table[data-live]{cursor:grab}
+.u3till{z-index:3}.u3scr{position:absolute;left:21%;top:10.5%;width:58%;height:32%;display:grid;place-items:center;font:900 8.6cqh Nunito,sans-serif;color:#3A1B49;pointer-events:none}.u3scr.ok{color:#1E8E5A}
+.u3lamp .beam{opacity:.16}.u3lamp.on .beam{opacity:.5;animation:u3beam .5s ease-in-out infinite}@keyframes u3beam{50%{opacity:.3}}
+.u3pack{background:none}.u3pack.right>svg{filter:drop-shadow(0 0 6px #58B592)}
+.u3keys{position:absolute;left:4%;bottom:3%;z-index:9;display:grid;grid-template-columns:repeat(5,1fr);gap:1.1cqw;width:57%}
+.u3keys.low{left:3%;bottom:22%;width:52%}.u3keys.right{left:auto;right:4%}.u3keys.top{bottom:auto;top:20%}
+.u3key{position:relative;aspect-ratio:1;border-radius:1.8cqw;border:3px solid var(--pl);background:#fff;box-shadow:3px 4px 0 var(--pl);font:900 6.6cqh Nunito,sans-serif;color:var(--pl);padding:0;min-width:64px;min-height:64px;-webkit-tap-highlight-color:transparent}
+.u3key:active{translate:2px 3px;box-shadow:1px 1px 0 var(--pl)}.u3key.right{background:#D8F7E6}.u3key.hint{border-color:#9B6BD0;animation:wiggle .8s ease-in-out 3}.u3key.nope{animation:shake .35s}
+.u3ticket{position:absolute;translate:-50% 0;z-index:8;display:flex;align-items:center;gap:.8cqw;background:#fff;border:3px solid var(--pl);box-shadow:3px 4px 0 var(--pl);border-radius:12px;padding:.6cqh 1cqw;pointer-events:none;animation:pop .35s}
+.u3ticket span{display:grid;place-items:center;width:6.6cqh;height:4.6cqh;border-radius:50%;border:2.5px solid var(--pl);background:#F4F0F7;font:900 4cqh Nunito,sans-serif;color:var(--pl)}.u3ticket span.on{background:#FFD21F;animation:u3pulse .9s ease-in-out infinite}
+.u3dip{animation:u3dip .3s}@keyframes u3dip{50%{scale:1.08 .82}}
+.u3clap{z-index:9;transition:filter .2s}.u3clap.lit{animation:u3pulse .7s ease-in-out infinite}.u3clap.lit>svg{filter:drop-shadow(0 0 10px #FFD21F) drop-shadow(0 0 4px #FFD21F)}
+.u3clapping{animation:u3clapp .3s}@keyframes u3clapp{50%{scale:1.12 .92}}
+.u3swing{animation:u3swing 1.2s ease-in-out;transform-origin:50% 0}@keyframes u3swing{0%,100%{rotate:0deg}25%{rotate:9deg}75%{rotate:-9deg}}
+.u3flip{animation:u3flip .7s}@keyframes u3flip{50%{rotate:180deg;translate:-50% -6cqh}100%{rotate:180deg}}
+.u3flyup{animation:u3flyup 1.2s ease-out}@keyframes u3flyup{50%{translate:calc(-50% + 4cqw) -18cqh;opacity:1}100%{translate:-50% 0}}
+[data-fun]{cursor:pointer}
+/* cảnh sống: mây trôi, đồ đung đưa, hơi nóng, mưa, cầu vồng (luật 5) */
+.u3drift{animation:u3drift 26s linear infinite}@keyframes u3drift{0%{translate:-50% 0}50%{translate:calc(-50% + 14cqw) 0}100%{translate:-50% 0}}
+.u3sway{animation:u3sway 3.2s ease-in-out infinite;transform-origin:50% 100%}@keyframes u3sway{0%,100%{rotate:-2.5deg}50%{rotate:2.5deg}}
+.u3hang{animation:u3sway 2.6s ease-in-out infinite;transform-origin:50% 0}
+.u3bobb{animation:u3bobb 2.2s ease-in-out infinite}@keyframes u3bobb{0%,100%{translate:-50% 0}50%{translate:-50% -1.2cqh}}
+.u3rain{position:absolute;inset:0;z-index:1;pointer-events:none;background-image:linear-gradient(105deg,transparent 46%,rgba(255,255,255,.75) 47%,rgba(255,255,255,.75) 53%,transparent 54%);background-size:5cqw 9cqh;animation:u3rain .5s linear infinite;opacity:.6}
+@keyframes u3rain{to{background-position:-2.5cqw 9cqh}}
+@media (prefers-reduced-motion: reduce){ .u3drift,.u3sway,.u3hang,.u3bobb,.u3rain,.u3clap.lit,.u3lever[data-live] .knob{animation:none!important} }
+.u3plates .u3clue{border:0;background:none}.u3plates .u3clue>svg{width:100%;height:auto;display:block}.u3plates .u3clue.got>svg{animation:pop .5s}

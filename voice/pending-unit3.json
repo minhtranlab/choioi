@@ -149,9 +149,34 @@
 "vi": "Mười."
 },
 {
-"part": "u3-man0",
-"en": "Pip is still asleep in the sandpit.",
-"vi": "Pip vẫn đang ngủ trong hố cát."
+"part": "u3-chung",
+"en": "Tap the balloon with your name!",
+"vi": "Con chạm vào quả bóng bay có tên con nhé!"
+},
+{
+"part": "u3-chung",
+"en": "Tap the letter box with your name!",
+"vi": "Con chạm vào hộp thư có tên con nhé!"
+},
+{
+"part": "u3-chung",
+"en": "Tap the train car with your name!",
+"vi": "Con chạm vào toa tàu có tên con nhé!"
+},
+{
+"part": "u3-chung",
+"en": "Tap the flag with your name!",
+"vi": "Con chạm vào lá cờ có tên con nhé!"
+},
+{
+"part": "u3-chung",
+"en": "Tap the present with your name!",
+"vi": "Con chạm vào hộp quà có tên con nhé!"
+},
+{
+"part": "u3-chung",
+"en": "Tap the lantern with your name!",
+"vi": "Con chạm vào chiếc đèn lồng có tên con nhé!"
 },
 {
 "part": "u3-man0",
@@ -160,153 +185,67 @@
 },
 {
 "part": "u3-man0",
-"en": "You found the sad face! Pip feels sad.",
-"vi": "Con tìm ra mặt buồn! Pip đang buồn."
-},
-{
-"part": "u3-man0",
-"en": "You looked again, and found the sad face! Pip feels sad.",
-"vi": "Con nhìn lại và tìm ra mặt buồn! Pip đang buồn."
-},
-{
-"part": "u3-man0",
-"en": "Pip is hungry. How does Pip feel?",
-"vi": "Pip đang đói. Pip thấy thế nào nhỉ?"
-},
-{
-"part": "u3-man0",
-"en": "That face is happy.",
-"vi": "Đó là mặt vui."
-},
-{
-"part": "u3-man0",
-"en": "That face is angry.",
-"vi": "Đó là mặt giận."
-},
-{
-"part": "u3-man0",
-"en": "I have a basket of fruit for you, Pip!",
-"vi": "Mình có một giỏ trái cây cho Pip đây!",
+"en": "Pip is hungry, and Pip feels sad.",
+"vi": "Pip đói nên Pip đang buồn.",
 "who": "Na"
 },
 {
 "part": "u3-man0",
-"en": "Pip loves fruit, but Pip does not know the names.",
-"vi": "Pip thích trái cây lắm, nhưng Pip chưa biết tên các loại quả."
+"en": "Let’s give Pip a hug. Press and hold Pip!",
+"vi": "Mình ôm Pip một cái nhé. Con nhấn giữ vào Pip!"
 },
 {
 "part": "u3-man0",
-"en": "What is this?",
-"vi": "Ben hỏi: “What is this?”",
-"who": "Ben",
-"tiengAnhTrongCauViet": [
-"What is this?"
-]
+"en": "You hugged Pip. Pip feels happy now!",
+"vi": "Con ôm Pip rồi. Giờ Pip thấy vui!"
 },
 {
 "part": "u3-man0",
-"en": "It is an apple!",
-"vi": "Đó là quả táo, tiếng Anh là “apple”!",
-"tiengAnhTrongCauViet": [
-"apple"
-]
+"en": "You looked again, and hugged Pip. Pip feels happy now!",
+"vi": "Con nhìn lại và ôm Pip rồi. Giờ Pip thấy vui!"
 },
 {
 "part": "u3-man0",
-"en": "Now you! Tap each fruit, and hear its name.",
-"vi": "Đến con! Con chạm vào từng quả để nghe tên nhé."
+"en": "Pip sees a straw hat. It looks like a pie!",
+"vi": "Pip thấy cái mũ rơm. Trông nó giống cái bánh quá!"
 },
 {
 "part": "u3-man0",
-"en": "An apple.",
-"vi": "Quả táo: “apple”.",
-"tiengAnhTrongCauViet": [
-"apple"
-]
+"en": "Not food! Not food!",
+"vi": "Không phải đồ ăn! Không phải đồ ăn!",
+"polly": true
 },
 {
 "part": "u3-man0",
-"en": "A banana.",
-"vi": "Quả chuối: “banana”.",
-"tiengAnhTrongCauViet": [
-"banana"
-]
+"en": "Tonight, a feast for Pip: ten foods Pip likes!",
+"vi": "Tối nay mở tiệc cho Pip: mười món Pip thích!",
+"who": "Ben"
 },
 {
 "part": "u3-man0",
-"en": "An orange.",
-"vi": "Quả cam: “orange”.",
-"tiengAnhTrongCauViet": [
-"orange"
-]
+"en": "My fruit basket fell over, and the fruit is under the sand!",
+"vi": "Giỏ trái cây của mình đổ rồi, quả lấp hết dưới cát!",
+"who": "Na"
 },
 {
 "part": "u3-man0",
-"en": "Grapes.",
-"vi": "Chùm nho: “grapes”.",
-"tiengAnhTrongCauViet": [
-"grapes"
-]
+"en": "Something is under the sand! Rub the sand away.",
+"vi": "Dưới cát có gì kìa! Con chà cho cát bay đi nhé."
 },
 {
 "part": "u3-man0",
-"en": "Pip sniffs the orange. Tap the orange!",
-"vi": "Pip ngửi quả cam. Con chạm vào quả cam nhé!"
+"en": "You asked for Pip, and you found two fruits!",
+"vi": "Con hỏi giùm Pip và tìm ra hai quả rồi!"
 },
 {
 "part": "u3-man0",
-"en": "You found the orange!",
-"vi": "Con tìm ra quả cam rồi!"
+"en": "You looked again, and asked for Pip, and you found two fruits!",
+"vi": "Con nhìn lại và hỏi giùm Pip và tìm ra hai quả rồi!"
 },
 {
 "part": "u3-man0",
-"en": "You looked again, and found the orange!",
-"vi": "Con nhìn lại và tìm ra quả cam rồi!"
-},
-{
-"part": "u3-chung",
-"en": "Now tap the banana!",
-"vi": "Giờ con chạm vào quả chuối nhé!"
-},
-{
-"part": "u3-man0",
-"en": "You found the banana!",
-"vi": "Con tìm ra quả chuối rồi!"
-},
-{
-"part": "u3-man0",
-"en": "You looked again, and found the banana!",
-"vi": "Con nhìn lại và tìm ra quả chuối rồi!"
-},
-{
-"part": "u3-chung",
-"en": "That is an apple.",
-"vi": "Đó là quả táo."
-},
-{
-"part": "u3-chung",
-"en": "That is a banana.",
-"vi": "Đó là quả chuối."
-},
-{
-"part": "u3-chung",
-"en": "That is an orange.",
-"vi": "Đó là quả cam."
-},
-{
-"part": "u3-chung",
-"en": "Those are grapes.",
-"vi": "Đó là chùm nho."
-},
-{
-"part": "u3-man0",
-"en": "Pip pulls one more fruit out of the basket.",
-"vi": "Pip lôi thêm một quả nữa ra khỏi giỏ."
-},
-{
-"part": "u3-man0",
-"en": "Pip does not know its name.",
-"vi": "Pip không biết nó tên là gì."
+"en": "Pip wants to know. Tap the question mark!",
+"vi": "Pip muốn hỏi đấy. Con chạm vào dấu hỏi nhé!"
 },
 {
 "part": "u3-man0",
@@ -319,8 +258,70 @@
 },
 {
 "part": "u3-man0",
+"en": "It is an orange!",
+"vi": "Quả cam: “orange”!",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"orange"
+]
+},
+{
+"part": "u3-man0",
+"en": "It is an apple!",
+"vi": "Quả táo: “apple”!",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"apple"
+]
+},
+{
+"part": "u3-man0",
+"en": "There is more! Rub the sand away.",
+"vi": "Vẫn còn nữa! Con chà cho cát bay đi nhé."
+},
+{
+"part": "u3-man0",
+"en": "You found the banana, the grapes, and a spade!",
+"vi": "Con tìm ra quả chuối, chùm nho và một cái xẻng!"
+},
+{
+"part": "u3-man0",
+"en": "You looked again, and found the banana, the grapes, and a spade!",
+"vi": "Con nhìn lại và tìm ra quả chuối, chùm nho và một cái xẻng!"
+},
+{
+"part": "u3-man0",
+"en": "It is a banana!",
+"vi": "Quả chuối: “banana”!",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"banana"
+]
+},
+{
+"part": "u3-man0",
+"en": "Oh no! Pip’s tail put the sand back. Rub again!",
+"vi": "Ôi! Đuôi Pip hất cát lấp lại rồi. Con chà lại nhé!"
+},
+{
+"part": "u3-man0",
+"en": "They are grapes!",
+"vi": "Chùm nho: “grapes”!",
+"who": "Na",
+"tiengAnhTrongCauViet": [
+"grapes"
+]
+},
+{
+"part": "u3-man0",
+"en": "It is a spade! That is not fruit.",
+"vi": "Cái xẻng! Cái này đâu phải trái cây.",
+"who": "Lam"
+},
+{
+"part": "u3-man0",
 "en": "It is a pear!",
-"vi": "Đó là quả lê: “pear”!",
+"vi": "Quả lê: “pear”!",
 "who": "Na",
 "tiengAnhTrongCauViet": [
 "pear"
@@ -333,38 +334,69 @@
 },
 {
 "part": "u3-man0",
-"en": "Pip licks the pear. Mmm!",
-"vi": "Pip liếm quả lê. Ưm, ngon quá!"
+"en": "Pip tastes with his tongue. Give Pip each fruit!",
+"vi": "Pip nếm bằng lưỡi. Con đưa cho Pip từng quả nhé!"
 },
 {
 "part": "u3-man0",
-"en": "You found the tongue! Pip tastes with its tongue.",
-"vi": "Con tìm ra cái lưỡi! Pip nếm bằng lưỡi."
+"en": "You gave Pip four fruits to taste!",
+"vi": "Con cho Pip nếm bốn loại quả rồi!"
 },
 {
 "part": "u3-man0",
-"en": "You looked again, and found the tongue! Pip tastes with its tongue.",
-"vi": "Con nhìn lại và tìm ra cái lưỡi! Pip nếm bằng lưỡi."
+"en": "You looked again, and gave Pip four fruits to taste!",
+"vi": "Con nhìn lại và cho Pip nếm bốn loại quả rồi!"
 },
 {
 "part": "u3-man0",
-"en": "Pip tastes the pear. What does Pip taste with?",
-"vi": "Pip nếm quả lê. Pip nếm bằng gì nhỉ?"
-},
-{
-"part": "u3-chung",
-"en": "That is an ear.",
-"vi": "Đó là cái tai."
-},
-{
-"part": "u3-chung",
-"en": "That is a nose.",
-"vi": "Đó là cái mũi."
+"en": "Pip wags his tail: Pip likes bananas!",
+"vi": "Pip quẫy đuôi kìa: Pip thích chuối!",
+"who": "Ben"
 },
 {
 "part": "u3-man0",
-"en": "How many grapes? Tap each one, and count!",
-"vi": "Có mấy quả nho? Con chạm vào từng quả và đếm nhé!"
+"en": "Pip ate four bananas. Then…",
+"vi": "Pip ăn liền bốn quả chuối. Rồi thì…"
+},
+{
+"part": "u3-man0",
+"en": "Banana! Banana!",
+"vi": "“Banana”! “Banana”!",
+"polly": true,
+"tiengAnhTrongCauViet": [
+"Banana",
+"Banana"
+]
+},
+{
+"part": "u3-man0",
+"en": "How many banana peels? Tap each one, and count!",
+"vi": "Có mấy cái vỏ chuối? Con chạm vào từng cái và đếm nhé!"
+},
+{
+"part": "u3-man0",
+"en": "Four peels. Put them in the bucket with the number four!",
+"vi": "Bốn cái vỏ. Con bỏ vào cái xô có số bốn nhé!"
+},
+{
+"part": "u3-man0",
+"en": "You found the number four!",
+"vi": "Con tìm ra số bốn rồi!"
+},
+{
+"part": "u3-man0",
+"en": "You looked again, and found the number four!",
+"vi": "Con nhìn lại và tìm ra số bốn rồi!"
+},
+{
+"part": "u3-man0",
+"en": "Look for the number four.",
+"vi": "Con tìm số bốn nhé."
+},
+{
+"part": "u3-man0",
+"en": "The sparrows are hungry too. Tap each grape, and count!",
+"vi": "Mấy chú chim sẻ cũng đói. Con chạm vào từng quả nho và đếm nhé!"
 },
 {
 "part": "u3-man0",
@@ -378,67 +410,25 @@
 },
 {
 "part": "u3-man0",
-"en": "You found the number three!",
-"vi": "Con tìm ra số ba rồi!"
-},
-{
-"part": "u3-man0",
-"en": "You looked again, and found the number three!",
-"vi": "Con nhìn lại và tìm ra số ba rồi!"
-},
-{
-"part": "u3-man0",
-"en": "Pip likes bananas! I will start a menu for Pip.",
-"vi": "Pip thích chuối! Mình sẽ viết một thực đơn cho Pip.",
+"en": "Banana goes on plate one!",
+"vi": "Chuối vào đĩa số một!",
 "who": "Ben"
 },
 {
 "part": "u3-man0",
-"en": "Three bananas for Pip. Find the number three!",
-"vi": "Ba quả chuối cho Pip. Con tìm số ba nhé!"
-},
-{
-"part": "u3-chung",
-"en": "That is the number two.",
-"vi": "Đó là số hai."
-},
-{
-"part": "u3-chung",
-"en": "That is the number five.",
-"vi": "Đó là số năm."
+"en": "One food for the feast, and nine more to find!",
+"vi": "Một món cho bữa tiệc rồi, còn chín món nữa!"
 },
 {
 "part": "u3-man0",
-"en": "Look, Pip sees one more red apple…",
-"vi": "Nhìn kìa, Pip thấy thêm một quả táo đỏ…"
-},
-{
-"part": "u3-man0",
-"en": "That is my ball, Pip!",
-"vi": "Đó là quả bóng của mình mà, Pip!",
+"en": "Quick, before Pip eats my hat again!",
+"vi": "Nhanh lên, kẻo Pip lại gặm mũ của mình!",
 "who": "Lam"
 },
 {
 "part": "u3-man0",
-"en": "It is my ball, not an apple!",
-"vi": "Đó là quả bóng của mình, không phải quả táo!",
-"who": "Lam"
-},
-{
-"part": "u3-man0",
-"en": "The basket is empty, and Pip’s tummy still rumbles.",
-"vi": "Giỏ hết sạch rồi, mà bụng Pip vẫn sôi."
-},
-{
-"part": "u3-man0",
-"en": "Let’s go to the fruit stall!",
-"vi": "Mình ra sạp trái cây đi!",
-"who": "Lam"
-},
-{
-"part": "u3-man0",
-"en": "Card one for Pip’s Menu: bananas!",
-"vi": "Thẻ số một của thực đơn: chuối!"
+"en": "Plate one: bananas for Pip!",
+"vi": "Đĩa số một: chuối cho Pip!"
 },
 {
 "part": "u3-man0",
@@ -452,8 +442,8 @@
 },
 {
 "part": "u3-man0",
-"en": "Come on, Pip! The fruit stall is just outside the gate.",
-"vi": "Đi nào, Pip! Sạp trái cây ở ngay ngoài cổng thôi."
+"en": "The basket is empty, and Pip is still hungry. Off to the fruit stall!",
+"vi": "Giỏ hết rồi mà Pip vẫn đói. Mình ra sạp trái cây nào!"
 },
 {
 "part": "u3-man1",
@@ -545,6 +535,11 @@
 },
 {
 "part": "u3-chung",
+"en": "That is the number five.",
+"vi": "Đó là số năm."
+},
+{
+"part": "u3-chung",
 "en": "That is the number seven.",
 "vi": "Đó là số bảy."
 },
@@ -611,6 +606,26 @@
 "part": "u3-man1",
 "en": "You looked again, and found the apple!",
 "vi": "Con nhìn lại và tìm ra quả táo rồi!"
+},
+{
+"part": "u3-man1",
+"en": "That is an apple.",
+"vi": "Đó là quả táo."
+},
+{
+"part": "u3-man1",
+"en": "That is a banana.",
+"vi": "Đó là quả chuối."
+},
+{
+"part": "u3-man1",
+"en": "That is an orange.",
+"vi": "Đó là quả cam."
+},
+{
+"part": "u3-man1",
+"en": "Those are grapes.",
+"vi": "Đó là chùm nho."
 },
 {
 "part": "u3-man1",
@@ -1293,8 +1308,18 @@
 },
 {
 "part": "u3-man3",
+"en": "That is a nose.",
+"vi": "Đó là cái mũi."
+},
+{
+"part": "u3-man3",
 "en": "That is a tongue.",
 "vi": "Đó là cái lưỡi."
+},
+{
+"part": "u3-man3",
+"en": "That is an ear.",
+"vi": "Đó là cái tai."
 },
 {
 "part": "u3-man3",
@@ -2095,6 +2120,11 @@
 "en": "Crunchy! Crunchy!",
 "vi": "Giòn! Giòn!",
 "polly": true
+},
+{
+"part": "u3-man5",
+"en": "Now tap the banana!",
+"vi": "Giờ con chạm vào quả chuối nhé!"
 },
 {
 "part": "u3-man5",
@@ -4234,6 +4264,11 @@
 "part": "u3-chung",
 "en": "That is the number one.",
 "vi": "Đó là số một."
+},
+{
+"part": "u3-chung",
+"en": "That is the number two.",
+"vi": "Đó là số hai."
 },
 {
 "part": "u3-chung",

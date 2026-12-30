@@ -5,6 +5,7 @@
    (Web Speech) cho cả tiếng Anh và tiếng Việt, và bộ đọc dữ liệu trang (u3-thu/src/man-*.js).
    ========================================================= */
 const U3={L:[],ART:window.U3ART||{},q:new URLSearchParams(location.search),TRIAL:true};
+U3.OWN={}; U3.toyLines=()=>{}; U3.toyWalk=()=>{};   // phiếu #29: the toys of u3-do-choi.js say and praise by themselves
 const u3S=()=>{ if(!S.u3) S.u3={done:{},att:[],names:0,signs:0,pic:''}; return S.u3 };
 const u3RM=()=>{ try{ return matchMedia('(prefers-reduced-motion: reduce)').matches }catch(e){ return false } };
 const u3log=o=>{ if(o.t==null) o.t=Math.round(performance.now()); else o.ts=Math.round(performance.now()); o.li=RUN&&RUN.u3?RUN.u3.li:null; o.pg=RUN&&RUN.u3?RUN.u3.pg:null; (window.__u3log=window.__u3log||[]).push(o) };   // the same object: what is known later (how a line was said, when it ended) shows in the log
@@ -104,7 +105,7 @@ function u3line(en,vi,opt,run,react){
     next() }) }
 async function praise(line){ if(!line) return; mood('happy'); await say(line[0],line[1],{keepMood:true,gap:350}); mood('idle') }
 const u3praise=(pr,first)=>praise(first||!pr[0].startsWith('You ')?pr:again(pr));
-function u3rec(sk,c,ok){ if(!RUN||RUN.dev||!sk) return; const a=u3S().att; a.push({s:sk,c:c||'',ok:ok?1:0,d:today(),l:S.lang}); if(a.length>900) a.splice(0,a.length-900); save(); u3log({ev:'rec',sk,c,ok:!!ok}) }
+function u3rec(sk,c,ok,guess){ if(!RUN||RUN.dev||!sk) return; const a=u3S().att; a.push({s:sk,c:c||'',ok:ok?1:0,d:today(),l:S.lang,...(guess?{g:1}:{})}); /* g: right only after several wrong tries (a guess): never counted as known, and the review chapter asks it again */ if(a.length>900) a.splice(0,a.length-900); save(); u3log({ev:'rec',sk,c,ok:!!ok}) }
 
 /* ---------------- art ---------------- */
 function u3art(k){ if(!k) return '';
@@ -114,6 +115,7 @@ function u3art(k){ if(!k) return '';
   if(k.startsWith('num:')) return `<svg viewBox="0 0 60 60"><text x="30" y="46" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="46" fill="#3A1B49">${esc(k.slice(4))}</text></svg>`;
   if(k.startsWith('bang:')) return `<svg viewBox="0 0 44 56"><rect x="19.6" y="30" width="4.8" height="26" rx="2" fill="#B5733E" stroke="#3A1B49" stroke-width="1.6"/><rect x="3" y="3" width="38" height="32" rx="7" fill="#FFF6E0" stroke="#3A1B49" stroke-width="2.2"/><text x="22" y="28.6" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="${k.length>6?22:26}" fill="#3A1B49">${esc(k.slice(5))}</text></svg>`;
   if(k.startsWith('chu:')) return u3chuSVG(k.slice(4));
+  if(k.startsWith('dem:')){ const n=k.slice(4), c=['#F7A9B8','#9ED8F0','#FFE066','#B9E6C9','#D9C2F0'][(+n||0)%5]; return `<svg viewBox="0 0 60 44"><ellipse cx="30" cy="32" rx="27" ry="10" fill="${n?c:'#E9E4EE'}" stroke="#3A1B49" stroke-width="2.4"/><ellipse cx="30" cy="28" rx="27" ry="10" fill="${n?c:'#F4F0F7'}" stroke="#3A1B49" stroke-width="2.4"/>${n?`<rect x="19" y="2" width="22" height="22" rx="5" fill="#FFF6E0" stroke="#3A1B49" stroke-width="2"/><text x="30" y="19.6" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="${n.length>1?15:18}" fill="#3A1B49">${esc(n)}</text>`:''}</svg>` }
   if(k.startsWith('ban:')){ const n=+k.slice(4)||2, names=['Lam','Na','Ben'].slice(0,Math.min(3,n)), w=60, pip=n>3?(U3.ART['do/pip-dau']||''):'';   // a few friends' heads: the card of "the friends" when two groups are compared; the fourth friend is Pip
     return `<svg viewBox="0 0 ${(names.length+(pip?1:0))*w} 64">${names.map((nm,i)=>kidHead(nm,'happy').replace(/^<svg/,`<svg x="${i*w+2}" y="2" width="${w-4}" height="60"`)).join('')}${pip?pip.replace(/^<svg/,`<svg x="${names.length*w+2}" y="2" width="${w-4}" height="60"`):''}</svg>` }
   if(k.startsWith('nhom:')){ const m=k.split(':'), n=+m[1]||1, a=U3.ART[m.slice(2).join(':')]||'', cols=5, rows=2, c=40, W=cols*c+16, H=rows*c+16;   // one tray of ten places (two rows of five) with N of the same thing: a group to match with a numeral
@@ -126,6 +128,7 @@ const U3KID={Lam:1,Na:1,Ben:1};
 function u3scene(P){
   const pg=el(`<div class="u3pg t-${P.t}"><div class="u3box"></div><i class="u3no"></i></div>`), box=$('.u3box',pg), ids={};
   if(P.bg){ const s=u3art('nen/'+P.bg); box.insertAdjacentHTML('afterbegin',s.replace(/^<svg/,'<svg class="u3bg"')) }
+  if(P.rain) box.append(el('<div class="u3rain" data-on="*"></div>'));
   if(P.dark) box.classList.add('u3dark'); if(P.guide) box.classList.add('u3guide'); if(P.de||P.funny) box.dataset.de=P.de||'cảnh hài';
   for(const c of P.cast||[]){ const [who,x,b,o={}]=c, id=o.id||who.toLowerCase(); let e;
     if(U3KID[who]) e=el(`<div class="skid stk u3c u3p" data-who="${who}" style="left:${x}%;bottom:${b}%;width:${o.w||13}%">${kidSVG(who,o.f||'happy',4.5,o.pose||'dung',o.dir||'phai')}${o.name===1?`<b>${who}</b>`:''}<span class="u3zs"></span></div>`);
@@ -140,9 +143,9 @@ function u3scene(P){
     else if(art.startsWith('txt:')){ e=el(`<div class="u3tag" style="left:${x}%;bottom:${b}%">${esc(art.slice(4))}</div>`); box.append(e) }
     else { e=el(`<div class="u3p ${o.stk?'stk':''}" style="left:${x}%;bottom:${b}%;width:${w}%">${u3art(art)}</div>`); box.append(e) }
     if(o.z!=null) e.style.zIndex=o.z; if(o.hide) e.classList.add('hide'); if(o.cls) e.className+=' '+o.cls; if(o.rot) e.style.rotate=o.rot+'deg'; if(o.flip) e.style.scale='-1 1'; if(o.op!=null) e.style.opacity=o.op;
-    if(o.on) e.dataset.on=o.on; e.dataset.id=id; e.dataset.art=art; ids[id]=e }
+    if(o.on) e.dataset.on=o.on; if(o.fun) e.dataset.fun=o.fun; e.dataset.id=id; e.dataset.art=art; ids[id]=e }
   // every friend and thing answers a tap (a little hop and a sound); never a wrong answer
-  box.addEventListener('click',e=>{ if(!RUN||RUN.aborted||e.target.closest('[data-live],.u3opt,.u3turn,.mic,[data-hold],[data-zone]')) return; const t=e.target.closest('.u3c,.u3p'); if(!t||t.classList.contains('hide')) return;
+  box.addEventListener('click',e=>{ if(!RUN||RUN.aborted||e.target.closest('[data-live],.u3opt,.u3turn,.mic,[data-hold],[data-zone]')) return; const t=e.target.closest('.u3c,.u3p'); if(!t||t.classList.contains('hide')||t.dataset.fun) return;
     t.classList.remove('u3hop'); void t.offsetWidth; t.classList.add('u3hop'); setTimeout(()=>t.classList.remove('u3hop'),1100); const w=t.dataset.who;
     if(w==='Polly'){ tone(900,.1,'square',.05,0,1300); say('Hello! Hello!','Xin chào! Xin chào!',{who:'P',tapName:true}).catch(()=>{}) } else if(w==='Pip'){ u3sfx('pip') } else if(U3KID[w]){ SFX.pop(); say(`Hi! I’m ${w}!`,`Chào bạn! Mình là ${w}!`,{who:w,tapName:true}).catch(()=>{}) } else SFX.pop() });
   return {pg,box,ids,P,$:id=>ids[id]} }
@@ -171,23 +174,30 @@ async function u3op(sc,op){ const [k,a,b,c,d,f]=op, e=typeof a==='string'?sc.ids
     case 'dir': if(e){ if(e.dataset.who&&(U3KID[e.dataset.who]||e.dataset.who==='Polly')) setKidPose(e,(e.querySelector('svg[data-who]')||{dataset:{}}).dataset.pose||'dung',{dir:b}); else e.style.scale=b==='trai'?'-1 1':'1 1' } break;
     case 'show': if(e){ e.classList.remove('hide','gone'); e.classList.add('u3pop'); setTimeout(()=>e.classList.remove('u3pop'),500) } break;
     case 'hide': if(e) e.classList.add('hide'); break;
-    case 'cls': if(e){ e.classList.remove(b); void e.offsetWidth; e.classList.add(b); if(c) setTimeout(()=>e.classList.remove(b),c*Math.max(.05,SPEED)) } break;
-    case 'uncls': if(e) e.classList.remove(b); break;
+    case 'cls': if(e){ const cs=String(b).split(' '); e.classList.remove(...cs); void e.offsetWidth; e.classList.add(...cs); if(c) setTimeout(()=>e.classList.remove(...cs),c*Math.max(.05,SPEED)) } break;
+    case 'uncls': if(e) e.classList.remove(...String(b).split(' ')); break;
     case 'art': if(e){ e.innerHTML=u3art(b); e.dataset.art=b } break;
     case 'sc': if(e){ const s0=e.style.scale||'1'; await e.animate([{scale:s0},{scale:String(b)}],{duration:u3ms(c==null?400:c),easing:'ease-in-out',fill:'forwards'}).finished.catch(()=>{}); e.style.scale=String(b); e.getAnimations().forEach(x=>{ try{ x.cancel() }catch(_){} }) } break;
     case 'rot': if(e){ const r0=e.style.rotate||'0deg'; await e.animate([{rotate:r0},{rotate:b+'deg'}],{duration:u3ms(c==null?400:c),easing:'ease-in-out',fill:'forwards'}).finished.catch(()=>{}); e.style.rotate=b+'deg'; e.getAnimations().forEach(x=>{ try{ x.cancel() }catch(_){} }) } break;
     case 'op': if(e){ await e.animate([{opacity:getComputedStyle(e).opacity},{opacity:b}],{duration:u3ms(c==null?400:c),fill:'forwards'}).finished.catch(()=>{}); e.style.opacity=b; e.getAnimations().forEach(x=>{ try{ x.cancel() }catch(_){} }) } break;
-    case 'tag': { const t=el(`<div class="u3tag" style="left:${b}%;bottom:${c}%">${esc(isVi()&&op[6]?op[6]:d)}</div>`); sc.box.append(t); if(a) sc.ids[a]=t; if(f) setTimeout(()=>t.remove(),f*Math.max(.05,SPEED)); break }
+    case 'tag': { const t=el(`<div class="u3tag ${op[7]||''}" style="left:${b}%;bottom:${c}%">${esc(isVi()&&op[6]?op[6]:d)}</div>`); sc.box.append(t); if(a) sc.ids[a]=t; if(f) setTimeout(()=>t.remove(),f*Math.max(.05,SPEED)); break }
     case 'untag': if(e) e.remove(); break;
     case 'burst': if(e){ burst(center(e)); SFX.chime() } break;
     case 'confetti': confetti(); break;
     case 'num': u3num(sc,a); break;
     case 'bg': { const s=u3art('nen/'+a); const old=$('.u3bg',sc.box); if(old) old.outerHTML=s.replace(/^<svg/,'<svg class="u3bg"'); break }
     case 'dark': sc.box.classList.toggle('u3dark',!!a); break;
+    /* 28/12: a song or a dance has its music (music/<file>.mp3, our own recordings). ['music',file,{max,gain}] starts it and goes on at once;
+       ['musicend'] waits for its end; ['musicstop'] stops it. The quiet music box in the background steps aside while it plays. */
+    case 'music': { if(sc.music){ try{ sc.music.stop() }catch(_){} } u3log({ev:'music',k:a}); sc.music=await playMusic(a,{gain:(b&&b.gain)||.9,maxSec:(b&&b.max)||60}); break }
+    case 'musicend': if(sc.music){ await sc.music.done.catch(()=>{}); sc.music=null } break;
+    case 'musicstop': if(sc.music){ try{ sc.music.stop() }catch(_){} sc.music=null } break;
     case 'unguide': sc.box.classList.remove('u3guide'); break;   // the guided rounds are over: the outlines of the places go away
   } }
 function u3num(sc,n){ let b=$('.u3num',sc.box); if(n==null){ if(b) b.remove(); return } if(!b){ b=el('<div class="u3num"></div>'); sc.box.append(b) } b.textContent=n; b.classList.remove('beat'); void b.offsetWidth; b.classList.add('beat') }
 
+/** the goal of a game, for all to see: one dot for each thing to do, filled as the child goes, and the number */
+function u3goal(sc,n,goal){ let g=$('.u3goal',sc.box); if(n==null){ if(g) g.remove(); return } if(!g){ g=el('<div class="u3goal"></div>'); sc.box.append(g) } g.innerHTML=[...Array(goal).keys()].map(i=>`<i class="${i<n?'on':''}"></i>`).join('')+`<b>${n}</b>`; if(n){ g.classList.remove('beat'); void g.offsetWidth; g.classList.add('beat') } }
 /* ---------------- turning the page ---------------- */
 const U3CORNER=`<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M100 100 L100 22 Q62 40 24 100Z" fill="#FFD21F" stroke="#3A1B49" stroke-width="5" stroke-linejoin="round"/><path d="M100 22 Q70 30 48 62 Q36 80 24 100 Q54 86 70 70 Q88 52 100 22Z" fill="#FFF3A8" stroke="#3A1B49" stroke-width="5" stroke-linejoin="round"/><path d="M62 82 L78 82 M71 74 L80 82 L71 90" fill="none" stroke="#3A1B49" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><path class="tw" d="M40 50 l2.5 6 l6 2.5 l-6 2.5 l-2.5 6 l-2.5 -6 l-6 -2.5 l6 -2.5z" fill="#fff" stroke="#3A1B49" stroke-width="1.6"/><path class="tw tw2" d="M84 12 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2z" fill="#fff" stroke="#3A1B49" stroke-width="1.6"/></svg>`;
 /** the corner shows when the page's words are read (Đọc, Xem) or its task is done (Làm). Tap it, or swipe left on a Đọc / Xem page. */
@@ -249,6 +259,7 @@ async function u3tapAll(els,onTap,{inOrder=false,kind='tap',think=false}={}){ co
   els.forEach(e=>e.addEventListener('click',h));
   if(AUTO) (async()=>{ for(;;){ await u3wait(u3kidMs()); const t=left()[0]; if(!t||!RUN||RUN.aborted) return; t.click() } })();
   try{ await g.p }finally{ stop(); els.forEach(e=>{ e.removeEventListener('click',h); delete e.dataset.live }) } }
+U3.lastW=-1e9; const u3burstW=()=>{ const now=performance.now(); if(now-U3.lastW<1500*Math.max(.05,SPEED)) return true; U3.lastW=now; return false };   // wrong moves less than 1.5 s apart count once (drag, seq)
 const u3lab=(m,id)=>m?(Array.isArray(m)?m:m[id]):null;
 /* lines the frame itself says (for voice/pending-unit3.json) */
 const U3SIGN0=[['C','This is the first letter of your name. Trace it, from the green dot!','Đây là chữ đầu của tên con. Con tô theo chữ nhé, bắt đầu từ chấm xanh!'],['C','Sign the menu card: trace your letter!','Con ký tên lên thẻ nhé: tô chữ của con!'],['C','You wrote the first letter of your name!','Con viết được chữ đầu của tên mình rồi!']];
@@ -286,7 +297,7 @@ const U3DO={
     if(D.cards&&!D.keep) sc.pg.querySelector('.u3row').remove() },
   /* drag: each thing to its place. {items:[[id,zoneId]…], bad:[en,vi] | {id:[en,vi]}, snapTo:{zoneId:[x,b]}} */
   async drag(sc,D){ const items=D.items.map(([i])=>sc.ids[i]), want=t=>sc.ids[D.items.find(([i])=>i===t.dataset.id)[1]], zones=[...new Set(D.items.map(([,z])=>z).concat(D.zones||[]))].map(z=>sc.ids[z]);
-    let wrong=0, left=items.length; const g=gate(), cnt={}, fresh=u3burstGate();
+    let wrong=0, left=items.length; const g=gate(), cnt={}, fresh=u3burstGate(); items.forEach(t=>{ delete t.dataset.used; t.classList.remove('counted','used') });   // phiếu #29: a thing that was counted on this page can be moved next
     const put=async(t,z)=>{ if(z!==want(t)){ t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); if(!fresh()) return false; wrong++; if(wrong===1) u3rec(D.sk,D.c,false); if(wrong>=2) want(t).classList.add('hint'); t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); boing(); const L=u3lab(D.bad,t.dataset.id); if(L) say(L[0],L[1],{gap:0,q:false,react:true}).catch(()=>{}); return false }
       t.dataset.used='1'; sc.box.classList.remove('u3guide'); z.classList.remove('hint'); const zi=z.dataset.id, k=cnt[zi]=(cnt[zi]||0)+1, sp=D.spread==null?4:D.spread, zp=u3pos(z), zw=parseFloat(z.style.width)||10, tw=parseFloat(t.style.width)||6;
       const at=D.at&&D.at[t.dataset.id]; setOff(t,0,0); await u3mv(t,at?at[0]:zp.x+(D.stack?0:((k-1)%3-1)*sp),at?at[1]:zp.b+(D.lift==null?zw*.18:D.lift)+(D.stack?(k-1)*D.stack:Math.floor((k-1)/3)*sp*.9),320,{arc:4}); t.style.zIndex=D.zIn==null?3:D.zIn; SFX.pop(); if(D.onPut&&D.onPut[t.dataset.id]) await u3anim(sc,D.onPut[t.dataset.id]); left--; if(!left) g.done(); return true };
@@ -353,7 +364,9 @@ const U3DO={
     const en=D.frame[0].replace('{x}',it[1]), vi=D.frame[1].replace('{x}',it[2]);
     await say(en,vi,{who:D.who||'C',q:false}); await U3DO.mic(sc,{who:D.who&&D.who!=='C'?D.who:null,model:[en,vi],kws:[...(D.kw||[]),it[1].split(' ').pop()],x:D.x,b:D.b,sk:D.sk||'L2.W.FOOD.04'}); e.classList.remove('right') },
   /* hold: press and hold one thing. {id, ms} */
-  async hold(sc,D){ const t=sc.ids[D.id]; t.classList.add('zoomme'); const a=AUTO; if(a) setTimeout(()=>{},0); await holdOn(t,D.ms||1500); t.classList.remove('zoomme') },
+  async hold(sc,D){ const t=sc.ids[D.id]; t.classList.add('zoomme'); t.style.touchAction='none';
+    const dn=e=>{ t.classList.remove('zoomme'); try{ t.setPointerCapture(e.pointerId) }catch(_){} }, up=()=>{ if(t.dataset.live) t.classList.add('zoomme') }; t.addEventListener('pointerdown',dn); t.addEventListener('pointerup',up); t.addEventListener('pointercancel',up);
+    try{ await holdOn(t,D.ms||1500) }finally{ t.removeEventListener('pointerdown',dn); t.removeEventListener('pointerup',up); t.removeEventListener('pointercancel',up); t.classList.remove('zoomme'); t.style.touchAction='' } },
   /* mic: say it like a friend; the app plays the child's voice back. {who, model:[en,vi], kws, x, b, ask:[en,vi] in place of 'Tap the microphone, and say it!'} */
   async mic(sc,D){ const spoken=u3clean(isVi()?D.model[1]:D.model[0]).replace(/[“”]/g,''), x=D.x||50, b=D.b||56;
     const words=el(`<div class="u3words" style="left:${x}%;bottom:${b}%">${spoken.split(' ').map(w=>`<span>${esc(w)}</span>`).join(' ')}</div>`); sc.box.append(words);
@@ -377,14 +390,67 @@ const U3DO={
     all.forEach(e=>e.addEventListener('click',h));
     if(AUTO) (async()=>{ await u3wait(u3kidMs()); if(u3wrongNow()&&els[1]){ els[1].click(); await u3wait(u3kidMs()+1800*SPEED) } for(const t of els){ if(!RUN||RUN.aborted) return; t.click(); await u3wait(u3kidMs()) } })();
     try{ await g.p }finally{ hh(); unpinHand(); all.forEach(e=>{ e.removeEventListener('click',h); delete e.dataset.live }) } if(wrong===0) u3rec(D.sk,D.c||'twostep',true); RUN.u3.first=wrong===0 },
-  /* name: find your own name in print (PH.04). Chồi never reads the name. {others:[names]} */
-  async name(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), first=!u3S().names, pool=(D.others||['Lam','Polly','Ben','Na']).filter(n=>n.toLowerCase()!==me.toLowerCase()), names=first?[me]:shuffle([me,...shuffle(pool).slice(0,2)]);
-    const row=el('<div class="u3row top"></div>'); const opts=names.map(n=>{ const b=el(`<button class="u3opt wide u3name">${esc(n)}</button>`); row.append(b); return b }); sc.pg.append(row);
+  /* name: find your own name in print (PH.04). Chồi never reads the name. {others:[names], as:'the'|'bong'|'thu'|'toa'|'co'|'qua'|'den'}
+     28/12 (quyết định 16): the same question, shown a new way each time: name cards · balloons · letter boxes · a train · flags · presents · lanterns */
+  async name(sc,D){ const me=(S.child&&S.child.name||'Bin').trim(), first=!u3S().names&&!D.all, pool=(D.others||['Lam','Polly','Ben','Na']).filter(n=>n.toLowerCase()!==me.toLowerCase()), names=first?[me]:shuffle([me,...shuffle(pool).slice(0,2)]), V=U3NAME[D.as]?D.as:'the';
+    const row=el(`<div class="u3row top u3nm-${V}"></div>`); const opts=names.map((n,i)=>{ const b=el(V==='the'?`<button class="u3opt wide u3name">${esc(n)}</button>`:`<button class="u3opt u3name u3nmb">${U3NAME[V].art(n,i)}</button>`); row.append(b); return b }); sc.pg.append(row);
     const ok=names.indexOf(me); if(first) opts[ok].classList.add('zoomme');
-    const ask=first?['This is your name! Tap your name.','Đây là tên của con! Con chạm vào tên mình nhé.']:U3.NAMEASK;
+    const ask=first?['This is your name! Tap your name.','Đây là tên của con! Con chạm vào tên mình nhé.']:(U3NAME[V].ask||U3.NAMEASK);
     await u3pick(sc,opts,ok,ask,{sk:'L2.E.PH.04',c:'name',lab:names.map(()=>['That is a friend’s name.','Đó là tên của một bạn khác.']),pr:['You found your name!','Con tìm ra tên mình rồi!']});
+    if(U3NAME[V].sfx) u3sfx(U3NAME[V].sfx); opts[ok].classList.add('u3nm-won'); await sleep(V==='the'?0:650);
     u3S().names=(u3S().names||0)+1; save(); row.remove() },
+  /* nghe: a listening question that cannot be answered by tapping about (quyết định 17, 28/12). Rhymes, first sounds, whose sound.
+     {model:art (the word to listen for, shown on the box), cards:[art…] (three or more), ok:index, kind:'start'|'rhyme'|'sound', box:art, ask, pr, sk, c, snd:{art:sfx}}
+     A tap on a card says its word (or plays its sound) and picks it up; the answer is given by putting the card in the box. Wrong: the card goes back,
+     the cards change places, and the question is read again. Right only after two or more wrong tries: a guess, kept in the review data (g), not as known. */
+  async nghe(sc,D){ const box=sc.box, n=D.cards.length, X=n===3?[24,50,76]:[14,38,62,86].slice(0,n), order=shuffle([...Array(n).keys()]), W=n===3?17:15;
+    const zone=el(`<div class="u3p u3hear" data-on="*" style="left:50%;bottom:3%;width:${D.bw||25}%">${u3art(D.box||'do/gio')}${D.model?`<i class="md">${u3art(D.model)}</i>`:'<i class="md snd"><svg viewBox="0 0 40 40"><path d="M8 15 h7 l9 -8 v26 l-9 -8 h-7z" fill="#3A1B49"/><path d="M28 13 q6 7 0 14 M32 9 q10 11 0 22" fill="none" stroke="#3A1B49" stroke-width="3" stroke-linecap="round"/></svg></i>'}</div>`); box.append(zone); zone.dataset.id='hop';
+    const cards=D.cards.map((art,i)=>{ const e=el(`<button class="u3p u3hcard" data-on="*" style="left:${X[order[i]]}%;bottom:52%;width:${W}%">${u3art(art)}</button>`); e.dataset.id='hc'+i; e.dataset.art=art; box.append(e); return e });
+    const word=art=>U3.WORD[art]||['',''], M=D.model?word(D.model):null, snd=i=>D.snd&&D.snd[D.cards[i]];
+    const hear=i=>{ if(snd(i)){ u3sfx(snd(i)); cards[i].classList.remove('u3hop'); void cards[i].offsetWidth; cards[i].classList.add('u3hop') } else { const w=word(D.cards[i]); if(w[0]) say(w[0],w[1],{gap:0,q:false,react:true}).catch(()=>{}) } };
+    let wrong=0, phase='ask', gen=0; const g=gate(); const playQ=async()=>{ if(D.q) await u3anim(sc,D.q) }, asking=()=>{ const my=++gen; phase='ask'; return playQ().then(()=>say(D.ask[0],D.ask[1],{q:true})).then(()=>{ if(my===gen) phase='wait' }) };
+    RUN.qfn=()=>playQ().then(()=>say(D.ask[0],D.ask[1],{replay:true})); zone.addEventListener('click',()=>{ if(!HELD&&phase==='wait'&&RUN.qfn) RUN.qfn().catch(()=>{}) });
+    const mix=async()=>{ let o2; do{ o2=shuffle(order.slice()) }while(n>1&&o2.every((v,i)=>v===order[i])); order.splice(0,n,...o2); await Promise.all(cards.map((e,i)=>u3mv(e,X[order[i]],52,420,{arc:5}))) };
+    const put=async(t,z)=>{ const i=cards.indexOf(t); if(phase!=='wait') return false;   // the question is still being read: the card just goes back
+      if(i===D.ok){ phase='done'; t.dataset.used='1'; const zp=u3pos(zone); setOff(t,0,0); await u3mv(t,zp.x,zp.b+(D.lift||7),320,{arc:5}); t.style.zIndex=1; SFX.chime(); burst(center(zone),{n:9}); zone.classList.add('u3pop');
+        if(wrong===0) u3rec(D.sk,D.c,true); else if(wrong>=2) u3rec(D.sk,D.c,false,true); g.done(); return true }
+      if(u3burstW()){ t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); return false }
+      wrong++; if(wrong===1) u3rec(D.sk,D.c,false); boing(); t.classList.remove('nope'); void t.offsetWidth; t.classList.add('nope'); phase='fb';
+      (async()=>{ try{ await sleep(450); const L=u3hearNo(D.kind,M,word(D.cards[i]),D.no&&D.no[i]); if(L) await say(L[0],L[1],{gap:150}); await mix(); if(wrong>=3){ cards[D.ok].classList.add('hint'); pinHand(cards[D.ok]) } await asking() }catch(e){} })(); return false };
+    holdPlace(box,cards,()=>[zone],{put,onLift:t=>hear(cards.indexOf(t))}); cards.forEach(t=>{ t.dataset.live='1' });
+    const hh=u3hint(()=>cards.find(x=>!x.dataset.used),{kind:'place',zones:()=>[zone]});
+    const first=asking().catch(()=>{});
+    if(AUTO) (async()=>{ await first; for(let k=0;k<80&&phase!=='done';k++){ await u3wait(u3kidMs()+120); if(!RUN||RUN.aborted||phase==='done') return; if(phase!=='wait') continue; const w=k<2&&u3wrongNow()?cards.findIndex((c,i)=>i!==D.ok):D.ok; cards[w].click(); await u3wait(170); zone.click(); await u3wait(700*SPEED+200) } })();
+    try{ await g.p }finally{ hh(); unpinHand(); cards.forEach(t=>{ delete t.dataset.live; delete t.dataset.hold }); delete zone.dataset.zone }
+    try{ await first }catch(e){} RUN.u3.first=wrong===0; if(D.then) await u3anim(sc,D.then); if(D.pr) await u3praise(D.pr,wrong===0); await sleep(350); cards.forEach(e=>e.remove()); zone.remove() },
 };
+/* the words of the listening cards: what a tap on the card says (English; in a Vietnamese line the English word is read by the English voice) */
+U3.WORD={'do/tat':['Sock.','“Sock”.'],'do/mu':['Hat.','“Hat”.'],'do/la-roi':['Leaf.','“Leaf”.'],'do/the-tay':['Hand.','“Hand”.'],'do/the-tai':['Ear.','“Ear”.'],'do/the-mui':['Nose.','“Nose”.'],'do/mat-troi':['Sun.','“Sun”.'],
+  'do/chim':['Bird.','“Bird”.'],'do/chuong':['Bell.','“Bell”.'],'do/hoa-hong':['Rose.','“Rose”.'],'do/ban-chan':['Toes.','“Toes”.'],'do/chao':['Pan.','“Pan”.'],'do/heo':['Pig.','“Pig”.'],'do/ca':['Fish.','“Fish”.'],'do/ech':['Frog.','“Frog”.'],
+  'do/pip':['Pip.','“Pip”.'],'do/trong':['Drum.','“Drum”.'],'do/banh':['Cake.','“Cake”.']};
+const u3w1=w=>u3clean(w[0]).replace(/[.!]$/,''), u3w2=w=>u3clean(w[1]).replace(/[.!]$/,'');
+/** what Chồi says after a wrong card: the two words side by side ("Sun, hat: they do not start the same."); for a sound: the name of the one chosen */
+function u3hearNo(kind,M,w,own){ if(own) return own; if(kind==='sound'||!M||!w[0]) return null; const a=u3w1(M), b=u3w1(w).toLowerCase(), a2=u3w2(M), b2=u3w2(w).replace(/^“(.)/,(m,c)=>'“'+c.toLowerCase());
+  return kind==='rhyme'?[`${a}, ${b}: they do not sound the same.`,`${a2}, ${b2}: hai từ này nghe không giống nhau.`]:[`${a}, ${b}: they do not start the same.`,`${a2}, ${b2}: hai từ này bắt đầu khác nhau.`] }
+/* where the cards of a listening task go: a new one in each chapter (basket, bag, bucket, plate) */
+const U3BOX={'do/gio':['in the basket','vào giỏ'],'do/tui':['in the bag','vào túi'],'do/xo-xeng':['in the bucket','vào xô'],'do/dia':['on the plate','lên đĩa'],'do/khay':['on the tray','lên khay']};
+/** the question of a listening task: "Tap the cards, and listen. Put the one that starts like sun in the bag!" (again: the second question of a page) */
+function u3hearAsk(kind,model,box,again){ const B=U3BOX[box||'do/gio'], w=model?u3w1(U3.WORD[model]):'', m=model==='do/pip'?w:w.toLowerCase();
+  if(kind==='sound') return again?[`And who makes this sound? Put it ${B[0]}!`,`Còn tiếng này của ai? Con bỏ ${B[1]} nhé!`]:[`Tap the cards, and listen. Put the one who makes this sound ${B[0]}!`,`Con chạm vào các thẻ để nghe. Con bỏ ${B[1]} bạn nào kêu như thế này nhé!`];
+  const v=kind==='rhyme'?['sounds like','nghe giống']:['starts like','bắt đầu giống'];
+  return again?[`Listen again. Put the one that ${v[0]} *${m}* ${B[0]}!`,`Con nghe lại nhé. Con bỏ ${B[1]} thẻ nào ${v[1]} “${m}”!`]:[`Tap the cards, and listen. Put the one that ${v[0]} *${m}* ${B[0]}!`,`Con chạm vào các thẻ để nghe. Con bỏ ${B[1]} thẻ nào ${v[1]} “${m}” nhé!`] }
+/* the ways to show the names (each draws one name on a thing; i: which of the three) */
+const U3NMC=['#F7A9B8','#9ED8F0','#FFE066','#B9E6C9'];
+const u3nmTxt=(n,x,y,max,fs=22,fill='#3A1B49')=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="${fs}" fill="${fill}"${n.length*fs*.6>max?` textLength="${max}" lengthAdjust="spacingAndGlyphs"`:''}>${esc(n)}</text>`;
+const U3NAME={ the:{},
+  bong:{ask:['Tap the balloon with your name!','Con chạm vào quả bóng bay có tên con nhé!'],sfx:'pop',art:(n,i)=>`<svg viewBox="0 0 120 150"><path d="M60 116 q-7 16 3 32" fill="none" stroke="#3A1B49" stroke-width="3" stroke-linecap="round"/><path d="M52 118 l8 -9 l8 9z" fill="${U3NMC[i%4]}" stroke="#3A1B49" stroke-width="4" stroke-linejoin="round"/><ellipse cx="60" cy="58" rx="54" ry="54" fill="${U3NMC[i%4]}" stroke="#3A1B49" stroke-width="5"/><ellipse cx="38" cy="34" rx="9" ry="13" fill="#fff" opacity=".5"/>${u3nmTxt(n,60,67,92)}</svg>`},
+  thu:{ask:['Tap the letter box with your name!','Con chạm vào hộp thư có tên con nhé!'],sfx:'tap',art:(n,i)=>`<svg viewBox="0 0 120 150"><rect x="54" y="78" width="12" height="68" fill="#B07A45" stroke="#3A1B49" stroke-width="4"/><path d="M8 86 V44 a30 30 0 0 1 30 -30 h44 a30 30 0 0 1 30 30 V86Z" fill="${U3NMC[i%4]}" stroke="#3A1B49" stroke-width="5" stroke-linejoin="round"/><path d="M96 40 v-26 h16 v12 h-12" fill="#E8607E" stroke="#3A1B49" stroke-width="4" stroke-linejoin="round"/><rect x="16" y="40" width="88" height="34" rx="8" fill="#fff" stroke="#3A1B49" stroke-width="3"/>${u3nmTxt(n,60,65,80)}</svg>`},
+  toa:{ask:['Tap the train car with your name!','Con chạm vào toa tàu có tên con nhé!'],sfx:'bell',art:(n,i)=>`<svg viewBox="0 0 130 110"><path d="M0 70 h130" stroke="#3A1B49" stroke-width="5" stroke-linecap="round"/><rect x="8" y="18" width="114" height="60" rx="10" fill="${U3NMC[i%4]}" stroke="#3A1B49" stroke-width="5"/><rect x="2" y="10" width="126" height="14" rx="7" fill="#E8607E" stroke="#3A1B49" stroke-width="4"/><rect x="18" y="32" width="94" height="34" rx="7" fill="#fff" stroke="#3A1B49" stroke-width="3"/>${u3nmTxt(n,65,57,86)}<circle cx="34" cy="88" r="13" fill="#fff" stroke="#3A1B49" stroke-width="5"/><circle cx="96" cy="88" r="13" fill="#fff" stroke="#3A1B49" stroke-width="5"/><circle cx="34" cy="88" r="3" fill="#3A1B49"/><circle cx="96" cy="88" r="3" fill="#3A1B49"/></svg>`},
+  co:{ask:['Tap the flag with your name!','Con chạm vào lá cờ có tên con nhé!'],sfx:'whoosh',art:(n,i)=>`<svg viewBox="0 0 130 140"><rect x="10" y="6" width="9" height="130" rx="4" fill="#B07A45" stroke="#3A1B49" stroke-width="4"/><circle cx="14.5" cy="8" r="8" fill="#FFD21F" stroke="#3A1B49" stroke-width="4"/><path d="M19 20 H124 l-14 26 l14 26 H19Z" fill="${U3NMC[i%4]}" stroke="#3A1B49" stroke-width="5" stroke-linejoin="round"/>${u3nmTxt(n,64,55,80)}</svg>`},
+  qua:{ask:['Tap the present with your name!','Con chạm vào hộp quà có tên con nhé!'],sfx:'magic',art:(n,i)=>`<svg viewBox="0 0 120 140"><path d="M60 34 q-30 -34 -34 -6 q0 12 34 6 q30 -34 34 -6 q0 12 -34 6" fill="#E8607E" stroke="#3A1B49" stroke-width="4" stroke-linejoin="round"/><rect x="6" y="34" width="108" height="22" rx="6" fill="${U3NMC[i%4]}" stroke="#3A1B49" stroke-width="5"/><rect x="14" y="56" width="92" height="78" rx="6" fill="${U3NMC[i%4]}" stroke="#3A1B49" stroke-width="5"/><rect x="20" y="76" width="80" height="36" rx="8" fill="#fff" stroke="#3A1B49" stroke-width="3"/>${u3nmTxt(n,60,102,72)}</svg>`},
+  den:{ask:['Tap the lantern with your name!','Con chạm vào chiếc đèn lồng có tên con nhé!'],sfx:'bell',art:(n,i)=>`<svg viewBox="0 0 120 150"><path d="M60 2 v14" stroke="#3A1B49" stroke-width="4" stroke-linecap="round"/><rect x="38" y="14" width="44" height="12" rx="4" fill="#B07A45" stroke="#3A1B49" stroke-width="4"/><path d="M38 26 Q4 70 38 114 H82 Q116 70 82 26Z" fill="${['#FF8A3D','#F7A9B8','#FFE066','#9ED8F0'][i%4]}" stroke="#3A1B49" stroke-width="5" stroke-linejoin="round"/><rect x="38" y="114" width="44" height="12" rx="4" fill="#B07A45" stroke="#3A1B49" stroke-width="4"/><path d="M52 126 v18 M60 126 v22 M68 126 v18" stroke="#E8607E" stroke-width="4" stroke-linecap="round"/><rect x="22" y="52" width="76" height="34" rx="8" fill="#fff" stroke="#3A1B49" stroke-width="3"/>${u3nmTxt(n,60,77,68)}</svg>`},
+};
+U3.COMMON.push(...Object.values(U3NAME).filter(v=>v.ask).map(v=>['C',v.ask[0],v.ask[1]]));
 /** move a finger along one line: the shared core of trace (a path of the story) and write (the strokes of a letter) */
 async function u3traceCore(sc,D){ const pts=u3path(D.path,D.smooth!==false), N=pts.length-1, box=sc.box, mover=D.mover&&sc.ids[D.mover], S2=p=>`${(p[0]*2).toFixed(1)},${(p[1]*1.4).toFixed(1)}`;
     const svg=el(`<svg class="u3trace${D.wide?' wide':''}" viewBox="0 0 200 140"><polyline class="gd0" points="${D.noGuide?'':pts.map(S2).join(' ')}"/><polyline class="gd" points="${D.noGuide?'':pts.map(S2).join(' ')}"/><polyline class="ln0" points=""/><polyline class="ln" style="--tc:${D.col||'#E8607E'}" points=""/></svg>`); box.append(svg);
@@ -421,6 +487,7 @@ const U3KIND={doc:['Read','Đọc'],xem:['Watch','Xem'],lam:['Do','Làm']};
 async function u3page(L,i,old){ const P=u3resolve(L,i), sc=u3scene(P); RUN.u3.pg=i; RUN.u3.sc=sc; RUN.step=i; RUN.gate=false; RUN.qs=[]; RUN.qfn=null; unpinHand(); Hand.hide();
   $('.u3no',sc.pg).textContent=(i+1)+' / '+L.pages.length; if(U3.TRIAL&&U3.q.get('nhan')!=='0') sc.pg.append(el(`<i class="u3kind">${U3KIND[P.t][1]}</i>`));
   u3log({ev:'page',t:P.t,n:i,title:P.n||''}); setCaption('',''); const c=$('#caption'); if(c) c.innerHTML='';
+  { const D0=P.do?(Array.isArray(P.do)?P.do:[P.do]):[]; const d0=D0.find(d=>U3.PRE&&U3.PRE[d.k]); if(d0){ try{ U3.PRE[d0.k](sc,d0) }catch(e){ console.error(e) } } }
   await u3show(sc,old);
   let un=null; if(u3RM()&&(P.t==='xem'||P.funny)) un=calmScene(sc.box);
   try{
@@ -429,10 +496,10 @@ async function u3page(L,i,old){ const P=u3resolve(L,i), sc=u3scene(P); RUN.u3.pg
     for(const l of P.say||[]) await say(l[1],l[2],{who:l[0],q:false});
     if(P.anim) await u3anim(sc,P.anim);
     if(P.do){ const D=P.do, steps=Array.isArray(D)?D:[D];
-      for(const d of steps){ RUN.u3.first=true; if(d.pre) await u3anim(sc,d.pre); if(d.k==='write') U3.writePre(sc,d); if(d.cmd){ RUN.qfn=()=>say(d.cmd[0],d.cmd[1],{replay:true}); await say(d.cmd[0],d.cmd[1],{q:true}) } RUN.gate=true; turn('kid'); sc.box.classList.add('u3busy');
+      for(const d of steps){ RUN.u3.first=true; if(d.pre) await u3anim(sc,d.pre); if(d.k==='write') U3.writePre(sc,d); if(U3.PRE&&U3.PRE[d.k]) U3.PRE[d.k](sc,d); if(d.cmd){ RUN.qfn=()=>say(d.cmd[0],d.cmd[1],{replay:true}); await say(d.cmd[0],d.cmd[1],{q:true}) } RUN.gate=true; turn('kid'); sc.box.classList.add('u3busy');
         try{ await U3DO[d.k](sc,d,P) }finally{ sc.box.classList.remove('u3busy') } turn(null);
-        if(d.then&&!(d.k==='tap'||d.k==='pick')) await u3anim(sc,d.then);
-        if(d.done) await u3anim(sc,d.done); if(d.pr) await u3praise(d.pr,RUN.u3.first!==false); if(d.end) for(const l of d.end) await say(l[1],l[2],{who:l[0],q:false}) } }
+        if(d.then&&!(d.k==='tap'||d.k==='pick'||d.k==='nghe'||U3.OWN[d.k])) await u3anim(sc,d.then);
+        if(d.done) await u3anim(sc,d.done); if(d.pr&&d.k!=='nghe'&&!U3.OWN[d.k]) await u3praise(d.pr,RUN.u3.first!==false); if(d.end) for(const l of d.end) await say(l[1],l[2],{who:l[0],q:false}) } }
     if(P.after) await u3anim(sc,P.after);
   }finally{ if(un) un() }
   await u3turn(sc); return sc }
@@ -452,6 +519,8 @@ function u3lines(L){ if(L.build) L.build(L,true); const out=[], add=(who,en,vi)=
   const pair=(p,who)=>{ if(p) add(who,p[0],p[1]) };
   for(const P of L.pages){ (P.say||[]).forEach(l=>add(l[0],l[1],l[2])); ops(P.pre); ops(P.anim); ops(P.after);
     for(const d of P.do?(Array.isArray(P.do)?P.do:[P.do]):[]){ pair(d.cmd); ops(d.pre); ops(Array.isArray(d.then)?d.then:null); ops(d.done); pair(d.pr); if(d.pr&&d.pr[0].startsWith('You ')) pair(again(d.pr)); (d.end||[]).forEach(l=>add(l[0],l[1],l[2])); pair(d.ask); pair(d.first); pair(d.second);
+      if(d.k==='nghe'){ ops(d.q); const M=d.model?U3.WORD[d.model]:null; d.cards.forEach((a,i)=>{ const w=U3.WORD[a]; if(w&&!(d.snd&&d.snd[a])) add('C',w[0],w[1]); if(i!==d.ok){ const L=u3hearNo(d.kind,M,w||['',''],d.no&&d.no[i]); if(L) add('C',L[0],L[1]) } }) }
+      U3.toyLines(d,add,ops,pair);
       for(const R of d.rounds||[]){ pair(R.ask); pair(R.pr); if(R.pr&&R.pr[0].startsWith('You ')) pair(again(R.pr)); ops(R.pre); ops(R.then); (R.lab||[]).forEach(x=>pair(x)) }
       (d.lab||[]).forEach(x=>pair(x)); if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair(x));
       Object.values(d.each||{}).forEach(x=>add(x[2],x[0],x[1])); Object.values(d.then&&!Array.isArray(d.then)?d.then:{}).forEach(ops); Object.values(d.onPut||{}).forEach(ops); (d.thenStep||[]).forEach(ops); if(d.model) add(d.who,d.model[0],d.model[1]); if(d.k==='share'&&d.names) for(const m of [0,1]){ const J=u3shareLine(d.names,m); add('C',J[0],J[1]) } if(d.k==='mic'&&d.who&&d.model){ const J=u3likeLine(d.who); add('C',J[0],J[1]) } if(d.anim) ops(d.anim); if(d.k==='like') for(const it of d.items) add(d.who,d.frame[0].replace('{x}',it[1]),d.frame[1].replace('{x}',it[2])); if(d.onPick) ops(d.onPick) } }
@@ -470,10 +539,12 @@ function u3walk(L,all){ if(L.build) L.build(L,all); const pages=[];
       else if(d.k==='mic'){ pair('cmd',d.ask||U3.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U3.COMMON[5].slice(1)) }
       else if(d.k==='sign'){ pair('cmd',U3.SIGN[1]); act('tô chữ đầu của tên mình'); pair('praise',U3.SIGN[2]) }
       else if(d.k==='like'){ act('chọn một món (món nào cũng đúng)'); const it=d.items[0]; add('story',d.who,d.frame[0].replace('{x}',it[1]),d.frame[1].replace('{x}',it[2])); pair('cmd',U3.COMMON[3].slice(1)); act('nói vào micro'); pair('praise',U3.COMMON[5].slice(1)) }
-      else if(d.k==='name'){ pair('cmd',U3.NAMEASK); act('chọn tên'); pair('praise',['You found your name!','Con tìm ra tên mình rồi!']) }
+      else if(d.k==='nghe'){ ops(d.q); pair('cmd',d.ask); const M=d.model?U3.WORD[d.model]:null; d.cards.forEach((a,i)=>{ if(i!==d.ok) pair('react',u3hearNo(d.kind,M,U3.WORD[a]||['',''],d.no&&d.no[i])) }); act('nghe rồi kéo thẻ vào hộp'); ops(Array.isArray(d.then)?d.then:null); pair('praise',d.pr) }
+      else if(U3.OWN[d.k]){ U3.toyWalk(d,{add,ops,pair,act}) }
+      else if(d.k==='name'){ pair('cmd',(U3NAME[d.as]&&U3NAME[d.as].ask)||U3.NAMEASK); act('chọn tên'); pair('praise',['You found your name!','Con tìm ra tên mình rồi!']) }
       else { if(d.bad) (Array.isArray(d.bad)?[d.bad]:Object.values(d.bad)).forEach(x=>pair('react',x)); pair('react',d.first); pair('react',d.second);
         act({count:'chạm và đếm',drag:'kéo thả',share:'chia',trace:'di ngón tay',hold:'nhấn giữ',seq:'chạm hai bước',body:'làm ngoài màn hình',write:'tô chữ',draw:'vẽ rồi chạm dấu tích xanh'}[d.k]||d.k); Object.values(d.onPut||{}).forEach(o=>ops(o)); (d.thenStep||[]).forEach(o=>ops(o)); if(d.anim) ops(d.anim) }
-      if(Array.isArray(d.then)&&d.k!=='pick') ops(d.then); ops(d.done); if(d.k!=='pick') pair('praise',d.pr); (d.end||[]).forEach(l=>add('story',l[0],l[1],l[2])) }
+      if(Array.isArray(d.then)&&d.k!=='pick'&&d.k!=='nghe'&&!U3.OWN[d.k]) ops(d.then); ops(d.done); if(d.k!=='pick'&&d.k!=='nghe'&&!U3.OWN[d.k]) pair('praise',d.pr); (d.end||[]).forEach(l=>add('story',l[0],l[1],l[2])) }
     ops(P.after); act('lật trang'); pages.push({t:P.t,n:P.n||'',funny:!!P.funny,ev,kinds:(P.do?(Array.isArray(P.do)?P.do:[P.do]):[]).map(d=>d.k),sk:[...new Set((P.do?(Array.isArray(P.do)?P.do:[P.do]):[]).flatMap(d=>[d.sk,...(d.rounds||[]).map(R=>R.sk)]).filter(Boolean))]}) });
   const ev=[], R=U3.RW&&U3.RW[U3.L.indexOf(L)], bye=e=>(L.bye||[]).forEach(l=>e.push({k:'say',role:l[0]==='P'&&u3clean(l[1]).split(/\s+/).length<=4?'echo':'story',who:l[0],en:u3clean(l[1]),vi:u3clean(l[2])}));
   if(L.build&&all) L.build(L); if(L.clue) ev.push({k:'say',role:'story',who:'C',en:u3clean(L.clue[1]),vi:u3clean(L.clue[2])}); if(!R) bye(ev); ev.push({k:'act',what:'lật trang'});
@@ -552,19 +623,25 @@ async function u3reward(li,old){ const R=U3.RW[li], L=U3.L[li], P={t:'lam',n:R.n
 function u3whoSVG(n){ return u3art(n<=0?'do/pip-doi':n<4?'do/pip':n<8?'do/pip-yum':n<10?'do/pip-vui':'do/pip-no') }
 
 /* ---------------- home: the Clue Book and the chapters ---------------- */
-function u3home(){ document.body.classList.remove('dimbg','tcpage'); document.body.classList.add('u3'); const st=u3S(), n=U3.L.length, doneN=Object.keys(st.done).length, next=Math.min(n-1,[...Array(n).keys()].find(i=>!st.done[i])??n-1), open=U3.q.get('khoa')!=='1';
-  root.className='kid'; const name=S.child&&S.child.name||'';
-  root.innerHTML=SCENE+`<div class="u3home"><div class="u3top"><div class="u3title">${isVi()?'Thực đơn của Pip':'Pip’s Menu'}</div><span class="u3badge">Unit 3 · bản thử</span><div class="u3sp"></div>
-    <button class="u3btn ${isVi()?'':'on'}" id="u3en">English</button><button class="u3btn ${isVi()?'on':''}" id="u3vi">Tiếng Việt</button><a class="u3btn" href="duyet.html">Trang duyệt</a></div>
+const U3LOCK=`<b class="lk"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M13 19 v-6 a7 7 0 0 1 14 0 v6" fill="none" stroke="#3A1B49" stroke-width="4" stroke-linecap="round"/><rect x="8" y="18" width="24" height="18" rx="5" fill="#FFD21F" stroke="#3A1B49" stroke-width="3.5"/><circle cx="20" cy="27" r="3" fill="#3A1B49"/></svg></b>`;
+function u3homeMusic(){ const go=()=>{ try{ if(!RUN&&!AUTO){ ac(); Music.start(); Music.level(1) } }catch(e){} }; go(); root.addEventListener('pointerdown',go,{once:true}) }
+/* phiếu #29: ten plates on the picnic blanket fill up, one for each food Pip likes; the chapters open one after the other (as Unit 2, 28/12).
+   ?duyet=1: all open, with the reviewer's tools; ?mo=1: all open. */
+const U3PLATE=(art,i)=>`<svg viewBox="0 0 60 60"><ellipse cx="30" cy="33" rx="27" ry="24" fill="#fff" stroke="#3A1B49" stroke-width="2.6"/><ellipse cx="30" cy="33" rx="18" ry="16" fill="none" stroke="#E4DDEA" stroke-width="2"/>${art?art.replace(/^<svg/,'<svg x="13" y="14" width="34" height="34"'):`<text x="30" y="41" text-anchor="middle" font-family="Nunito,sans-serif" font-weight="900" font-size="20" fill="#CFC6D8">${i+1}</text>`}</svg>`;
+function u3home(){ document.body.classList.remove('dimbg','tcpage'); document.body.classList.add('u3'); const st=u3S(), n=U3.L.length, doneN=Object.keys(st.done).length, next=Math.min(n-1,[...Array(n).keys()].find(i=>!st.done[i])??n-1), DUYET=U3.q.get('duyet')==='1', open=DUYET||U3.q.get('mo')==='1';
+  root.className='kid'; const name=S.child&&S.child.name||'', locked=i=>!open&&i>next&&!st.done[i];
+  root.innerHTML=SCENE+`<div class="u3home"><div class="u3top"><div class="u3title">${isVi()?'Bữa tiệc mười món của Pip':'Pip’s Ten-Dish Feast'}</div><span class="u3badge">Unit 3</span><div class="u3sp"></div>
+    <button class="u3btn ${isVi()?'':'on'}" id="u3en">English</button><button class="u3btn ${isVi()?'on':''}" id="u3vi">Tiếng Việt</button><a class="u3btn" href="../hoc/" aria-label="Về trang các Unit">← Các Unit</a>${DUYET?'<a class="u3btn" href="duyet.html">Trang duyệt</a>':''}</div>
    <div class="u3book"><div class="u3left"><h3>${isVi()?'Pip thích ăn gì?':'What does Pip like?'}</h3><div class="u3who2">${u3whoSVG(Math.min(10,Math.max(...Object.keys(st.done).map(Number).map(x=>x+1),0)))}</div>
-     <div class="u3clues">${U3.L.slice(0,10).map((L,i)=>`<div class="u3clue ${st.done[i]?'got':''}">${st.done[i]&&L.clue?u3art(L.clue[0]):`<b>${i+1}</b>`}</div>`).join('')}</div></div>
-   <div class="u3right">${U3.L.map((L,i)=>`<button class="u3ch ${!open&&i>next?'lock':''} ${i===next?'next':''}" data-i="${i}" aria-label="${esc(L.en)}"><b class="n">${i}</b>${st.done[i]?'<b class="ok"></b>':''}<span class="pic">${u3art('nen/'+L.bg0).replace(/^<svg/,'<svg preserveAspectRatio="xMidYMid slice"')}</span><span class="lb">${esc(isVi()?L.vi:L.en)}</span></button>`).join('')}</div></div>
-   <div class="u3foot"><span>Bản thử để duyệt:</span><label>Tên bé <input id="u3name" value="${esc(name)}" maxlength="12"></label><label>Mở từ trang <select id="u3from"><option value="0">1</option></select></label><span id="u3note">Chạm một màn để chơi. Mọi màn đều mở.</span></div></div><div id="fx"></div>`;
+     <div class="u3clues u3plates">${U3.L.slice(0,10).map((L,i)=>`<div class="u3clue ${st.done[i]?'got':''}">${U3PLATE(st.done[i]&&L.clue?u3art(L.clue[0]):'',i)}</div>`).join('')}</div></div>
+   <div class="u3right">${U3.L.map((L,i)=>`<button class="u3ch ${locked(i)?'lock':''} ${i===next?'next':''}" data-i="${i}" aria-label="${esc(L.en)}"><b class="n">${i}</b>${st.done[i]?'<b class="ok"></b>':''}${locked(i)?U3LOCK:''}<span class="pic">${u3art('nen/'+L.bg0).replace(/^<svg/,'<svg preserveAspectRatio="xMidYMid slice"')}</span><span class="lb">${esc(isVi()?L.vi:L.en)}</span></button>`).join('')}</div></div>
+   <div class="u3foot"><label>Tên bé <input id="u3name" value="${esc(S.u3ask?'':name)}" maxlength="12" ${S.u3ask?'class="need" placeholder="Gõ tên bé"':''}></label><label${DUYET?'':' hidden'}>Mở từ trang <select id="u3from"><option value="0">1</option></select></label><span id="u3note">${open?'Chạm một màn để chơi. Mọi màn đều mở.':'Chơi xong một màn thì màn sau mở.'}</span></div></div><div id="fx"></div>`;
   const sel=$('#u3from'); sel.innerHTML=[...Array(20).keys()].map(i=>`<option value="${i}">${i+1}</option>`).join('');
   $('#u3en').onclick=()=>{ S.lang='en'; save(); u3home() }; $('#u3vi').onclick=()=>{ S.lang='vi'; save(); u3home() };
-  $('#u3name').onchange=e=>{ const v=e.target.value.trim(); if(v){ S.child={...(S.child||{}),name:v}; save() } };
-  root.querySelectorAll('.u3ch').forEach(b=>b.onclick=()=>{ const i=+b.dataset.i; if(b.classList.contains('lock')){ b.classList.add('nope'); setTimeout(()=>b.classList.remove('nope'),400); SFX.soft(); return } SFX.pop(); const f=Math.min(+sel.value||0,U3.L[i].pages.length-1); u3level(i,f) }) }
-function u3boot(){ if(!S.child){ S.child={name:U3.q.get('ten')||'Bin'}; S.consentMic=false } if(U3.q.get('ten')) S.child.name=U3.q.get('ten'); if(U3.q.get('lang')) S.lang=U3.q.get('lang')==='vi'?'vi':'en'; S.limitMin=0; if(U3.q.get('sai')) window.__autoWrong=+U3.q.get('sai'); if(U3.q.get('moi')==='1'){ S.u3=null; S.seenTouch={} } saveLocal();
+  $('#u3name').onchange=e=>{ const v=e.target.value.trim(); if(v){ S.child={...(S.child||{}),name:v}; S.u3ask=0; e.target.classList.remove('need'); save() } };
+  u3homeMusic();
+  root.querySelectorAll('.u3ch').forEach(b=>b.onclick=()=>{ const i=+b.dataset.i; if(b.classList.contains('lock')){ b.classList.add('nope'); setTimeout(()=>b.classList.remove('nope'),400); SFX.soft(); const nx=root.querySelector('.u3ch.next'); if(nx){ nx.classList.remove('u3hop'); void nx.offsetWidth; nx.classList.add('u3hop'); try{ Hand.moveTo(center(nx),450).then(()=>Hand.tap()).then(()=>Hand.hide()).catch(()=>{}) }catch(e){} } return } SFX.pop(); const f=Math.min(+sel.value||0,U3.L[i].pages.length-1); u3level(i,f) }) }
+function u3boot(){ if(!S.child){ S.child={name:U3.q.get('ten')||'Bin'}; S.consentMic=false; if(!U3.q.get('ten')) S.u3ask=1 } if(U3.q.get('ten')){ S.child.name=U3.q.get('ten'); S.u3ask=0 } if(U3.q.get('lang')) S.lang=U3.q.get('lang')==='vi'?'vi':'en'; S.limitMin=0; if(U3.q.get('sai')) window.__autoWrong=+U3.q.get('sai'); if(U3.q.get('moi')==='1'){ S.u3=null; S.seenTouch={} } saveLocal();
   window.__u3={L:U3.L,lines:u3lines,walk:u3walk,level:u3level,home:u3home,resolve:u3resolve}; onTurn();
   const m=U3.q.get('man'); if(m!=null&&U3.L[+m]){ const tr=(U3.q.get('trang')||'').split('-').map(x=>+x-1), go=()=>u3level(+m,isFinite(tr[0])&&tr[0]>=0?tr[0]:0,tr.length>1&&isFinite(tr[1])?tr[1]:(U3.q.get('trang')&&tr.length===1&&U3.q.get('mot')==='1'?tr[0]:null));
     if(AUTO||U3.q.get('ngay')==='1') go(); else { u3home(); const n=$('#u3note'); if(n) n.textContent='Chạm bất kỳ đâu để mở Màn '+m+'.'; addEventListener('pointerup',function f(){ removeEventListener('pointerup',f,true); go() },true) } }

@@ -40,3 +40,6 @@ do/mui-ten
 do/buom
 do/pip-tiec
 do/pip-tiec-ngu
+do/chuong
+do/xo-xeng
+do/mu

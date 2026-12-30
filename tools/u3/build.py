@@ -53,6 +53,7 @@ for p in sorted(glob.glob(os.path.join(ROOT, 'art', 'u3', '**', '*.svg'), recurs
 css = open(os.path.join(SRC, 'u3.css'), encoding='utf-8').read()
 js = [open(os.path.join(SRC, 'u3-may.js'), encoding='utf-8').read()]
 js.append(open(os.path.join(SRC, 'chu.js'), encoding='utf-8').read())   # the letters to trace
+js.append(open(os.path.join(SRC, 'u3-do-choi.js'), encoding='utf-8').read())   # phiếu #29: the main toy of each chapter
 for p in sorted(glob.glob(os.path.join(SRC, 'man-*.js'))): js.append(open(p, encoding='utf-8').read())
 js.append(open(os.path.join(SRC, 'tro-thuong.js'), encoding='utf-8').read())   # the reward game of each chapter
 js.append('u3boot();')
