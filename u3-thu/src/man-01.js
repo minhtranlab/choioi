@@ -1,57 +1,55 @@
-/* MÀN 1 · Sạp trái cây của cô Ba (The Fruit Stall)
-   ⭐ mặt số 6, 7 · ➕ chữ s: âm đầu và nét viết · 🔁 "What is this?" · tên trái cây · đếm 6–7 (U2) · âm đầu của từ (U2) · nét cong (U2) */
-/* Bố cục: sạp nằm ở dải giữa của nền (mái che sọc đỏ, kệ quả phía sau); các bạn, Pip và cô Ba đứng trên vỉa hè phía trước. Trang đếm và trang
-   tìm quả dùng nền mặt sạp nhìn gần (sap-ban): quả nằm trên mặt gỗ, cách nhau hơn 10,2%, không ai đứng chen; thẻ chọn ở trang này nằm dưới, trên mặt gỗ. */
-(()=>{ const TEAM=[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',36,4,{w:15}]], PIP=(art,x=53,w=17,o={})=>['Pip',x,4,{w,art:'do/'+art,...o}], BA=(art='co-ba',x=88)=>['CoBa',x,4,{w:17,art:'do/'+art}], PO=['Polly',70.5,4,{w:8}];
- const AX=[17,28.4,39.8,51.2,62.6,74], OX=[11.6,22.8,34,45.2,56.4,67.6,78.8];
- const LABN={6:['That is the number six.','Đó là số sáu.'],5:['That is the number five.','Đó là số năm.'],7:['That is the number seven.','Đó là số bảy.']};
-U3.L[1]={key:'sap-trai-cay',en:'The Fruit Stall',vi:'Sạp trái cây của cô Ba',bg0:'sap-trai-cay',
- clue:['do/nho','Card two: Pip likes grapes!','Thẻ số hai: Pip thích nho!'],
- bye:[['C','Quick! Follow the orange into the market!','Nhanh lên! Mình đuổi theo quả cam vào chợ nào!']],
+/* MÀN 1 · Sạp trái cây cô Ba · "Bảng số bị cắn" (The Bitten Signs) · phiếu #29, bản 4 của docs/u3/nang-cap/thiet-ke.md
+   ⭐ mặt số 6, 7 · ➕ chữ s: âm đầu và nét viết · 🔁 "What is this?" · tên trái cây · đếm 6–7 (U2) · âm đầu của từ (U2) · nét cong (U2)
+   Đồ chơi chính: MÁNG TRƯỢT CÓ CẦN GẠT (chute), năm máng 3–7. Trục trặc: Pip cắn mất góc bảng 6 và bảng 7. Món 2: nho. */
+(()=>{ const TEAM=[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',36,4,{w:15}]], PIP=(art,x=53,w=9,o={})=>['Pip',x,4,{w,art:'do/'+art,...o}], BA=(art='co-ba',x=88,w=17)=>['CoBa',x,4,{w,art:'do/'+art}], PO=['Polly',80,4,{w:8}];   // (Polly comes flying in the comedy scenes)
+ const WAG=[['art','pip','do/pip-vui'],['par',[['cls','pip','u3wig',1300],['sfx','giggle'],['burst','pip']]]];
+ const FUN=[['may1','do/may',20,76,15,{cls:'u3drift',on:'nen',z:0}],['meo','do/meo',73,4,7,{fun:'meo',on:'nen'}],['cg','do/chuong-gio',96,58,4.4,{fun:'ting',cls:'u3hang',on:'nen',z:1}],['can','do/can-dia',76,4,7,{fun:'ting',on:'nen'}]];
+ const FUNP=[['may1','do/may',30,80,13,{cls:'u3drift',on:'nen',z:0}]];
+ const GIO=['gio','do/gio-may',50,3,24,{on:'nen'}];
+U3.L[1]={key:'sap-trai-cay',en:'The Bitten Signs',vi:'Bảng số bị cắn',bg0:'sap-trai-cay',
+ clue:['do/nho','Plate two: grapes for Pip!','Đĩa số hai: nho cho Pip!'],
+ bye:[['C','After that orange, into the market!','Đuổi theo quả cam, vào chợ nào!']],
  pages:[
- {t:'doc',n:'Tới sạp trái cây của cô Ba',bg:'sap-trai-cay',go:1,cast:[...TEAM,PIP('pip-o'),PO,BA('co-ba-vay')],
-  say:[['C','Here is Miss Ba’s fruit stall.','Đây là sạp trái cây của cô Ba.'],['CoBa','Good morning, little friends!','Chào các con!']]},
- {t:'lam',n:'Mới: đếm 6 quả táo, gặp số 6',bg:'sap-ban',cast:[],props:[...AX.map((x,i)=>['a'+(i+1),'do/tao',x,9,8.4,{on:'nen'}]),['b6','bang:6',90,8,12,{hide:1,on:'nen'}]],
-  do:{k:'count',ids:AX.map((x,i)=>'a'+(i+1)),sk:'L2.M.NUM.06',c:'count:6',cmd:['How many apples? Tap each one, and count!','Có mấy quả táo? Con chạm vào từng quả và đếm nhé!'],done:[['show','b6'],['sfx','ding']],
-   pr:['You touched each one, and counted six apples!','Con chạm từng quả và đếm được sáu quả táo!'],end:[['CoBa','Six apples: this is the number *six*.','Sáu quả táo: đây là số *sáu*.']]}},
- {t:'lam',n:'Mới: đếm 7 quả cam, gặp số 7',props:[...OX.map((x,i)=>['o'+(i+1),'do/cam',x,9,8.2,{on:'nen'}]),['b7','bang:7',92,8,12,{hide:1,on:'nen'}]],
-  do:{k:'count',ids:OX.map((x,i)=>'o'+(i+1)),sk:'L2.M.NUM.06',c:'count:7',cmd:['How many oranges? Tap each one, and count!','Có mấy quả cam? Con chạm vào từng quả và đếm nhé!'],done:[['show','b7'],['sfx','ding']],
-   pr:['You touched each one, and counted seven oranges!','Con chạm từng quả và đếm được bảy quả cam!'],end:[['CoBa','Seven oranges: this is the number *seven*.','Bảy quả cam: đây là số *bảy*.']]}},
- {t:'lam',n:'Mới: tìm số 6, số 7',props:[['b6','bang:6',30,8,13,{on:'nen'}],['a1','do/tao',17,9,8.4,{on:'nen'}],['b7','bang:7',70,8,13,{on:'nen'}],['o1','do/cam',83,9,8.2,{on:'nen'}]],
-  do:{k:'pick',cards:[['num:6'],['num:5'],['num:7']],rowAt:'top',ok:0,sk:'L2.M.NUM.07',lab:[LABN[6],LABN[5],LABN[7]],rounds:[
-   {ok:0,c:'numeral:6',ask:['Six apples for Pip. Find the number six!','Sáu quả táo cho Pip. Con tìm số sáu nhé!'],pr:['You found the number six!','Con tìm ra số sáu rồi!']},
-   {ok:2,c:'numeral:7',ask:['Now find the number seven!','Giờ con tìm số bảy nhé!'],pr:['You found the number seven!','Con tìm ra số bảy rồi!']}]}},
- {t:'doc',n:'Pip thấy một quả lạ',bg:'sap-trai-cay',cast:[...TEAM,PIP('pip-o'),PO,BA()],props:[['tl','do/thanh-long',62,8.6,6.6,{z:4,on:'pip'}]],
-  say:[['C','Pip finds a pink fruit with green tips.','Pip thấy một quả màu hồng có tai xanh.'],['Lam','I don’t know this one!','Mình không biết quả này!']]},
- {t:'lam',n:'Ôn: bé hỏi cô Ba "What is this?"',say:[['Na','What is this?','“What is this?”']],
-  do:{k:'mic',who:'Na',model:['What is this?','“What is this?”'],kws:['what','this'],x:50,b:66,sk:'L2.E.LS.05',end:[['CoBa','It is a dragon fruit!','Đó là quả thanh long, “dragon fruit”!']]}},
- {t:'lam',n:'Ôn: tìm quả cô Ba gọi tên',bg:'sap-ban',cast:[],props:[['tao','do/tao',14,9,8.4,{on:'nen'}],['chuoi','do/chuoi',32,9,11,{on:'nen'}],['cam','do/cam',50,9,8.2,{on:'nen'}],['nho','do/nho',68,9,8.2,{on:'nen'}],['tl','do/thanh-long',86,9,8.4,{on:'nen'}]],
-  do:{k:'pick',opts:['tao','chuoi','cam','nho','tl'],sk:'L2.W.FOOD.01',lab:[['That is an apple.','Đó là quả táo.'],['That is a banana.','Đó là quả chuối.'],['That is an orange.','Đó là quả cam.'],['Those are grapes.','Đó là chùm nho.'],['That is a dragon fruit.','Đó là quả thanh long.']],rounds:[
-   {ok:'nho',c:'grapes',ask:['Miss Ba calls: grapes! Tap the grapes.','Cô Ba gọi: nho! Con chạm vào chùm nho nhé.'],pr:['You found the grapes!','Con tìm ra chùm nho rồi!']},
-   {ok:'tao',c:'apple',ask:['Now tap the apple!','Giờ con chạm vào quả táo nhé!'],pr:['You found the apple!','Con tìm ra quả táo rồi!']}]}},
- {t:'lam',n:'Ôn: âm đầu (sun, six)',props:[['mt','do/the-mat-troi',50,8,17,{on:'nen'}]],
-  do:{k:'pick',cards:[['num:6'],['do/tao']],rowAt:'top',ok:0,sk:'L2.E.PH.06',c:'first:s',ask:['Which one starts like sun: six, or apple?','Từ nào bắt đầu giống “sun”: “six”, hay “apple”?'],
-   lab:[null,['Apple starts like ant.','“Apple” bắt đầu giống “ant”.']],pr:['You heard it: sun and six start the same!','Con nghe ra rồi: “sun” và “six” bắt đầu giống nhau!']}},
- {t:'xem',n:'Mới phụ: cô Ba viết chữ s lên bảng',bg:'sap-trai-cay',cast:[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],BA('co-ba-dua',40),['Polly',93,4,{w:8,dir:'trai'}]],props:[['bd','do/bang-den',70,4,30],['s','chu:s',70,16,13,{hide:1,z:4,on:'bd',cls:'u3phan'}]],
-  anim:[['say','CoBa','I write my signs with chalk.','Cô viết bảng giá bằng phấn.'],['sfx','tick'],['show','s'],['wait',400],['say','C','Sun, six, seven: they all start with this letter, *s*.','“Sun”, “six”, “seven”: các từ này đều bắt đầu bằng chữ này, chữ “s”.'],['cls','s','u3hop',900]]},
- {t:'lam',n:'Mới phụ: từ nào bắt đầu bằng chữ s',props:[['bd','do/bang-den',70,4,30],['s','chu:s',70,16,13,{z:4,on:'bd',cls:'u3phan'}]],
-  do:[{k:'pick',cards:[['do/tao'],['num:7']],rowAt:'top',ok:1,sk:'L2.E.PH.07',c:'s',ask:['Which one starts with this letter: apple, or seven?','Từ nào bắt đầu bằng chữ này: “apple”, hay “seven”?'],lab:[['Apple starts like ant.','“Apple” bắt đầu giống “ant”.'],null],pr:['You found it: seven starts with s!','Con tìm ra rồi: “seven” bắt đầu bằng chữ “s”!']},
-   {k:'pick',cards:[['do/mat-troi'],['do/chuoi']],rowAt:'top',ok:0,sk:'L2.E.PH.07',c:'s',ask:['And now: sun, or banana?','Còn bây giờ: “sun”, hay “banana”?'],lab:[null,['Banana starts like ball.','“Banana” bắt đầu giống “ball”.']],pr:['You found it: sun starts with s!','Con tìm ra rồi: “sun” bắt đầu bằng chữ “s”!']}]},
- {t:'lam',n:'Ôn: nét cong (quả cam lăn trên sạp)',bg:'sap-ban',cast:[],props:[['cam','do/cam',10,18,8.2,{z:4,on:'*'}]],
-  do:{k:'trace',path:[[10,76],[24,84],[38,76],[52,68],[66,76],[80,84],[91,78]],mover:'cam',dy:-6,col:'#FF9F1C',sk:'L2.E.WR.03',c:'curve',cmd:['One orange rolls along the stall. Move your finger along the curvy line!','Một quả cam lăn trên mặt sạp. Con di ngón tay theo đường cong nhé!'],
+ {t:'doc',n:'Tới sạp cô Ba: sạp có máng trượt và bảng số',bg:'sap-trai-cay',go:1,cast:[...TEAM,PIP('pip-doi',48),PO,BA('co-ba-vay',92)],props:[FUN[0],FUN[2],['b6','bang:6',60,4,7,{on:'nen'}],['b7','bang:7',69,4,7,{on:'nen'}]],
+  say:[['CoBa','Hello, children: my fruit slides down the chutes!','Chào các con: trái cây của cô trượt xuống theo máng đấy!'],['Na','We need fruit for Pip, please!','Tụi con cần trái cây cho Pip ạ!']]},
+ {t:'xem',n:'Trò lặp "Not food!": Pip cắn bảng số 6 và 7',funny:1,cast:[...TEAM,PIP('pip',48),PO,BA('co-ba',92)],props:[FUN[0],FUN[2],['b6','bang:6',60,4,7,{on:'nen'}],['b7','bang:7',69,4,7,{on:'nen'}]],
+  anim:[['say','C','Pip sees the number signs: they look like cookies!','Pip thấy mấy cái bảng số: trông giống bánh quy quá!'],['sfx','sniff'],['art','pip','do/pip-ha'],['par',[['sfx','crunch'],['cls','pip','u3chew',700],['art','b6','do/bang-can-6']]],['mv','pip',53,4,250],
+   ['par',[['sfx','crunch'],['cls','pip','u3chew',700],['art','b7','do/bang-can-7']]],['par',[['art','pip','do/pip-chua'],['sfx','bleh'],['cls','pip','u3shake',700],['art','coba','do/co-ba-o']]],
+   ['par',[['fly','polly',64,22,300,4],['say','P','Not food! Not food!','Không phải đồ ăn! Không phải đồ ăn!']]],['fly','polly',80,4,300,3],['say','CoBa','Oh no: which chute is six, and which is seven?','Ôi: máng nào là sáu, máng nào là bảy đây?']]},
+ {t:'lam',n:'Ôn: nét cong (quả cam lăn trên máng cong)',bg:'sap-ban',cast:[],props:[['cam','do/cam',10,18,8.2,{z:4,on:'*'}]],
+  do:{k:'trace',path:[[10,76],[24,84],[38,76],[52,68],[66,76],[80,84],[91,78]],mover:'cam',dy:-6,col:'#FF9F1C',sk:'L2.E.WR.03',c:'curve',cmd:['An orange rolls down a curvy chute. Move your finger along the line!','Một quả cam lăn trên cái máng cong. Con di ngón tay theo đường cong nhé!'],
    pr:['You drew a curvy line, all the way!','Con vẽ được đường cong tới tận cuối rồi!']}},
- {t:'lam',n:'Mới phụ: viết chữ s',bg:'via-he-tron',cast:[['Polly',93,4,{w:8,dir:'trai'}]],props:[['bd','do/bang-den',48,3,64]],
+ {t:'lam',n:'Mới: kéo cần chưa có bảng, đếm 6 quả táo, rồi 7 quả cam',bg:'via-he-tron',cast:[],props:[...FUNP],
+  do:{k:'chute',levers:[[6,'do/tao',1],[7,'do/cam',1]],sk:'L2.M.NUM.07',rounds:[
+   {pull:0,count:1,ask:['How many apples are in this chute? Pull the lever, then tap each apple, and count!','Máng này có mấy quả táo? Con kéo cần xuống, rồi chạm vào từng quả và đếm nhé!'],pr:['You counted six apples!','Con đếm được sáu quả táo!']},
+   {pull:1,count:1,ask:['Now the oranges. Pull the lever, then tap each orange, and count!','Giờ tới cam. Con kéo cần xuống, rồi chạm vào từng quả và đếm nhé!'],pr:['You counted seven oranges!','Con đếm được bảy quả cam!']}]}},
+ {t:'lam',n:'Mới: ráp hai mảnh bìa bị cắn vào bảng 6 và bảng 7',cast:[BA('co-ba-dua',90,15)],props:[...FUNP,['b6','do/bang-can-6',30,24,17,{on:'nen'}],['b7','do/bang-can-7',58,24,17,{on:'nen'}],['m7','do/manh-7',34,5,7,{z:5,on:'*'}],['m6','do/manh-6',58,5,7,{z:5,on:'*'}]],
+  say:[['CoBa','This is the number *six*, and this is the number *seven*.','Đây là số sáu, “six”, còn đây là số bảy, “seven”.']],
+  do:{k:'drag',items:[['m6','b6'],['m7','b7']],at:{m6:[34.64,35.04],m7:[62.64,35.04]},zIn:6,sk:'L2.M.NUM.07',c:'numeral:6-7',cmd:['Put each bitten piece back on its sign!','Con ráp mỗi mảnh bị cắn về đúng bảng của nó nhé!'],bad:['Look at the shape of the number.','Con nhìn hình con số nhé.'],
+   pr:['You mended the six and the seven!','Con ráp lại số sáu và số bảy rồi!']}},
+ {t:'lam',n:'Mới: máng trượt A (sáu quả táo, bảy quả cam)',cast:[],props:[...FUNP,['mgio','do/gio-may',50,3,24,{on:'nen',hide:0}]],
+  do:{k:'chute',levers:[[3,'do/chanh'],[6,'do/tao'],[5,'do/xoai'],[7,'do/cam'],[4,'do/chuoi']],sk:'L2.M.NUM.07',rounds:[
+   {ok:6,ask:['Six apples for Na! Pull the lever with the number six.','Sáu quả táo cho Na! Con kéo cái cần có số sáu nhé.'],pr:['You found the number six!','Con tìm ra số sáu rồi!']},
+   {ok:7,ask:['Seven oranges for Ben! Pull the lever with the number seven.','Bảy quả cam cho Ben! Con kéo cái cần có số bảy nhé.'],pr:['You found the number seven!','Con tìm ra số bảy rồi!']}]}},
+ {t:'lam',n:'Ôn: Pip chỉ quả thanh long, bé hỏi "What is this?"',bg:'sap-trai-cay',cast:[['Ben',22,4,{w:15}],PIP('pip-o',40),BA('co-ba')],props:[...FUN.slice(0,3),['tl','do/thanh-long',54,5,8,{on:'nen'}],['hoi','do/bong-hoi',42,22,8,{z:9,on:'*'}]],
+  do:[{k:'tap',ids:['hoi'],cmd:['Pip does not know this fruit. Tap the question mark!','Pip không biết quả này. Con chạm vào dấu hỏi nhé!'],then:{hoi:[['hide','hoi'],['say','Ben','What is this?','“What is this?”']]}},
+   {k:'mic',who:'Ben',model:['What is this?','“What is this?”'],kws:['what','this'],x:40,b:66,sk:'L2.E.LS.05',end:[['CoBa','It is a dragon fruit!','Quả thanh long: “dragon fruit”!']]}]},
+ {t:'xem',n:'Cảnh hài: "quả xoài" thứ bảy chớp mắt, Polly đang ngủ trong rổ',funny:1,bg:'sap-ban',cast:[BA('co-ba',90,15),['Polly',66,13,{w:8,hide:1,on:'ro'}]],props:[['ro','do/gio-may',42,6,62,{on:'nen'}],...[0,1,2,3,4,5].map(i=>['x'+i,'do/xoai-xanh',18+i*8,14,8.4,{z:4,on:'ro'}]),['x6','do/xoai-xanh',66,14,8.4,{z:5,on:'ro'}]],
+  anim:[['say','CoBa','Six green mangoes… and one more makes seven.','Sáu quả xoài xanh… thêm một quả nữa là bảy.'],['cls','x6','u3hop',700],['wait',400],['par',[['sfx','tweet'],['hide','x6'],['show','polly'],['art','coba','do/co-ba-o']]],['cls','polly','u3hop',900],
+   ['say','P','Seven! Seven!','“Seven”! “Seven”!'],['par',[['sfx','giggle'],['fly','polly',74,30,500,8]]]]},
+ {t:'lam',n:'Mới: máng trượt B (cần đổi chỗ; chuối, táo, rồi bảy quả nho cho Pip)',bg:'via-he-tron',cast:[PIP('pip-doi',6,8)],props:[...FUNP,GIO],
+  do:{k:'chute',mix:1,levers:[[5,'do/tao'],[6,'do/chuoi'],[3,'do/cam'],[7,'do/nho-1'],[4,'do/xoai']],sk:'L2.M.NUM.07',rounds:[
+   {ok:6,ask:['Six bananas for Lam! Find the number six.','Sáu quả chuối cho Lam! Con tìm số sáu nhé.'],pr:['You found six bananas!','Con tìm ra sáu quả chuối rồi!']},
+   {ok:5,ask:['Miss Ba moved the chutes! Five apples for Polly.','Cô Ba đổi chỗ mấy cái máng rồi! Năm quả táo cho Polly.'],pr:['You found five apples!','Con tìm ra năm quả táo rồi!']},
+   {ok:7,ask:['And seven grapes for Pip! Find the number seven.','Còn bảy quả nho cho Pip! Con tìm số bảy nhé.'],pr:['You found seven grapes!','Con tìm ra bảy quả nho rồi!'],then:[...WAG,['say','Na','Pip wags his tail: Pip likes grapes!','Pip quẫy đuôi kìa: Pip thích nho!']]}]}},
+ {t:'lam',n:'Mới phụ: âm s (thẻ nào bắt đầu giống "sun")',cast:[BA('co-ba-dua',92,14)],props:[...FUNP,['chs','chu:s',9,40,12,{on:'*'}]],
+  say:[['CoBa','Six, seven and sun start with this letter: *s*.','“Six”, “seven” và “sun” bắt đầu bằng chữ này: “s”.']],
+  do:{k:'nghe',kind:'start',model:'do/mat-troi',box:'do/gio',cards:['do/tat','do/tao','do/mu'],ok:0,sk:'L2.E.PH.07',c:'s',ask:['Tap the cards, and put the one that starts like *sun* in the basket!','Con chạm vào các thẻ để nghe, rồi bỏ vào giỏ thẻ nào bắt đầu giống “sun” nhé!'],pr:['You heard it: sun and sock start the same!','Con nghe ra rồi: “sun” và “sock” bắt đầu giống nhau!']}},
+ {t:'lam',n:'Mới phụ: viết chữ s bằng phấn lên bảng giá',cast:[['Polly',93,4,{w:8,dir:'trai'}]],props:[['bd','do/bang-den',48,3,64]],
   do:{k:'write',ch:'s',at:[48,54],size:.96,sk:'L2.E.WR.06',c:'write:s',cmd:['Help Miss Ba write the letter s. Start at the green dot!','Con giúp cô Ba viết chữ “s” nhé. Bắt đầu từ chấm xanh!'],pr:['You wrote the letter s!','Con viết được chữ “s” rồi!'],
    end:[['P','S for six! S for seven!','“S” của “six”! “S” của “seven”!']]}},
- {t:'xem',n:'Cảnh hài: quả xoài thứ bảy biết chớp mắt',funny:1,bg:'sap-ban',cast:[['Polly',79,9,{w:8,pose:'dung',dir:'trai',on:'nen'}]],props:[...[0,1,2,3,4,5].map(i=>['x'+(i+1),'do/xoai-xanh',13+i*11,9,9.4,{on:'nen'}])],
-  anim:[['say','CoBa','Let me count my green mangoes.','Để cô đếm xoài xanh nào.'],...[1,2,3,4,5,6].flatMap(n=>[['par',[['cls','x'+n,'u3hop',400],['num',n],['sfx','tick']]],['wait',330]]),['par',[['cls','polly','u3hop',500],['num',7],['sfx','tick']]],['wait',500],
-   ['say','P','Hello! Hello!','Xin chào! Xin chào!'],['par',[['sfx','giggle'],['fly','polly',79,24,300,4]]],['fly','polly',92,9,400,6],['say','CoBa','Number seven is a parrot!','Số bảy là một bạn vẹt!'],['num',null]]},
- {t:'lam',n:'Khoe: bảng nào có số 7',bg:'sap-trai-cay',cast:[PIP('pip-ha',13),['Ben',91,4,{w:15,dir:'trai'}]],props:[['s5','bang:5',36,5,11.4],['s7','bang:7',52,5,11.4],['s6','bang:6',68,5,11.4],['nho','do/nho',26,5,7.4,{hide:1}]],
-  do:{k:'pick',opts:['s5','s7','s6'],ok:'s7',sk:'L2.M.NUM.07',c:'numeral:7',ask:['Seven grapes for Pip. Tap the sign with the number seven!','Bảy quả nho cho Pip. Con chạm vào bảng có số bảy nhé!'],lab:[LABN[5],null,LABN[6]],
-   pr:['You found the number seven!','Con tìm ra số bảy rồi!'],then:[['show','nho'],['wait',350],['mv','nho',18,14,420,{arc:6}],['par',[['sfx','munch'],['hide','nho'],['art','pip','do/pip-an'],['cls','pip','u3chew',1200]]],['wait',700],['art','pip','do/pip-yum']],
-   end:[['Ben','Pip likes grapes! Card two for the menu.','Pip thích nho! Thẻ số hai của thực đơn đây.']]}},
- {t:'xem',n:'Một quả cam lăn vào chợ',cast:[...TEAM,PIP('pip-yum'),PO,BA()],props:[['cam','do/cam',64,37,5.4,{z:4,on:'nen'}]],
-  anim:[['say','C','One orange rolls off the stall…','Một quả cam lăn khỏi sạp…'],['mv','cam',76,5,520,{ease:'ease-in'}],['sfx','thump'],['par',[['mv','cam',112,5,1100,{ease:'linear'}],['rot','cam',540,1100],['face','lam','surprised'],['face','na','surprised'],['art','pip','do/pip-o'],['art','coba','do/co-ba-o']]],
-   ['say','Lam','After it, into the market!','Đuổi theo nó vào chợ nào!']]},
- U3.signPage([['Ben',9,4,{w:15}],['Na',23,4,{w:15,dir:'phai'}],PIP('pip',82,17)],{bg:'via-he-tron'}),
+ U3.signPage([['Ben',9,4,{w:15}],['Na',23,4,{w:15,dir:'phai'}],PIP('pip',82,9)],{bg:'via-he-tron'}),
+ {t:'doc',n:'Kết: món 2 là nho; một quả cam lăn vào chợ',bg:'sap-trai-cay',cast:[...TEAM,PIP('pip-yum'),BA('co-ba-vay')],props:[...FUN.slice(0,3),['cam','do/cam',60,4,6,{on:'nen'}]],
+  pre:[['par',[['mv','cam',104,4,1400,{ease:'ease-in'}],['rot','cam',720,1400]]]],
+  say:[['C','Two foods for the feast: bananas and grapes.','Hai món cho bữa tiệc rồi: chuối và nho.'],['Lam','Look, an orange is rolling away!','Nhìn kìa, một quả cam đang lăn mất!']]},
 ]}; })();

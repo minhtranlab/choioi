@@ -12,7 +12,7 @@ In ra cho từng trang có câu hỏi: số cú bấm bừa để qua, số lầ
 import argparse, json, os, random, socket, subprocess, sys, time
 from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ap = argparse.ArgumentParser(); ap.add_argument('--levels', default='10,6,7,8'); ap.add_argument('--lan', type=int, default=2); ap.add_argument('--toc', type=float, default=.3); ap.add_argument('--seed', type=int, default=28); ap.add_argument('--out', default='/tmp/u3-bam-bua.json'); A = ap.parse_args()
+ap = argparse.ArgumentParser(); ap.add_argument('--levels', default='10,6,7,8'); ap.add_argument('--lan', type=int, default=2); ap.add_argument('--toc', type=float, default=.3); ap.add_argument('--seed', type=int, default=28); ap.add_argument('--out', default='/tmp/u3-bam-bua.json'); ap.add_argument('--them', default='', help='thêm vào địa chỉ, vd. trang=4-10 (bỏ các trang tô chữ: máy bấm bừa không biết di ngón tay)'); A = ap.parse_args()
 random.seed(A.seed)
 s = socket.socket(); s.bind(('127.0.0.1', 0)); port = s.getsockname()[1]; s.close()
 srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(port), '--bind', '127.0.0.1'], cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL); time.sleep(1)
@@ -31,9 +31,9 @@ try:
         for li in [int(x) for x in A.levels.split(',')]:
             for lan in range(A.lan):
                 pg = br.new_context(viewport={'width': 1180, 'height': 740}, has_touch=True).new_page(); errs = []; pg.on('pageerror', lambda e: errs.append(str(e)))
-                pg.goto(f'http://127.0.0.1:{port}/u3-thu/index.html?man={li}&ten=Na&moi=1&ngay=1&thuong=0' + ('&tram=all' if li == 10 else ''))
+                pg.goto(f'http://127.0.0.1:{port}/u3-thu/index.html?man={li}&ten=Na&moi=1&ngay=1&thuong=0' + ('&tram=all' if li == 10 else '') + ('&' + A.them if A.them else ''))
                 pg.evaluate(f"()=>{{ SPEED={A.toc}; window.__vrate={1 / A.toc}; window.__u3mute=1 }}"); t0 = time.time(); taps = {}
-                while time.time() - t0 < 420:
+                while time.time() - t0 < 300:
                     st = pg.evaluate("()=>({done:window.__u3done||0,pg:RUN&&RUN.u3?RUN.u3.pg:-1})")
                     if st['done']: break
                     k = pg.evaluate(PICK, random.random())

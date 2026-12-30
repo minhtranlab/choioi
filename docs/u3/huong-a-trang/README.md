@@ -28,7 +28,7 @@ Các file trong thư mục này do `tools/u3/xuat.py` viết ra từ chính dữ
 | Màn | Tên | Số trang (Đọc / Xem / Làm) | Học gì | File |
 |---|---|---|---|---|
 | 0 | Bụng Pip sôi · Pip’s Tummy Rumbles | 13 (3 / 2 / 8) | ⭐ hỏi "What is this?" · 🟡 apple, banana, orange, grapes · 🔁 đếm 10 đồ vật (U2) · nếm bằng lưỡi (U2) · mặt số 1–5 (U1) · vui/buồn (U1) · tìm tên mình (U2) | [man-00-san-choi.md](man-00-san-choi.md) |
-| 1 | Sạp trái cây của cô Ba · The Fruit Stall | 16 (2 / 3 / 11) | ⭐ mặt số 6, 7 · ➕ chữ s: âm đầu và nét viết · 🔁 "What is this?" · tên trái cây · đếm 6–7 (U2) · âm đầu của từ (U2) · nét cong (U2) | [man-01-sap-trai-cay.md](man-01-sap-trai-cay.md) |
+| 1 | Bảng số bị cắn · The Bitten Signs | 13 (2 / 2 / 9) | ⭐ mặt số 6, 7 · ➕ chữ s: âm đầu và nét viết · 🔁 "What is this?" · tên trái cây · đếm 6–7 (U2) · âm đầu của từ (U2) · nét cong (U2) | [man-01-sap-trai-cay.md](man-01-sap-trai-cay.md) |
 | 2 | Trong chợ · Inside the Market | 15 (2 / 3 / 10) | ⭐ xếp nhóm: fruit, vegetable, drinks · ➕ nói vật ở đâu · 🟡 carrot, milk, water, juice · 🔁 mặt số 6–7, bước tiếp số 8 · chữ s · bên cạnh/ở giữa/trước/sau (U2) · "They are all ___" (U1) · in/on/under (U1) | [man-02-trong-cho.md](man-02-trong-cho.md) |
 | 3 | Xe trái cây ở cổng chợ · The Fruit Cart | 15 (3 / 1 / 11) | ⭐ vị: sweet, sour, salty · ➕ chữ a: âm đầu và nét viết · 🔁 xếp nhóm · nói vật ở đâu · mặt số 8 · chữ s · việc nào dùng giác quan nào: ngửi, nếm (U2) · nét tròn (U2) | [man-03-xe-trai-cay.md](man-03-xe-trai-cay.md) |
 | 4 | Xe bánh mì của cô Năm · The Bread Cart | 15 (3 / 1 / 11) | ⭐ nhiều hơn, ít hơn, bằng nhau (ghép một–một) · 🟡 bread, egg · 🔁 vị · chữ a · bước tiếp: mặt số 9 · chia đều (U2) · nhìn nhanh 1–3 (U1) · "I feel ___" (U1) | [man-04-xe-banh-mi.md](man-04-xe-banh-mi.md) |
@@ -39,4 +39,4 @@ Các file trong thư mục này do `tools/u3/xuat.py` viết ra từ chính dữ
 | 9 | Dọn tiệc ở Sân chơi · Setting Up the Party | 16 (2 / 1 / 13) | ⭐ số liền trước, số liền sau (before, after) · ➕ vẽ rồi kể về tranh · 🔁 "Can I have ___, please?" · chữ p (lẫn s, a, t) · bằng nhau/ít hơn · xếp nhóm · nói vật ở đâu · vần (U2) · "I feel proud" | [man-09-don-tiec.md](man-09-don-tiec.md) |
 | 10 | Tiệc tối ở Sân chơi · Pip’s Party | 11 trang cố định + 2 trong 9 trạm theo dữ liệu | 4 trạm luôn có: số liền trước/liền sau · vẽ rồi kể · "Can I have ___, please?" · bốn chữ s a t p lẫn nhau. | [man-10-tiec-picnic.md](man-10-tiec-picnic.md) |
 
-Màn 0–9 cộng lại: 150 trang (26 Đọc, 17 Xem, 107 Làm).
+Màn 0–9 cộng lại: 147 trang (26 Đọc, 16 Xem, 105 Làm).

@@ -19,12 +19,14 @@ do('mu-rom-can', 60, 40, '<mask id="mkhat"><rect width="60" height="40" fill="#f
 # ---- Màn 1: bảng số bị cắn và hai mảnh
 def sign(n, bitten=False, piece=False):
     full = R(3, 3, 38, 32, '#FFF6E0', 7, 2.2) + T(22, 28.6, n, 26)
-    bite = 'M41 14 q-5 0 -6 5 q-5 0 -5 5 q-5 1 -4 6 q-3 2 -2 5 L41 35Z'
-    if piece: return f'<clipPath id="pc{n}"><path d="{bite}"/></clipPath><g clip-path="url(#pc{n})">{full}</g>' + L('M41 14 q-5 0 -6 5 q-5 0 -5 5 q-5 1 -4 6 q-3 2 -2 5', PL, 2)
-    if bitten: return R(19.6, 30, 4.8, 26, '#B5733E', 2, 1.6) + f'<mask id="mk{n}"><rect width="44" height="56" fill="#fff"/><path d="{bite}" fill="#000"/></mask><g mask="url(#mk{n})">{full}</g>' + L('M41 14 q-5 0 -6 5 q-5 0 -5 5 q-5 1 -4 6 q-3 2 -2 5', PL, 2)
+    # each sign has its own bite: round teeth on the six, a zigzag on the seven (the child can match the piece by its edge)
+    edge = 'M41 14 q-5 0 -6 5 q-5 0 -5 5 q-5 1 -4 6 q-3 2 -2 5' if n == 6 else 'M41 13 L33 17 L37 22 L29 25 L33 30 L26 35'
+    bite = edge + ' L41 35Z'
+    if piece: return f'<clipPath id="pc{n}"><path d="{bite}"/></clipPath><g clip-path="url(#pc{n})">{full}</g>' + L(edge, PL, 2)
+    if bitten: return R(19.6, 30, 4.8, 26, '#B5733E', 2, 1.6) + f'<mask id="mk{n}"><rect width="44" height="56" fill="#fff"/><path d="{bite}" fill="#000"/></mask><g mask="url(#mk{n})">{full}</g>' + L(edge, PL, 2)
     return R(19.6, 30, 4.8, 26, '#B5733E', 2, 1.6) + full
 for n in (6, 7):
-    do(f'bang-can-{n}', 44, 56, sign(n, bitten=True)); do(f'manh-{n}', 44, 56, sign(n, piece=True))
+    do(f'bang-can-{n}', 44, 56, sign(n, bitten=True)); put(f'do/manh-{n}', '25 12 18 24', sign(n, piece=True))   # the piece alone: a small picture, so its touch area does not lie over the sign
 do('gio-may', 60, 34, P('M4 8 H56 L50 30 Q30 35 10 30Z', '#E0A95F', 2.4) + L('M8 14 H52 M10 20 H50 M13 26 H47', '#B5733E', 1.6) + L('M16 8 V30 M30 8 V32 M44 8 V30', '#B5733E', 1.4))
 # ---- Màn 2: chổi lông gà, lông
 do('choi-long-ga', 30, 60, R(13, 30, 4, 28, '#B5733E', 2) + ''.join(P(f'M15 32 Q{x} 22 {x2} 4 Q{x3} 20 15 32Z', c, 1.6) for x, x2, x3, c in [(2, 4, 12, '#C96A3A'), (8, 12, 18, '#E08A4A'), (16, 20, 24, '#F2B56B'), (24, 27, 28, '#C96A3A')]))

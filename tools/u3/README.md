@@ -39,6 +39,31 @@ Cách viết một trang giống Unit 2 (`tools/u2/README.md`, mục "Thêm hay 
 | Luật chạm sai dồn dập | Trong việc `pick`, các cú chạm sai cách nhau dưới 1,5 giây (hoặc rơi vào lúc Chồi đang trả lời) chỉ tính một lần sai và nghe một câu; cú chạm đúng trong 0,7 giây ngay sau một cú chạm sai bị bỏ qua khi bé chưa sai đủ hai lần. Việc `drag` và `seq` dùng cùng cửa chặn. |
 | Giọng người lớn | `CoBa`, `DiSau`, `BacTu`, `CoNam`, `Me`: mỗi người một cao độ và tốc độ riêng của giọng máy (`U3V` trong `u3-may.js`). |
 
+## Đồ chơi chính (phiếu #29, 30/12/2026)
+
+Thiết kế: `docs/u3/nang-cap/thiet-ke.md` (bản 4), bảng chấm: `docs/u3/nang-cap/cham.md`. Mã: `u3-thu/src/u3-do-choi.js`, nối sau `u3-may.js` và `chu.js`. Mỗi đồ chơi là một việc `k` của trang Làm; dữ liệu mẫu cho từng việc nằm ngay trong `tools/test/u3_do_choi.py`.
+
+| Việc | Màn | Bé làm gì | Dữ liệu chính |
+|---|---|---|---|
+| `dig` | 0 | chà cát, chạm bong bóng dấu hỏi | `spots:[{id,ask,ans,tag,again}]`, `bub`, `tip` |
+| `chute` | 1 | kéo cần gạt máng trái cây | `levers:[[n,art,ẩn bảng?]]`, `rounds:[{ok}|{pull,count}]`, `mix` |
+| `toss` | 2 | vuốt hất (hoặc chạm món rồi chạm sọt) | `bins`, `items:[[id,sọt,[câu khi nhầm]]]` |
+| `shake` | 3 | kéo lọ lên đĩa, lắc ba cái, chạm bạn để mời ăn | `jars:[[id,vị]]`, `plate`, `food`, `rounds:[{who,want: vị | [hai vị]}]`, `re` |
+| `crack` | 4 | gõ hai cái vào trứng | `rings`, `eggs`, `guess`, `back`, `bell`, `tickle`, `extra`, `L` |
+| `squish` | 5 | ấn và giữ | `foods:[[id,kết cấu]]`, `cup`, `rounds:[{explore}|{want,need,to}]`, `words` |
+| `spin` | 6 | vuốt cho mâm quay một nấc | `dishes`, `seats`, `likes`, `re`, `rounds:[{explore}|{who}|{all}]` |
+| `scan` | 7 | `mode:'belt'`: bấm nút cho băng chạy, đập nút bíp · `mode:'key'`: bấm phím số | `rounds:[{n,packs,art}|{n,art,sneak,ask2}]` |
+| `keys` | nhiều màn | bấm đúng số trên mười phím 1–10 | `n`, `ask` |
+| `serve` | 8 | gõ chuông (bạn quên please) hoặc kéo món vào đĩa | `shelf`, `plate`, `bell`, `mum`, `said`, `rounds:[{who,want,ask,rude,fix}]` |
+| `seat` | 9 | kéo bạn đi dọc hàng đệm | `seats` (10 đệm, hình `dem:N`), `rounds:[{who,rel,n}]`, `read` |
+| `clap` | 10 | vỗ bàn tay đang sáng | `lines`, `per`, `lights` |
+
+- Lời của đồ chơi: mọi mảng `[en,vi]`, `[en,vi,who]`, `[who,en,vi]` hoặc lệnh `['say',…]` nằm trong bước làm đều được `u3lines` tìm thấy (`U3.toyScan`); câu ghép lúc chạy ("That is five.", "After six comes seven.") khai ở `U3.GEN`. Nhờ vậy `xuat.py` xuất đủ câu cho giọng thật.
+- Đồ chạm cho vui: thêm `{fun:'meo'}` vào một đồ vật của trang (bảng `U3.FUN`). Chuyển động nền: lớp `u3drift`, `u3sway`, `u3hang`, `u3bobb`; trang có `rain:1` thì có mưa.
+- Chép từ Unit 2: việc `nghe`, `name` có `as`, `hold` đã sửa, lệnh `music`, `u3goal`, mở màn theo thứ tự, `?duyet=1`, `?mo=1`.
+- Thử máy đồ chơi không cần màn nào dùng tới: `python3 tools/test/u3_do_choi.py --sai 0.5` (thêm `--cham --anh THƯ_MỤC` để chụp). Bé mệt bấm bừa: `python3 tools/test/u3_bam_bua.py --levels 0,1 --them trang=4-10`.
+- Hình thêm của phiếu #29: `tools/u3/ve_moi.py`.
+
 ## Việc còn lại cho giọng thật
 
 `voice/pending-unit3.json` có đủ câu của 11 màn, mỗi câu có `who`. Năm người lớn mới chưa có giọng trong `voice/tools/config.json`; `voice/tools/tao_giong.py` chưa đọc file `pending-unit3.json`. Tớ không sửa hai file đó để khỏi đụng chat Giọng; việc này ghi trong báo cáo.

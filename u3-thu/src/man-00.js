@@ -3,11 +3,11 @@
    Đồ chơi chính: ĐÀO CÁT (dig). Trục trặc: giỏ trái cây đổ, quả lấp dưới cát; Pip quẫy đuôi hất cát lấp lại quả chuối. Trò lặp: mũ rơm. Món 1: chuối. */
 (()=>{ const KIDS=[['Lam',8,4,{w:15}],['Na',22,4,{w:15}],['Ben',92,4,{w:15,dir:'trai'}]], PO=['Polly',78,4,{w:8}], PIP=(art,x=50,w=9,o={})=>['Pip',x,4,{w,art:'do/'+art,...o}];
  const WAG=[['art','pip','do/pip-vui'],['par',[['cls','pip','u3wig',1300],['sfx','giggle'],['burst','pip']]]];
- const FUN=[['may1','do/may',22,74,16,{cls:'u3drift',on:'nen',z:0}],['xd','do/xich-du',66,30,9,{fun:'ket',on:'nen',z:1}],['cs','do/chim-se',38,36,5,{fun:'chim',on:'nen',z:1}],['xo','do/xo-xeng',96,3,7,{fun:'xo',on:'nen'}]];
+ const FUN=[['may1','do/may',22,74,16,{cls:'u3drift',on:'nen',z:0}],['xd','do/xich-du',66,30,9,{fun:'ket',on:'nen',z:1}],['cs','do/chim-se',38,36,5,{fun:'chim',on:'nen',z:1}],['xo','do/xo-xeng',64,3,7,{fun:'xo',on:'nen'}]];
  const FUNP=[['may1','do/may',70,76,16,{cls:'u3drift',on:'nen',z:0}],['cs','do/chim-se',62,42,5,{fun:'chim',on:'nen',z:1}]];
  const DIGC=[['Ben',82,4,{w:13,dir:'trai'}],['Na',94,4,{w:13,dir:'trai'}],PIP('pip-o',10,8)], HOI=['hoi','do/bong-hoi',14,24,9,{hide:1,z:9,on:'*'}];
  const Q=['Ben','What is this?','“What is this?”'];
- const GX=[30,40,50,60,70], grape=i=>['g'+(i+1),'do/nho-1',GX[i%5],i<5?20:8,5.6,{z:4,on:'nen'}];
+ const GX=[30,40,50,60,70], grape=i=>['g'+(i+1),'do/nho-1',GX[i%5],i<5?23:8,5.6,{z:4,on:'nen'}];
 U3.L[0]={key:'san-choi',en:'Pip’s Tummy Rumbles',vi:'Bụng Pip sôi',bg0:'ho-cat',
  clue:['do/chuoi','Plate one: bananas for Pip!','Đĩa số một: chuối cho Pip!'],
  bye:[['C','The basket is empty, and Pip is still hungry. Off to the fruit stall!','Giỏ hết rồi mà Pip vẫn đói. Mình ra sạp trái cây nào!']],

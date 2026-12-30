@@ -1,80 +1,89 @@
-# Màn 1 · Sạp trái cây của cô Ba (The Fruit Stall)
+# Màn 1 · Bảng số bị cắn (The Bitten Signs)
 
 ⭐ mặt số 6, 7 · ➕ chữ s: âm đầu và nét viết · 🔁 "What is this?" · tên trái cây · đếm 6–7 (U2) · âm đầu của từ (U2) · nét cong (U2)
+Đồ chơi chính: MÁNG TRƯỢT CÓ CẦN GẠT (chute), năm máng 3–7. Trục trặc: Pip cắn mất góc bảng 6 và bảng 7. Món 2: nho.
 
-Thẻ món ăn cuối màn: “Card two: Pip likes grapes!” · *Thẻ số hai: Pip thích nho!*
+Thẻ món ăn cuối màn: “Plate two: grapes for Pip!” · *Đĩa số hai: nho cho Pip!*
 
-## Trang 1 · Đọc · Tới sạp trái cây của cô Ba
+## Trang 1 · Đọc · Tới sạp cô Ba: sạp có máng trượt và bảng số
 
-- **Chồi:** Here is Miss Ba’s fruit stall.  
-  *Đây là sạp trái cây của cô Ba.*
-- **Cô Ba:** Good morning, little friends!  
-  *Chào các con!*
+- **Cô Ba:** Hello, children: my fruit slides down the chutes!  
+  *Chào các con: trái cây của cô trượt xuống theo máng đấy!*
+- **Na:** We need fruit for Pip, please!  
+  *Tụi con cần trái cây cho Pip ạ!*
 - → **Bé lật trang.**
 
-## Trang 2 · Làm · Mới: đếm 6 quả táo, gặp số 6
-Kỹ năng: `L2.M.NUM.06`
+## Trang 2 · Xem · Trò lặp "Not food!": Pip cắn bảng số 6 và 7 · cảnh hài
 
-- **Chồi:** How many apples? Tap each one, and count!  
-  *Có mấy quả táo? Con chạm vào từng quả và đếm nhé!*
-- → **Bé chạm và đếm.**
-- Khen · **Chồi:** You touched each one, and counted six apples!  
-  *Con chạm từng quả và đếm được sáu quả táo!*
-- **Cô Ba:** Six apples: this is the number six.  
-  *Sáu quả táo: đây là số sáu.*
+- **Chồi:** Pip sees the number signs: they look like cookies!  
+  *Pip thấy mấy cái bảng số: trông giống bánh quy quá!*
+- **Polly:** Not food! Not food!  
+  *Không phải đồ ăn! Không phải đồ ăn!*
+- **Cô Ba:** Oh no: which chute is six, and which is seven?  
+  *Ôi: máng nào là sáu, máng nào là bảy đây?*
 - → **Bé lật trang.**
 
-## Trang 3 · Làm · Mới: đếm 7 quả cam, gặp số 7
-Kỹ năng: `L2.M.NUM.06`
+## Trang 3 · Làm · Ôn: nét cong (quả cam lăn trên máng cong)
+Kỹ năng: `L2.E.WR.03`
 
-- **Chồi:** How many oranges? Tap each one, and count!  
-  *Có mấy quả cam? Con chạm vào từng quả và đếm nhé!*
-- → **Bé chạm và đếm.**
-- Khen · **Chồi:** You touched each one, and counted seven oranges!  
-  *Con chạm từng quả và đếm được bảy quả cam!*
-- **Cô Ba:** Seven oranges: this is the number seven.  
-  *Bảy quả cam: đây là số bảy.*
+- **Chồi:** An orange rolls down a curvy chute. Move your finger along the line!  
+  *Một quả cam lăn trên cái máng cong. Con di ngón tay theo đường cong nhé!*
+- → **Bé di ngón tay.**
+- Khen · **Chồi:** You drew a curvy line, all the way!  
+  *Con vẽ được đường cong tới tận cuối rồi!*
 - → **Bé lật trang.**
 
-## Trang 4 · Làm · Mới: tìm số 6, số 7
+## Trang 4 · Làm · Mới: kéo cần chưa có bảng, đếm 6 quả táo, rồi 7 quả cam
 Kỹ năng: `L2.M.NUM.07`
 
-- **Chồi:** Six apples for Pip. Find the number six!  
-  *Sáu quả táo cho Pip. Con tìm số sáu nhé!*
-- Nếu chọn sai · **Chồi:** That is the number six.  
-  *Đó là số sáu.*
-- Nếu chọn sai · **Chồi:** That is the number five.  
-  *Đó là số năm.*
-- Nếu chọn sai · **Chồi:** That is the number seven.  
-  *Đó là số bảy.*
-- → **Bé chọn.**
+- **Chồi:** How many apples are in this chute? Pull the lever, then tap each apple, and count!  
+  *Máng này có mấy quả táo? Con kéo cần xuống, rồi chạm vào từng quả và đếm nhé!*
+- → **Bé kéo cần gạt.**
+- Khen · **Chồi:** You counted six apples!  
+  *Con đếm được sáu quả táo!*
+- **Chồi:** Now the oranges. Pull the lever, then tap each orange, and count!  
+  *Giờ tới cam. Con kéo cần xuống, rồi chạm vào từng quả và đếm nhé!*
+- → **Bé kéo cần gạt.**
+- Khen · **Chồi:** You counted seven oranges!  
+  *Con đếm được bảy quả cam!*
+- → **Bé lật trang.**
+
+## Trang 5 · Làm · Mới: ráp hai mảnh bìa bị cắn vào bảng 6 và bảng 7
+Kỹ năng: `L2.M.NUM.07`
+
+- **Cô Ba:** This is the number six, and this is the number seven.  
+  *Đây là số sáu, “six”, còn đây là số bảy, “seven”.*
+- **Chồi:** Put each bitten piece back on its sign!  
+  *Con ráp mỗi mảnh bị cắn về đúng bảng của nó nhé!*
+- Nếu chọn sai · **Chồi:** Look at the shape of the number.  
+  *Con nhìn hình con số nhé.*
+- → **Bé kéo thả.**
+- Khen · **Chồi:** You mended the six and the seven!  
+  *Con ráp lại số sáu và số bảy rồi!*
+- → **Bé lật trang.**
+
+## Trang 6 · Làm · Mới: máng trượt A (sáu quả táo, bảy quả cam)
+Kỹ năng: `L2.M.NUM.07`
+
+- **Chồi:** Six apples for Na! Pull the lever with the number six.  
+  *Sáu quả táo cho Na! Con kéo cái cần có số sáu nhé.*
+- → **Bé kéo cần gạt.**
 - Khen · **Chồi:** You found the number six!  
   *Con tìm ra số sáu rồi!*
-- **Chồi:** Now find the number seven!  
-  *Giờ con tìm số bảy nhé!*
-- Nếu chọn sai · **Chồi:** That is the number six.  
-  *Đó là số sáu.*
-- Nếu chọn sai · **Chồi:** That is the number five.  
-  *Đó là số năm.*
-- Nếu chọn sai · **Chồi:** That is the number seven.  
-  *Đó là số bảy.*
-- → **Bé chọn.**
+- **Chồi:** Seven oranges for Ben! Pull the lever with the number seven.  
+  *Bảy quả cam cho Ben! Con kéo cái cần có số bảy nhé.*
+- → **Bé kéo cần gạt.**
 - Khen · **Chồi:** You found the number seven!  
   *Con tìm ra số bảy rồi!*
 - → **Bé lật trang.**
 
-## Trang 5 · Đọc · Pip thấy một quả lạ
-
-- **Chồi:** Pip finds a pink fruit with green tips.  
-  *Pip thấy một quả màu hồng có tai xanh.*
-- **Lam:** I don’t know this one!  
-  *Mình không biết quả này!*
-- → **Bé lật trang.**
-
-## Trang 6 · Làm · Ôn: bé hỏi cô Ba "What is this?"
+## Trang 7 · Làm · Ôn: Pip chỉ quả thanh long, bé hỏi "What is this?"
 Kỹ năng: `L2.E.LS.05`
 
-- **Na:** What is this?  
+- **Chồi:** Pip does not know this fruit. Tap the question mark!  
+  *Pip không biết quả này. Con chạm vào dấu hỏi nhé!*
+- → **Bé chạm.**
+- **Ben:** What is this?  
   *“What is this?”*
 - **Chồi:** Tap the microphone, and say it!  
   *Con chạm vào micro rồi nói nhé!*
@@ -82,94 +91,56 @@ Kỹ năng: `L2.E.LS.05`
 - Khen · **Chồi:** Listen! That’s you!  
   *Nghe này, giọng của con đấy!*
 - **Cô Ba:** It is a dragon fruit!  
-  *Đó là quả thanh long, “dragon fruit”!*
+  *Quả thanh long: “dragon fruit”!*
 - → **Bé lật trang.**
 
-## Trang 7 · Làm · Ôn: tìm quả cô Ba gọi tên
-Kỹ năng: `L2.W.FOOD.01`
+## Trang 8 · Xem · Cảnh hài: "quả xoài" thứ bảy chớp mắt, Polly đang ngủ trong rổ · cảnh hài
 
-- **Chồi:** Miss Ba calls: grapes! Tap the grapes.  
-  *Cô Ba gọi: nho! Con chạm vào chùm nho nhé.*
-- Nếu chọn sai · **Chồi:** That is an apple.  
-  *Đó là quả táo.*
-- Nếu chọn sai · **Chồi:** That is a banana.  
-  *Đó là quả chuối.*
-- Nếu chọn sai · **Chồi:** That is an orange.  
-  *Đó là quả cam.*
-- Nếu chọn sai · **Chồi:** Those are grapes.  
-  *Đó là chùm nho.*
-- Nếu chọn sai · **Chồi:** That is a dragon fruit.  
-  *Đó là quả thanh long.*
-- → **Bé chọn.**
-- Khen · **Chồi:** You found the grapes!  
-  *Con tìm ra chùm nho rồi!*
-- **Chồi:** Now tap the apple!  
-  *Giờ con chạm vào quả táo nhé!*
-- Nếu chọn sai · **Chồi:** That is an apple.  
-  *Đó là quả táo.*
-- Nếu chọn sai · **Chồi:** That is a banana.  
-  *Đó là quả chuối.*
-- Nếu chọn sai · **Chồi:** That is an orange.  
-  *Đó là quả cam.*
-- Nếu chọn sai · **Chồi:** Those are grapes.  
-  *Đó là chùm nho.*
-- Nếu chọn sai · **Chồi:** That is a dragon fruit.  
-  *Đó là quả thanh long.*
-- → **Bé chọn.**
-- Khen · **Chồi:** You found the apple!  
-  *Con tìm ra quả táo rồi!*
+- **Cô Ba:** Six green mangoes… and one more makes seven.  
+  *Sáu quả xoài xanh… thêm một quả nữa là bảy.*
+- **Polly:** Seven! Seven!  
+  *“Seven”! “Seven”!*
 - → **Bé lật trang.**
 
-## Trang 8 · Làm · Ôn: âm đầu (sun, six)
-Kỹ năng: `L2.E.PH.06`
+## Trang 9 · Làm · Mới: máng trượt B (cần đổi chỗ; chuối, táo, rồi bảy quả nho cho Pip)
+Kỹ năng: `L2.M.NUM.07`
 
-- **Chồi:** Which one starts like sun: six, or apple?  
-  *Từ nào bắt đầu giống “sun”: “six”, hay “apple”?*
-- Nếu chọn sai · **Chồi:** Apple starts like ant.  
-  *“Apple” bắt đầu giống “ant”.*
-- → **Bé chọn.**
-- Khen · **Chồi:** You heard it: sun and six start the same!  
-  *Con nghe ra rồi: “sun” và “six” bắt đầu giống nhau!*
+- **Chồi:** Six bananas for Lam! Find the number six.  
+  *Sáu quả chuối cho Lam! Con tìm số sáu nhé.*
+- → **Bé kéo cần gạt.**
+- Khen · **Chồi:** You found six bananas!  
+  *Con tìm ra sáu quả chuối rồi!*
+- **Chồi:** Miss Ba moved the chutes! Five apples for Polly.  
+  *Cô Ba đổi chỗ mấy cái máng rồi! Năm quả táo cho Polly.*
+- → **Bé kéo cần gạt.**
+- Khen · **Chồi:** You found five apples!  
+  *Con tìm ra năm quả táo rồi!*
+- **Chồi:** And seven grapes for Pip! Find the number seven.  
+  *Còn bảy quả nho cho Pip! Con tìm số bảy nhé.*
+- → **Bé kéo cần gạt.**
+- Khen · **Chồi:** You found seven grapes!  
+  *Con tìm ra bảy quả nho rồi!*
+- **Na:** Pip wags his tail: Pip likes grapes!  
+  *Pip quẫy đuôi kìa: Pip thích nho!*
 - → **Bé lật trang.**
 
-## Trang 9 · Xem · Mới phụ: cô Ba viết chữ s lên bảng
-
-- **Cô Ba:** I write my signs with chalk.  
-  *Cô viết bảng giá bằng phấn.*
-- **Chồi:** Sun, six, seven: they all start with this letter, s.  
-  *“Sun”, “six”, “seven”: các từ này đều bắt đầu bằng chữ này, chữ “s”.*
-- → **Bé lật trang.**
-
-## Trang 10 · Làm · Mới phụ: từ nào bắt đầu bằng chữ s
+## Trang 10 · Làm · Mới phụ: âm s (thẻ nào bắt đầu giống "sun")
 Kỹ năng: `L2.E.PH.07`
 
-- **Chồi:** Which one starts with this letter: apple, or seven?  
-  *Từ nào bắt đầu bằng chữ này: “apple”, hay “seven”?*
-- Nếu chọn sai · **Chồi:** Apple starts like ant.  
-  *“Apple” bắt đầu giống “ant”.*
-- → **Bé chọn.**
-- Khen · **Chồi:** You found it: seven starts with s!  
-  *Con tìm ra rồi: “seven” bắt đầu bằng chữ “s”!*
-- **Chồi:** And now: sun, or banana?  
-  *Còn bây giờ: “sun”, hay “banana”?*
-- Nếu chọn sai · **Chồi:** Banana starts like ball.  
-  *“Banana” bắt đầu giống “ball”.*
-- → **Bé chọn.**
-- Khen · **Chồi:** You found it: sun starts with s!  
-  *Con tìm ra rồi: “sun” bắt đầu bằng chữ “s”!*
+- **Cô Ba:** Six, seven and sun start with this letter: s.  
+  *“Six”, “seven” và “sun” bắt đầu bằng chữ này: “s”.*
+- **Chồi:** Tap the cards, and put the one that starts like sun in the basket!  
+  *Con chạm vào các thẻ để nghe, rồi bỏ vào giỏ thẻ nào bắt đầu giống “sun” nhé!*
+- Nếu chọn sai · **Chồi:** Sun, apple: they do not start the same.  
+  *“Sun”, “apple”: hai từ này bắt đầu khác nhau.*
+- Nếu chọn sai · **Chồi:** Sun, hat: they do not start the same.  
+  *“Sun”, “hat”: hai từ này bắt đầu khác nhau.*
+- → **Bé nghe rồi kéo thẻ vào hộp.**
+- Khen · **Chồi:** You heard it: sun and sock start the same!  
+  *Con nghe ra rồi: “sun” và “sock” bắt đầu giống nhau!*
 - → **Bé lật trang.**
 
-## Trang 11 · Làm · Ôn: nét cong (quả cam lăn trên sạp)
-Kỹ năng: `L2.E.WR.03`
-
-- **Chồi:** One orange rolls along the stall. Move your finger along the curvy line!  
-  *Một quả cam lăn trên mặt sạp. Con di ngón tay theo đường cong nhé!*
-- → **Bé di ngón tay.**
-- Khen · **Chồi:** You drew a curvy line, all the way!  
-  *Con vẽ được đường cong tới tận cuối rồi!*
-- → **Bé lật trang.**
-
-## Trang 12 · Làm · Mới phụ: viết chữ s
+## Trang 11 · Làm · Mới phụ: viết chữ s bằng phấn lên bảng giá
 Kỹ năng: `L2.E.WR.06`
 
 - **Chồi:** Help Miss Ba write the letter s. Start at the green dot!  
@@ -181,41 +152,7 @@ Kỹ năng: `L2.E.WR.06`
   *“S” của “six”! “S” của “seven”!*
 - → **Bé lật trang.**
 
-## Trang 13 · Xem · Cảnh hài: quả xoài thứ bảy biết chớp mắt · cảnh hài
-
-- **Cô Ba:** Let me count my green mangoes.  
-  *Để cô đếm xoài xanh nào.*
-- **Polly:** Hello! Hello!  
-  *Xin chào! Xin chào!*
-- **Cô Ba:** Number seven is a parrot!  
-  *Số bảy là một bạn vẹt!*
-- → **Bé lật trang.**
-
-## Trang 14 · Làm · Khoe: bảng nào có số 7
-Kỹ năng: `L2.M.NUM.07`
-
-- **Chồi:** Seven grapes for Pip. Tap the sign with the number seven!  
-  *Bảy quả nho cho Pip. Con chạm vào bảng có số bảy nhé!*
-- Nếu chọn sai · **Chồi:** That is the number five.  
-  *Đó là số năm.*
-- Nếu chọn sai · **Chồi:** That is the number six.  
-  *Đó là số sáu.*
-- → **Bé chọn.**
-- Khen · **Chồi:** You found the number seven!  
-  *Con tìm ra số bảy rồi!*
-- **Ben:** Pip likes grapes! Card two for the menu.  
-  *Pip thích nho! Thẻ số hai của thực đơn đây.*
-- → **Bé lật trang.**
-
-## Trang 15 · Xem · Một quả cam lăn vào chợ
-
-- **Chồi:** One orange rolls off the stall…  
-  *Một quả cam lăn khỏi sạp…*
-- **Lam:** After it, into the market!  
-  *Đuổi theo nó vào chợ nào!*
-- → **Bé lật trang.**
-
-## Trang 16 · Làm · Bé ký tên lên thẻ món ăn: tô chữ đầu của tên mình
+## Trang 12 · Làm · Bé ký tên lên thẻ món ăn: tô chữ đầu của tên mình
 
 - **Chồi:** Sign the menu card: trace your letter!  
   *Con ký tên lên thẻ nhé: tô chữ của con!*
@@ -224,10 +161,18 @@ Kỹ năng: `L2.M.NUM.07`
   *Con viết được chữ đầu của tên mình rồi!*
 - → **Bé lật trang.**
 
+## Trang 13 · Đọc · Kết: món 2 là nho; một quả cam lăn vào chợ
+
+- **Chồi:** Two foods for the feast: bananas and grapes.  
+  *Hai món cho bữa tiệc rồi: chuối và nho.*
+- **Lam:** Look, an orange is rolling away!  
+  *Nhìn kìa, một quả cam đang lăn mất!*
+- → **Bé lật trang.**
+
 ## Thẻ món ăn
 
-- **Chồi:** Card two: Pip likes grapes!  
-  *Thẻ số hai: Pip thích nho!*
+- **Chồi:** Plate two: grapes for Pip!  
+  *Đĩa số hai: nho cho Pip!*
 - → **Bé lật trang.**
 
 ## Trò thưởng: Bắt cam lăn (chơi tự do, không có đúng sai)
@@ -237,7 +182,7 @@ Kỹ năng: `L2.M.NUM.07`
 - → **Bé chơi trò thưởng.**
 - Khen · **Chồi:** You caught seven oranges!  
   *Con bắt được bảy quả cam rồi!*
-- **Chồi:** Quick! Follow the orange into the market!  
-  *Nhanh lên! Mình đuổi theo quả cam vào chợ nào!*
+- **Chồi:** After that orange, into the market!  
+  *Đuổi theo quả cam, vào chợ nào!*
 - → **Bé lật trang.**
 
